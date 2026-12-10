@@ -121,6 +121,18 @@ export const tags = {
       "zh-TW": "關於坎瑞亞的詞語的英語和日語翻譯"
     }
   },
+  "celestia": {
+    "en": "Celestia",
+    "ja": "天空の島 / セレスティア",
+    "zh-CN": "天空岛",
+    "zh-TW": "天空島",
+    "title": {
+      "en": "Chinese & Japanese translations for words related to Celestia",
+      "ja": "天空の島、或いはセレスティアに関する言葉の英語・中国語表記一覧",
+      "zh-CN": "关于天空岛的词语的英语和日语翻译",
+      "zh-TW": "關於天空島的詞語的英語和日語翻譯"
+    }
+  },
   "character-main": {
     "en": "Character (Playable)",
     "ja": "キャラ (プレイアブル)",

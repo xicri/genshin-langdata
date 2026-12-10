@@ -439,6 +439,14 @@ export default [
     tags: [ "item", "nodkrai" ],
   },
   {
+    en: "Cryo Treasure Compass",
+    ja: "氷のトレジャーコンパス",
+    zhCN: "冰之寻宝罗盘",
+    zhTW: "冰之尋寶羅盤",
+    pronunciationJa: "こおりのトレジャーコンパス",
+    tags: [ "item", "snezhnaya" ],
+  },
+  {
     en: "NRE (Menu 30)",
     ja: "三〇式・携帯式栄養袋",
     zhCN: "叁零式·便携营养袋",
@@ -1025,7 +1033,7 @@ export default [
     zhCN: "萃凝晶",
     zhTW: "萃凝晶",
     pronunciationJa: "すいぎょうしょう", // TODO Need Check
-    tags: [ "item", "fontaine", "natlan" ],
+    tags: [ "item", "fontaine" ],
   },
   {
     en: "Rainbowdrop Crystal",
@@ -2034,6 +2042,13 @@ export default [
     notes: "中国および日本においてケンタッキーとのコラボで配布されたマスコット",
     tags: [ "item" ],
   },
+  {
+    en: "Conductor of the \"Ya-ho\"",
+    ja: "「やっふー号」車掌",
+    zhCN: "「呀吼号」列车长",
+    zhTW: "「呀吼號」列車長",
+    tags: [ "item", "snezhnaya" ],
+  },
 
   //
   // Quest Items
@@ -3007,6 +3022,22 @@ export default [
     zhCN: "命轨爻错之翼",
     zhTW: "命軌爻錯之翼",
     pronunciationJa: "こうさくするうんめいのつばさ",
+  },
+  {
+    en: "Wings of Starry Winterfrost",
+    ja: "創生の冬の翼",
+    zhCN: "星苍冬凌之翼",
+    zhTW: "星蒼冬凌之翼",
+    pronunciationJa: "そうせいのふゆのつばさ",
+    notes: "スネージナヤ「氷の宮殿の密令・2」クリアの報酬",
+  },
+  {
+    en: "Wings of Leisurely Moment",
+    ja: "余暇の翼",
+    zhCN: "暇生一聚之翼",
+    zhTW: "暇生一聚之翼",
+    pronunciationJa: "よかのつばさ",
+    notes: "日本においてマクドナルドとのコラボで配布された風の翼",
   },
 
   //
