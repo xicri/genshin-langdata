@@ -754,6 +754,14 @@ export default [
     notesZhTW: "姓氏「Pegg」在日文中有兩種寫法。英文版姓氏曾作「Page」，但現在已改為「Pegg」。",
   },
   {
+    en: "Frederica Gunnhildr",
+    ja: "フレデリカ・グンヒルド",
+    zhCN: "芙蕾德莉卡·古恩希尔德",
+    zhTW: "芙蕾德莉卡·古恩希爾德",
+    tags: [ "mondstadt", "character-sub" ],
+    notes: "西風騎士団複合小隊隊長",
+  },
+  {
     en: "Vennessa",
     ja: "ヴァネッサ",
     zhCN: "温妮莎",

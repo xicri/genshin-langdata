@@ -695,4 +695,11 @@ export default [
     pronunciationJa: "きょうじんのせいやく",
     tags: [ "drop-boss", "nodkrai" ],
   },
+  {
+    en: "Shattered Stability Anchor",
+    ja: "砕けたアンカー",
+    zhCN: "破碎的稳定锚",
+    zhTW: "破碎的穩定錨",
+    tags: [ "drop-boss", "snezhnaya" ],
+  },
 ] as const satisfies SourceWord[];

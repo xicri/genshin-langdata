@@ -364,6 +364,31 @@ export default [
     ja: "導炎の源",
     zhCN: "引火之源",
     zhTW: "引火之源",
+    pronunciationJa: "どうえんのみなもと",
+    tags: [ "weapon", "sword" ],
+  },
+  {
+    en: "Heretic's Molten Blade",
+    ja: "異端を狩る熔刃",
+    zhCN: "熔猎异端之刃",
+    zhTW: "熔獵異端之刃",
+    pronunciationJa: "いたんをかるようじん",
+    tags: [ "weapon", "sword" ],
+  },
+  {
+    en: "Silver Light",
+    ja: "銀灯",
+    zhCN: "银釭",
+    zhTW: "銀釭",
+    pronunciationJa: "ぎんとう",
+    tags: [ "weapon", "sword" ],
+  },
+  {
+    en: "New Bough",
+    ja: "新たなる枝",
+    zhCN: "新枝",
+    zhTW: "新枝",
+    pronunciationJa: "あらたなるえだ",
     tags: [ "weapon", "sword" ],
   },
   // ★5
@@ -839,6 +864,13 @@ export default [
     pronunciationJa: "きゅうさいのけん",
     tags: [ "weapon", "claymore" ],
   },
+  {
+    en: "Forged by the Golden Melody",
+    ja: "シンフォニーの鋳影",
+    zhCN: "金律铸影",
+    zhTW: "金律鑄影",
+    tags: [ "weapon", "claymore" ],
+  },
   // ★5
   {
     en: "Skyward Pride",
@@ -1203,6 +1235,14 @@ export default [
     zhCN: "戍望谣歌",
     zhTW: "戍望謠歌",
     pronunciationJa: "えんぼうのうた",
+    tags: [ "weapon", "polearm" ],
+  },
+  {
+    en: "Frostbreath",
+    ja: "氷の吐息",
+    zhCN: "寒息",
+    zhTW: "寒息",
+    pronunciationJa: "こおりのといき",
     tags: [ "weapon", "polearm" ],
   },
   // ★5
@@ -1660,6 +1700,21 @@ export default [
     pronunciationJa: "そうせつのちぎり",
     tags: [ "weapon", "bow" ],
   },
+  {
+    en: "Jade Vista",
+    ja: "千鈞懸黎",
+    zhCN: "悬黎千钧",
+    zhTW: "懸黎千鈞",
+    tags: [ "weapon", "bow" ],
+  },
+  {
+    en: "Breezeborne Refrain",
+    ja: "風に遊ぶ弦",
+    zhCN: "柔风游弦",
+    zhTW: "柔風遊弦",
+    pronunciationJa: "かぜにあそぶげん",
+    tags: [ "weapon", "bow" ],
+  },
   // ★5
   {
     en: "Skyward Harp",
@@ -2075,6 +2130,22 @@ export default [
     zhCN: "寸心余响",
     zhTW: "寸心餘響",
     pronunciationJa: "きょうちゅうのこだま",
+    tags: [ "weapon", "catalyst" ],
+  },
+  {
+    en: "Clash of Kings",
+    ja: "諸王の対局",
+    zhCN: "群王局戏",
+    zhTW: "群王局戲",
+    pronunciationJa: "しょおうのたいきょく",
+    tags: [ "weapon", "catalyst" ],
+  },
+  {
+    en: "Winter's Heavy Heart",
+    ja: "雪に沈む心",
+    zhCN: "凝雪沉心",
+    zhTW: "凝雪沉心",
+    pronunciationJa: "ゆきにしずむこころ",
     tags: [ "weapon", "catalyst" ],
   },
   // ★5
