@@ -1033,7 +1033,7 @@ export default [
     zhCN: "萃凝晶",
     zhTW: "萃凝晶",
     pronunciationJa: "すいぎょうしょう", // TODO Need Check
-    tags: [ "item", "fontaine" ],
+    tags: [ "item", "fontaine", "natlan" ],
   },
   {
     en: "Rainbowdrop Crystal",
