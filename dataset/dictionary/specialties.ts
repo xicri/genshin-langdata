@@ -527,4 +527,18 @@ export default [
     pronunciationJa: "グレイシアのみ",
     tags: [ "specialty", "snezhnaya" ],
   },
+  {
+    en: "Kristallfold",
+    ja: "晶石カサキノコ",
+    zhCN: "析晶褶伞",
+    zhTW: "析晶褶傘",
+    tags: [ "specialty", "snezhnaya" ],
+  },
+  {
+    en: "Fairy Wormwood",
+    ja: "フェイヨモギ",
+    zhCN: "妖精绿艾",
+    zhTW: "妖精綠艾",
+    tags: [ "specialty", "snezhnaya" ],
+  },
 ] as const satisfies SourceWord[];

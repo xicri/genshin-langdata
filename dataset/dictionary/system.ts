@@ -1292,6 +1292,14 @@ export default [
     pronunciationJa: "クルースニクしょうこう",
     tags: [ "snezhnaya" ],
   },
+  {
+    en: "Cryo Dragon",
+    ja: "氷龍",
+    zhCN: "冰龙",
+    zhTW: "冰龍",
+    pronunciationJa: "ひょうりゅう",
+    tags: [ "snezhnaya" ],
+  },
 
   //
   // etcetera

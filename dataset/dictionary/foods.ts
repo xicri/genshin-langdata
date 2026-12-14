@@ -925,6 +925,13 @@ export default [
     zhTW: "凜冬冰釀",
     tags: [ "food", "snezhnaya" ],
   },
+  {
+    en: "Snowy Nocturne",
+    ja: "雪色ノクターン",
+    zhCN: "雪色夜曲",
+    zhTW: "雪色夜曲",
+    tags: [ "food", "snezhnaya" ],
+  },
 
   // ★★★
   {
@@ -1757,6 +1764,27 @@ export default [
     tags: [ "food", "snezhnaya" ],
     notes: "パーティにサンドローネが加入している状態でデイリー報告をすると貰える報酬",
   },
+  {
+    en: "Chicken Kitezhgrad",
+    ja: "チキンキッチェヴ",
+    zhCN: "基捷鸡",
+    zhTW: "基捷雞",
+    tags: [ "food", "snezhnaya" ],
+  },
+  {
+    en: "Caviar Blini",
+    ja: "キャビアのブリニ",
+    zhCN: "鱼子酱布林饼",
+    zhTW: "魚子醬布林餅",
+    tags: [ "food", "snezhnaya" ],
+  },
+  {
+    en: "Mors",
+    ja: "モルス",
+    zhCN: "莫尔斯果酿",
+    zhTW: "莫爾斯果釀",
+    tags: [ "food", "snezhnaya" ],
+  },
 
   // ★★★★
   {
@@ -1960,7 +1988,15 @@ export default [
     zhCN: "仙茗酥",
     zhTW: "仙茗酥",
     pronunciationJa: "せんちゃす",
-    tags: [ "food" ],
+    tags: [ "food", "liyue" ],
+  },
+  {
+    en: "Royal Grilled Fish",
+    ja: "宮廷焼き魚",
+    zhCN: "宫廷烤鱼",
+    zhTW: "宮廷烤魚",
+    tags: [ "food", "snezhnaya" ],
+    notes: "スネージナヤ「氷の宮殿の密令・2」クリアの報酬",
   },
   // ★★★★★
   {
@@ -3254,6 +3290,42 @@ export default [
     tags: [ "food", "snezhnaya" ],
     notesEn: "Odette's specialty",
     notes: "オデットのオリジナル料理",
+  },
+  {
+    en: "Iridescent Aria",
+    ja: "鱗光のアリア",
+    zhCN: "鳞光咏叹调",
+    zhTW: "鱗光詠嘆調",
+    tags: [ "food", "snezhnaya" ],
+    notesEn: "Vodjaniitsa's specialty",
+    notes: "ヴォジャニーツァのオリジナル料理",
+  },
+  {
+    en: "Hoarfrost Soup",
+    ja: "白霜氷花スープ",
+    zhCN: "霜冻冰花汤",
+    zhTW: "霜凍冰花湯",
+    tags: [ "food", "snezhnaya" ],
+    notesEn: "Vesna's specialty",
+    notes: "ヴェスナのオリジナル料理",
+  },
+  {
+    en: "Energy-Replenishing Meal",
+    ja: "「エネルギー補給食」",
+    zhCN: "「能量补充餐」",
+    zhTW: "「能量補充餐」",
+    tags: [ "food", "snezhnaya" ],
+    notesEn: "Mitia's specialty",
+    notes: "ミティヤのオリジナル料理",
+  },
+  {
+    en: "Emergency Barricade",
+    ja: "「応急バリケード」",
+    zhCN: "「应急防御墙」",
+    zhTW: "「應急防禦牆」",
+    tags: [ "food", "snezhnaya" ],
+    notesEn: "Valeriy's specialty",
+    notes: "バレリーのオリジナル料理",
   },
 
   // etcetera
