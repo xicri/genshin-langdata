@@ -229,6 +229,18 @@ export default [
     notes: "イベント「自由の風に向かって」報酬アイテム",
     tags: [ "item", "mondstadt", "event" ],
   },
+  // v7.3
+  {
+    en: "A Study in Divergence",
+    ja: "相違探求の理",
+    zhCN: "详寻殊异之理",
+    zhTW: "詳尋殊異之理",
+    pronunciationJa: "そういのたんきゅうのことわり",
+    notesEn: "Limited Time Event in v7.3",
+    notes: "v7.3 期間限定イベント",
+    notesZh: "v7.3 中的限时活动",
+    tags: [ "event", "fontaine" ],
+  },
   // v7.2
   {
     en: "The Grand Defense: Defy the Unjust Judgment",

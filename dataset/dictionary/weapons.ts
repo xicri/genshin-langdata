@@ -977,6 +977,14 @@ export default [
     zhTW: "超越之匙",
     tags: [ "weapon", "claymore" ],
   },
+  {
+    en: "Torrents of Spring",
+    ja: "春の水",
+    zhCN: "春潮",
+    zhTW: "春潮",
+    pronunciationJa: "はるのみず",
+    tags: [ "weapon", "claymore" ],
+  },
 
   //
   // Polearm
@@ -1832,6 +1840,14 @@ export default [
     ja: "霜契の金枝",
     zhCN: "霜结的誓金枝",
     zhTW: "霜結的誓金枝",
+    tags: [ "weapon", "bow" ],
+  },
+  {
+    en: "Silverdawn",
+    ja: "白銀の夜明け",
+    zhCN: "银昼",
+    zhTW: "銀晝",
+    pronunciationJa: "はくぎんのよあけ",
     tags: [ "weapon", "bow" ],
   },
 

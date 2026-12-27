@@ -1998,6 +1998,13 @@ export default [
     tags: [ "food", "snezhnaya" ],
     notes: "スネージナヤ「氷の宮殿の密令・2」クリアの報酬",
   },
+  {
+    en: "Berry Crumble Roll",
+    ja: "ベリーシュトゥルーデル",
+    zhCN: "浆果酥酥卷",
+    zhTW: "漿果酥酥捲",
+    tags: [ "food" ],
+  },
   // ★★★★★
   {
     en: "Adeptus' Temptation",
@@ -3281,6 +3288,7 @@ export default [
     tags: [ "food", "snezhnaya" ],
     notesEn: "Alyosha's specialty",
     notes: "アリョーシャのオリジナル料理",
+    notesZh: "阿罗夏的特色料理",
   },
   {
     en: "Lakeside Snow Swan",
@@ -3290,6 +3298,7 @@ export default [
     tags: [ "food", "snezhnaya" ],
     notesEn: "Odette's specialty",
     notes: "オデットのオリジナル料理",
+    notesZh: "奥黛塔的特色料理",
   },
   {
     en: "Iridescent Aria",
@@ -3299,6 +3308,7 @@ export default [
     tags: [ "food", "snezhnaya" ],
     notesEn: "Vodjaniitsa's specialty",
     notes: "ヴォジャニーツァのオリジナル料理",
+    notesZh: "沃雅妮莎的特色料理",
   },
   {
     en: "Hoarfrost Soup",
@@ -3308,6 +3318,7 @@ export default [
     tags: [ "food", "snezhnaya" ],
     notesEn: "Vesna's specialty",
     notes: "ヴェスナのオリジナル料理",
+    notesZh: "薇斯纳的特色料理",
   },
   {
     en: "Energy-Replenishing Meal",
@@ -3317,6 +3328,7 @@ export default [
     tags: [ "food", "snezhnaya" ],
     notesEn: "Mitia's specialty",
     notes: "ミティヤのオリジナル料理",
+    notesZh: "米提亚的特色料理",
   },
   {
     en: "Emergency Barricade",
@@ -3326,6 +3338,27 @@ export default [
     tags: [ "food", "snezhnaya" ],
     notesEn: "Valeriy's specialty",
     notes: "バレリーのオリジナル料理",
+    notesZh: "瓦列里的特色料理",
+  },
+  {
+    en: "Order of the Mornin",
+    ja: "「朝の秩序」",
+    zhCN: "「晨间的秩序」",
+    zhTW: "「晨間的秩序」",
+    tags: [ "food", "snezhnaya" ],
+    notesEn: "Danica's specialty",
+    notes: "ダニカのオリジナル料理",
+    notesZh: "达妮卡的特色料理",
+  },
+  {
+    en: "Grace of Everwinter",
+    ja: "永冬の恩寵",
+    zhCN: "「永冬的恩典」",
+    zhTW: "「永冬的恩典」",
+    tags: [ "food", "snezhnaya" ],
+    notesEn: "Anastasya's specialty",
+    notes: "アナスターシャのオリジナル料理",
+    notesZh: "安娜丝塔夏的特色料理",
   },
 
   // etcetera

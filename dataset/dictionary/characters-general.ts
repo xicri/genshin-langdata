@@ -218,6 +218,14 @@ export default [
     tags: [ "character-sub", "celestia" ],
   },
   {
+    en: "Heavenly Principles",
+    ja: "天理",
+    zhCN: "天理",
+    zhTW: "天理",
+    pronunciationJa: "てんり",
+    tags: [ "character-sub", "celestia","how-to-call", "title" ],
+  },
+  {
     en: "Nukvah",
     ja: "ヌクヴァ",
     zhCN: "诺迦法",

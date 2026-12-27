@@ -524,6 +524,24 @@ export default [
     tags: [ "snezhnaya", "quest-archon" ],
     notes: "魔神任務第七章第六幕",
   },
+  {
+    en: "To a Dawn Unstained",
+    ja: "無垢なる夜明けに捧ぐ",
+    zhCN: "致无垢的黎明",
+    zhTW: "致無垢的黎明",
+    pronunciationJa: "むくなるよあけにささぐ",
+    tags: [ "snezhnaya", "quest-archon" ],
+    notes: "魔神任務第七章第七幕",
+  },
+  {
+    en: "The World She Loves",
+    ja: "彼女が愛する世界",
+    zhCN: "她所眷爱的世界",
+    zhTW: "她所眷愛的世界",
+    pronunciationJa: "かのじょがあいするせかい",
+    tags: [ "snezhnaya", "quest-archon" ],
+    notes: "魔神任務第七章第八幕",
+  },
   
   // Traveler
   {
@@ -3458,6 +3476,15 @@ export default [
     ja: "深き渓谷の晶石都市",
     zhCN: "长峡深处的晶石城",
     zhTW: "長峽深處的晶石城",
+    pronunciationJa: "ふかきけいこくのしょうせきとし",
+    tags: [ "snezhnaya", "quest-world" ],
+  },
+  {
+    en: "Palace Maid's Discipline",
+    ja: "宮廷メイドの心得",
+    zhCN: "宫廷女仆的自我修养",
+    zhTW: "宮廷女僕的自我修養",
+    pronunciationJa: "きゅうていメイドのこころえ",
     tags: [ "snezhnaya", "quest-world" ],
   },
   {
@@ -4382,6 +4409,14 @@ export default [
     zhCN: "古老妖精之城",
     zhTW: "古老妖精之城",
     pronunciationJa: "ふるきフェイのまち",
+    tags: [ "snezhnaya", "quest-meeting-point" ],
+  },
+  {
+    en: "There's No One Right Answer",
+    ja: "もとより正解はなし",
+    zhCN: "本无正解",
+    zhTW: "本無正解",
+    pronunciationJa: "もとよりせいかいはなし",
     tags: [ "snezhnaya", "quest-meeting-point" ],
   },
   {

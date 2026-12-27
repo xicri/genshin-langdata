@@ -3825,6 +3825,14 @@ export default [
     tags: [ "snezhnaya", "enemy" ],
   },
   {
+    en: "Chimeric Shellspinner",
+    ja: "合成獣・シェルスピナー",
+    zhCN: "嵌合海盘兽",
+    zhTW: "嵌合海盤獸",
+    pronunciationJa: "ごうせいじゅうシェルスピナー",
+    tags: [ "snezhnaya", "enemy" ],
+  },
+  {
     en: "Guardian Blade of Drifting Snow",
     ja: "游雪のブレードガーディアン",
     zhCN: "游雪的护刃",
@@ -3845,6 +3853,13 @@ export default [
     zhCN: "浪涛锚定者",
     zhTW: "浪濤錨定者",
     tags: [ "snezhnaya", "enemy" ],
+  },
+  {
+    en: "Matrix of Eternally Transcendent Algorithms",
+    ja: "永久超越統制マトリックス",
+    zhCN: "永恒超验统辖矩阵",
+    zhTW: "永恆超驗統轄矩陣",
+    tags: [ "snezhnaya", "celestia", "enemy-boss" ],
   },
   // Snezhnaya's Local legend
   {
