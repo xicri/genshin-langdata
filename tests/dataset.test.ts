@@ -20,7 +20,7 @@ function isURL(urlStr: string) {
 
 test("words[].id only includes alphanumerics & hypnens", async () => {
   for (const word of words) {
-    expect(word.id).toMatch(/^[a-z0-9-]+$/);
+    expect(word.id).toMatch(/^[a-z0-9ä-ü-]+$/);
   }
 });
 

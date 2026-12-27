@@ -3997,6 +3997,13 @@ export default [
     notes: "Zapolyarny はロシア北西部に実在する町の名前",
   },
   {
+    en: "Armory Palace",
+    ja: "オルジェイナヤ・パラタ",
+    zhCN: "军械宫",
+    zhTW: "軍械宮",
+    tags: [ "snezhnaya", "location" ],
+  },
+  {
     en: "Byaroza Station",
     ja: "スノウバーチ駅",
     zhCN: "雪桦车站",

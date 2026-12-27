@@ -454,6 +454,25 @@ export default [
     notesZh: "兹白的称号",
     tags: [ "liyue", "character-main" ], // TODO Maybe a playable character from Liyue, but not confirmed yet.
   },
+  {
+    en: "Pingmo",
+    ja: "萍末(ピンマ)",
+    zhCN: "萍末",
+    zhTW: "萍末",
+    pronunciationJa: "ピンマ",
+    notesEn: "Madame Ping's popular name, and Streetward Rambler's adeptus name",
+    notes: "ピンばあや、歌塵浪市真君の別名",
+    notesZh: "萍姥姥、歌尘浪市真君的别名",
+    tags: [ "liyue", "character-main" ],
+  },
+  {
+    en: "Qingping",
+    ja: "青枰(ツィンピン)",
+    zhCN: "青枰",
+    zhTW: "青枰",
+    pronunciationJa: "ツィンピン",
+    tags: [ "liyue", "character-main" ],
+  },
 
   //
   // Liyue - Sub-Characters

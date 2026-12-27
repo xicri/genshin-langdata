@@ -2901,6 +2901,14 @@ export default [
     zhTW: "洛恩的「朋友費」",
     tags: [ "item", "mondstadt" ],
   },
+  {
+    en: "A Small Gift for Danica",
+    ja: "ダニカへの贈り物",
+    zhCN: "达妮卡收到的小礼物",
+    zhTW: "達妮卡收到的小禮物",
+    pronunciationJa: "ダニカへのおくりもの",
+    tags: [ "item", "snezhnaya" ],
+  },
 
   //
   // Wind Glider

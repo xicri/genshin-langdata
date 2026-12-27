@@ -702,4 +702,12 @@ export default [
     zhTW: "破碎的穩定錨",
     tags: [ "drop-boss", "snezhnaya" ],
   },
+  {
+    en: "Damaged Flint",
+    ja: "欠けた燧石",
+    zhCN: "破损的燧石",
+    zhTW: "破損的燧石",
+    pronunciationJa: "かけたひうちいし",
+    tags: [ "drop-boss", "snezhnaya" ],
+  },
 ] as const satisfies SourceWord[];
