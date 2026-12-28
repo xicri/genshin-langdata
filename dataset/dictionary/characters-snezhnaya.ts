@@ -2805,14 +2805,6 @@ export default [
     tags: [ "snezhnaya", "character-sub" ],
   },
   {
-    en: "Fool",
-    ja: "「バカ」",
-    zhCN: "「白痴」",
-    zhTW: "「白痴」",
-    notes: "皇立軌道列車内にいるキャラクター(犬)",
-    tags: [ "snezhnaya", "character-sub" ],
-  },
-  {
     en: "Arsenyev",
     ja: "アルセーニエフ",
     zhCN: "阿尔谢尼耶夫",
