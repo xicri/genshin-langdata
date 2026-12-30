@@ -15,15 +15,15 @@ The dataset is written in JSON5.
 
 ### Requirements
 
-- Node.js (The latest LTS recommended)
-- Corepack (The latest version recommended)
-  - Corepack should be bundled with Node.js as of Node.js v22, but it is planned to be separately distributed in the future versions.
+- [mise-en-place](https://mise.jdx.dev)
+  - It installs Node.js v26 and pnpm
 
 ### Set up
 
 ```sh
 cd /path/to/genshin-langdata
-corepack use pnpm@10
+mise trust
+mise install
 pnpm install
 ```
 

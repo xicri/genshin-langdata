@@ -10,7 +10,7 @@
     "lint": "pnpm build && tsc --noEmit",
     "release": "./scripts/release.sh",
     "clean": "git clean -dX --exclude=\"!.env\" --force",
-    "refresh": "pnpm clean && rm --force ./pnpm-lock.yaml && corepack up && pnpm install",
+    "refresh": "pnpm clean && rm --force ./pnpm-lock.yaml && pnpm install",
     "prepare": "jiti scripts/build-prep.ts"
   },
   "dependencies": {
@@ -30,8 +30,7 @@
     "wrangler": "^4.88.0"
   },
   "engines": {
-    "node": ">=24.x || 22.x",
-    "pnpm": ">=10"
-  },
-  "packageManager": "pnpm@10.28.1+sha512.7d7dbbca9e99447b7c3bf7a73286afaaf6be99251eb9498baefa7d406892f67b879adb3a1d7e687fc4ccc1a388c7175fbaae567a26ab44d1067b54fcb0d6a316"
+    "node": ">=26.x || 24.x",
+    "pnpm": ">=12"
+  }
 }
