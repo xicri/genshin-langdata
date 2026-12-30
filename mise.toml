@@ -3,6 +3,10 @@
 [tools]
 node = "26"
 pnpm = "12"
+gh = "latest"
+
+[hooks]
+postinstall = "gh extension install --force github/gh-actions-lock"
 
 [settings]
 jobs = 8
