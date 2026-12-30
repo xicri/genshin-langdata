@@ -3,5 +3,8 @@
 
   "extends": [
     "https://configs.genshin-dictionary.com/renovate.json5"
+  ],
+  "assignees": [
+    "xicri"
   ]
 }
