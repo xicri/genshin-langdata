@@ -36,8 +36,8 @@ importers:
         specifier: ^3.2.4
         version: 3.3.2
       pinyin-tone:
-        specifier: ^2.4.0
-        version: 2.5.2
+        specifier: ^3.0.0
+        version: 3.0.1
       type-fest:
         specifier: ^6.0.0
         version: 6.0.3
@@ -956,8 +956,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  pinyin-tone@2.5.2:
-    resolution: {integrity: sha512-khBslfpnlaoHfTpb+uAzGw7gZgAi4Mm+jmWWxMPnLLjRSaxW2xLfpcwc1ej7DMm21z98MLhw4ZYiEO78OhmNvg==}
+  pinyin-tone@3.0.1:
+    resolution: {integrity: sha512-XcwtNHyVG5xiJhEMQwFdNRvMJH6g/2we2Gcd46GXut4WHi6h4uiqJpg/tAp5H22Rz/Exe2CZyrG4rRBP/Pbkbg==}
     engines: {node: '>=14'}
 
   postcss@8.5.35:
@@ -1750,7 +1750,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  pinyin-tone@2.5.2: {}
+  pinyin-tone@3.0.1: {}
 
   postcss@8.5.35:
     dependencies:
