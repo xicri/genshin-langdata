@@ -224,7 +224,7 @@ export default [
     zhCN: "甘雨",
     zhTW: "甘雨",
     pronunciationJa: "かんう",
-    // Pronunciataion of Chinese spelled in Japanese can be 「がんゆー」,　IMO. -- Bill Haku
+    // Pronunciataion of Chinese spelled in Japanese can be 「がんゆー」, IMO. -- Bill Haku
     tags: ["liyue", "character-main"],
   },
   {
