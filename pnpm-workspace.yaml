@@ -2,7 +2,6 @@ engineStrict: true
 minimumReleaseAge: 4320 # 72 hours
 minimumReleaseAgeExcludePrune: true
 
-onlyBuiltDependencies:
-  - esbuild
-  - sharp
-  - workerd
+allowBuilds:
+  esbuild: true
+  workerd: true
