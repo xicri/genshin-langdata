@@ -1,7 +1,7 @@
 {
-  "javascript.preferences.importModuleSpecifierEnding": "js",
-  "javascript.preferences.quoteStyle": "double",
-  "typescript.preferences.preferTypeOnlyAutoImports": true,
+  "js/ts.preferences.importModuleSpecifierEnding": "js",
+  "js/ts.preferences.quoteStyle": "double",
+  "js/ts.preferences.preferTypeOnlyAutoImports": true,
 
   "eslint.useFlatConfig": true,
   "eslint.validate": [
