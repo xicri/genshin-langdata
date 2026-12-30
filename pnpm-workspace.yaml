@@ -1,3 +1,5 @@
+engineStrict: true
+
 onlyBuiltDependencies:
   - esbuild
   - sharp
