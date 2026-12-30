@@ -8,10 +8,10 @@ export default [
     zhCN: "原石",
     zhTW: "原石",
     pronunciationJa: "げんせき",
-    tags: [ "item" ],
+    tags: ["item"],
     notes: "primo(s) と略して呼ばれることが多い",
     variants: {
-      en: [ "primo", "primos" ],
+      en: ["primo", "primos"],
     },
   },
   {
@@ -20,7 +20,7 @@ export default [
     zhCN: "纠缠之缘",
     zhTW: "糾纏之緣",
     pronunciationJa: "つむがれたうんめい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Acquaint Fate",
@@ -28,7 +28,7 @@ export default [
     zhCN: "相遇之缘",
     zhTW: "相遇之緣",
     pronunciationJa: "であいのえにし",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Genesis Crystal",
@@ -36,7 +36,7 @@ export default [
     zhCN: "创世结晶",
     zhTW: "創世結晶",
     pronunciationJa: "そうせいけっしょう",
-    tags: [ "item" ],
+    tags: ["item"],
     notes: "免責事項: 本サイトの運営者は、本サイトの情報の誤り等による損害について一切補償致しかねます。本サイトの情報はご自身の責任においてご利用下さい。",
   },
   {
@@ -45,9 +45,9 @@ export default [
     zhCN: "无主的星辉",
     zhTW: "無主的星輝",
     pronunciationJa: "むしゅのスターライト",
-    tags: [ "item" ],
+    tags: ["item"],
     variants: {
-      ja: [ "スターライト" ],
+      ja: ["スターライト"],
     },
   },
   {
@@ -56,9 +56,9 @@ export default [
     zhCN: "无主的星尘",
     zhTW: "無主的星塵",
     pronunciationJa: "むしゅのスターダスト",
-    tags: [ "item" ],
+    tags: ["item"],
     variants: {
-      ja: [ "スターダスト" ],
+      ja: ["スターダスト"],
     },
   },
   {
@@ -67,13 +67,13 @@ export default [
     zhCN: "无主的命星",
     zhTW: "無主的命星",
     pronunciationJa: "むしゅのほしくず",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Mora",
     ja: "モラ",
     zhCN: "摩拉",
-    zhTW: "摩拉"
+    zhTW: "摩拉",
   },
   {
     en: "Original Resin",
@@ -88,7 +88,7 @@ export default [
     zhCN: "脆弱树脂",
     zhTW: "脆弱樹脂",
     pronunciationJa: "ぜいじゃくじゅし",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Condensed Resin",
@@ -96,7 +96,7 @@ export default [
     zhCN: "浓缩树脂",
     zhTW: "濃縮樹脂",
     pronunciationJa: "のうしゅくじゅし",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Transient Resin",
@@ -104,7 +104,7 @@ export default [
     zhCN: "须臾树脂",
     zhTW: "須臾樹脂",
     pronunciationJa: "せつなじゅし",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Sanctifying Unction",
@@ -112,7 +112,7 @@ export default [
     zhCN: "祝圣油膏",
     zhTW: "祝聖油膏",
     pronunciationJa: "きせいのオイル",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Sanctifying Essence",
@@ -120,7 +120,7 @@ export default [
     zhCN: "祝圣精华",
     zhTW: "祝聖精華",
     pronunciationJa: "きせいのエキス",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Anemoculus",
@@ -128,7 +128,7 @@ export default [
     zhCN: "散失的风神瞳",
     zhTW: "散失的風神瞳",
     pronunciationJa: "うしなわれたふうじんのひとみ",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
     notes: "oculus はラテン語で「目」の意",
   },
   {
@@ -137,7 +137,7 @@ export default [
     zhCN: "散失的岩神瞳",
     zhTW: "散失的岩神瞳",
     pronunciationJa: "うしなわれたがんしんのひとみ",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
     notes: "oculus はラテン語で「目」の意",
   },
   {
@@ -146,7 +146,7 @@ export default [
     zhCN: "散失的雷神瞳",
     zhTW: "散失的雷神瞳",
     pronunciationJa: "うしなわれたらいじんのひとみ",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
     notes: "oculus はラテン語で「目」の意",
   },
   {
@@ -155,7 +155,7 @@ export default [
     zhCN: "散失的草神瞳",
     zhTW: "散失的草神瞳",
     pronunciationJa: "うしなわれたそうしんのひとみ",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
     notes: "oculus はラテン語で「目」の意",
   },
   {
@@ -164,7 +164,7 @@ export default [
     zhCN: "散失的水神瞳",
     zhTW: "散失的水神瞳",
     pronunciationJa: "うしなわれたすいじんのひとみ",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
     notes: "oculus はラテン語で「目」の意",
   },
   {
@@ -173,7 +173,7 @@ export default [
     zhCN: "散失的火神瞳",
     zhTW: "散失的火神瞳",
     pronunciationJa: "うしなわれたえんじんのひとみ",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
     notes: "oculus はラテン語で「目」の意",
   },
   {
@@ -182,7 +182,7 @@ export default [
     zhCN: "散失的月神瞳",
     zhTW: "散失的月神瞳",
     pronunciationJa: "うしなわれたげっしんのひとみ",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
     notes: "oculus はラテン語で「目」の意",
   },
   {
@@ -191,7 +191,7 @@ export default [
     zhCN: "风神瞳共鸣石",
     zhTW: "風神瞳共鳴石",
     pronunciationJa: "ふうじんのひとみのきょうめいせき",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Geoculus Resonance Stone",
@@ -199,7 +199,7 @@ export default [
     zhCN: "岩神瞳共鸣石",
     zhTW: "岩神瞳共鳴石",
     pronunciationJa: "がんしんのひとみのきょうめいせき",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Electroculus Resonance Stone",
@@ -207,7 +207,7 @@ export default [
     zhCN: "雷神瞳共鸣石",
     zhTW: "雷神瞳共鳴石",
     pronunciationJa: "らいじんのひとみのきょうめいせき",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Dendroculus Resonance Stone",
@@ -215,7 +215,7 @@ export default [
     zhCN: "草神瞳共鸣石",
     zhTW: "草神瞳共鳴石",
     pronunciationJa: "そうしんのひとみのきょうめいせき",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Hydroculus Resonance Stone",
@@ -223,7 +223,7 @@ export default [
     zhCN: "水神瞳共鸣石",
     zhTW: "水神瞳共鳴石",
     pronunciationJa: "すいじんのひとみのきょうめいせき",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Pyroculus Resonance Stone",
@@ -231,7 +231,7 @@ export default [
     zhCN: "火神瞳共鸣石",
     zhTW: "火神瞳共鳴石",
     pronunciationJa: "えんじんのひとみのきょうめいせき",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Crimson Agate",
@@ -239,14 +239,14 @@ export default [
     zhCN: "绯红玉髓",
     zhTW: "緋紅玉髓",
     pronunciationJa: "ひこうぎょくずい", // TODO Need Check
-    tags: [ "item", "dragonspine" ],
+    tags: ["item", "dragonspine"],
   },
   {
     en: "Memory Factors",
     ja: "メモリーファクター",
     zhCN: "摹忆因子",
     zhTW: "摹忆因子",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Spirit Carp",
@@ -254,7 +254,7 @@ export default [
     zhCN: "苍灵鲤",
     zhTW: "蒼靈鯉",
     pronunciationJa: "そうれいのこい",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Crystal Core",
@@ -262,7 +262,7 @@ export default [
     zhCN: "晶核",
     zhTW: "晶核",
     pronunciationJa: "しょうかく",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "City States Sigil",
@@ -271,7 +271,7 @@ export default [
     zhTW: "七國之印",
     pronunciationJa: "しちこくのしるし",
     notes: "「(元素)の印」の総称",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   // TODO Need Check
   {
@@ -280,7 +280,7 @@ export default [
     zhCN: "风之印",
     zhTW: "風之印",
     pronunciationJa: "かぜのしるし",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Geo Sigil",
@@ -288,7 +288,7 @@ export default [
     zhCN: "岩之印",
     zhTW: "巖之印",
     pronunciationJa: "いわのしるし",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Electro Sigil",
@@ -296,7 +296,7 @@ export default [
     zhCN: "雷之印",
     zhTW: "雷之印",
     pronunciationJa: "かみなりのしるし",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Dendro Sigil",
@@ -304,7 +304,7 @@ export default [
     zhCN: "草之印",
     zhTW: "草之印",
     pronunciationJa: "くさのしるし",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Hydro Sigil",
@@ -312,7 +312,7 @@ export default [
     zhCN: "水之印",
     zhTW: "水之印",
     pronunciationJa: "みずのしるし",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Pyro Sigil",
@@ -320,7 +320,7 @@ export default [
     zhCN: "火之印",
     zhTW: "火之印",
     pronunciationJa: "ほのおのしるし",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Luna Sigil",
@@ -328,7 +328,7 @@ export default [
     zhCN: "月之印",
     zhTW: "月之印",
     pronunciationJa: "つきのしるし",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Liyue Shrine of Depths Key",
@@ -336,7 +336,7 @@ export default [
     zhCN: "璃月地灵龛之钥",
     zhTW: "璃月地靈龕之鑰",
     pronunciationJa: "りーゆぇのちれいだんのかぎ",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
     pinyins: [{ char: "龛", pron: "kan1" }],
     zhuyins: [{ char: "龕", pron: "ㄎㄢ" }],
   },
@@ -346,7 +346,7 @@ export default [
     zhCN: "枫丹地灵龛之钥",
     zhTW: "楓丹地靈龕之鑰",
     pronunciationJa: "フォンテーヌのちれいだんのかぎ",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
     pinyins: [{ char: "龛", pron: "kan1" }],
     zhuyins: [{ char: "龕", pron: "ㄎㄢ" }],
   },
@@ -356,7 +356,7 @@ export default [
     zhCN: "「寻仙的美食家」",
     zhTW: "「尋仙的美食家」",
     pronunciationJa: "せんにんさがしのびしょくか",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Warming Bottle",
@@ -364,7 +364,7 @@ export default [
     zhCN: "放热瓶",
     zhTW: "放熱瓶",
     pronunciationJa: "ほうねつびん",
-    tags: [ "item", "dragonspine" ],
+    tags: ["item", "dragonspine"],
   },
   {
     en: "Wind Catcher",
@@ -372,7 +372,7 @@ export default [
     zhCN: "捕风瓶",
     zhTW: "捕風瓶",
     pronunciationJa: "かぜとりのびん",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Anemo Treasure Compass",
@@ -380,7 +380,7 @@ export default [
     zhCN: "风之寻宝罗盘",
     zhTW: "風之尋寶羅盤",
     pronunciationJa: "かぜのトレジャーコンパス",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Segment-domain Treasure Compass",
@@ -388,7 +388,7 @@ export default [
     zhCN: "切片轄域寻宝罗盘",
     zhTW: "切片轄域尋寶羅盤",
     pronunciationJa: "だんぺんりょういきのトレジャーコンパス",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Geo Treasure Compass",
@@ -396,7 +396,7 @@ export default [
     zhCN: "岩之寻宝罗盘",
     zhTW: "巖之尋寶羅盤",
     pronunciationJa: "いわのトレジャーコンパス",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Electro Treasure Compass",
@@ -404,7 +404,7 @@ export default [
     zhCN: "雷之寻宝罗盘",
     zhTW: "雷之尋寶羅盤",
     pronunciationJa: "かみなりのトレジャーコンパス",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Dendro Treasure Compass",
@@ -412,7 +412,7 @@ export default [
     zhCN: "草之寻宝罗盘",
     zhTW: "草之尋寶羅盤",
     pronunciationJa: "くさのトレジャーコンパス",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Hydro Treasure Compass",
@@ -420,7 +420,7 @@ export default [
     zhCN: "水之寻宝罗盘",
     zhTW: "水之尋寶羅盤",
     pronunciationJa: "みずのトレジャーコンパス",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Pyro Treasure Compass",
@@ -428,7 +428,7 @@ export default [
     zhCN: "火之寻宝罗盘",
     zhTW: "火之尋寶羅盤",
     pronunciationJa: "ほのおのトレジャーコンパス",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Luna Treasure Compass",
@@ -436,7 +436,7 @@ export default [
     zhCN: "月之寻宝罗盘",
     zhTW: "月之尋寶羅盤",
     pronunciationJa: "つきのトレジャーコンパス",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Cryo Treasure Compass",
@@ -444,7 +444,7 @@ export default [
     zhCN: "冰之寻宝罗盘",
     zhTW: "冰之尋寶羅盤",
     pronunciationJa: "こおりのトレジャーコンパス",
-    tags: [ "item", "snezhnaya" ],
+    tags: ["item", "snezhnaya"],
   },
   {
     en: "NRE (Menu 30)",
@@ -452,14 +452,14 @@ export default [
     zhCN: "叁零式·便携营养袋",
     zhTW: "叄零式·便攜營養袋",
     pronunciationJa: "さんまるしき・けいたいしきえいようぶくろ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Portable Waypoint",
     ja: "ポケットワープポイント",
     zhCN: "口袋锚点",
     zhTW: "口袋錨點",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Kamera",
@@ -467,7 +467,7 @@ export default [
     zhCN: "留影机",
     zhTW: "留影機",
     pronunciationJa: "しゃしんき",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Parametric Transformer",
@@ -475,7 +475,7 @@ export default [
     zhCN: "参量质变仪",
     zhTW: "參量質變儀",
     pronunciationJa: "さんりょうぶっしつへんかき",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Dream Solvent",
@@ -483,7 +483,7 @@ export default [
     zhCN: "异梦溶媒",
     zhTW: "異夢溶媒",
     pronunciationJa: "いむのようばい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Waverider Repair Toolbox",
@@ -491,7 +491,7 @@ export default [
     zhCN: "浪船修理箱",
     zhTW: "浪船修理箱",
     pronunciationJa: "ウェーブボートのしゅうりばこ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Hunting Trap",
@@ -499,7 +499,7 @@ export default [
     zhCN: "狩猎陷阱",
     zhTW: "狩獵陷阱",
     pronunciationJa: "しゅりょうのわな",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Sigil of Permission",
@@ -507,7 +507,7 @@ export default [
     zhCN: "百无禁忌箓",
     zhTW: "百無禁忌籙",
     pronunciationJa: "きんきめっきゃくのふだ",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
     pinyins: [{ char: "箓", pron: "lu4" }],
     zhuyins: [{ char: "籙", pron: "ㄌㄨˋ" }],
   },
@@ -517,7 +517,7 @@ export default [
     zhCN: "「留念镜」",
     zhTW: "「留念鏡」",
     pronunciationJa: "ついおくのレンズ",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Peculiar Pinion",
@@ -525,7 +525,7 @@ export default [
     zhCN: "奇特的羽毛",
     zhTW: "奇特的羽毛",
     pronunciationJa: "かわったうもう",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Red Feather Fan",
@@ -533,7 +533,7 @@ export default [
     zhCN: "赤羽团扇",
     zhTW: "赤羽團扇",
     pronunciationJa: "あかばねうちわ",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Key Sigil",
@@ -541,7 +541,7 @@ export default [
     zhCN: "键纹",
     zhTW: "鍵紋",
     pronunciationJa: "かぎもん",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Domain Reliquary",
@@ -549,63 +549,63 @@ export default [
     zhCN: "深秘圣物匣",
     zhTW: "深秘聖物匣",
     pronunciationJa: "しんぴのせいいぶつばこ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Lumenstone Adjuvant",
     ja: "流明石の触媒",
     zhCN: "流明石触媒",
     zhTW: "流明石觸媒",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Lumenspar",
     ja: "流明晶石",
     zhCN: "流明晶石",
     zhTW: "流明晶石",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Lumenstone Ore",
     ja: "流明石の原鉱",
     zhCN: "流明石原矿",
     zhTW: "流明石原礦",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Glazed Sand Crystal",
     ja: "琉璃晶砂",
     zhCN: "琉璃晶砂",
     zhTW: "琉璃晶砂",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Orb of the Blue Depths",
     ja: "青淵宝珠",
     zhCN: "渊青宝珠",
     zhTW: "淵青寶珠",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Flower of Farsight",
     ja: "遠眺の花",
     zhCN: "远眺之花",
     zhTW: "遠眺之花",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Skyfeather",
     ja: "高翔の羽",
     zhCN: "高翔之羽",
     zhTW: "高翔之羽",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Sundial of Ages",
     ja: "歳時の日時計",
     zhCN: "岁时之晷",
     zhTW: "歲時之晷",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
     pinyins: [{ char: "晷", pron: "gui3" }],
     zhuyins: [{ char: "晷", pron: "ㄍㄨㄟˇ" }],
   },
@@ -614,21 +614,21 @@ export default [
     ja: "共飲の杯",
     zhCN: "共饮之杯",
     zhTW: "共飲之杯",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Helm of Warding",
     ja: "加護の冠",
     zhCN: "庇佑之冠",
     zhTW: "庇佑之冠",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Warrior's Spear",
     ja: "同沢の槍",
     zhCN: "同泽之枪",
     zhTW: "同澤之槍",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "The Boon of the Elder Tree",
@@ -636,7 +636,7 @@ export default [
     zhCN: "王树瑞佑",
     zhTW: "王樹瑞佑",
     pronunciationJa: "おうじゅのかご",
-    tags: [ "item" ], // TODO need check if sumeru tag required
+    tags: ["item"], // TODO need check if sumeru tag required
   },
   {
     en: "Ultra-Hot Burner Lamp Test Model",
@@ -644,7 +644,7 @@ export default [
     zhCN: "试验型超燃灯",
     zhTW: "試驗型超燃燈",
     pronunciationJa: "じっけんがたちょうねんランプ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Fishing Line Stabilizer",
@@ -652,7 +652,7 @@ export default [
     zhCN: "鱼线稳定器",
     zhTW: "魚線穩定器",
     pronunciationJa: "つりいとあんていそうち",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Ancient Autoharmonic Music Box",
@@ -660,14 +660,14 @@ export default [
     zhCN: "古老的自鸣音乐盒",
     zhTW: "古老的自鳴音樂盒",
     pronunciationJa: "ふるいオルゴール",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Nightwind Horn",
     ja: "ナイトウィンド・ホルン",
     zhCN: "晚风圆号",
     zhTW: "晚風圓號",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "\"Lingering Euphonia\"",
@@ -675,7 +675,7 @@ export default [
     zhCN: "「余音」",
     zhTW: "「餘音」",
     pronunciationJa: "よいん",
-    tags: [ "item" ],
+    tags: ["item"],
   },
 
   //
@@ -687,7 +687,7 @@ export default [
     zhCN: "流浪者的经验",
     zhTW: "流浪者的經驗",
     pronunciationJa: "るろうしゃのけいけん",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Adventurer's Experience",
@@ -695,7 +695,7 @@ export default [
     zhCN: "冒险家的经验",
     zhTW: "冒險家的經驗",
     pronunciationJa: "ぼうけんかのけいけん",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Hero's Wit",
@@ -703,7 +703,7 @@ export default [
     zhCN: "大英雄的经验",
     zhTW: "大英雄的經驗",
     pronunciationJa: "だいえいゆうのけいけん",
-    tags: [ "item" ],
+    tags: ["item"],
   },
 
   //
@@ -715,7 +715,7 @@ export default [
     zhCN: "精锻用杂矿",
     zhTW: "精鍛用雜礦",
     pronunciationJa: "しあげようざっこう",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Fine Enhancement Ore",
@@ -723,7 +723,7 @@ export default [
     zhCN: "精锻用良矿",
     zhTW: "精鍛用良礦",
     pronunciationJa: "しあげようりょうこう",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Mystic Enhancement Ore",
@@ -731,7 +731,7 @@ export default [
     zhCN: "精锻用魔矿",
     zhTW: "精鍛用魔礦",
     pronunciationJa: "しあげようまこう",
-    tags: [ "item" ],
+    tags: ["item"],
   },
 
   //
@@ -743,7 +743,7 @@ export default [
     zhCN: "耐热药剂",
     zhTW: "耐熱藥劑",
     pronunciationJa: "たいねつやくざい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Desiccant Potion",
@@ -751,7 +751,7 @@ export default [
     zhCN: "防潮药剂",
     zhTW: "防潮藥劑",
     pronunciationJa: "たいしつやくざい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Frostshield Potion",
@@ -759,7 +759,7 @@ export default [
     zhCN: "耐寒药剂",
     zhTW: "耐寒藥劑",
     pronunciationJa: "たいかんやくざい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Windbarrier Potion",
@@ -767,7 +767,7 @@ export default [
     zhCN: "防风药剂",
     zhTW: "防風藥劑",
     pronunciationJa: "たいふうやくざい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Insulation Potion",
@@ -775,7 +775,7 @@ export default [
     zhCN: "绝缘药剂",
     zhTW: "絕緣藥劑",
     pronunciationJa: "たいでんやくざい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Dustproof Potion",
@@ -783,7 +783,7 @@ export default [
     zhCN: "防尘药剂",
     zhTW: "防塵藥劑",
     pronunciationJa: "たいじんやくざい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Flaming Essential Oil",
@@ -791,7 +791,7 @@ export default [
     zhCN: "烈火精油",
     zhTW: "烈火精油",
     pronunciationJa: "れっかのオイル",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Streaming Essential Oil",
@@ -799,14 +799,14 @@ export default [
     zhCN: "激流精油",
     zhTW: "激流精油",
     pronunciationJa: "げきりゅうのオイル",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Frosting Essential Oil",
     ja: "霜劫のオイル",
     zhCN: "霜劫精油",
     zhTW: "霜劫精油",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Gushing Essential Oil",
@@ -814,7 +814,7 @@ export default [
     zhCN: "狂风精油",
     zhTW: "狂風精油",
     pronunciationJa: "きょうふうのオイル",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Shocking Essential Oil",
@@ -822,7 +822,7 @@ export default [
     zhCN: "惊雷精油",
     zhTW: "驚雷精油",
     pronunciationJa: "きょうらいのオイル",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Unmoving Essential Oil",
@@ -830,7 +830,7 @@ export default [
     zhCN: "磐石精油",
     zhTW: "磐石精油",
     pronunciationJa: "ばんじゃくのオイル",
-    tags: [ "item" ],
+    tags: ["item"],
   },
 
   //
@@ -842,7 +842,7 @@ export default [
     zhCN: "冰雾花",
     zhTW: "冰霧花",
     pronunciationJa: "むひょうばな",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Mist Flower Corolla",
@@ -850,7 +850,7 @@ export default [
     zhCN: "冰雾花花朵",
     zhTW: "冰霧花花朵",
     pronunciationJa: "むひょうばなのかずい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Flaming Flower",
@@ -858,7 +858,7 @@ export default [
     zhCN: "烈焰花",
     zhTW: "烈焰花",
     pronunciationJa: "れつえんばな",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Flaming Flower Stamen",
@@ -866,21 +866,21 @@ export default [
     zhCN: "烈焰花花蕊",
     zhTW: "烈焰花花蕊",
     pronunciationJa: "れつえんばなのかずい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Viparyas",
     ja: "ヴィパリャス",
     zhCN: "毗波耶",
     zhTW: "毗波耶",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Pluie Lotus",
     ja: "プリュイロータス",
     zhCN: "久雨莲",
     zhTW: "久雨蓮",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
 
   //
@@ -892,7 +892,7 @@ export default [
     zhCN: "北陆单手剑原胚",
     zhTW: "北陸單手劍原胚",
     pronunciationJa: "ほくりくかたてけんのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Northlander Bow Billet",
@@ -900,7 +900,7 @@ export default [
     zhCN: "北陆弓原胚",
     zhTW: "北陸弓原胚",
     pronunciationJa: "ほくりくゆみのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Northlander Claymore Billet",
@@ -908,7 +908,7 @@ export default [
     zhCN: "北陆双手剑原胚",
     zhTW: "北陸雙手劍原胚",
     pronunciationJa: "ほくりくりょうてけんのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Northlander Polearm Billet",
@@ -916,7 +916,7 @@ export default [
     zhCN: "北陆长柄武器原胚",
     zhTW: "北陸長柄武器原胚",
     pronunciationJa: "ほくりくながえぶきのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Northlander Catalyst Billet",
@@ -924,7 +924,7 @@ export default [
     zhCN: "北陆法器原胚",
     zhTW: "北陸法器原胚",
     pronunciationJa: "ほくりくほうきのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Midlander Sword Billet",
@@ -932,7 +932,7 @@ export default [
     zhCN: "央陆单手剑原胚",
     zhTW: "央陸單手劍原胚",
     pronunciationJa: "ちゅうおうたいりくかたてけんのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Midlander Bow Billet",
@@ -940,7 +940,7 @@ export default [
     zhCN: "央陆弓原胚",
     zhTW: "央陸弓原胚",
     pronunciationJa: "ちゅうおうたいりくゆみのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Midlander Claymore Billet",
@@ -948,7 +948,7 @@ export default [
     zhCN: "央陆双手剑原胚",
     zhTW: "央陸雙手劍原胚",
     pronunciationJa: "ちゅうおうたいりくりょうてけんのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Midlander Polearm Billet",
@@ -956,7 +956,7 @@ export default [
     zhCN: "央陆长柄武器原胚",
     zhTW: "央陸長柄武器原胚",
     pronunciationJa: "ちゅうおうたいりくながえぶきのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Midlander Catalyst Billet",
@@ -964,9 +964,8 @@ export default [
     zhCN: "央陆法器原胚",
     zhTW: "央陸法器原胚",
     pronunciationJa: "ちゅうおうたいりくほうきのげんけい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
-
 
   //
   // Minerals
@@ -977,7 +976,7 @@ export default [
     zhCN: "铁块",
     zhTW: "鐵塊",
     pronunciationJa: "てつのかたまり",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "White Iron Chunk",
@@ -985,7 +984,7 @@ export default [
     zhCN: "白铁块",
     zhTW: "白鐵塊",
     pronunciationJa: "はくてつのかたまり",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Crystal Chunk",
@@ -993,7 +992,7 @@ export default [
     zhCN: "水晶块",
     zhTW: "水晶塊",
     pronunciationJa: "すいしょうのかたまり",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Magical Crystal Chunk",
@@ -1001,7 +1000,7 @@ export default [
     zhCN: "魔晶块",
     zhTW: "魔晶塊",
     pronunciationJa: "ましょうのかたまり",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Starsilver",
@@ -1009,7 +1008,7 @@ export default [
     zhCN: "星银矿石",
     zhTW: "星銀礦石",
     pronunciationJa: "せいぎんこうせき",
-    tags: [ "item", "dragonspine" ],
+    tags: ["item", "dragonspine"],
   },
   {
     en: "Electro Crystal",
@@ -1017,7 +1016,7 @@ export default [
     zhCN: "电气水晶",
     zhTW: "電氣水晶",
     pronunciationJa: "でんきすいしょう",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Amethyst Lump",
@@ -1025,7 +1024,7 @@ export default [
     zhCN: "紫晶块",
     zhTW: "紫晶塊",
     pronunciationJa: "むらさきすいしょうのかたまり",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Condessence Crystal",
@@ -1033,7 +1032,7 @@ export default [
     zhCN: "萃凝晶",
     zhTW: "萃凝晶",
     pronunciationJa: "すいぎょうしょう", // TODO Need Check
-    tags: [ "item", "fontaine", "natlan" ],
+    tags: ["item", "fontaine", "natlan"],
   },
   {
     en: "Rainbowdrop Crystal",
@@ -1041,7 +1040,7 @@ export default [
     zhCN: "虹滴晶",
     zhTW: "虹滴晶",
     pronunciationJa: "こうけっしょう / にじけっしょう", // TODO Need Check
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
 
   //
@@ -1052,7 +1051,7 @@ export default [
     ja: "グッピー",
     zhCN: "花鳉",
     zhTW: "花鱂",
-    tags: [ "item" ],
+    tags: ["item"],
     pinyins: [{ char: "鳉", pron: "jiang1" }],
     zhuyins: [{ char: "鱂", pron: "ㄐㄧㄤ" }],
   },
@@ -1061,7 +1060,7 @@ export default [
     ja: "琉璃グッピー",
     zhCN: "琉璃花鳉",
     zhTW: "琉璃花鱂",
-    tags: [ "item" ],
+    tags: ["item"],
     pinyins: [{ char: "鳉", pron: "jiang1" }],
     zhuyins: [{ char: "鱂", pron: "ㄐㄧㄤ" }],
   },
@@ -1070,7 +1069,7 @@ export default [
     ja: "スイートグッピー",
     zhCN: "甜甜花鳉",
     zhTW: "甜甜花鱂",
-    tags: [ "item" ],
+    tags: ["item"],
     pinyins: [{ char: "鳉", pron: "jiang1" }],
     zhuyins: [{ char: "鱂", pron: "ㄐㄧㄤ" }],
   },
@@ -1080,7 +1079,7 @@ export default [
     zhCN: "蓝染花鳉",
     zhTW: "藍染花鱂",
     pronunciationJa: "あいぜんグッピー",
-    tags: [ "item" ],
+    tags: ["item"],
     pinyins: [{ char: "鳉", pron: "jiang1" }],
     zhuyins: [{ char: "鱂", pron: "ㄐㄧㄤ" }],
   },
@@ -1090,22 +1089,22 @@ export default [
     zhCN: "水晶宴",
     zhTW: "水晶宴",
     pronunciationJa: "すいしょうえん",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Dawncatcher",
     ja: "擒霞客",
     zhCN: "擒霞客",
     zhTW: "擒霞客",
-    pronunciationJa: "きんかきゃく",  // TODO Need Check
-    tags: [ "item" ],
+    pronunciationJa: "きんかきゃく", // TODO Need Check
+    tags: ["item"],
   },
   {
     en: "Betta",
     ja: "バトルトゲウオ",
     zhCN: "斗棘鱼",
     zhTW: "鬥棘魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Akai Maou",
@@ -1113,14 +1112,14 @@ export default [
     zhCN: "赤魔王",
     zhTW: "赤魔王",
     pronunciationJa: "あかまおう",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Lunged Stickleback",
     ja: "ブレストゲウオ",
     zhCN: "肺棘鱼",
     zhTW: "肺棘魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Snowstrider",
@@ -1128,14 +1127,14 @@ export default [
     zhCN: "雪中君",
     zhTW: "雪中君",
     pronunciationJa: "ゆきのきみ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Venomspine Fish",
     ja: "ポイズントゲウオ",
     zhCN: "鸩棘鱼",
     zhTW: "鴆棘魚",
-    tags: [ "item" ],
+    tags: ["item"],
     pinyins: [{ char: "鸩", pron: "zhen4" }],
     zhuyins: [{ char: "鴆", pron: "ㄓㄣˋ" }],
   },
@@ -1144,7 +1143,7 @@ export default [
     ja: "ディフダエイ",
     zhCN: "迪芙妲鳐",
     zhTW: "迪芙妲鰩",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Floating Ray",
@@ -1152,22 +1151,22 @@ export default [
     zhCN: "幽浮鳐",
     zhTW: "幽浮鰩",
     pronunciationJa: "ふゆうエイ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Formalo Ray",
     ja: "フォーマルハウトエイ",
     zhCN: "佛玛洛鳐",
     zhTW: "佛瑪洛鰩",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Brown Shirakodai",
     ja: "褐チョウチョウウオ",
     zhCN: "流纹褐蝶鱼",
     zhTW: "流紋褐蝶魚",
-    pronunciationJa: "かつチョウチョウウオ",  // TODO Need Check
-    tags: [ "item" ],
+    pronunciationJa: "かつチョウチョウウオ", // TODO Need Check
+    tags: ["item"],
   },
   {
     en: "Abiding Angelfish",
@@ -1175,7 +1174,7 @@ export default [
     zhCN: "长生仙",
     zhTW: "長生仙",
     pronunciationJa: "ちょうじゅせん",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Raimei Angelfish",
@@ -1183,7 +1182,7 @@ export default [
     zhCN: "雷鸣仙",
     zhTW: "雷鳴仙",
     pronunciationJa: "らいめいせん",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Moonfin",
@@ -1191,7 +1190,7 @@ export default [
     zhCN: "月光鳍",
     zhTW: "月光鰭",
     pronunciationJa: "げっこうぎょ / げっこううお",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Purple Shirakodai",
@@ -1199,7 +1198,7 @@ export default [
     zhCN: "流纹京紫蝶鱼",
     zhTW: "流紋京紫蝶魚",
     pronunciationJa: "むらさきチョウチョウウオ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Tea-Colored Shirakodai",
@@ -1207,15 +1206,15 @@ export default [
     zhCN: "流纹茶蝶鱼",
     zhTW: "流紋茶蝶魚",
     pronunciationJa: "みどりチョウチョウウオ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Golden Koi",
     ja: "金赤リュウノコ",
     zhCN: "金赤假龙",
     zhTW: "金赤假龍",
-    pronunciationJa: "きんせきリュウノコ",  // TODO Need Check
-    tags: [ "item" ],
+    pronunciationJa: "きんせきリュウノコ", // TODO Need Check
+    tags: ["item"],
   },
   {
     en: "Rusty Koi",
@@ -1223,7 +1222,7 @@ export default [
     zhCN: "锖假龙",
     zhTW: "錆假龍",
     pronunciationJa: "さびいろリュウノコ",
-    tags: [ "item" ],
+    tags: ["item"],
     pinyins: [{ char: "锖", pron: "qiang1" }],
     zhuyins: [{ char: "錆", pron: "ㄑㄧㄤ" }],
   },
@@ -1233,7 +1232,7 @@ export default [
     zhCN: "炮鲀",
     zhTW: "炮魨",
     pronunciationJa: "てっぽうフグ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Bitter Pufferfish",
@@ -1241,7 +1240,7 @@ export default [
     zhCN: "苦炮鲀",
     zhTW: "苦炮魨",
     pronunciationJa: "にがてっぽうフグ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Maintenance Mek: Initial Configuration",
@@ -1249,7 +1248,7 @@ export default [
     zhCN: "维护机关·初始能力型",
     zhTW: "維護機關·初始能力型",
     pronunciationJa: "メンテマシナリー・きそのうりょくがた",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Maintenance Mek: Situation Controller",
@@ -1257,7 +1256,7 @@ export default [
     zhCN: "维护机关·态势控制者",
     zhTW: "維護機關·態勢控制者",
     pronunciationJa: "メンテマシナリー・たいせいせいぎょしゃ",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Maintenance Mek: Platinum Collection",
@@ -1265,7 +1264,7 @@ export default [
     zhCN: "维护机关·白金典藏型",
     zhTW: "維護機關·白金典藏型",
     pronunciationJa: "メンテマシナリー・はっきんひぞうがた",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Dusk Sunfish",
@@ -1273,7 +1272,7 @@ export default [
     zhCN: "晚霞翻车鲀",
     zhTW: "晚霞翻車魨",
     pronunciationJa: "たそがれマンボウ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Pseudoshark Unihornfish",
@@ -1281,7 +1280,7 @@ export default [
     pronunciationJa: "サメモドキツノぎょ / サメモドキツノうお",
     zhCN: "伪装鲨鲨独角鱼",
     zhTW: "偽裝鯊鯊獨角魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Bejeweled Unihornfish",
@@ -1289,7 +1288,7 @@ export default [
     pronunciationJa: "キラキラツノぎょ / キラキラツノうお",
     zhCN: "宝石独角鱼",
     zhTW: "寶石獨角魚",
-    tags: [ "item", "event" ],
+    tags: ["item", "event"],
   },
   {
     en: "Phony Phlogiston Unihornfish",
@@ -1297,7 +1296,7 @@ export default [
     pronunciationJa: "ぎじねんそツノぎょ / ぎじねんそツノうお",
     zhCN: "拟似燃素独角鱼",
     zhTW: "擬似燃素獨角魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Greenwave Sunfish",
@@ -1305,15 +1304,15 @@ export default [
     pronunciationJa: "あおなみマンボウ",
     zhCN: "青浪翻车鲀",
     zhTW: "青浪翻車魨",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Peach of the Deep Waves",
     ja: "浮沈蜜桃",
-    pronunciationJa: "ふちんみっとう",  // TODO Need Check
+    pronunciationJa: "ふちんみっとう", // TODO Need Check
     zhCN: "沉波蜜桃",
     zhTW: "沉波蜜桃",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Halcyon Jade Axe Marlin",
@@ -1321,7 +1320,7 @@ export default [
     pronunciationJa: "すいぎょくハチェットウオ",
     zhCN: "翡玉斧枪鱼",
     zhTW: "翡玉斧槍魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Floral Rapidfighting Fish",
@@ -1329,7 +1328,7 @@ export default [
     pronunciationJa: "ひゃっかのとうりゅうぎょ",
     zhCN: "繁花斗士急流鱼",
     zhTW: "繁花鬥士急流魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Diving Rapidfighting Fish",
@@ -1337,7 +1336,7 @@ export default [
     pronunciationJa: "しんせんのとうりゅうぎょ",
     zhCN: "深潜斗士急流鱼",
     zhTW: "深潛鬥士急流魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Magma Rapidfighting Fish",
@@ -1345,7 +1344,7 @@ export default [
     zhCN: "炽岩斗士急流鱼",
     zhTW: "熾岩鬥士急流魚",
     pronunciationJa: "しがんのとうりゅうぎょ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Secret Source Scout Sweeper",
@@ -1353,42 +1352,42 @@ export default [
     zhCN: "秘源机关·巡戒使",
     zhTW: "秘源機關·巡戒使",
     pronunciationJa: "ひげんそうち・スカウトスイーパー",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Common Axehead Fish",
     ja: "コモンアックスフィッシュ",
     zhCN: "无奇巨斧鱼",
     zhTW: "無奇巨斧魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Blazing Axehead Fish",
     ja: "バーニングアックスフィッシュ",
     zhCN: "炽铁巨斧鱼",
     zhTW: "熾鐵巨斧魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Frosted Axehead Fish",
     ja: "フロストアックスフィッシュ",
     zhCN: "冷冽巨斧鱼",
     zhTW: "冷冽巨斧魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Veggie Mauler Shark",
     ja: "サイショクゲキオコザメ",
     zhCN: "素素凶凶鲨",
     zhTW: "素素凶凶鯊",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Nightgaze Crystal-Eye",
     ja: "夜色デメニギス",
     zhCN: "夜色明眼鱼",
     zhTW: "夜色明眼魚",
-    tags: [ "item" ],
+    tags: ["item"],
   },
 
   //
@@ -1400,7 +1399,7 @@ export default [
     zhCN: "鱼饵",
     zhTW: "魚餌",
     pronunciationJa: "つりえ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Fruit Paste Bait",
@@ -1408,7 +1407,7 @@ export default [
     zhCN: "果酿饵",
     zhTW: "果釀餌",
     pronunciationJa: "くだものえ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Redrot Bait",
@@ -1416,7 +1415,7 @@ export default [
     zhCN: "赤糜饵",
     zhTW: "赤糜餌",
     pronunciationJa: "あかひきにくえ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "False Worm Bait",
@@ -1424,7 +1423,7 @@ export default [
     zhCN: "蠕虫假饵",
     zhTW: "蠕蟲假餌",
     pronunciationJa: "ワームのぎじえ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Fake Fly Bait",
@@ -1432,56 +1431,56 @@ export default [
     zhCN: "飞蝇假饵",
     zhTW: "飛蠅假餌",
     pronunciationJa: "ハエのぎじえ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Sugardew Bait",
     ja: "甘露餌",
     zhCN: "甘露饵",
     zhTW: "甘露餌",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Sour Bait",
     ja: "すっぱいオレンジの餌",
     zhCN: "酸桔饵",
     zhTW: "酸桔餌",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Flashing Maintenance Mek Bait",
     ja: "メンテマシナリーの閃光釣り餌",
     zhCN: "维护机关频闪诱饵",
     zhTW: "維護機關頻閃誘餌",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Spinelgrain Bait",
     ja: "スピネルグレインの餌",
     zhCN: "澄晶果粒饵",
     zhTW: "澄晶果粒餌",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Emberglow Bait",
     ja: "エンバー餌",
     zhCN: "温火饵",
     zhTW: "溫火餌",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Berry Bait",
     ja: "ソマルの餌",
     zhCN: "槲梭饵",
     zhTW: "槲梭餌",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Refreshing Lakka Bait",
     ja: "清白の餌",
     zhCN: "清白饵",
     zhTW: "清白餌",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
 
   //
@@ -1493,28 +1492,28 @@ export default [
     zhCN: "提瓦特游览指南",
     zhTW: "提瓦特遊覽指南",
     pronunciationJa: "テイワットかんこうガイド",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "The Mondstadt Tower",
     ja: "モンドタワー",
     zhCN: "蒙德高塔",
     zhTW: "蒙德高塔",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Draft Hilichurl Ballads",
     ja: "ヒルチャール語詩試作",
     zhCN: "丘丘语诗歌试作",
     zhTW: "丘丘語詩歌試作",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "The Legend of Vennessa",
     ja: "ヴァネッサの物語",
     zhCN: "温妮莎传奇",
     zhTW: "溫妮莎傳奇",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "The Boar Princess",
@@ -1522,7 +1521,7 @@ export default [
     zhCN: "野猪公主",
     zhTW: "野豬公主",
     notes: "書籍、並びに幻想シアターの控え室にある額縁の絵のキャラクター",
-    tags: [ "item", "mondstadt", "character-sub" ],
+    tags: ["item", "mondstadt", "character-sub"],
   },
   {
     en: "The Little Witch and the Undying Fire",
@@ -1530,7 +1529,7 @@ export default [
     zhCN: "小魔女与不熄灭的火",
     zhTW: "小魔女與不熄滅的火",
     pronunciationJa: "ちいさなまじょときえないほのお",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "The Feline Firm",
@@ -1538,7 +1537,7 @@ export default [
     zhCN: "猫咪事务所",
     zhTW: "貓咪事務所",
     pronunciationJa: "ニャンコじむしょ",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "The Soulblazer Saga: Volume 2",
@@ -1547,7 +1546,7 @@ export default [
     zhTW: "熾魂鬥士戰記·第二冊",
     pronunciationJa: "えんこんせんき・だいにかん",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」配布アイテム",
-    tags: [ "item", "event", "mondstadt", "natlan" ],
+    tags: ["item", "event", "mondstadt", "natlan"],
   },
   {
     en: "Princess Mina of the Fallen Nation",
@@ -1555,7 +1554,7 @@ export default [
     zhCN: "亡国的美奈姬",
     zhTW: "亡國的美奈姬",
     pronunciationJa: "ぼうこくのみなひめ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Flowers for Princess Fischl",
@@ -1563,7 +1562,7 @@ export default [
     zhCN: "菲谢尔皇女夜谭",
     zhTW: "菲謝爾皇女夜譚",
     pronunciationJa: "フィッシュルこうじょものがたり",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Yakshas: The Guardian Adepti",
@@ -1571,7 +1570,7 @@ export default [
     zhCN: "仙众夜叉 / 护法仙众夜叉录",
     zhTW: "仙眾夜叉 / 護法仙眾夜叉錄",
     pronunciationJa: "せんしゅうやしゃ / ごほうせんしゅうやしゃろく",
-    tags: [ "item", "title", "liyue" ],
+    tags: ["item", "title", "liyue"],
     notes: "魈を含む5人の夜叉の称号、又は同名の書籍名",
   },
   {
@@ -1580,7 +1579,7 @@ export default [
     zhCN: "灵濛山夜话",
     zhTW: "靈濛山夜話",
     pronunciationJa: "れいもうさんのよばなし",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Sangonomiya Chronicles",
@@ -1588,7 +1587,7 @@ export default [
     zhCN: "珊瑚宫记",
     zhTW: "珊瑚宮記",
     pronunciationJa: "さんごのみやき",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "A Legend of Sword",
@@ -1596,14 +1595,14 @@ export default [
     zhCN: "沉秋拾剑录",
     zhTW: "沉秋拾劍錄",
     pronunciationJa: "ちんしゅうしゅうけんろく",
-    tags: [ "item", "liyue", "inazuma" ],
+    tags: ["item", "liyue", "inazuma"],
   },
   {
     en: "Toki Alley Tales",
     ja: "朱鷺町物語",
     zhCN: "鹮巷物语",
     zhTW: "䴉巷物語",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
     pinyins: [{ char: "鹮", pron: "huan2" }],
     zhuyins: [{ char: "䴉", pron: "ㄏㄨㄢˊ" }],
   },
@@ -1612,7 +1611,7 @@ export default [
     ja: "新六狐伝",
     zhCN: "新六狐传",
     zhTW: "新六狐傳",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Shogun Almighty: Reborn as Raiden With Unlimited Power",
@@ -1620,7 +1619,7 @@ export default [
     zhCN: "转生成为雷电将军，然后天下无敌",
     zhTW: "轉生成為雷電將軍，然後天下無敵",
     pronunciationJa: "らいでんしょうぐんにてんせいしたら、てんかむてきになった",
-    tags: [ "item", "inazuma", "event" ],
+    tags: ["item", "inazuma", "event"],
   },
   {
     en: "Pretty Please, Kitsune Guuji?",
@@ -1628,7 +1627,7 @@ export default [
     zhCN: "拜托了我的狐仙宫司",
     zhTW: "拜託了我的狐仙宮司",
     pronunciationJa: "おねがいっ! わたしのせんこぐうじ",
-    tags: [ "item", "inazuma", "event" ],
+    tags: ["item", "inazuma", "event"],
   },
   {
     en: "Before Sun and Moon",
@@ -1636,7 +1635,7 @@ export default [
     zhCN: "日月前事",
     zhTW: "日月前事",
     pronunciationJa: "にちげつぜんじ", // TODO Need check
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "The Serpent and Drakes of Tokoyokoku",
@@ -1644,14 +1643,14 @@ export default [
     zhCN: "常世国龙蛇传",
     zhTW: "常世國龍蛇傳",
     pronunciationJa: "とこよのくにりゅうじゃでん", // TODO Need check
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "In the Light, Beneath the Shadow",
     ja: "光昼影底集",
     zhCN: "光昼影底集",
     zhTW: "光晝影底集",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Hydrological Studies in Byakuyakoku",
@@ -1659,7 +1658,7 @@ export default [
     zhCN: "白夜国地理水文考",
     zhTW: "白夜國地理水文考",
     pronunciationJa: "びゃくやこくちりすいもんし", // TODO Need check
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Glimpses of Mysterious Inazuma",
@@ -1667,7 +1666,7 @@ export default [
     zhCN: "稻妻秘见录",
     zhTW: "稻妻秘見錄",
     pronunciationJa: "いなずまひぶんろく",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "A Thousand Nights",
@@ -1675,7 +1674,7 @@ export default [
     zhCN: "千夜故事集",
     zhTW: "千夜故事集",
     pronunciationJa: "せんやものがたり",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "The History of the Decline and Fall of Remuria",
@@ -1683,7 +1682,7 @@ export default [
     zhCN: "雷穆利亚衰亡史",
     zhTW: "雷穆利亞衰亡史",
     pronunciationJa: "レムリアすいぼうし",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Fables de Fontaine",
@@ -1691,7 +1690,7 @@ export default [
     zhCN: "枫丹动物寓言集",
     zhTW: "楓丹動物寓言集",
     pronunciationJa: "フォンテーヌどうぶつぐういたん",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Robben versus Chesterton: Iridescent Brooch",
@@ -1699,28 +1698,28 @@ export default [
     zhCN: "怪盗与名侦探：虹彩胸针之谜",
     zhTW: "怪盜與名偵探：虹彩胸針之謎",
     pronunciationJa: "かいとうとめいたんてい: レインボーブローチのなぞ",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "The Fall of the Faded Castle",
     ja: "色褪せた古城の倒壊",
     zhCN: "褪色古堡的崩塌",
     zhTW: "褪色古堡的崩塌",
-    tags: [ "fontaine", "item" ],
+    tags: ["fontaine", "item"],
   },
   {
     en: "La Chanson d'Erinnyes",
     ja: "エリニュスの歌",
     zhCN: "伊黎耶之歌",
     zhTW: "伊黎耶之歌",
-    tags: [ "fontaine", "item" ],
+    tags: ["fontaine", "item"],
   },
   {
     en: "Tales of a Snow-Winged Goose",
     ja: "雪羽ガン童話集",
     zhCN: "雪翅雁童话集",
     zhTW: "雪翅雁童話集",
-    tags: [ "fontaine", "item" ],
+    tags: ["fontaine", "item"],
   },
   {
     en: "Time Trekker",
@@ -1728,14 +1727,14 @@ export default [
     zhCN: "旅时者",
     zhTW: "旅時者",
     pronunciationJa: "ときのたびびと",
-    tags: [ "fontaine", "item" ],
+    tags: ["fontaine", "item"],
   },
   {
     en: "Perinheri",
     ja: "ペインヘリ",
     zhCN: "裴伦埃里",
     zhTW: "裴倫埃裡",
-    tags: [ "fontaine", "item" ],
+    tags: ["fontaine", "item"],
   },
   {
     en: "Anecdota Septentrionalis",
@@ -1743,7 +1742,7 @@ export default [
     zhCN: "北境秘史",
     zhTW: "北境秘史",
     pronunciationJa: "ほっぽうひし", // TODO Need Check
-    tags: [ "fontaine", "item" ],
+    tags: ["fontaine", "item"],
   },
   {
     en: "The Two Musketeers",
@@ -1751,14 +1750,14 @@ export default [
     zhCN: "两个铳枪手",
     zhTW: "兩個銃槍手",
     pronunciationJa: "にじゅうし",
-    tags: [ "fontaine", "item" ],
+    tags: ["fontaine", "item"],
   },
   {
     en: "Dreams of the Ancient Capital",
     ja: "旧都夢夜奇譚",
     zhCN: "旧都梦夜奇谭",
     zhTW: "舊都夢夜奇譚",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "The Tale of Qoyllor and Ukuku",
@@ -1766,7 +1765,7 @@ export default [
     zhCN: "奎伊露和乌库库的故事",
     zhTW: "奎伊露和烏庫庫的故事",
     pronunciationJa: "クイールとウククのものがたり",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Maawe and Monetto",
@@ -1774,7 +1773,7 @@ export default [
     zhCN: "玛阿威与幻写灵",
     zhTW: "瑪阿威與幻寫靈",
     pronunciationJa: "マーウェとげんしゃれい",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "The Page Princess and the Six Pygmies",
@@ -1782,7 +1781,7 @@ export default [
     zhCN: "白之公主与六侏儒",
     zhTW: "白之公主與六侏儒",
     pronunciationJa: "しらひめとろくにんのこびと",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Record of Hanan Pacha",
@@ -1790,7 +1789,7 @@ export default [
     zhCN: "哈南帕查记事",
     zhTW: "哈南帕查記事",
     pronunciationJa: "ハナンパチャのきろく",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "The Volcano Lord and the Shadow Pins",
@@ -1798,7 +1797,7 @@ export default [
     zhCN: "火山大王与缝影针",
     zhTW: "火山大王與縫影針",
     pronunciationJa: "かざんだいおうとかげぬいのはり",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "The Tale of Kuntur",
@@ -1806,7 +1805,7 @@ export default [
     zhCN: "昆图尔的故事",
     zhTW: "昆圖爾的故事",
     pronunciationJa: "クントゥルのものがたり",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Fires of Autumn Twilight",
@@ -1814,7 +1813,7 @@ export default [
     zhCN: "秋暮之炎",
     zhTW: "秋暮之炎",
     pronunciationJa: "しゅうぼのほのお",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "The Headless Coquitao",
@@ -1822,7 +1821,7 @@ export default [
     zhCN: "无头的科奎塔奥",
     zhTW: "無頭的科奎塔奧",
     pronunciationJa: "くびなしのコクイタオ",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Springs of Hidden jade",
@@ -1830,7 +1829,7 @@ export default [
     zhCN: "隠玉之泉",
     zhTW: "隠玉之泉",
     pronunciationJa: "いんぎょくのいずみ",
-    tags: [ "nodkrai", "item" ],
+    tags: ["nodkrai", "item"],
   },
   {
     en: "Hymns of the For North",
@@ -1838,7 +1837,7 @@ export default [
     zhCN: "终北祷歌集",
     zhTW: "終北禱歌集",
     pronunciationJa: "きたのはて いのりのうた",
-    tags: [ "nodkrai", "item" ],
+    tags: ["nodkrai", "item"],
   },
   {
     en: "Conch Echoes",
@@ -1846,7 +1845,7 @@ export default [
     zhCN: "海螺的回响",
     zhTW: "海螺的迴響",
     pronunciationJa: "ホラガイのざんきょう",
-    tags: [ "nodkrai", "item" ],
+    tags: ["nodkrai", "item"],
   },
   {
     en: "The Legends of Read Miller, Thief Extraordinaire",
@@ -1854,7 +1853,7 @@ export default [
     zhCN: "大盗電德·米勒传奇",
     zhTW: "大盜電德·米勒傳奇",
     pronunciationJa: "かいとうレッド・ミラーのでんせつ",
-    tags: [ "nodkrai", "item" ],
+    tags: ["nodkrai", "item"],
   },
   {
     en: "General History of Snezhnaya",
@@ -1862,7 +1861,7 @@ export default [
     zhCN: "至冬国通史",
     zhTW: "至冬國通史",
     pronunciationJa: "スネージナヤつうし",
-    tags: [ "snezhnaya", "item" ],
+    tags: ["snezhnaya", "item"],
   },
   {
     en: "Polestar Ballet Anthology",
@@ -1870,7 +1869,7 @@ export default [
     zhCN: "极星舞剧集",
     zhTW: "極星舞劇集",
     pronunciationJa: "きょくせいのバレエしゅう",
-    tags: [ "snezhnaya", "item" ],
+    tags: ["snezhnaya", "item"],
   },
 
   //
@@ -1883,7 +1882,7 @@ export default [
     zhTW: "綺筵之鼓",
     pronunciationJa: "きえんのこ", // きえんのつづみ? TODO Need check
     notes: "稲妻の「根付の源」で購入可能な楽器",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Aranyaka",
@@ -1891,7 +1890,7 @@ export default [
     zhCN: "森林书",
     zhTW: "森林書",
     pronunciationJa: "しんりんしょ",
-    tags: [ "item", "quest-world", "sumeru" ],
+    tags: ["item", "quest-world", "sumeru"],
     notes: "スメールの世界任務名、及びその中で手に入る同名のアイテム名",
   },
   {
@@ -1899,14 +1898,14 @@ export default [
     ja: "古びたライアー",
     zhCN: "老旧的诗琴",
     zhTW: "老舊的詩琴",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Kusava",
     ja: "クサヴァ",
     zhCN: "苦舍桓",
     zhTW: "苦舍桓",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
     pinyins: [{ char: "桓", pron: "huan2" }],
     zhuyins: [{ char: "桓", pron: "ㄏㄨㄢˊ" }],
   },
@@ -1915,7 +1914,7 @@ export default [
     ja: "赤砂の石板",
     zhCN: "赤沙石板",
     zhTW: "赤沙石板",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Crystalfly Trap",
@@ -1923,7 +1922,7 @@ export default [
     zhCN: "晶蝶诱捕装置",
     zhTW: "晶蝶誘捕裝置",
     pronunciationJa: "しょうちょうトラップそうち",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Wind-Powered Wind Generator",
@@ -1931,14 +1930,14 @@ export default [
     zhCN: "借动式鼓风装置",
     zhTW: "借動式鼓風裝置",
     pronunciationJa: "ふうりょくファン",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Itty Bitty Octobaby",
     ja: "プニプニタコちゃん",
     zhCN: "柔柔小章",
     zhTW: "柔柔小章",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Portable Aerodynamic Gelatinous Bubble Generator",
@@ -1946,7 +1945,7 @@ export default [
     zhCN: "便携式空气动力胶质泡生发器",
     zhTW: "便攜式空氣動力膠質泡生髮器",
     pronunciationJa: "けいたいがたくうきどうりょくねんせいバブルはっしゃき",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Special Analysis Zoom Lens",
@@ -1954,14 +1953,14 @@ export default [
     zhCN: "特殊分析变焦镜头",
     zhTW: "特殊分析變焦鏡頭",
     pronunciationJa: "とくしゅぶんせきズームレンズ",
-    tags: [ "fontaine", "item" ],
+    tags: ["fontaine", "item"],
   },
   {
     en: "Image Sampling Kamera",
     ja: "画像サンプリング写真機",
     zhCN: "图形样本留影机",
     zhTW: "圖形樣本留影機",
-    tags: [ "fontaine", "item", "event" ],
+    tags: ["fontaine", "item", "event"],
   },
   {
     en: "Graffiti Kamera",
@@ -1969,7 +1968,7 @@ export default [
     zhCN: "涂鸦留影机",
     zhTW: "塗鴉留影機",
     pronunciationJa: "ラクガキしゃしんき",
-    tags: [ "natlan", "item", "event" ],
+    tags: ["natlan", "item", "event"],
   },
   {
     en: "Paimon's Kamera",
@@ -1977,7 +1976,7 @@ export default [
     zhCN: "派蒙的留影机",
     zhTW: "派蒙的留影機",
     pronunciationJa: "パイモンのしゃしんき",
-    tags: [ "item", "event" ],
+    tags: ["item", "event"],
   },
   {
     en: "Forensic Imaging Device",
@@ -1985,7 +1984,7 @@ export default [
     zhCN: "综像勘录仪",
     zhTW: "綜像勘錄儀",
     pronunciationJa: "そうごうえいぞうきろくき",
-    tags: [ "item", "event" ],
+    tags: ["item", "event"],
   },
   {
     en: "Memento Kamera",
@@ -1993,7 +1992,7 @@ export default [
     zhCN: "回忆捕手留影机",
     zhTW: "回忆捕手留影机",
     pronunciationJa: "メメントしゃしんき",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Mementos of Teyvat Albums",
@@ -2001,7 +2000,7 @@ export default [
     zhCN: "提瓦特忆册",
     zhTW: "提瓦特憶冊",
     pronunciationJa: "テイワットのおもいでのアルバム",
-    tags: [ "item", "event" ],
+    tags: ["item", "event"],
   },
   {
     en: "Firstborn Firesprite",
@@ -2009,7 +2008,7 @@ export default [
     zhCN: "初诞灵焰",
     zhTW: "初誕靈焰",
     pronunciationJa: "しんせいのれいえん",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Djem Djem Drum",
@@ -2017,7 +2016,7 @@ export default [
     zhCN: "聚聚鼓",
     zhTW: "聚聚鼓",
     notes: "流泉の衆の「ジャンペ楽器店」で購入可能な楽器",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Ukulele",
@@ -2025,14 +2024,14 @@ export default [
     zhCN: "悠可琴",
     zhTW: "悠可琴",
     notes: "流泉の衆の「ジャンペ楽器店」で購入可能な楽器",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Travel Accounts",
     ja: "のんびり旅手帳",
     zhCN: "游逸旅账",
     zhTW: "遊逸旅帳",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Neo Terminal: Floating Leaf Model",
@@ -2040,14 +2039,14 @@ export default [
     zhCN: "新式终端浮叶型",
     zhTW: "新式終端浮葉型",
     notes: "中国および日本においてケンタッキーとのコラボで配布されたマスコット",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Conductor of the \"Ya-ho\"",
     ja: "「やっふー号」車掌",
     zhCN: "「呀吼号」列车长",
     zhTW: "「呀吼號」列車長",
-    tags: [ "item", "snezhnaya" ],
+    tags: ["item", "snezhnaya"],
   },
 
   //
@@ -2059,7 +2058,7 @@ export default [
     zhCN: "绮灿而神秘的赠礼",
     zhTW: "綺燦而神秘的贈禮",
     pronunciationJa: "きらめくしんぴてきなギフト",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "The Little Witch's Dictionary",
@@ -2067,7 +2066,7 @@ export default [
     zhCN: "小魔女辞典",
     zhTW: "小魔女辭典",
     pronunciationJa: "ちいさなまじょのじてん",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Tale of \"Durin\"",
@@ -2075,7 +2074,7 @@ export default [
     zhCN: "名为「杜林」的故事",
     zhTW: "名為「杜林」的故事",
     pronunciationJa: "ドゥリンというなのものがたり",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Cleansing Bell",
@@ -2083,7 +2082,7 @@ export default [
     zhCN: "涤尘铃",
     zhTW: "滌塵鈴",
     pronunciationJa: "せんじんのすず",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
     notes: "ピンばあやが持っているベル",
   },
   {
@@ -2092,7 +2091,7 @@ export default [
     zhCN: "月浴渊之钥",
     zhTW: "月浴淵之鑰",
     pronunciationJa: "げつよくえんのかぎ",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
   },
   {
     en: "Reins of Revival",
@@ -2100,7 +2099,7 @@ export default [
     zhCN: "苏生之辔",
     zhTW: "蘇生之轡",
     pronunciationJa: "そせいたづな",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
     pinyins: [{ char: "辔", pron: "pei4" }],
     zhuyins: [{ char: "轡", pron: "ㄆㄟˋ" }],
   },
@@ -2110,7 +2109,7 @@ export default [
     zhCN: "神舆之辔",
     zhTW: "神輿之轡",
     pronunciationJa: "みこしたづな",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
     pinyins: [{ char: "辔", pron: "pei4" }],
     zhuyins: [{ char: "轡", pron: "ㄆㄟˋ" }],
   },
@@ -2119,7 +2118,7 @@ export default [
     ja: "忘川の水",
     zhCN: "忘川之水",
     zhTW: "忘川之水",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
     notes: "世界任務「ロートパゴス族」で龍骨花にやる水",
   },
   {
@@ -2127,7 +2126,7 @@ export default [
     ja: "龍骨花の露玉",
     zhCN: "龙骨花凝珠",
     zhTW: "龍骨花凝珠",
-    tags: [ "item", "inazuma" ],
+    tags: ["item", "inazuma"],
     notes: "世界任務「ロートパゴス族」で、龍骨花に忘川の水を与えると手に入る龍骨花の果実",
   },
   {
@@ -2136,14 +2135,14 @@ export default [
     zhCN: "老石",
     zhTW: "老石",
     pronunciationJa: "ろうせき",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Vasmrti",
     ja: "ヴァスミリティ",
     zhCN: "桓斯弥利底",
     zhTW: "桓斯彌利底",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
     pinyins: [{ char: "桓", pron: "huan2" }],
     zhuyins: [{ char: "桓", pron: "ㄏㄨㄢˊ" }],
   },
@@ -2152,7 +2151,7 @@ export default [
     ja: "ヴァソマの実",
     zhCN: "恒素果",
     zhTW: "恆素果",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
     pinyins: [{ char: "恒", pron: "heng2" }],
     zhuyins: [{ char: "恆", pron: "ㄏㄥˊ" }],
   },
@@ -2161,7 +2160,7 @@ export default [
     ja: "バルサムフラワー",
     zhCN: "钵参花",
     zhTW: "缽參花",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
     notes: "世界任務「アグニホトラ経」終章で作るアランハオマの原料の1つ",
     pinyins: [{ char: "钵", pron: "bo1" }],
     zhuyins: [{ char: "缽", pron: "ㄅㄛ" }],
@@ -2171,7 +2170,7 @@ export default [
     ja: "アランハオマ",
     zhCN: "兰赫玛",
     zhTW: "蘭赫瑪",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
     notes: "世界任務「アグニホトラ経」終章で、ジャミカヨマールに対して使用するアランナラの霊薬",
   },
   {
@@ -2179,7 +2178,7 @@ export default [
     ja: "ビージャの実",
     zhCN: "惟耶之实",
     zhTW: "惟耶之實",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Unsealed Parchment",
@@ -2187,7 +2186,7 @@ export default [
     zhCN: "启封的羊皮卷",
     zhTW: "啟封的羊皮卷",
     pronunciationJa: "ふうのひらかれたようひし",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Lost Energy Block",
@@ -2195,7 +2194,7 @@ export default [
     zhCN: "遗落的能量块",
     zhTW: "遺落的能量塊",
     pronunciationJa: "うしなわれたエネルギーブロック",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Chess Piece",
@@ -2203,7 +2202,7 @@ export default [
     zhCN: "棋子",
     zhTW: "棋子",
     pronunciationJa: "こま",
-    tags: [ "object", "sumeru" ],
+    tags: ["object", "sumeru"],
     notes: "「神の碁盤」に配置するアイテム",
   },
   {
@@ -2212,7 +2211,7 @@ export default [
     zhCN: "激活器件",
     zhTW: "激活器件",
     pronunciationJa: "かっせいかデバイス",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
     notes: "「神の碁盤」に配置するアイテム",
   },
 
@@ -2222,7 +2221,7 @@ export default [
     pronunciationJa: "じょうこうのはね", // TODO Need Check
     zhCN: "净光翎",
     zhTW: "淨光翎",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
     pinyins: [{ char: "翎", pron: "ling2" }],
     zhuyins: [{ char: "翎", pron: "ㄌㄧㄥˊ" }],
   },
@@ -2231,7 +2230,7 @@ export default [
     ja: "コリュバンテス",
     zhCN: "俱利般地",
     zhTW: "俱利般地",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Kory Drum",
@@ -2239,7 +2238,7 @@ export default [
     zhCN: "俱利鼓",
     zhTW: "俱利鼓",
     pronunciationJa: "コリュのたいこ",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Udumbara Pistil",
@@ -2247,7 +2246,7 @@ export default [
     zhCN: "忧昙花的花蕊",
     zhTW: "憂曇花的花蕊",
     pronunciationJa: "ウドゥンバラのかずい",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Great Song of Khvarena",
@@ -2255,14 +2254,14 @@ export default [
     zhCN: "灵光绝唱",
     zhTW: "靈光絕唱",
     pronunciationJa: "れいこうぜっしょう",
-    tags: [ "item", "sumeru" ],
+    tags: ["item", "sumeru"],
   },
   {
     en: "Magic Pocket",
     ja: "マジックポケット",
     zhCN: "魔术口袋",
     zhTW: "魔術口袋",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
     notes: "リネたちが配っている収納のためのマジック道具",
   },
   {
@@ -2271,7 +2270,7 @@ export default [
     zhCN: "「歌剧院交换魔术」案件记录册",
     zhTW: "「歌劇院交換魔術」案件記錄冊",
     pronunciationJa: "かげきじょうのこうかんマジックじけんファイル",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
     notes: "魔神任務第4章第1幕で事件の捜査状況を記録するファイル",
   },
   {
@@ -2280,7 +2279,7 @@ export default [
     zhCN: "「水与失踪者」案件记录册",
     zhTW: "「水與失蹤者」案件記錄冊",
     pronunciationJa: "みずとしっそうしゃじけんファイル",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
     notes: "魔神任務第4章第2幕で事件の捜査状況を記録するファイル",
   },
   {
@@ -2289,7 +2288,7 @@ export default [
     zhCN: "十字铃兰秘宝",
     zhTW: "十字鈴蘭秘寶",
     pronunciationJa: "じゅうじすずらんひほう",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Holy Blade of Narzissenkreuz",
@@ -2297,7 +2296,7 @@ export default [
     zhCN: "「水仙十字圣剑」",
     zhTW: "「水仙十字聖劍」",
     pronunciationJa: "すいせんじゅうじせいけん",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Enigmatic Page",
@@ -2305,7 +2304,7 @@ export default [
     zhCN: "神秘的书页",
     zhTW: "神秘的書頁",
     pronunciationJa: "ふしぎなほんのページ",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
     notes: "啓示の書の散逸したページ",
     notesEn: "Scattered pages of the Book of Revealing",
     // related: [ "book-of-revealing" ]
@@ -2316,7 +2315,7 @@ export default [
     zhCN: "神秘的核心",
     zhTW: "神秘的核心",
     pronunciationJa: "ふしぎなコア",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
     notes: "世界任務「ぜんぜんよだれが止まらない!」「まだまだよだれが止まらない!」で集める機械のパーツ",
     // related: [ "truly-mouthwatering", "still-mouthwatering" ]
   },
@@ -2326,7 +2325,7 @@ export default [
     zhCN: "奇特的零件",
     zhTW: "奇特的零件",
     pronunciationJa: "きみょうなパーツ",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
     notes: "メリュジーヌ達の依頼を完了すると貰うことができ、メリュシー村のシャナが素材などと交換してくれるアイテム",
   },
   {
@@ -2335,7 +2334,7 @@ export default [
     zhCN: "特许券",
     zhTW: "特許券",
     pronunciationJa: "とくべつきょかけん",
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
     notes: "メロピデ要塞で流通する通貨のようなもの",
     notesEn: "Currency used in the Fortress of Meropide",
   },
@@ -2345,21 +2344,21 @@ export default [
     zhCN: "浊水幻灵克星",
     zhTW: "濁水幻靈剋星",
     pronunciationJa: "だくすいげんれいイチコロリ", // TODO Need Check
-    tags: [ "item", "fontaine" ],
+    tags: ["item", "fontaine"],
   },
   {
     en: "Candlecap Mushroom",
     ja: "キャンドルキノコ",
     zhCN: "烛伞蘑菇",
     zhTW: "燭傘蘑菇",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Embercore Flower",
     ja: "エンバーコアフラワー",
     zhCN: "烬芯花",
     zhTW: "燼芯花",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Spinel Fruit",
@@ -2367,7 +2366,7 @@ export default [
     zhCN: "澄晶实",
     zhTW: "澄晶實",
     pronunciationJa: "スピネルのみ",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Cacahuatl",
@@ -2375,7 +2374,7 @@ export default [
     zhCN: "苦种",
     zhTW: "苦種",
     pronunciationJa: "ショコアトゥルのみ",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Night Jade",
@@ -2383,7 +2382,7 @@ export default [
     zhCN: "夜之玉",
     zhTW: "夜之玉",
     pronunciationJa: "よるのぎょく",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Blazing Flint Ore",
@@ -2391,7 +2390,7 @@ export default [
     zhCN: "灼燃的燧原矿",
     zhTW: "灼燃的燧原礦",
     pronunciationJa: "しゃくねつのすいげんこう",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Pilgrim's Chronicle",
@@ -2399,7 +2398,7 @@ export default [
     zhCN: "圣夜旅织",
     zhTW: "聖夜旅織",
     pronunciationJa: "せいしょうのたびおり",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Felix Felicium",
@@ -2407,7 +2406,7 @@ export default [
     zhCN: "「幸运祝福」",
     zhTW: "「幸運祝福」",
     pronunciationJa: "こううんのしゅくふく",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Path of Turnfire",
@@ -2415,7 +2414,7 @@ export default [
     zhCN: "回火之路",
     zhTW: "回火之路",
     pronunciationJa: "かいえんのみち",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Somewhat Aged Copy of \"Tequit the Brave\"",
@@ -2423,7 +2422,7 @@ export default [
     zhCN: "略显陈旧的《勇敢的特奎》",
     zhTW: "略顯陳舊的《勇敢的特奎》",
     pronunciationJa: "ややふるびたゆうかんなテクィ",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Spanking New Copy of \"Tequit the Brave\"",
@@ -2431,7 +2430,7 @@ export default [
     zhCN: "整洁崭新的《勇敢的特奎》",
     zhTW: "整潔嶄新的《勇敢的特奎》",
     pronunciationJa: "しんぴんんどうようのゆうかんなテクィ",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "A Nameless Adventurer's Notes",
@@ -2439,49 +2438,49 @@ export default [
     zhCN: "无名冒险家的笔记",
     zhTW: "無名冒險家的筆記",
     pronunciationJa: "むめいぼうけんしゃのノート",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Saurus Crackers: Tatankasaurus",
     ja: "ちび竜ビスケット・ライノ",
     zhCN: "龙龙饼干·突角",
     zhTW: "龍龍餅乾·突角",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Saurus Crackers: Qucusaurus",
     ja: "ちび竜ビスケット・クク",
     zhCN: "龙龙饼干·绒翼",
     zhTW: "龍龍餅乾·絨翼",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Saurus Crackers: Yumkasaurus",
     ja: "ちび竜ビスケット・ユムカ",
     zhCN: "龙龙饼干·匿叶",
     zhTW: "龍龍餅乾·匿葉",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Saurus Crackers: Iktomisaurus",
     ja: "ちび竜ビスケット・イクトミ",
     zhCN: "龙龙饼干·暝视",
     zhTW: "龍龍餅乾·暝視",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Saurus Crackers: Koholasaurus",
     ja: "ちび竜ビスケット・コホラ",
     zhCN: "龙龙饼干·鳍游",
     zhTW: "龍龍餅乾·鰭遊",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Saurus Crackers: Tepetlisaurus",
     ja: "ちび竜ビスケット・テペトル",
     zhCN: "龙龙饼干·嵴锋",
     zhTW: "龍龍餅乾·嵴鋒",
-    tags: [ "natlan", "item" ],
+    tags: ["natlan", "item"],
   },
   {
     en: "Hu Tao: Plum Branch",
@@ -2489,7 +2488,7 @@ export default [
     zhCN: "「胡桃·梅枝」",
     zhTW: "「胡桃·梅枝」",
     pronunciationJa: "ふーたお・うめのえだ",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "Zhongli: Rex Coin",
@@ -2497,14 +2496,14 @@ export default [
     zhCN: "「钟离·帝钱」",
     zhTW: "「鍾離·帝錢」",
     pronunciationJa: "しょうり・ていせん",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
   },
   {
     en: "The First Iron Coin",
     ja: "「最初の鉄銭」",
     zhCN: "「最初的铁钱」",
     zhTW: "「最初的鐵錢」",
-    tags: [ "item", "liyue" ],
+    tags: ["item", "liyue"],
     pronunciationJa: "さいしょのてつせん",
     notes: "月下見聞「寒鴉の系譜」報酬",
   },
@@ -2514,7 +2513,7 @@ export default [
     zhCN: "绿果果菇",
     zhTW: "綠果果菇",
     pronunciationJa: "みどりトロピカルキノコ",
-    tags: [ "item", "natlan" ],  // Notes: なぜかFoodではない
+    tags: ["item", "natlan"], // Notes: なぜかFoodではない
   },
   {
     en: "That Which Was Once Ehecatl",
@@ -2522,7 +2521,7 @@ export default [
     zhCN: "曾是「厄卡特尔」之物",
     zhTW: "曾是「厄卡特爾」之物",
     notes: "かつてエカトルの意識が入れられ、今は機能を止めた秘源の龍従",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Dream-Mirror Remnant",
@@ -2530,7 +2529,7 @@ export default [
     zhCN: "魂梦残影",
     zhTW: "魂夢殘影",
     pronunciationJa: "むこんのざんえい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Key to the \"Hibernation Chamber\"",
@@ -2538,7 +2537,7 @@ export default [
     zhCN: "「休眠仓」的钥匙",
     zhTW: "「休眠仓」的钥匙",
     pronunciationJa: "スリープポッドのかぎ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Easybreeze Holiday Resort Invitation",
@@ -2546,28 +2545,28 @@ export default [
     zhCN: "悠悠度假村邀请函",
     zhTW: "悠悠度假村邀請函",
     pronunciationJa: "のびのびリゾートのしょうたいじょう",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "\"Pipilpan Idol Competition Brochure\"",
     ja: "『ピピルパン・アイドルコンテスト』",
     zhCN: "《皮皮潘偶像大赛宣传册》",
     zhTW: "《皮皮潘偶像大賽宣傳冊》",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Easybreeze Holiday Resort Map",
     ja: "のびのびリゾートマップ",
     zhCN: "悠悠度假村地图",
     zhTW: "悠悠度假村地圖",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Easybreeze Badge",
     ja: "のびのびバッジ",
     zhCN: "悠悠徽章",
     zhTW: "悠悠徽章",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Investigative Report: Bakunawa",
@@ -2575,7 +2574,7 @@ export default [
     zhCN: "调查报告——巴窟纳瓦",
     zhTW: "調查報告——巴窟納瓦",
     pronunciationJa: "ちょうさほうこく バクナワ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Investigative Report: Mare Jivari",
@@ -2583,7 +2582,7 @@ export default [
     zhCN: "调查报告——烬寂海",
     zhTW: "調查報告——燼寂海",
     pronunciationJa: "ちょうさほうこく じんじゃくかい",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Someone's Tattered Notes (I)",
@@ -2592,7 +2591,7 @@ export default [
     zhTW: "某人的殘破筆記（一）",
     pronunciationJa: "だれかのボロボロなノート・いち",
     notes: "世界任務「最後のテノチズトク人」で初回バクナワと対戦した時に取得できるノート",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Someone's Tattered Notes (II)",
@@ -2601,7 +2600,7 @@ export default [
     zhTW: "某人的殘破筆記（二）",
     pronunciationJa: "だれかのボロボロなノート・に",
     notes: "二回目にバクナワと対戦した時に取得できるノート",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Corroded Tattered Notes (III)",
@@ -2610,7 +2609,7 @@ export default [
     zhTW: "被腐蝕的殘破筆記（三）",
     pronunciationJa: "ふしょくしたボロボロなノート・さん",
     notes: "三回目にバクナワと対戦した時に取得できるノート",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Gift Egg Gifted by Capybara King",
@@ -2618,7 +2617,7 @@ export default [
     zhCN: "豚兽大王赠与的闪闪礼蛋",
     zhTW: "豚獸大王贈與的閃閃禮蛋",
     pronunciationJa: "カピバラキングからもらったキラキラエッグ",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Gift Egg Gifted by Cacasha",
@@ -2626,7 +2625,7 @@ export default [
     zhCN: "「咔阿夏」赠与的闪闪礼蛋",
     zhTW: "「咔阿夏」贈與的閃閃禮蛋",
     pronunciationJa: "カクーシャからもらったキラキラエッグ",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Gift Egg: Blood of This Land",
@@ -2634,7 +2633,7 @@ export default [
     zhCN: "闪闪礼蛋·山之血",
     zhTW: "閃閃禮蛋·山之血",
     pronunciationJa: "キラキラエッグ・やまのち",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Gift Egg: Light of the Blazing Sun",
@@ -2642,7 +2641,7 @@ export default [
     zhCN: "闪闪礼蛋·太阳的轰鸣",
     zhTW: "閃閃禮蛋·太陽的轟鳴",
     pronunciationJa: "キラキラエッグ・たいようのほうこう",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Gift Egg: Bow Before Your King!",
@@ -2650,14 +2649,14 @@ export default [
     zhCN: "闪闪礼蛋·圣龙君临",
     zhTW: "閃閃禮蛋·聖龍君臨",
     pronunciationJa: "キラキラエッグ・せいりゅうこうりん",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Gift Egg: Fietena",
     ja: "キラキラエッグ・フィエテナ",
     zhCN: "闪闪礼蛋·菲耶蒂娜",
     zhTW: "閃閃禮蛋·菲耶蒂娜",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Gift Egg: Where the Drinks Keep Flowing",
@@ -2665,14 +2664,14 @@ export default [
     zhCN: "闪闪礼蛋·献给小酒杯",
     zhTW: "閃閃禮蛋·獻給小酒杯",
     pronunciationJa: "キラキラエッグ・ささぐはしゅはい",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Gift Egg: Let's Shred, Sharky!",
     ja: "キラキラエッグ・ざぶざぶサメくんアターック!",
     zhCN: "闪闪礼蛋·飞澜鲨鲨",
     zhTW: "閃閃禮蛋·飛瀾鯊鯊",
-    tags: [ "item", "natlan" ],
+    tags: ["item", "natlan"],
   },
   {
     en: "Evermoon Seal",
@@ -2680,14 +2679,14 @@ export default [
     zhCN: "恒月印磐",
     zhTW: "恆月印磐",
     pronunciationJa: "こうげつのせきふ",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Krumkake Bolt",
     ja: "クルムカケボルト",
     zhCN: "蛋卷螺栓",
     zhTW: "蛋捲螺栓",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Airspace Data Collector 2.0",
@@ -2695,7 +2694,7 @@ export default [
     zhCN: "空域数据采集器2.0",
     zhTW: "空域資料採集器2.0",
     pronunciationJa: "くういきデータしゅうしゅうそうちニーテンゼロ",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Undying One's Mourning Bell",
@@ -2704,7 +2703,7 @@ export default [
     zhTW: "不死者的哀鈴",
     pronunciationJa: "ふししゃのちょうしょう",
     notes: "世界任務「哀しき鈴の音」で使用するアイテム",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "A Horn Unwinded",
@@ -2713,7 +2712,7 @@ export default [
     zhTW: "未吹響的號角",
     notes: "世界任務「哀しき鈴の音」で使用するアイテム",
     pronunciationJa: "いまだならざるふえ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Dyed Tassel",
@@ -2722,15 +2721,15 @@ export default [
     zhTW: "被浸染的纓盔",
     notes: "世界任務「哀しき鈴の音」で使用するアイテム",
     pronunciationJa: "そめられしうとう / そめられしはねかぶと", // TODO Need Check
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Inscripta-Cognoscenti's Feather",
     ja: "知識を刻む者の黒羽",
     zhCN: "镌识者的鸦翎",
     zhTW: "鐫識者的鴉翎",
-    pronunciationJa: "ちしきをきざむもののくろばね",  // TODO Need Check
-    tags: [ "item" ],
+    pronunciationJa: "ちしきをきざむもののくろばね", // TODO Need Check
+    tags: ["item"],
   },
   {
     en: "Weavenexa-Cognoscenti's Intoxication",
@@ -2738,7 +2737,7 @@ export default [
     zhCN: "织识者的倾醉",
     zhTW: "織識者的傾醉",
     pronunciationJa: "ちしきをつむぐもののけいとう",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Stratagema-Cognoscenti's Mask",
@@ -2746,7 +2745,7 @@ export default [
     zhCN: "谋识者的面影",
     zhTW: "謀識者的面影",
     pronunciationJa: "ちしきをもとめるもののおもかげ",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Welcome to Nasha Town!",
@@ -2754,7 +2753,7 @@ export default [
     zhCN: "《欢迎来到那夏镇!》",
     zhTW: "《歡迎來到那夏鎮!》",
     pronunciationJa: "ナシャタウンにようこそ",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "\"Wild Hunt\" Phenomena Location Map",
@@ -2762,7 +2761,7 @@ export default [
     zhCN: "「狂猎」现象定位图",
     zhTW: "「狂獵」現象定位圖",
     pronunciationJa: "ワイルドハントげんしょうのいちず",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Photo with Colonel Iron Whale",
@@ -2770,7 +2769,7 @@ export default [
     zhCN: "与「铁鲸上校」合影的画片",
     zhTW: "與「鐵鯨上校」合照的畫片",
     pronunciationJa: "テツクジラたいしょうとのしゃしん",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Conch Notebook",
@@ -2778,7 +2777,7 @@ export default [
     zhCN: "海螺笔记本",
     zhTW: "海螺筆記本",
     notes: "『アウニのノート』『マイテのノート』『ホラガイの模様が描かれたページ』『ホラガイの模様が描かれたノート』をパイモンがまとめたノート",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Bounty Token: Trickster's Red Satin",
@@ -2786,7 +2785,7 @@ export default [
     zhCN: "悬赏证物: 欺诈师的红绸",
     zhTW: "懸賞證物: 欺詐師的紅綢",
     pronunciationJa: "しょうきんかせぎのあかし さぎしのあかいきぬ",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
     notes: "賞金首「ヒディンバ」の討伐証拠品",
   },
   {
@@ -2795,7 +2794,7 @@ export default [
     zhCN: "悬赏证物: 淑女的胸针",
     zhTW: "懸賞證物: 淑女的胸針",
     pronunciationJa: "しょうきんかせぎのあかし しゅくじょのブローチ",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
     notes: "賞金首「密輸者：新鉄塩会」の討伐証拠品",
   },
   {
@@ -2805,7 +2804,7 @@ export default [
     zhTW: "懸賞證物: 泥染的刀鐔",
     pronunciationJa: "しょうきんかせぎのあかし どろぞめのつば",
     notes: "賞金首「海乱鬼：権八」の討伐証拠品",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Investment Coupon",
@@ -2813,7 +2812,7 @@ export default [
     zhCN: "投資券",
     zhTW: "投資券",
     pronunciationJa: "とうししょうけん",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Aino's Toolbox",
@@ -2821,7 +2820,7 @@ export default [
     zhCN: "爱诺的工具箱",
     zhTW: "愛諾的工具箱",
     pronunciationJa: "アイノのこうぐばこ",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Ineffa's Toolbox",
@@ -2829,7 +2828,7 @@ export default [
     zhCN: "伊涅芙的工具箱",
     zhTW: "伊涅芙的工具箱",
     pronunciationJa: "イネファのこうぐばこ",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Moon-Prayer Night Pamphlet",
@@ -2837,7 +2836,7 @@ export default [
     zhCN: "「祈月之夜」导览册",
     zhTW: "「祈月之夜」導覽冊",
     pronunciationJa: "きげつのよるガイドブック",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Greeting Card for Columbina",
@@ -2845,7 +2844,7 @@ export default [
     zhCN: "送给哥伦比娅的贺卡",
     zhTW: "送給哥倫比婭的賀卡",
     pronunciationJa: "コロンビーナへのおいわいカード",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Moon-Prayer Candy From Columbina",
@@ -2853,7 +2852,7 @@ export default [
     zhCN: "哥伦比娅准备的祈月糖",
     zhTW: "哥倫比婭準備的祈月糖",
     pronunciationJa: "コロンビーナがよういしたムーンキャンディ",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Ordered Notes",
@@ -2861,7 +2860,7 @@ export default [
     zhCN: "整理后的笔记",
     zhTW: "整理後的筆記",
     pronunciationJa: "せいりされたノート",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Moon-Prayer Blossom From Columbina",
@@ -2869,7 +2868,7 @@ export default [
     zhCN: "哥伦比娅赠予你的祈月之花",
     zhTW: "哥倫比婭贈予你的祈月之花",
     pronunciationJa: "コロンビーナからおくられたきげつのはな",
-    tags: [ "item", "nodkrai" ],
+    tags: ["item", "nodkrai"],
   },
   {
     en: "Marionette's Notebook",
@@ -2877,7 +2876,7 @@ export default [
     zhCN: "「木偶」的笔记本",
     zhTW: "「木偶」的筆記本",
     pronunciationJa: "かいらいのノート",
-    tags: [ "item", "nodkrai", "fontaine" ],
+    tags: ["item", "nodkrai", "fontaine"],
   },
   {
     en: "A letter Carried by the Wind",
@@ -2885,21 +2884,21 @@ export default [
     zhCN: "由风捎来的信",
     zhTW: "由風捎來的信",
     pronunciationJa: "かぜがはこんできたてがみ",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Varka's Secret Stash of Cash",
     ja: "ファルカのへそくり",
     zhCN: "法尔伽的私房钱",
     zhTW: "法爾伽的私房錢",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "Lohen's \"Friendship Fee\"",
     ja: "ローエンの友達料",
     zhCN: "洛恩的「朋友費」",
     zhTW: "洛恩的「朋友費」",
-    tags: [ "item", "mondstadt" ],
+    tags: ["item", "mondstadt"],
   },
   {
     en: "A Small Gift for Danica",
@@ -2907,7 +2906,7 @@ export default [
     zhCN: "达妮卡收到的小礼物",
     zhTW: "達妮卡收到的小禮物",
     pronunciationJa: "ダニカへのおくりもの",
-    tags: [ "item", "snezhnaya" ],
+    tags: ["item", "snezhnaya"],
   },
 
   //
@@ -2927,7 +2926,7 @@ export default [
     zhTW: "初始之翼",
     pronunciationJa: "はじまりのつばさ",
     notes: "魔神任務序章第一幕「風を捕まえる異邦人」内で入手",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Wings of Azure Wind",
@@ -2936,7 +2935,7 @@ export default [
     zhTW: "蒼天清風之翼",
     pronunciationJa: "そうてんせいふうのつばさ",
     notes: "モンド評判がLv8の報酬",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Wings of Golden Flight",
@@ -2945,7 +2944,7 @@ export default [
     zhTW: "金琮天行之翼",
     pronunciationJa: "きんそうてんこうのつばさ",
     notes: "璃月評判がLv8の報酬",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Wings of Concealing Snow",
@@ -2954,16 +2953,16 @@ export default [
     zhTW: "雪隱之翼",
     pronunciationJa: "くもがくれのつばさ",
     notes: "ドラゴンスパインの「冬忍びの樹」奉納Lv12の報酬",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Wings of the Stormstrider",
     ja: "雷騰雲奔の翼",
     zhCN: "雷腾云奔之翼",
     zhTW: "雷騰雲奔之翼",
-    pronunciationJa: "らいてんうんほんのつばさ",  // TODO Need Check
+    pronunciationJa: "らいてんうんほんのつばさ", // TODO Need Check
     notes: "稲妻評判がLv10の報酬",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Wings of the Forest",
@@ -2972,7 +2971,7 @@ export default [
     zhTW: "森鬱花繁之翼",
     pronunciationJa: "じゅからんまんのつばさ",
     notes: "スメール評判がLv10のの報酬",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Wings of Merciful, Wrathful Waters",
@@ -2981,7 +2980,7 @@ export default [
     zhTW: "慈水怒濤之翼",
     pronunciationJa: "じすいどとうのつばさ",
     notes: "フォンテーヌ評判がLv10の報酬",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Wings of Soaring Flame",
@@ -2990,7 +2989,7 @@ export default [
     zhTW: "烈火騰燎之翼",
     pronunciationJa: "りょうげんれっかのつばさ",
     notes: "ナタの「こだまの子」「懸木の民」「流泉の衆」「花翼の集」「謎煙の主」部族評判がすべてLv4の報酬",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Wings of the Silent Moon", // TODO Future scheduled
@@ -2999,7 +2998,7 @@ export default [
     zhTW: "夜駐月停之翼",
     pronunciationJa: "やらいはくげつのつばさ",
     notes: "ナドクライの「伴月紀聞・３」クリアの報酬",
-    tags: [ "nodkrai" ],
+    tags: ["nodkrai"],
   },
   {
     en: "Wings of Companionship",

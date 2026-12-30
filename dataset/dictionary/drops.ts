@@ -7,7 +7,7 @@ export default [
     zhCN: "黑晶号角",
     zhTW: "黑晶號角",
     pronunciationJa: "こくしょうのつのぶえ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャール暴徒・ヒルチャール王者のドロップアイテム (★4)",
   },
   {
@@ -16,7 +16,7 @@ export default [
     zhCN: "黑铜号角",
     zhTW: "黑銅號角",
     pronunciationJa: "こくどうのつのぶえ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャール暴徒・ヒルチャール王者のドロップアイテム (★3)",
   },
   {
@@ -25,7 +25,7 @@ export default [
     zhCN: "沉重号角",
     zhTW: "沉重號角",
     pronunciationJa: "おもいつのぶえ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャール暴徒・ヒルチャール王者のドロップアイテム (★2)",
   },
   {
@@ -34,7 +34,7 @@ export default [
     zhCN: "地脉的新芽",
     zhTW: "地脈的新芽",
     pronunciationJa: "ちみゃくのしんめ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "アビスの魔術師のドロップアイテム (★4)",
   },
   {
@@ -43,7 +43,7 @@ export default [
     zhCN: "地脉的枯叶",
     zhTW: "地脈的枯葉",
     pronunciationJa: "ちみゃくのかれは",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "アビスの魔術師のドロップアイテム (★3)",
   },
   {
@@ -51,7 +51,7 @@ export default [
     ja: "地脈の旧枝",
     zhCN: "地脉的旧枝",
     zhTW: "地脈的舊枝",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "アビスの魔術師のドロップアイテム (★2)",
   },
   {
@@ -60,7 +60,7 @@ export default [
     zhCN: "混沌炉心",
     zhTW: "混沌爐心",
     pronunciationJa: "こんとんのろしん",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "遺跡守衛・遺跡ハンター・遺跡重機のドロップアイテム (★4)",
   },
   {
@@ -69,7 +69,7 @@ export default [
     zhCN: "混沌回路",
     zhTW: "混沌迴路",
     pronunciationJa: "こんとんのかいろ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "遺跡守衛・遺跡ハンター・遺跡重機のドロップアイテム (★3)",
   },
   {
@@ -78,7 +78,7 @@ export default [
     zhCN: "混沌装置",
     zhTW: "混沌裝置",
     pronunciationJa: "こんとんのそうち",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "遺跡守衛・遺跡ハンター・遺跡重機のドロップアイテム (★2)",
   },
   {
@@ -87,7 +87,7 @@ export default [
     zhCN: "混沌真眼",
     zhTW: "混沌真眼",
     pronunciationJa: "こんとんのしんがん",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "遺跡機兵のドロップアイテム (★4)",
   },
   {
@@ -96,7 +96,7 @@ export default [
     zhCN: "混沌枢纽",
     zhTW: "混沌樞紐",
     pronunciationJa: "こんとんのちゅうすう",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "遺跡機兵のドロップアイテム (★3)",
   },
   {
@@ -105,7 +105,7 @@ export default [
     zhCN: "混沌机关",
     zhTW: "混沌機關",
     pronunciationJa: "こんとんのきかん",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "遺跡機兵のドロップアイテム (★2)",
   },
   {
@@ -114,7 +114,7 @@ export default [
     zhCN: "混沌锚栓",
     zhTW: "混沌錨栓",
     pronunciationJa: "こんとんボルト",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "遺跡ドレイクのドロップアイテム (★4)",
   },
   {
@@ -123,7 +123,7 @@ export default [
     zhCN: "混沌模块",
     zhTW: "混沌模塊",
     pronunciationJa: "こんとんモジュール",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "遺跡ドレイクのドロップアイテム (★3)",
   },
   {
@@ -132,7 +132,7 @@ export default [
     zhCN: "混沌容器",
     zhTW: "混沌容器",
     pronunciationJa: "こんとんストレージ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "遺跡ドレイクのドロップアイテム (★2)",
   },
   {
@@ -141,7 +141,7 @@ export default [
     zhCN: "雾虚灯芯",
     zhTW: "霧虛燈芯",
     pronunciationJa: "きりうつろのとうしん",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "蛍術師のドロップアイテム (★4)",
   },
   {
@@ -150,7 +150,7 @@ export default [
     zhCN: "雾虚草囊",
     zhTW: "霧虛草囊",
     pronunciationJa: "きりうつろのそうのう",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "蛍術師のドロップアイテム (★3)",
   },
   {
@@ -159,7 +159,7 @@ export default [
     zhCN: "雾虚花粉",
     zhTW: "霧虛花粉",
     pronunciationJa: "きりうつろのかふん",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "蛍術師のドロップアイテム (★2)",
   },
   {
@@ -168,7 +168,7 @@ export default [
     zhCN: "督察长祭刀",
     zhTW: "督察長祭刀",
     pronunciationJa: "けんさかんのかたな",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "デットエージェントのドロップアイテム (★4)",
   },
   {
@@ -177,7 +177,7 @@ export default [
     zhCN: "特工祭刀",
     zhTW: "特工祭刀",
     pronunciationJa: "エージェントのかたな",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "デットエージェントのドロップアイテム (★3)",
   },
   {
@@ -186,7 +186,7 @@ export default [
     zhCN: "猎兵祭刀",
     zhTW: "獵兵祭刀",
     pronunciationJa: "りょうへいのかたな",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "デットエージェントのドロップアイテム (★2)",
   },
   {
@@ -195,7 +195,7 @@ export default [
     zhCN: "偏光棱镜",
     zhTW: "偏光稜鏡",
     pronunciationJa: "へんこうプリズム",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "ミラーメイデンのドロップアイテム (★4)",
   },
   {
@@ -204,7 +204,7 @@ export default [
     zhCN: "水晶棱镜",
     zhTW: "水晶稜鏡",
     pronunciationJa: "すいしょうプリズム",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "ミラーメイデンのドロップアイテム (★3)",
   },
   {
@@ -213,7 +213,7 @@ export default [
     zhCN: "黯淡棱镜",
     zhTW: "黯淡稜鏡",
     pronunciationJa: "あんしょくプリズム",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "ミラーメイデンのドロップアイテム (★2)",
   },
   {
@@ -222,7 +222,7 @@ export default [
     zhCN: "石化的骨片",
     zhTW: "石化的骨片",
     pronunciationJa: "せきかしたこっぺん",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヴィシャップのドロップアイテム (★4)",
   },
   {
@@ -231,7 +231,7 @@ export default [
     zhCN: "结实的骨片",
     zhTW: "結實的骨片",
     pronunciationJa: "じょうぶなこっぺん",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヴィシャップのドロップアイテム (★3)",
   },
   {
@@ -240,7 +240,7 @@ export default [
     zhCN: "脆弱的骨片",
     zhTW: "脆弱的骨片",
     pronunciationJa: "もろいこっぺん",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヴィシャップのドロップアイテム (★2)",
   },
   {
@@ -248,7 +248,7 @@ export default [
     ja: "スライムのピュレ",
     zhCN: "史莱姆原浆",
     zhTW: "史萊姆原漿",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "スライムのドロップアイテム (★3)",
   },
   {
@@ -257,7 +257,7 @@ export default [
     zhCN: "史莱姆清",
     zhTW: "史萊姆清",
     pronunciationJa: "スライムのぶんぴつぶつ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "スライムのドロップアイテム (★2)",
   },
   {
@@ -266,7 +266,7 @@ export default [
     zhCN: "史莱姆凝液",
     zhTW: "史萊姆凝液",
     pronunciationJa: "スライムのえきたい",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "スライムのドロップアイテム (★1)",
   },
   {
@@ -275,7 +275,7 @@ export default [
     zhCN: "浮游晶化核",
     zhTW: "浮游晶化核",
     pronunciationJa: "フライムのしょうかかく",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "フライムのドロップアイテム (★3)",
   },
   {
@@ -284,7 +284,7 @@ export default [
     zhCN: "浮游幽核",
     zhTW: "浮游幽核",
     pronunciationJa: "フライムのゆうかく",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "フライムのドロップアイテム (★2)",
   },
   {
@@ -293,7 +293,7 @@ export default [
     zhCN: "浮游干核",
     zhTW: "浮游干核",
     pronunciationJa: "フライムのかんかく",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "フライムのドロップアイテム (★1)",
   },
   {
@@ -302,7 +302,7 @@ export default [
     zhCN: "不祥的面具",
     zhTW: "不祥的面具",
     pronunciationJa: "ふきつなかめん",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャールのドロップアイテム (★3)",
   },
   {
@@ -311,7 +311,7 @@ export default [
     zhCN: "污秽的面具",
     zhTW: "汙穢的面具",
     pronunciationJa: "よごれたかめん",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャールのドロップアイテム (★2)",
   },
   {
@@ -320,7 +320,7 @@ export default [
     zhCN: "破损的面具",
     zhTW: "破損的面具",
     pronunciationJa: "はそんしたかめん",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャールのドロップアイテム (★1)",
   },
   {
@@ -329,7 +329,7 @@ export default [
     zhCN: "禁咒绘卷",
     zhTW: "禁咒繪卷",
     pronunciationJa: "きんじゅのえまき",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャールシャーマンのドロップアイテム (★3)",
   },
   {
@@ -338,7 +338,7 @@ export default [
     zhCN: "封魔绘卷",
     zhTW: "封魔繪卷",
     pronunciationJa: "ふうまのえまき",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャールシャーマンのドロップアイテム (★2)",
   },
   {
@@ -347,7 +347,7 @@ export default [
     zhCN: "导能绘卷",
     zhTW: "導能繪卷",
     pronunciationJa: "うらないのえまき",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャールシャーマンのドロップアイテム (★1)",
   },
   {
@@ -356,7 +356,7 @@ export default [
     zhCN: "历战的箭簇",
     zhTW: "歷戰的箭簇",
     pronunciationJa: "れきせんのやさき",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャール・射手のドロップアイテム (★3)",
   },
   {
@@ -365,7 +365,7 @@ export default [
     zhCN: "锐利的箭簇",
     zhTW: "銳利的箭簇",
     pronunciationJa: "えいりなやさき",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャール・射手のドロップアイテム (★2)",
   },
   {
@@ -374,7 +374,7 @@ export default [
     zhCN: "牢固的箭簇",
     zhTW: "牢固的箭簇",
     pronunciationJa: "ろうこなやさき",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャール・射手のドロップアイテム (★1)",
   },
   {
@@ -383,7 +383,7 @@ export default [
     zhCN: "尉官的徽记",
     zhTW: "尉官的徽記",
     pronunciationJa: "いかんのきしょう",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "ファデュイ先遣隊・デットエージェント・蛍術師のドロップアイテム (★3)",
   },
   {
@@ -392,7 +392,7 @@ export default [
     zhCN: "士官的徽记",
     zhTW: "士官的徽記",
     pronunciationJa: "しかんのきしょう",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "ファデュイ先遣隊・デットエージェント・蛍術師のドロップアイテム (★2)",
   },
   {
@@ -401,7 +401,7 @@ export default [
     zhCN: "新兵的徽记",
     zhTW: "新兵的徽記",
     pronunciationJa: "しんぺいのきしょう",
-    tags: [ "drop", "fatui" ],
+    tags: ["drop", "fatui"],
     notes: "ファデュイ先遣隊・デットエージェント・蛍術師のドロップアイテム (★1)",
   },
   {
@@ -410,7 +410,7 @@ export default [
     zhCN: "攫金鸦印",
     zhTW: "攫金鴉印",
     pronunciationJa: "ゴールドのカラスマーク",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "宝盗団のドロップアイテム (★3)",
     pinyins: [{ char: "攫", pron: "zhuo2" }],
     zhuyins: [{ char: "攫", pron: "ㄓㄨㄛˊ" }],
@@ -421,7 +421,7 @@ export default [
     zhCN: "藏银鸦印",
     zhTW: "藏銀鴉印",
     pronunciationJa: "シルバーのカラスマーク",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "宝盗団のドロップアイテム (★2)",
   },
   {
@@ -430,7 +430,7 @@ export default [
     zhCN: "寻宝鸦印",
     zhTW: "尋寶鴉印",
     pronunciationJa: "たからさがしのカラスマーク",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "宝盗団のドロップアイテム (★1)",
   },
   {
@@ -439,7 +439,7 @@ export default [
     zhCN: "原素花蜜",
     zhTW: "原素花蜜",
     pronunciationJa: "げんそばなのみつ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "トリックフラワーのドロップアイテム (★3)",
   },
   {
@@ -447,7 +447,7 @@ export default [
     ja: "微光花の蜜",
     zhCN: "微光花蜜",
     zhTW: "微光花蜜",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "トリックフラワーのドロップアイテム (★2)",
   },
   {
@@ -456,7 +456,7 @@ export default [
     zhCN: "骗骗花蜜",
     zhTW: "騙騙花蜜",
     pronunciationJa: "トリックフラワーのみつ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "トリックフラワーのドロップアイテム (★1)",
   },
   {
@@ -465,7 +465,7 @@ export default [
     zhCN: "破旧的刀镡",
     zhTW: "破舊的刀鐔",
     pronunciationJa: "ふるびたつば",
-    tags: [ "drop", "inazuma" ],
+    tags: ["drop", "inazuma"],
     notes: "野伏衆のドロップアイテム (★1)",
     pinyins: [{ char: "镡", pron: "xin2" }],
     zhuyins: [{ char: "鐔", pron: "ㄒㄧㄣˊ" }],
@@ -476,7 +476,7 @@ export default [
     zhCN: "影打刀镡",
     zhTW: "影打刀鐔",
     pronunciationJa: "かげうちのつば",
-    tags: [ "drop", "inazuma" ],
+    tags: ["drop", "inazuma"],
     notes: "野伏衆のドロップアイテム (★2)",
     pinyins: [{ char: "镡", pron: "xin2" }],
     zhuyins: [{ char: "鐔", pron: "ㄒㄧㄣˊ" }],
@@ -487,7 +487,7 @@ export default [
     zhCN: "名刀镡",
     zhTW: "名刀鐔",
     pronunciationJa: "めいとうのつば",
-    tags: [ "drop", "inazuma" ],
+    tags: ["drop", "inazuma"],
     notes: "野伏衆のドロップアイテム (★3)",
     pinyins: [{ char: "镡", pron: "xin2" }],
     zhuyins: [{ char: "鐔", pron: "ㄒㄧㄣˊ" }],
@@ -497,7 +497,7 @@ export default [
     ja: "隠獣の指爪",
     zhCN: "隐兽指爪",
     zhTW: "隱獸指爪",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "獣域ウルブズのドロップアイテム (★2)",
   },
   {
@@ -505,7 +505,7 @@ export default [
     ja: "隠獣の利爪",
     zhCN: "隐兽利爪",
     zhTW: "隱獸利爪",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "獣域ウルブズのドロップアイテム (★3)",
   },
   {
@@ -513,7 +513,7 @@ export default [
     ja: "隠獣の鬼爪",
     zhCN: "隐兽鬼爪",
     zhTW: "隱獸鬼爪",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "獣域ウルブズのドロップアイテム (★4)",
   },
   {
@@ -522,7 +522,7 @@ export default [
     zhCN: "蕈兽孢子",
     zhTW: "蕈獸孢子",
     pronunciationJa: "キノコンのほうし",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "キノコンのドロップアイテム (★1)",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -532,7 +532,7 @@ export default [
     ja: "キノコンの蛍胞子",
     zhCN: "荧光孢粉",
     zhTW: "熒光孢粉",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "キノコンのドロップアイテム (★2)",
   },
   {
@@ -540,7 +540,7 @@ export default [
     ja: "キノコンの晶胞子",
     zhCN: "孢囊晶尘",
     zhTW: "孢囊晶塵",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "キノコンのドロップアイテム (★3)",
   },
   {
@@ -549,7 +549,7 @@ export default [
     pronunciationJa: "キノコンのすいきんかく", // No reference
     zhCN: "失活菌核",
     zhTW: "失活菌核",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "活発・枯燥状態のキノコンのドロップアイテム (★2)",
   },
   {
@@ -558,7 +558,7 @@ export default [
     pronunciationJa: "キノコンのみんきんかく", // No reference
     zhCN: "休眠菌核",
     zhTW: "休眠菌核",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "活発・枯燥状態のキノコンのドロップアイテム (★3)",
   },
   {
@@ -567,7 +567,7 @@ export default [
     zhCN: "茁壮菌核",
     zhTW: "茁壯菌核",
     pronunciationJa: "キノコンのそうきんかく", // No reference
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "活発・枯燥状態のキノコンのドロップアイテム (★4)",
   },
   {
@@ -576,7 +576,7 @@ export default [
     zhCN: "晦暗刻像",
     zhTW: "晦暗刻像",
     pronunciationJa: "あんかいのちょうこく",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "黒蛇衆のドロップアイテム (★2)",
   },
   {
@@ -585,7 +585,7 @@ export default [
     zhCN: "夤夜刻像",
     zhTW: "夤夜刻像",
     pronunciationJa: "こくやのちょうこく",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "黒蛇衆のドロップアイテム (★3)",
     pinyins: [{ char: "夤", pron: "yin2" }],
     zhuyins: [{ char: "夤", pron: "ㄧㄣˊ" }],
@@ -596,7 +596,7 @@ export default [
     zhCN: "幽邃刻像",
     zhTW: "幽邃刻像",
     pronunciationJa: "ゆうすいなるちょうこく",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "黒蛇衆のドロップアイテム (★4)",
   },
   {
@@ -605,7 +605,7 @@ export default [
     zhCN: "褪色红绸",
     zhTW: "褪色紅綢",
     pronunciationJa: "いろあせたあかいきぬ",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "エルマイト旅団のドロップアイテム (★1)",
   },
   {
@@ -613,7 +613,7 @@ export default [
     ja: "縁飾の赤い絹",
     zhCN: "镶边红绸",
     zhTW: "鑲邊紅綢",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "エルマイト旅団のドロップアイテム (★2)",
   },
   {
@@ -621,7 +621,7 @@ export default [
     ja: "金織の赤い絹",
     zhCN: "织金红绸",
     zhTW: "織金紅綢",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "エルマイト旅団のドロップアイテム (★3)",
   },
   {
@@ -629,7 +629,7 @@ export default [
     ja: "壊れたプリズム",
     zhCN: "破缺棱晶",
     zhTW: "破缺稜晶",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "プライマル構造体のドロップアイテム (★2)",
   },
   {
@@ -637,7 +637,7 @@ export default [
     ja: "濁ったプリズム",
     zhCN: "混浊棱晶",
     zhTW: "混濁稜晶",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "プライマル構造体のドロップアイテム (★3)",
   },
   {
@@ -645,7 +645,7 @@ export default [
     ja: "輝くプリズム",
     zhCN: "辉光棱晶",
     zhTW: "輝光稜晶",
-    tags: [ "drop", "sumeru" ],
+    tags: ["drop", "sumeru"],
     notes: "プライマル構造体のドロップアイテム (★4)",
   },
   {
@@ -654,7 +654,7 @@ export default [
     zhCN: "残毁的横脊",
     zhTW: "殘毀的橫脊",
     pronunciationJa: "やぶれたはいこつ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "聖骸獣のドロップアイテム (★2)",
   },
   {
@@ -663,7 +663,7 @@ export default [
     zhCN: "密固的横脊",
     zhTW: "密固的橫脊",
     pronunciationJa: "けんごなはいこつ",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "聖骸獣のドロップアイテム (★3)",
   },
   {
@@ -671,7 +671,7 @@ export default [
     ja: "刻紋の背骨",
     zhCN: "锲纹的横脊",
     zhTW: "鍥紋的橫脊",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "聖骸獣のドロップアイテム (★4)",
     pinyins: [{ char: "锲", pron: "qie4" }],
     zhuyins: [{ char: "鍥", pron: "ㄑㄧㄝˋ" }],
@@ -682,7 +682,7 @@ export default [
     pronunciationJa: "どこかでつまれたさきかけのはな",
     zhCN: "来自何处的待放之花",
     zhTW: "來自何處的待放之花",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャールレンジャーのドロップアイテム (★2)",
   },
   {
@@ -691,7 +691,7 @@ export default [
     zhCN: "何人所珍藏之花",
     zhTW: "何人所珍藏之花",
     pronunciationJa: "だれかがたいせつにしていたはな",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャールレンジャーのドロップアイテム (★3)",
   },
   {
@@ -700,7 +700,7 @@ export default [
     zhCN: "漫游者的盛放之花",
     zhTW: "漫遊者的盛放之花",
     pronunciationJa: "るろうしゃのまんかいのはな",
-    tags: [ "drop" ],
+    tags: ["drop"],
     notes: "ヒルチャールレンジャーのドロップアイテム (★4)",
   },
 
@@ -710,7 +710,7 @@ export default [
     zhCN: "异海凝珠",
     zhTW: "異海凝珠",
     pronunciationJa: "いかいのつゆ",
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "原海アベラントのドロップアイテム (★1)",
   },
   {
@@ -719,7 +719,7 @@ export default [
     zhCN: "异海之块",
     zhTW: "異海之塊",
     pronunciationJa: "いかいのかたまり", // TODO Need Check
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "原海アベラントのドロップアイテム (★2)",
   },
   {
@@ -728,7 +728,7 @@ export default [
     zhCN: "异色结晶石",
     zhTW: "異色結晶石",
     pronunciationJa: "いろがわりのけっしょう",
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "原海アベラントのドロップアイテム (★3)",
   },
   {
@@ -737,7 +737,7 @@ export default [
     zhCN: "浊水的一滴",
     zhTW: "濁水的一滴",
     pronunciationJa: "だくすいのひとしずく", // TODO Need Check
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "濁水幻霊のドロップアイテム (★2)",
   },
   {
@@ -746,7 +746,7 @@ export default [
     zhCN: "浊水的一掬",
     zhTW: "濁水的一掬",
     pronunciationJa: "だくすいのひとすくい", // TODO Need Check
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "濁水幻霊のドロップアイテム (★3)",
   },
   {
@@ -755,7 +755,7 @@ export default [
     zhCN: "初生的浊水幻灵",
     zhTW: "初生的濁水幻靈",
     pronunciationJa: "うまれたてのだくすいげんれい", // TODO Need Check
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "濁水幻霊のドロップアイテム (★4)",
   },
   {
@@ -764,7 +764,7 @@ export default [
     zhCN: "啮合齿轮",
     zhTW: "齧合齒輪",
     pronunciationJa: "せいごうのはぐるま",
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "クロックワーク・マシナリーのドロップアイテム (★1)",
   },
   {
@@ -773,7 +773,7 @@ export default [
     zhCN: "机关正齿轮",
     zhTW: "機關正齒輪",
     pronunciationJa: "きこうのひらはぐるま",
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "クロックワーク・マシナリーのドロップアイテム (★2)",
   },
   {
@@ -782,7 +782,7 @@ export default [
     zhCN: "奇械机芯齿轮",
     zhTW: "奇械機芯齒輪",
     pronunciationJa: "きかいのコアはぐるま",
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "クロックワーク・マシナリーのドロップアイテム (★3)",
   },
   {
@@ -791,7 +791,7 @@ export default [
     zhCN: "隙间之核",
     zhTW: "隙間之核",
     pronunciationJa: "すきまのコア",
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "ブリーチャープリムスのドロップアイテム (★2)",
   },
   {
@@ -800,7 +800,7 @@ export default [
     zhCN: "外世突触",
     zhTW: "外世突觸",
     pronunciationJa: "がいかいのシナプス",
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "ブリーチャープリムスのドロップアイテム (★3)",
   },
   {
@@ -809,7 +809,7 @@ export default [
     zhCN: "异界生命核",
     zhTW: "異界生命核",
     pronunciationJa: "いかいせいめいたいのコア",
-    tags: [ "drop", "fontaine" ],
+    tags: ["drop", "fontaine"],
     notes: "ブリーチャープリムスのドロップアイテム (★4)",
   },
   {
@@ -817,14 +817,14 @@ export default [
     ja: "超越に至らぬ水",
     zhCN: "未能达成超越之水",
     zhTW: "未能達成超越之水",
-    tags: [ "fontaine", "drop" ],
+    tags: ["fontaine", "drop"],
   },
   {
     en: "Tourbillon Device",
     ja: "トゥールビヨン装置",
     zhCN: "图比昂装置",
     zhTW: "圖比昂裝置",
-    tags: [ "fontaine", "drop" ],
+    tags: ["fontaine", "drop"],
   },
   {
     en: "Clearwater Jade",
@@ -832,7 +832,7 @@ export default [
     zhCN: "清水玉",
     zhTW: "清水玉",
     pronunciationJa: "せいすいぎょく",
-    tags: [ "liyue", "drop" ],
+    tags: ["liyue", "drop"],
   },
   {
     en: "Chasmlight Fin",
@@ -840,7 +840,7 @@ export default [
     zhCN: "渊光鳍翅",
     zhTW: "淵光鰭翅",
     pronunciationJa: "えんこうのうき", // TODO Need Check
-    tags: [ "liyue", "drop" ],
+    tags: ["liyue", "drop"],
   },
   {
     en: "Lunar Fin",
@@ -848,7 +848,7 @@ export default [
     zhCN: "月色鳍翅",
     zhTW: "月色鰭翅",
     pronunciationJa: "げっこうのうき", // TODO Need Check
-    tags: [ "liyue", "drop" ],
+    tags: ["liyue", "drop"],
   },
   {
     en: "Feathery Fin",
@@ -856,7 +856,7 @@ export default [
     zhCN: "羽状鳍翅",
     zhTW: "羽狀鰭翅",
     pronunciationJa: "よくじょうのうき", // TODO Need Check
-    tags: [ "liyue", "drop" ],
+    tags: ["liyue", "drop"],
   },
   {
     en: "Still-Smoldering Hilt",
@@ -864,7 +864,7 @@ export default [
     zhCN: "未熄的剑柄",
     zhTW: "未熄的劍柄",
     pronunciationJa: "ひかりゆらぐけんのつか",
-    tags: [ "fontaine", "drop" ],
+    tags: ["fontaine", "drop"],
   },
   {
     en: "Splintered Hilt",
@@ -872,7 +872,7 @@ export default [
     zhCN: "裂断的剑柄",
     zhTW: "裂斷的劍柄",
     pronunciationJa: "おれたけんのつか",
-    tags: [ "fontaine", "drop" ],
+    tags: ["fontaine", "drop"],
   },
   {
     en: "Ruined Hilt",
@@ -880,7 +880,7 @@ export default [
     zhCN: "残毁的剑柄",
     zhTW: "殘毀的劍柄",
     pronunciationJa: "くだけたけんのつか",
-    tags: [ "fontaine", "drop" ],
+    tags: ["fontaine", "drop"],
   },
 
   {
@@ -889,7 +889,7 @@ export default [
     zhCN: "秘源轴",
     zhTW: "秘源軸",
     pronunciationJa: "ひげんのベアリング",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Sheath of the Secret Source",
@@ -897,7 +897,7 @@ export default [
     zhCN: "秘源机鞘",
     zhTW: "秘源機鞘",
     pronunciationJa: "ひげんのシース",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Heart of the Secret Source",
@@ -905,7 +905,7 @@ export default [
     zhCN: "秘源真芯",
     zhTW: "秘源真芯",
     pronunciationJa: "ひげんのコア",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Shard of a Shattered Will",
@@ -913,7 +913,7 @@ export default [
     zhCN: "意志破碎的残片",
     zhTW: "意志破碎的殘片",
     pronunciationJa: "くだけたいしのけっぺん",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Locus of a Clear Will",
@@ -921,7 +921,7 @@ export default [
     zhCN: "意志明晰的寄偶",
     zhTW: "意志明晰的寄偶",
     pronunciationJa: "めいりょうないしのぐうぞう",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Sigil of a Striding Will",
@@ -929,7 +929,7 @@ export default [
     zhCN: "意志巡游的符像",
     zhTW: "意志巡遊的符像",
     pronunciationJa: "めぐるいしのぐうぞう",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Ignited Stone",
@@ -937,7 +937,7 @@ export default [
     zhCN: "聚燃的石块",
     zhTW: "聚燃的石塊",
     pronunciationJa: "もえさかるいし",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Ignited Seed of Life",
@@ -945,7 +945,7 @@ export default [
     zhCN: "聚燃的命种",
     zhTW: "聚燃的命種",
     pronunciationJa: "もえさかるいのちのたね",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Ignited Seeing Eye",
@@ -953,7 +953,7 @@ export default [
     zhCN: "聚燃的游像眼",
     zhTW: "聚燃的遊像眼",
     pronunciationJa: "もえさかるゆうぞうのめ",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Juvenile Fang",
@@ -961,7 +961,7 @@ export default [
     zhCN: "稚嫩的尖齿",
     zhTW: "稚嫩的尖齒",
     pronunciationJa: "みじゅくなきば",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Seasoned Fang",
@@ -969,7 +969,7 @@ export default [
     zhCN: "老练的坚齿",
     zhTW: "老練的堅齒",
     pronunciationJa: "じゅくれんなきば",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Tyrant's Fang",
@@ -977,7 +977,7 @@ export default [
     zhCN: "横行霸者的利齿",
     zhTW: "橫行霸者的利齒",
     pronunciationJa: "はどうのきば",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Sentry's Wooden Whistle",
@@ -985,7 +985,7 @@ export default [
     zhCN: "卫从的木哨",
     zhTW: "衛從的木哨",
     pronunciationJa: "じゅうせんしのもくてき", // TODO Need Check
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Warrior's Metal Whistle",
@@ -993,7 +993,7 @@ export default [
     zhCN: "战士的铁哨",
     zhTW: "戰士的鐵哨",
     pronunciationJa: "せんしのてってき", // TODO Need Check
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Saurian-Crowned Warrior's Golden Whistle",
@@ -1001,28 +1001,28 @@ export default [
     zhCN: "龙冠武士的金哨",
     zhTW: "龍冠武士的金哨",
     pronunciationJa: "りゅうかんせんしのきんてき", // TODO Need Check
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Refractive Bud",
     ja: "折光の胚芽",
     zhCN: "折光的胚芽",
     zhTW: "折光的胚芽",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Bewildering Broadleaf",
     ja: "誘光の広葉",
     zhCN: "惑光的阔叶",
     zhTW: "惑光的闊葉",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Illusory Leafcoil",
     ja: "光惑う渦葉のコア",
     zhCN: "迷光的蜷叶之心",
     zhTW: "迷光的蜷葉之心",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Cold-Cracked Shellshard",
@@ -1030,7 +1030,7 @@ export default [
     zhCN: "冷裂壳块",
     zhTW: "冷裂殼塊",
     pronunciationJa: "ひえたりんこうのけっぺん",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Warm Back-Shell",
@@ -1038,7 +1038,7 @@ export default [
     zhCN: "蕴热的背壳",
     zhTW: "蘊熱的背殼",
     pronunciationJa: "ねつをひめたりんこう",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Blazing Prismshell",
@@ -1046,7 +1046,7 @@ export default [
     zhCN: "明燃的棱状壳",
     zhTW: "明燃的稜狀殼",
     pronunciationJa: "もえるりんこうのプリズム",
-    tags: [ "natlan", "drop" ],
+    tags: ["natlan", "drop"],
   },
   {
     en: "Broken Drive Shaft",
@@ -1054,7 +1054,7 @@ export default [
     zhCN: "毁损机轴",
     zhTW: "毀損機軸",
     pronunciationJa: "はそんしたくどうじく",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Reinforced Drive Shaft",
@@ -1062,7 +1062,7 @@ export default [
     zhCN: "加固机轴",
     zhTW: "加固機軸",
     pronunciationJa: "きょうこなくどうじく",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Precision Drive Shaft",
@@ -1070,7 +1070,7 @@ export default [
     zhCN: "精制机轴",
     zhTW: "精製機軸",
     pronunciationJa: "せいこうなくどうじく",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Tattered Warrant",
@@ -1078,7 +1078,7 @@ export default [
     zhCN: "磨损的执凭",
     zhTW: "磨損的執憑",
     pronunciationJa: "はそんしたきしょう",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Immaculate Warrant",
@@ -1086,7 +1086,7 @@ export default [
     zhCN: "精致的执凭",
     zhTW: "精緻的執憑",
     pronunciationJa: "せいこうなきしょう",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Frost-Etched Warrant",
@@ -1094,7 +1094,7 @@ export default [
     zhCN: "霜镌的执凭",
     zhTW: "霜鐫的執憑",
     pronunciationJa: "そうこくのきしょう",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Frostnight's Glimmer",
@@ -1102,15 +1102,15 @@ export default [
     zhCN: "霜夜的残照",
     zhTW: "霜夜的殘照",
     pronunciationJa: "そうやのざんこう",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Frostnight's Glow",
     ja: "霜夜の柔光",
     zhCN: "霜夜的柔辉",
     zhTW: "霜夜的柔輝",
-    pronunciationJa: "そうやのにゅうこう",  // TODO Need Check
-    tags: [ "nodkrai", "drop" ],
+    pronunciationJa: "そうやのにゅうこう", // TODO Need Check
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Frostnight's Glory",
@@ -1118,15 +1118,15 @@ export default [
     zhCN: "霜夜的煌荣",
     zhTW: "霜夜的煌榮",
     pronunciationJa: "そうやのえいが",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Lightless Bone",
     ja: "失光の骨片",
     zhCN: "失光块骨",
     zhTW: "失光塊骨",
-    pronunciationJa: "しっこうのこっぺん",  // TODO Need Check
-    tags: [ "nodkrai", "drop" ],
+    pronunciationJa: "しっこうのこっぺん", // TODO Need Check
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Glowing Remains",
@@ -1134,7 +1134,7 @@ export default [
     zhCN: "稀光遗骼",
     zhTW: "稀光遺骼",
     pronunciationJa: "たんこうのいこつ",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Radiant Exoskeleton",
@@ -1142,7 +1142,7 @@ export default [
     zhCN: "繁光躯外骸",
     zhTW: "繁光軀外骸",
     pronunciationJa: "きこうのがいかく",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Mistshroud Manifestation",
@@ -1150,7 +1150,7 @@ export default [
     zhCN: "幽雾化形",
     zhTW: "幽霧化形",
     pronunciationJa: "くらききりのかけら",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Mistshroud Plate",
@@ -1158,7 +1158,7 @@ export default [
     zhCN: "幽雾片甲",
     zhTW: "幽霧片甲",
     pronunciationJa: "くらききりのよろい",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Mistshroud Helmet",
@@ -1166,23 +1166,23 @@ export default [
     zhCN: "幽雾兜盔",
     zhTW: "幽霧兜盔",
     pronunciationJa: "くらききりのかぶと",
-    tags: [ "nodkrai", "drop" ],
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Remnant of the Dreadwing",
     ja: "悪夢の枯骸",
     zhCN: "魇翼枯骸",
     zhTW: "魘翼枯骸",
-    pronunciationJa: "あくむのかれむ",  // TODO Need Check
-    tags: [ "nodkrai", "drop" ],
+    pronunciationJa: "あくむのかれむ", // TODO Need Check
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Prismatic Severed Tail",
     ja: "稜光の断尾",
     zhCN: "棱光的断尾",
     zhTW: "稜光的斷尾",
-    pronunciationJa: "りょうこうのたんび",  // TODO Need Check
-    tags: [ "nodkrai", "drop" ],
+    pronunciationJa: "りょうこうのたんび", // TODO Need Check
+    tags: ["nodkrai", "drop"],
   },
   {
     en: "Ethereal Glimmershard",
@@ -1190,7 +1190,7 @@ export default [
     zhCN: "幻造萤屑",
     zhTW: "幻造螢屑",
     pronunciationJa: "げんこうのくず",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Ethereal Crystal",
@@ -1198,7 +1198,7 @@ export default [
     zhCN: "幻造裂晶",
     zhTW: "幻造裂晶",
     pronunciationJa: "げんこうのれっしょう",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Ethereal Crystalscale Stone",
@@ -1206,7 +1206,7 @@ export default [
     zhCN: "幻造晶鳞石",
     zhTW: "幻造晶鱗石",
     pronunciationJa: "げんこうのしょうりんせき",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Chimeric Core",
@@ -1214,21 +1214,21 @@ export default [
     zhCN: "嵌合种",
     zhTW: "嵌合種",
     pronunciationJa: "ごうせいじゅうのコア",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Symbiotic Chimeric Nucleus",
     ja: "合成獣の共生コア",
     zhCN: "并生嵌合胞",
     zhTW: "併生嵌合胞",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Prime Chimeric Nexus",
     ja: "合成獣の原生結合コア",
     zhCN: "源生嵌合体",
     zhTW: "源生嵌合體",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Fractured Lunar Iron",
@@ -1236,7 +1236,7 @@ export default [
     zhCN: "残损的月铁",
     zhTW: "殘損的月鐵",
     pronunciationJa: "けっそんしたつきのてつ",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Depleted Lunar Iron",
@@ -1244,7 +1244,7 @@ export default [
     zhCN: "空竭的月铁",
     zhTW: "空竭的月鐵",
     pronunciationJa: "れっかしたつきのてつ",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Unblemished Lunar Iron",
@@ -1252,7 +1252,7 @@ export default [
     zhCN: "无秽的月铁",
     zhTW: "無穢的月鐵",
     pronunciationJa: "けがれなきつきのてつ",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Hollow Root of Life",
@@ -1260,7 +1260,7 @@ export default [
     zhCN: "灵生空根",
     zhTW: "靈生空根",
     pronunciationJa: "せいめいのうつろなね",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Sprout Node of Life",
@@ -1268,7 +1268,7 @@ export default [
     zhCN: "灵生分蘖节",
     zhTW: "靈生分櫱節",
     pronunciationJa: "せいめいのわかれえだ",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Coiled Core of Life",
@@ -1276,28 +1276,28 @@ export default [
     zhCN: "灵生盘枝心",
     zhTW: "靈生盤枝心",
     pronunciationJa: "せいめいのからみあうえだ",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Accreted Fragment",
     ja: "沈積片",
     zhCN: "沉积残片",
     zhTW: "沉積殘片",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Accreted Mass",
     ja: "沈積結塊",
     zhCN: "沉积结块",
     zhTW: "沉積結塊",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Accreted Growth",
     ja: "沈積増生物",
     zhCN: "沉积增生物",
     zhTW: "沉積增生物",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Vagabond's Cracked Armor",
@@ -1305,7 +1305,7 @@ export default [
     zhCN: "游离者的裂甲",
     zhTW: "游離者的裂甲",
     pronunciationJa: "さすらうもののひびわれたよろい",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Snowborn Heartshard",
@@ -1313,7 +1313,7 @@ export default [
     zhCN: "雪结片心",
     zhTW: "雪結片心",
     pronunciationJa: "ひょうせつのかけら",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Snowborn Mirrorheart",
@@ -1321,7 +1321,7 @@ export default [
     zhCN: "雪结镜心",
     zhTW: "雪結鏡心",
     pronunciationJa: "ひょうせつのきょうぞう",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
   {
     en: "Snowborn Heart of Ignorance",
@@ -1329,6 +1329,6 @@ export default [
     zhCN: "雪结无明心",
     zhTW: "雪結無明心",
     pronunciationJa: "ひょうせつのむみょうしん",
-    tags: [ "snezhnaya", "drop" ],
+    tags: ["snezhnaya", "drop"],
   },
 ] as const satisfies SourceWord[];

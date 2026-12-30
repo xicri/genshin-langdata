@@ -7,7 +7,7 @@ export default [
     zhCN: "高塔孤王的碎梦",
     zhTW: "高塔孤王的碎夢",
     pronunciationJa: "こうとうのおうのくだけたゆめ",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★5武器突破素材",
   },
   {
@@ -16,7 +16,7 @@ export default [
     zhCN: "高塔孤王的断片",
     zhTW: "高塔孤王的斷片",
     pronunciationJa: "こうとうのおうのだんぺん",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★4武器突破素材",
   },
   {
@@ -25,7 +25,7 @@ export default [
     zhCN: "高塔孤王的残垣",
     zhTW: "高塔孤王的殘垣",
     pronunciationJa: "こうとうのおうのざんぺき",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★3武器突破素材",
     pinyins: [{ char: "垣", pron: "yuan2" }],
     zhuyins: [{ char: "垣", pron: "ㄩㄢˊ" }],
@@ -36,7 +36,7 @@ export default [
     zhCN: "高塔孤王的破瓦",
     zhTW: "高塔孤王的破瓦",
     pronunciationJa: "こうとうのおうのかわら",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★2武器突破素材",
   },
   {
@@ -44,7 +44,7 @@ export default [
     ja: "凛風奔狼の郷愁",
     zhCN: "凛风奔狼的怀乡",
     zhTW: "凜風奔狼的懷鄉",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★5武器突破素材",
   },
   {
@@ -52,7 +52,7 @@ export default [
     ja: "凛風奔狼の断牙",
     zhCN: "凛风奔狼的断牙",
     zhTW: "凜風奔狼的斷牙",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★4武器突破素材",
   },
   {
@@ -60,7 +60,7 @@ export default [
     ja: "凛風奔狼の砕牙",
     zhCN: "凛风奔狼的裂齿",
     zhTW: "凜風奔狼的裂齒",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★3武器突破素材",
   },
   {
@@ -68,7 +68,7 @@ export default [
     ja: "凛風奔狼の乳歯",
     zhCN: "凛风奔狼的始龀",
     zhTW: "凜風奔狼的始齔",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★2武器突破素材",
     pinyins: [{ char: "龀", pron: "he2" }],
     zhuyins: [{ char: "齔", pron: "ㄏㄜˊ" }],
@@ -79,7 +79,7 @@ export default [
     zhCN: "狮牙斗士的理想",
     zhTW: "獅牙鬥士的理想",
     pronunciationJa: "しがせんしのりそう",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★5武器突破素材",
   },
   {
@@ -88,7 +88,7 @@ export default [
     zhCN: "狮牙斗士的镣铐",
     zhTW: "獅牙鬥士的鐐銬",
     pronunciationJa: "しがせんしのてじょう",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★4武器突破素材",
   },
   {
@@ -97,7 +97,7 @@ export default [
     zhCN: "狮牙斗士的铁链",
     zhTW: "獅牙鬥士的鐵鏈",
     pronunciationJa: "しがせんしのくさり",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★3武器突破素材",
   },
   {
@@ -106,7 +106,7 @@ export default [
     zhCN: "狮牙斗士的枷锁",
     zhTW: "獅牙鬥士的枷鎖",
     pronunciationJa: "しがせんしのかせ",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★2武器突破素材",
   },
   {
@@ -115,7 +115,7 @@ export default [
     zhCN: "宝饰的焰剑",
     zhTW: "寶飾的焰劍",
     pronunciationJa: "ゆうびなるえんけんのつか",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★4武器突破素材",
   },
   {
@@ -124,7 +124,7 @@ export default [
     zhCN: "残失的焰剑",
     zhTW: "殘失的焰劍",
     pronunciationJa: "はんかいしたえんけんのつか",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★3武器突破素材",
   },
   {
@@ -133,7 +133,7 @@ export default [
     zhCN: "失色的焰剑",
     zhTW: "失色的焰劍",
     pronunciationJa: "ひかりをうしなったえんけんのつか",
-    tags: [ "weapon-material", "mondstadt" ],
+    tags: ["weapon-material", "mondstadt"],
     notes: "★2武器突破素材",
   },
   {
@@ -142,7 +142,7 @@ export default [
     zhCN: "孤云寒林的神体",
     zhTW: "孤雲寒林的神體",
     pronunciationJa: "こうんかんりんのしんたい",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★5武器突破素材",
   },
   {
@@ -151,7 +151,7 @@ export default [
     zhCN: "孤云寒林的圣骸",
     zhTW: "孤雲寒林的聖骸",
     pronunciationJa: "こうんかんりんのせいがい",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★4武器突破素材",
   },
   {
@@ -160,7 +160,7 @@ export default [
     zhCN: "孤云寒林的辉岩",
     zhTW: "孤雲寒林的輝巖",
     pronunciationJa: "こうんかんりんのきがん",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★3武器突破素材",
   },
   {
@@ -169,7 +169,7 @@ export default [
     zhCN: "孤云寒林的光砂",
     zhTW: "孤雲寒林的光砂",
     pronunciationJa: "こうんかんりんのこうさ", // TODO need check
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★2武器突破素材",
   },
   {
@@ -177,7 +177,7 @@ export default [
     ja: "霧海雲間の転還",
     zhCN: "雾海云间的转还",
     zhTW: "霧海雲間的轉還",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★5武器突破素材",
   },
   {
@@ -185,7 +185,7 @@ export default [
     ja: "霧海雲間の金丹",
     zhCN: "雾海云间的金丹",
     zhTW: "霧海雲間的金丹",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★4武器突破素材",
   },
   {
@@ -193,7 +193,7 @@ export default [
     ja: "霧海雲間の水銀",
     zhCN: "雾海云间的汞丹",
     zhTW: "霧海雲間的汞丹",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★3武器突破素材",
   },
   {
@@ -201,7 +201,7 @@ export default [
     ja: "霧海雲間の鉛丹",
     zhCN: "雾海云间的铅丹",
     zhTW: "霧海雲間的鉛丹",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★2武器突破素材",
   },
   {
@@ -210,7 +210,7 @@ export default [
     zhCN: "漆黑陨铁的一块",
     zhTW: "漆黑隕鐵的一塊",
     pronunciationJa: "しっこくのいんてつのかたまり",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★5武器突破素材",
   },
   {
@@ -219,7 +219,7 @@ export default [
     zhCN: "漆黑陨铁的一角",
     zhTW: "漆黑隕鐵的一角",
     pronunciationJa: "しっこくのいんてつのいっかく",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★4武器突破素材",
   },
   {
@@ -228,7 +228,7 @@ export default [
     zhCN: "漆黑陨铁的一片",
     zhTW: "漆黑隕鐵的一片",
     pronunciationJa: "しっこくのいんてつのいっぺん",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★3武器突破素材",
   },
   {
@@ -237,7 +237,7 @@ export default [
     zhCN: "漆黑陨铁的一粒",
     zhTW: "漆黑隕鐵的一粒",
     pronunciationJa: "しっこくのいんてつのひとつぶ",
-    tags: [ "weapon-material", "liyue" ],
+    tags: ["weapon-material", "liyue"],
     notes: "★2武器突破素材",
   },
   {
@@ -245,7 +245,7 @@ export default [
     ja: "遠海夷地の金枝",
     zhCN: "远海夷地的金枝",
     zhTW: "遠海夷地的金枝",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★5武器突破素材",
   },
   {
@@ -253,7 +253,7 @@ export default [
     ja: "遠海夷地の玉枝",
     zhCN: "远海夷地的玉枝",
     zhTW: "遠海夷地的玉枝",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★4武器突破素材",
   },
   {
@@ -261,7 +261,7 @@ export default [
     ja: "遠海夷地の石枝",
     zhCN: "远海夷地的琼枝",
     zhTW: "遠海夷地的瓊枝",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★3武器突破素材",
   },
   {
@@ -269,7 +269,7 @@ export default [
     ja: "遠海夷地の瑚枝",
     zhCN: "远海夷地的瑚枝",
     zhTW: "遠海夷地的瑚枝",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★2武器突破素材",
   },
   {
@@ -278,7 +278,7 @@ export default [
     zhCN: "鸣神御灵的勇武",
     zhTW: "鳴神御靈的勇武",
     pronunciationJa: "なるかみみたまのゆうぶ",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★5武器突破素材",
   },
   {
@@ -287,7 +287,7 @@ export default [
     zhCN: "鸣神御灵的亲爱",
     zhTW: "鳴神御靈的親愛",
     pronunciationJa: "なるかみみたまのしんあい",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★4武器突破素材",
   },
   {
@@ -296,7 +296,7 @@ export default [
     zhCN: "鸣神御灵的欢喜",
     zhTW: "鳴神御靈的歡喜",
     pronunciationJa: "なるかみみたまのかんき",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★3武器突破素材",
   },
   {
@@ -305,7 +305,7 @@ export default [
     zhCN: "鸣神御灵的明惠",
     zhTW: "鳴神御靈的明惠",
     pronunciationJa: "なるかみみたまのおんけい",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★2武器突破素材",
   },
   {
@@ -314,7 +314,7 @@ export default [
     zhCN: "今昔剧画之鬼人",
     zhTW: "今昔劇畫之鬼人",
     pronunciationJa: "こんじゃくげきがのきじん",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★5武器突破素材",
   },
   {
@@ -323,7 +323,7 @@ export default [
     zhCN: "今昔剧画之一角",
     zhTW: "今昔劇畫之一角",
     pronunciationJa: "こんじゃくげきがのせきかく",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★4武器突破素材",
   },
   {
@@ -332,7 +332,7 @@ export default [
     zhCN: "今昔剧画之虎啮",
     zhTW: "今昔劇畫之虎齧",
     pronunciationJa: "こんじゃくげきがのこが",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★3武器突破素材",
   },
   {
@@ -341,7 +341,7 @@ export default [
     zhCN: "今昔剧画之恶尉",
     zhTW: "今昔劇畫之惡尉",
     pronunciationJa: "こんじゃくげきがのあくい",
-    tags: [ "weapon-material", "inazuma" ],
+    tags: ["weapon-material", "inazuma"],
     notes: "★2武器突破素材",
   },
   {
@@ -349,7 +349,7 @@ export default [
     ja: "烈日権威の往日",
     zhCN: "烈日威权的旧日",
     zhTW: "烈日威權的舊日",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★5武器突破素材",
   },
   {
@@ -357,7 +357,7 @@ export default [
     ja: "烈日権威の夢想",
     zhCN: "烈日威权的梦想",
     zhTW: "烈日威權的夢想",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★4武器突破素材",
   },
   {
@@ -365,7 +365,7 @@ export default [
     ja: "烈日権威の残光",
     zhCN: "烈日威权的余光",
     zhTW: "烈日威權的餘光",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★3武器突破素材",
   },
   {
@@ -373,7 +373,7 @@ export default [
     ja: "烈日権威の残響",
     zhCN: "烈日威权的残响",
     zhTW: "烈日威權的殘響",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★2武器突破素材",
   },
   {
@@ -382,7 +382,7 @@ export default [
     zhCN: "绿洲花园的真谛",
     zhTW: "綠洲花園的真諦",
     pronunciationJa: "オアシスガーデンのしんたい",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★5武器突破素材",
   },
   {
@@ -391,7 +391,7 @@ export default [
     zhCN: "绿洲花园的哀思",
     zhTW: "綠洲花園的哀思",
     pronunciationJa: "オアシスガーデンのあいし",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★4武器突破素材",
   },
   {
@@ -400,7 +400,7 @@ export default [
     zhCN: "绿洲花园的恩惠",
     zhTW: "綠洲花園的恩惠",
     pronunciationJa: "オアシスガーデンのおんけい",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★3武器突破素材",
   },
   {
@@ -409,7 +409,7 @@ export default [
     zhCN: "绿洲花园的追忆",
     zhTW: "綠洲花園的追憶",
     pronunciationJa: "オアシスガーデンのついおく",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★2武器突破素材",
   },
   {
@@ -418,7 +418,7 @@ export default [
     zhCN: "谧林涓露的金符",
     zhTW: "謐林涓露的金符",
     pronunciationJa: "せいひつなもりのしずくのきんぷ",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★5武器突破素材",
   },
   {
@@ -427,7 +427,7 @@ export default [
     zhCN: "谧林涓露的银符",
     zhTW: "謐林涓露的銀符",
     pronunciationJa: "せいひつなもりのしずくのぎんぷ",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★4武器突破素材",
   },
   {
@@ -436,7 +436,7 @@ export default [
     zhCN: "谧林涓露的铁符",
     zhTW: "謐林涓露的鐵符",
     pronunciationJa: "せいひつなもりのしずくのてっぷ",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★3武器突破素材",
   },
   {
@@ -444,7 +444,7 @@ export default [
     ja: "静謐な森のしずくの銅符",
     zhCN: "谧林涓露的铜符",
     zhTW: "謐林涓露的銅符",
-    tags: [ "weapon-material", "sumeru" ],
+    tags: ["weapon-material", "sumeru"],
     notes: "★2武器突破素材",
   },
   {
@@ -453,7 +453,7 @@ export default [
     zhCN: "悠古弦音的回响",
     zhTW: "悠古絃音的迴響",
     pronunciationJa: "ゆうきゅうのげんのひびき",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★5武器突破素材",
   },
   {
@@ -462,7 +462,7 @@ export default [
     zhCN: "悠古弦音的乐章",
     zhTW: "悠古絃音的樂章",
     pronunciationJa: "ゆうきゅうのげんのがくしょう",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★4武器突破素材",
   },
   {
@@ -471,7 +471,7 @@ export default [
     zhCN: "悠古弦音的断章",
     zhTW: "悠古絃音的斷章",
     pronunciationJa: "ゆうきゅうのげんのだんしょう",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★3武器突破素材",
   },
   {
@@ -480,7 +480,7 @@ export default [
     zhCN: "悠古弦音的残章",
     zhTW: "悠古絃音的殘章",
     pronunciationJa: "ゆうきゅうのげんのざんしょう", // TODO Need Check
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★2武器突破素材",
   },
   {
@@ -489,7 +489,7 @@ export default [
     zhCN: "无垢之海的金杯",
     zhTW: "無垢之海的金盃",
     pronunciationJa: "むくなうみのきんぱい",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★5武器突破素材",
   },
   {
@@ -498,7 +498,7 @@ export default [
     zhCN: "无垢之海的银杯",
     zhTW: "無垢之海的銀盃",
     pronunciationJa: "むくなうみのぎんぱい",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★4武器突破素材",
   },
   {
@@ -507,7 +507,7 @@ export default [
     zhCN: "无垢之海的酒盏",
     zhTW: "無垢之海的酒盞",
     pronunciationJa: "むくなうみのしゅはい",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★3武器突破素材",
   },
   {
@@ -516,7 +516,7 @@ export default [
     zhCN: "无垢之海的苦盏",
     zhTW: "無垢之海的苦盞",
     pronunciationJa: "むくなうみのくはい",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★2武器突破素材",
   },
   {
@@ -525,7 +525,7 @@ export default [
     zhCN: "纯圣露滴的真粹",
     zhTW: "純聖露滴的真粹",
     pronunciationJa: "じゅんせいなしずくのせいずい",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★5武器突破素材",
   },
   {
@@ -534,7 +534,7 @@ export default [
     zhCN: "纯圣露滴的醴泉",
     zhTW: "純聖露滴的醴泉",
     pronunciationJa: "じゅんせいなしずくのかんせん",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     pinyins: [{ char: "醴", pron: "li3" }],
     zhuyins: [{ char: "醴", pron: "ㄌㄧˇ" }],
     notes: "★4武器突破素材",
@@ -545,7 +545,7 @@ export default [
     zhCN: "纯圣露滴的凝华",
     zhTW: "純聖露滴的凝華",
     pronunciationJa: "じゅんせいなしずくのしょうか",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★3武器突破素材",
   },
   {
@@ -554,7 +554,7 @@ export default [
     zhCN: "纯圣露滴的滤渣",
     zhTW: "純聖露滴的濾渣",
     pronunciationJa: "じゅんせいなしずくのろさい",
-    tags: [ "weapon-material", "fontaine" ],
+    tags: ["weapon-material", "fontaine"],
     notes: "★2武器突破素材",
   },
   {
@@ -563,7 +563,7 @@ export default [
     zhCN: "贡祭炽心的惶恐",
     zhTW: "貢祭熾心的惶恐",
     pronunciationJa: "しゃくしんをささげるきょうふ",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★2武器突破素材",
   },
   {
@@ -572,7 +572,7 @@ export default [
     zhCN: "贡祭炽心的踌躇",
     zhTW: "貢祭熾心的躊躇",
     pronunciationJa: "しゃくしんをささげるちゅうちょ",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★3武器突破素材",
   },
   {
@@ -581,7 +581,7 @@ export default [
     zhCN: "贡祭炽心的决绝",
     zhTW: "貢祭熾心的決絕",
     pronunciationJa: "しゃくしんをささげるけつい",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★4武器突破素材",
   },
   {
@@ -590,7 +590,7 @@ export default [
     zhCN: "贡祭炽心的荣膺",
     zhTW: "貢祭熾心的榮膺",
     pronunciationJa: "しゃくしんをささげるえいこう",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★5武器突破素材",
   },
   {
@@ -599,7 +599,7 @@ export default [
     zhCN: "神合秘烟的思绪",
     zhTW: "神合秘煙的思緒",
     pronunciationJa: "しんぴなるけむりのしこう",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★2武器突破素材",
   },
   {
@@ -608,7 +608,7 @@ export default [
     zhCN: "神合秘烟的预感",
     zhTW: "神合秘煙的預感",
     pronunciationJa: "しんぴなるけむりのよかん",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★3武器突破素材",
   },
   {
@@ -617,7 +617,7 @@ export default [
     zhCN: "神合秘烟的征兆",
     zhTW: "神合秘煙的徵兆",
     pronunciationJa: "しんぴなるけむりのよちょう",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★4武器突破素材",
   },
   {
@@ -626,7 +626,7 @@ export default [
     zhCN: "神合秘烟的启示",
     zhTW: "神合秘煙的啟示",
     pronunciationJa: "しんぴなるけむりのけいじ",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★5武器突破素材",
   },
   {
@@ -635,7 +635,7 @@ export default [
     zhCN: "谵妄圣主的朽败",
     zhTW: "譫妄聖主的朽敗",
     pronunciationJa: "きょうらんのせいしゅのふはい",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★2武器突破素材",
   },
   {
@@ -644,7 +644,7 @@ export default [
     zhCN: "谵妄圣主的余哀",
     zhTW: "譫妄聖主的餘哀",
     pronunciationJa: "きょうらんのせいしゅのあわれ",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★3武器突破素材",
   },
   {
@@ -653,7 +653,7 @@ export default [
     zhCN: "谵妄圣主的容光",
     zhTW: "譫妄聖主的容光",
     pronunciationJa: "きょうらんのせいしゅのようぼう",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★4武器突破素材",
   },
   {
@@ -662,7 +662,7 @@ export default [
     zhCN: "谵妄圣主的神面",
     zhTW: "譫妄聖主的神面",
     pronunciationJa: "きょうらんのせいしゅのしんめん",
-    tags: [ "weapon-material", "natlan" ],
+    tags: ["weapon-material", "natlan"],
     notes: "★5武器突破素材",
   },
   {
@@ -671,7 +671,7 @@ export default [
     zhCN: "奇巧秘器的残件",
     zhTW: "奇巧秘器的殘件",
     pronunciationJa: "きみょうなそうちのかけら",
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★2武器突破素材",
   },
   {
@@ -680,7 +680,7 @@ export default [
     zhCN: "奇巧秘器的模本",
     zhTW: "奇巧秘器的模本",
     pronunciationJa: "きみょうなそうちのふくせい",
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★3武器突破素材",
   },
   {
@@ -689,7 +689,7 @@ export default [
     zhCN: "奇巧秘器的继业",
     zhTW: "奇巧秘器的繼業",
     pronunciationJa: "きみょうなそうちのけいしょう",
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★4武器突破素材",
   },
   {
@@ -698,7 +698,7 @@ export default [
     zhCN: "奇巧秘器的真愿",
     zhTW: "奇巧秘器的真願",
     pronunciationJa: "きみょうなそうちのしゅくがん",
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★5武器突破素材",
   },
   {
@@ -706,8 +706,8 @@ export default [
     ja: "長夜の灯火の余燼",
     zhCN: "长夜燧火的余烬",
     zhTW: "長夜燧火的餘燼",
-    pronunciationJa: "ちょうやのともしびのよじん / ながよのともしびのよじん",   // TODO need check
-    tags: [ "weapon-material", "nodkrai" ],
+    pronunciationJa: "ちょうやのともしびのよじん / ながよのともしびのよじん", // TODO need check
+    tags: ["weapon-material", "nodkrai"],
     notes: "★2武器突破素材",
   },
   {
@@ -716,7 +716,7 @@ export default [
     zhCN: "长夜燧火的残照",
     zhTW: "長夜燧火的殘照",
     pronunciationJa: "ちょうやのともしびのざんしょう / ながよのともしびのざんしょう", // TODO need check
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★3武器突破素材",
   },
   {
@@ -725,7 +725,7 @@ export default [
     zhCN: "长夜燧火的明焰",
     zhTW: "長夜燧火的明焰",
     pronunciationJa: "ちょうやのともしびのしえん / ながよのともしびのしえん", // TODO need check
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★4武器突破素材",
   },
   {
@@ -734,7 +734,7 @@ export default [
     zhCN: "长夜燧火的烈辉",
     zhTW: "長夜燧火的烈輝",
     pronunciationJa: "ちょうやのともしびのきこう / ながよのともしびのきこう", // TODO need check
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★5武器突破素材",
   },
   {
@@ -743,7 +743,7 @@ export default [
     zhCN: "终北遗嗣的哀荣",
     zhTW: "終北遺嗣的哀榮",
     pronunciationJa: "きょくほくのまつえいのれいらく",
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★2武器突破素材",
   },
   {
@@ -752,7 +752,7 @@ export default [
     zhCN: "终北遗嗣的迷顽",
     zhTW: "終北遺嗣的迷頑",
     pronunciationJa: "きょくほくのまつえいのもうしゅう",
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★3武器突破素材",
   },
   {
@@ -761,7 +761,7 @@ export default [
     zhCN: "终北遗嗣的祷献",
     zhTW: "終北遺嗣的禱獻",
     pronunciationJa: "きょくほくのまつえいのほうけん",
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★4武器突破素材",
   },
   {
@@ -770,7 +770,7 @@ export default [
     zhCN: "终北遗嗣的煌熠",
     zhTW: "終北遺嗣的煌熠",
     pronunciationJa: "きょくほくのまつえいのこうこう",
-    tags: [ "weapon-material", "nodkrai" ],
+    tags: ["weapon-material", "nodkrai"],
     notes: "★5武器突破素材",
   },
   {
@@ -779,7 +779,7 @@ export default [
     zhCN: "苍星军势的始动",
     zhTW: "蒼星軍勢的始動",
     pronunciationJa: "そうせいぐんせいのしどう",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★2武器突破素材",
   },
   {
@@ -788,7 +788,7 @@ export default [
     zhCN: "苍星军势的集结",
     zhTW: "蒼星軍勢的集結",
     pronunciationJa: "そうせいぐんせいのしゅうけつ",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★3武器突破素材",
   },
   {
@@ -797,7 +797,7 @@ export default [
     zhCN: "苍星军势的鸣令",
     zhTW: "蒼星軍勢的鳴令",
     pronunciationJa: "そうせいぐんせいのめいれい",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★4武器突破素材",
   },
   {
@@ -806,7 +806,7 @@ export default [
     zhCN: "苍星军势的征服",
     zhTW: "蒼星軍勢的征服",
     pronunciationJa: "そうせいぐんせいのせいふく",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★5武器突破素材",
   },
   {
@@ -815,7 +815,7 @@ export default [
     zhCN: "藏窖灵浆的斟酌",
     zhTW: "藏窖靈漿的斟酌",
     pronunciationJa: "くらにねむるれいやくのしゃくりょう",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★2武器突破素材",
   },
   {
@@ -824,7 +824,7 @@ export default [
     zhCN: "藏窖灵浆的酩酊",
     zhTW: "藏窖靈漿的酩酊",
     pronunciationJa: "くらにねむるれいやくのめいてい",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★3武器突破素材",
   },
   {
@@ -833,7 +833,7 @@ export default [
     zhCN: "藏窖灵浆的酣畅",
     zhTW: "藏窖靈漿的酣暢",
     pronunciationJa: "くらにねむるれいやくのこうよう",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★4武器突破素材",
   },
   {
@@ -842,7 +842,7 @@ export default [
     zhCN: "藏窖灵浆的恣意",
     zhTW: "藏窖靈漿的恣意",
     pronunciationJa: "くらにねむるれいやくのきょうえん",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★5武器突破素材",
   },
   {
@@ -851,7 +851,7 @@ export default [
     zhCN: "凛雪帝皇的复生",
     zhTW: "凜雪帝皇的復生",
     pronunciationJa: "こおりのこうていのふっかつ",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★2武器突破素材",
   },
   {
@@ -860,7 +860,7 @@ export default [
     zhCN: "凛雪帝皇的庆仪",
     zhTW: "凜雪帝皇的慶儀",
     pronunciationJa: "こおりのこうていのしゅうぎ",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★3武器突破素材",
   },
   {
@@ -869,7 +869,7 @@ export default [
     zhCN: "凛雪帝皇的悲恤",
     zhTW: "凜雪帝皇的悲恤",
     pronunciationJa: "こおりのこうていのれんびん",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★4武器突破素材",
   },
   {
@@ -878,7 +878,7 @@ export default [
     zhCN: "凛雪帝皇的辞决",
     zhTW: "凜雪帝皇的辭決",
     pronunciationJa: "こおりのこうていのけつべつ",
-    tags: [ "weapon-material", "snezhnaya" ],
+    tags: ["weapon-material", "snezhnaya"],
     notes: "★5武器突破素材",
   },
 ] as const satisfies SourceWord[];

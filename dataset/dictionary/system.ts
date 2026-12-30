@@ -61,7 +61,7 @@ export default [
     zhTW: "天賦",
     pronunciationJa: "てんぷ",
     variants: {
-      ja: [ "てんぶ" ],
+      ja: ["てんぶ"],
     },
   },
   {
@@ -71,7 +71,7 @@ export default [
     zhTW: "突破",
     pronunciationJa: "とっぱ",
     variants: {
-      en: [ "ascension" ],
+      en: ["ascension"],
     },
   },
   {
@@ -97,7 +97,7 @@ export default [
     pronunciationJa: "せかいランク",
     notes: "WL と略される。WR と略されることも。(World Rank の略?)",
     variants: {
-      ja: [ "世界レベル" ],
+      ja: ["世界レベル"],
     },
   },
 
@@ -110,7 +110,7 @@ export default [
     zhCN: "元素",
     zhTW: "元素",
     pronunciationJa: "げんそ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Pyro",
@@ -118,7 +118,7 @@ export default [
     zhCN: "火（元素）",
     zhTW: "火（元素）",
     pronunciationJa: "ほのおげんそ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Hydro",
@@ -126,7 +126,7 @@ export default [
     zhCN: "水（元素）",
     zhTW: "水（元素）",
     pronunciationJa: "みずげんそ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Dendro",
@@ -134,7 +134,7 @@ export default [
     zhCN: "草（元素）",
     zhTW: "草（元素）",
     pronunciationJa: "くさげんそ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Electro",
@@ -142,7 +142,7 @@ export default [
     zhCN: "雷（元素）",
     zhTW: "雷（元素）",
     pronunciationJa: "かみなりげんそ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Anemo",
@@ -150,7 +150,7 @@ export default [
     zhCN: "风（元素）",
     zhTW: "風（元素）",
     pronunciationJa: "かぜげんそ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Cryo",
@@ -158,7 +158,7 @@ export default [
     zhCN: "冰（元素）",
     zhTW: "冰（元素）",
     pronunciationJa: "こおりげんそ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Geo",
@@ -166,7 +166,7 @@ export default [
     zhCN: "岩（元素）",
     zhTW: "巖（元素）",
     pronunciationJa: "いわげんそ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "physical",
@@ -174,7 +174,7 @@ export default [
     zhCN: "物理",
     zhTW: "物理",
     pronunciationJa: "ぶつり",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "immune",
@@ -183,7 +183,7 @@ export default [
     zhTW: "免疫",
     pronunciationJa: "むこう",
     notes: "同じ元素で攻撃してダメージが与えられない場合の反応",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Elemental Reactions",
@@ -191,7 +191,7 @@ export default [
     zhCN: "元素反应",
     zhTW: "元素反應",
     pronunciationJa: "げんそはんのう",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Overloaded",
@@ -199,7 +199,7 @@ export default [
     zhCN: "超载",
     zhTW: "超載",
     pronunciationJa: "かふか",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Burning",
@@ -207,7 +207,7 @@ export default [
     zhCN: "燃烧",
     zhTW: "燃燒",
     pronunciationJa: "ねんしょう",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Crystalize",
@@ -215,7 +215,7 @@ export default [
     zhCN: "结晶",
     zhTW: "結晶",
     pronunciationJa: "けっしょうか",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Electro-Charged",
@@ -223,7 +223,7 @@ export default [
     zhCN: "感电",
     zhTW: "感電",
     pronunciationJa: "かんでん",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Frozen",
@@ -231,7 +231,7 @@ export default [
     zhCN: "冻结",
     zhTW: "凍結",
     pronunciationJa: "とうけつ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Melt",
@@ -239,7 +239,7 @@ export default [
     zhCN: "融化",
     zhTW: "融化",
     pronunciationJa: "ようかい",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Superconduct",
@@ -247,7 +247,7 @@ export default [
     zhCN: "超导",
     zhTW: "超導",
     pronunciationJa: "ちょうでんどう",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Swirl",
@@ -255,7 +255,7 @@ export default [
     zhCN: "扩散",
     zhTW: "擴散",
     pronunciationJa: "かくさん",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Vaporize",
@@ -263,7 +263,7 @@ export default [
     zhCN: "蒸发",
     zhTW: "蒸發",
     pronunciationJa: "じょうはつ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Bloom",
@@ -271,7 +271,7 @@ export default [
     zhCN: "绽放",
     zhTW: "綻放",
     pronunciationJa: "かいか",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Dendro Core",
@@ -279,7 +279,7 @@ export default [
     zhCN: "草原核",
     zhTW: "草原核",
     pronunciationJa: "そうげんかく",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Burgeon",
@@ -287,7 +287,7 @@ export default [
     zhCN: "烈绽放",
     zhTW: "烈綻放",
     pronunciationJa: "れつかいか",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "burgeon の原義は「新芽」「発芽する」",
   },
   {
@@ -296,14 +296,14 @@ export default [
     zhCN: "超绽放",
     zhTW: "超綻放",
     pronunciationJa: "ちょうかいか",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Sprawling Shot",
     ja: "ヴァインショット",
     zhCN: "蔓生弹",
     zhTW: "蔓生彈",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Catalyze",
@@ -311,7 +311,7 @@ export default [
     zhCN: "激化",
     zhTW: "激化",
     pronunciationJa: "げきか",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Quicken",
@@ -319,7 +319,7 @@ export default [
     zhCN: "原激化",
     zhTW: "原激化",
     pronunciationJa: "げんげきか",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Aggravate",
@@ -327,7 +327,7 @@ export default [
     zhCN: "超激化",
     zhTW: "超激化",
     pronunciationJa: "ちょうげきか",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "aggravate の原義は「更に悪くする」",
   },
   {
@@ -336,7 +336,7 @@ export default [
     zhCN: "蔓激化",
     zhTW: "蔓激化",
     pronunciationJa: "そうげきか",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Lunar Charged",
@@ -344,7 +344,7 @@ export default [
     zhCN: "月感电",
     zhTW: "月感電",
     pronunciationJa: "つきかんでん",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Lunar Bloom",
@@ -352,7 +352,7 @@ export default [
     zhCN: "月绽放",
     zhTW: "月綻放",
     pronunciationJa: "つきかいか",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Verdant Dew",
@@ -360,7 +360,7 @@ export default [
     zhCN: "草露",
     zhTW: "草露",
     pronunciationJa: "そうろ",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "月開花を発動した際に獲得できる",
   },
   {
@@ -369,7 +369,7 @@ export default [
     zhCN: "月结晶",
     zhTW: "月結晶",
     pronunciationJa: "つきけっしょう",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Moondrift",
@@ -377,7 +377,7 @@ export default [
     zhCN: "月笼",
     zhTW: "月籠",
     pronunciationJa: "つきごもり",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Stellar Conduct",
@@ -385,14 +385,14 @@ export default [
     zhCN: "星超导",
     zhTW: "星超導",
     pronunciationJa: "ほしでんどう",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Starlight Prism",
     ja: "スターライトプリズム",
     zhCN: "星辉棱晶",
     zhTW: "星輝稜晶",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "特定キャラで氷元素と雷元素が接触すると生成される。",
   },
   {
@@ -400,7 +400,7 @@ export default [
     ja: "極星フィールド",
     zhCN: "极星辉域",
     zhTW: "極星輝域",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "スターライトプリズム付近のエリアに生成される",
   },
   {
@@ -409,7 +409,7 @@ export default [
     zhCN: "元素战技",
     zhTW: "元素戰技",
     pronunciationJa: "げんそスキル",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Elemental Burst",
@@ -417,7 +417,7 @@ export default [
     zhCN: "元素爆发",
     zhTW: "元素爆發",
     pronunciationJa: "げんそばくはつ",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Elemental Shield",
@@ -425,7 +425,7 @@ export default [
     zhCN: "元素护盾",
     zhTW: "元素護盾",
     pronunciationJa: "げんそシールド",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Elemental Resonance",
@@ -433,7 +433,7 @@ export default [
     zhCN: "元素共鸣",
     zhTW: "元素共鳴",
     pronunciationJa: "げんそきょうめい",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Enduring Rock",
@@ -441,7 +441,7 @@ export default [
     zhCN: "坚定之岩",
     zhTW: "堅定之巖",
     pronunciationJa: "ふどうのいわ",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "岩元素のメンバーが2名以上いる際に発動する元素共鳴",
   },
   {
@@ -449,7 +449,7 @@ export default [
     ja: "熱誠の炎",
     zhCN: "热诚之火",
     zhTW: "熱誠之火",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "炎元素のメンバーが2名以上いる際に発動する元素共鳴",
   },
   {
@@ -458,7 +458,7 @@ export default [
     zhCN: "愈疗之水",
     zhTW: "愈療之水",
     pronunciationJa: "ちりょうのみず",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "水元素のメンバーが2名以上いる際に発動する元素共鳴",
   },
   {
@@ -467,7 +467,7 @@ export default [
     zhCN: "迅捷之风",
     zhTW: "迅捷之風",
     pronunciationJa: "じんそくのかぜ",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "風元素のメンバーが2名以上いる際に発動する元素共鳴",
   },
   {
@@ -476,7 +476,7 @@ export default [
     zhCN: "强能之雷",
     zhTW: "強能之雷",
     pronunciationJa: "きょうけんのかみなり",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "雷元素のメンバーが2名以上いる際に発動する元素共鳴",
   },
   {
@@ -485,7 +485,7 @@ export default [
     zhCN: "粉碎之冰",
     zhTW: "粉碎之冰",
     pronunciationJa: "ふんさいのこおり",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "氷元素のメンバーが2名以上いる際に発動する元素共鳴",
   },
   {
@@ -494,7 +494,7 @@ export default [
     zhCN: "蔓生之草",
     zhTW: "蔓生之草",
     pronunciationJa: "まんせいのくさ",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "草元素のメンバーが2名以上いる際に発動する元素共鳴",
   },
   {
@@ -503,7 +503,7 @@ export default [
     zhCN: "交织之护",
     zhTW: "交織之護",
     pronunciationJa: "こうさくのまもり",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "異なる元素のメンバー4名のパーティで発動する元素共鳴",
   },
   {
@@ -512,7 +512,7 @@ export default [
     zhCN: "月兆祝赐",
     zhTW: "月兆祝賜",
     pronunciationJa: "げっちょうのしゅくふく",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "一部のナドクライキャラが持つバフ効果",
   },
   {
@@ -521,7 +521,7 @@ export default [
     zhCN: "元素精通",
     zhTW: "元素精通",
     pronunciationJa: "げんそじゅくち",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Elemental Sight",
@@ -529,7 +529,7 @@ export default [
     zhCN: "元素视野",
     zhTW: "元素視野",
     pronunciationJa: "げんそしかく",
-    tags: [ "element" ],
+    tags: ["element"],
   },
   {
     en: "Elemental RES",
@@ -537,7 +537,7 @@ export default [
     zhCN: "元素抗性",
     zhTW: "元素抗性",
     pronunciationJa: "げんそたいせい",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "\"(元素名) RES\" で「○元素耐性」。「物理耐性」は \"Physical RES\"",
     examples: [{
       en: "Electro RES increased by 40%",
@@ -553,7 +553,7 @@ export default [
     zhCN: "活化状态",
     zhTW: "活化狀態",
     pronunciationJa: "かっぱつじょうたい",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "キノコンやトライステート生物などに雷元素を与えた場合に変化する状態",
   },
   {
@@ -562,7 +562,7 @@ export default [
     zhCN: "枯焦状态",
     zhTW: "枯焦狀態",
     pronunciationJa: "こそうじょうたい",
-    tags: [ "element" ],
+    tags: ["element"],
     notes: "キノコンやトライステート生物などに炎元素を与えた場合に変化する状態",
   },
 
@@ -649,8 +649,8 @@ export default [
     zhTW: "祈願",
     pronunciationJa: "きがん",
     variants: {
-      zhCN: [ "抽卡" ],
-      zhTW: [ "抽卡" ],
+      zhCN: ["抽卡"],
+      zhTW: ["抽卡"],
     },
     notes: "いわゆるガチャ。そのまま Gacha と表現される場合もある。",
   },
@@ -700,7 +700,7 @@ export default [
     pronunciationJa: "ふっこく",
     notes: "復刻ガチャや復刻イベントなどを示す。",
     variants: {
-      ja: [ "復刻ガチャ" ],
+      ja: ["復刻ガチャ"],
     },
   },
   {
@@ -709,7 +709,7 @@ export default [
     zhCN: "多人游戏",
     zhTW: "多人遊戲",
     variants: {
-      en: [ "CoOp mode", "CoOp", "co-op" ],
+      en: ["CoOp mode", "CoOp", "co-op"],
     },
   },
   {
@@ -877,8 +877,8 @@ export default [
     zhCN: "影幻牌面",
     zhTW: "影幻牌面",
     variants: {
-      zhCN: [ "幻影牌面", "幻影卡面", "影幻卡面" ],
-      zhTW: [ "幻影牌面", "幻影卡面", "影幻卡面" ],
+      zhCN: ["幻影牌面", "幻影卡面", "影幻卡面"],
+      zhTW: ["幻影牌面", "幻影卡面", "影幻卡面"],
     },
     notes: "七聖召喚のカードの絵が動くようになるスキン",
   },
@@ -888,7 +888,7 @@ export default [
     zhCN: "热斗模式",
     zhTW: "熱鬥模式",
     notes: "v3.4 期間限定で七星召喚に導入される特殊ルール",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Casket of Tomes",
@@ -896,7 +896,7 @@ export default [
     zhCN: "秘典之盒",
     zhTW: "秘典之盒",
     notes: "七聖召喚のプレイヤーを探知できるアイテム",
-    tags: [ "item" ],
+    tags: ["item"],
   },
 
   //
@@ -908,7 +908,7 @@ export default [
     zhCN: "魔女的茶会",
     zhTW: "魔女的茶會",
     pronunciationJa: "まじょのおちゃかい",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
 
   //
@@ -920,7 +920,7 @@ export default [
     zhCN: "雷祸",
     zhTW: "雷禍",
     pronunciationJa: "らいか",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Whitenight",
@@ -928,14 +928,14 @@ export default [
     zhCN: "白夜",
     zhTW: "白夜",
     pronunciationJa: "びゃくや",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Evernight",
     ja: "常夜",
     zhCN: "常夜",
     zhTW: "常夜",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Destiny Drawn",
@@ -943,7 +943,7 @@ export default [
     zhCN: "「相缘绘愿」",
     zhTW: "「相縁繪願」",
     notes: "稲妻の鳴神大社で「のんびり旅手帳」に出会う人物の願掛け",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
 
   //
@@ -956,7 +956,7 @@ export default [
     zhTW: "死域",
     pronunciationJa: "しいき",
     notes: "Withering Zone(s) は死域現象に侵された場所のことを指す一方、The Withering の場合は場所を意味する他に、死域現象のことを指す場合もあると思われる。wither は「枯れる」の意。",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Withering Branch",
@@ -964,7 +964,7 @@ export default [
     zhCN: "死域枝节",
     zhTW: "死域枝節",
     pronunciationJa: "しいきのえだ",
-    tags: [ "object", "sumeru" ],
+    tags: ["object", "sumeru"],
   },
   {
     en: "Tumor of the Withering",
@@ -972,7 +972,7 @@ export default [
     zhCN: "死域瘤",
     zhTW: "死域瘤",
     pronunciationJa: "しいきのしゅよう",
-    tags: [ "object", "sumeru" ],
+    tags: ["object", "sumeru"],
   },
   {
     en: "Seed Mirror",
@@ -980,7 +980,7 @@ export default [
     zhCN: "种子镜",
     zhTW: "種子鏡",
     pronunciationJa: "たねのレンズ",
-    tags: [ "object", "sumeru" ],
+    tags: ["object", "sumeru"],
   },
   {
     en: "Decay",
@@ -988,7 +988,7 @@ export default [
     zhCN: "凋零",
     zhTW: "凋零",
     pronunciationJa: "れいらく",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Decay Projectile",
@@ -996,7 +996,7 @@ export default [
     zhCN: "凋零弹", // TODO: need check
     zhTW: "凋零彈", // TODO: need check
     pronunciationJa: "れいらくだん",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Candle of Life",
@@ -1004,14 +1004,14 @@ export default [
     zhCN: "生之烛",
     zhTW: "生之燭",
     pronunciationJa: "せいめいのあかり",
-    tags: [ "object", "sumeru" ],
+    tags: ["object", "sumeru"],
   },
   {
     en: "Flames of Life",
     ja: "生命の火光",
     zhCN: "生之火光",
     zhTW: "生之火光",
-    tags: [ "object", "sumeru" ],
+    tags: ["object", "sumeru"],
   },
 
   //
@@ -1022,14 +1022,14 @@ export default [
     ja: "プネウマ / プネウマ状態",
     zhCN: "芒性 / 芒性态",
     zhTW: "芒性 / 芒性態",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Ousia",
     ja: "ウーシア / ウーシア状態",
     zhCN: "荒性 / 荒性态",
     zhTW: "荒性 / 荒性態",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Balanced",
@@ -1037,7 +1037,7 @@ export default [
     zhCN: "均衡态",
     zhTW: "均衡態",
     pronunciationJa: "バランスじょうたい",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     notes: "プネウマとウーシアのバランスが取れた装置の状態",
   },
   {
@@ -1046,14 +1046,14 @@ export default [
     zhCN: "湮灭",
     zhTW: "湮滅",
     pronunciationJa: "ついしょうめつ",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "overload",
     ja: "オーバーロード",
     zhCN: "过载",
     zhTW: "過載",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     notes: "プネウマに対してウーシアをぶつける、またはその逆を行い、相手を無力化させること。過負荷の英訳も Overloaded だが、意味は異なる",
   },
   {
@@ -1061,7 +1061,7 @@ export default [
     ja: "アルケー",
     zhCN: "始基力",
     zhTW: "始基力",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Transoceanic Sourcewater",
@@ -1069,7 +1069,7 @@ export default [
     zhCN: "异海源水",
     zhTW: "異海源水",
     pronunciationJa: "いかいげんすい", // TODO Need Check
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   // {
   //   en: "",
@@ -1083,7 +1083,7 @@ export default [
     zhCN: "水中耐力",
     zhTW: "水中耐力",
     pronunciationJa: "すいちゅうスタミナ",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Current",
@@ -1091,7 +1091,7 @@ export default [
     zhCN: "洋流",
     zhTW: "洋流",
     pronunciationJa: "かいりゅう",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "High-Pressure Water Vent",
@@ -1099,7 +1099,7 @@ export default [
     zhCN: "高压水流溢口",
     zhTW: "高壓水流溢口",
     pronunciationJa: "こうあつすいりゅうふきだしぐち",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Bond of Life",
@@ -1107,7 +1107,7 @@ export default [
     zhCN: "生命之契",
     zhTW: "生命之契",
     pronunciationJa: "いのちのけいやく",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Film Kamera",
@@ -1126,7 +1126,7 @@ export default [
     zhCN: "燃素",
     zhTW: "燃素",
     pronunciationJa: "ねんそ",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Saurian Infwelling",
@@ -1134,7 +1134,7 @@ export default [
     zhCN: "龙之魂附",
     zhTW: "龍之魂附",
     pronunciationJa: "りゅうひょうい",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Nightsoul",
@@ -1142,7 +1142,7 @@ export default [
     zhCN: "夜魂",
     zhTW: "夜魂",
     pronunciationJa: "やこん",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Nightsoul Burst",
@@ -1150,7 +1150,7 @@ export default [
     zhCN: "夜魂迸发",
     zhTW: "夜魂迸發",
     pronunciationJa: "やこんバースト",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Nightsoul's Blessing",
@@ -1158,7 +1158,7 @@ export default [
     zhCN: "夜魂加持",
     zhTW: "夜魂加持",
     pronunciationJa: "やこんのかご",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Nightsoul Point",
@@ -1166,7 +1166,7 @@ export default [
     zhCN: "夜魂值",
     zhTW: "夜魂值",
     pronunciationJa: "やこんち",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Nightsoul Transmission",
@@ -1174,7 +1174,7 @@ export default [
     zhCN: "夜魂传递",
     zhTW: "夜魂傳遞",
     pronunciationJa: "やこんトランス",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "TurnFire",
@@ -1182,7 +1182,7 @@ export default [
     zhCN: "回火",
     zhTW: "回火",
     pronunciationJa: "かいえん",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Ancient Name",
@@ -1190,7 +1190,7 @@ export default [
     zhCN: "古名",
     zhTW: "古名",
     pronunciationJa: "こめい",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Abyssal Corrosion Syndrome",
@@ -1198,7 +1198,7 @@ export default [
     zhCN: "渊蚀综合征",
     zhTW: "淵蝕綜合徵",
     pronunciationJa: "アビスしんしょくしょうこうぐん",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
     notesEn: "An aftereffect suffered by some Natlan people during the war with Abyss",
     notes: "アビスとの戦争で一部のナタ人が受けた後遺症",
     notesZh: "这是与深渊的战争中，部分纳塔人所遭受的后遗症",
@@ -1209,7 +1209,7 @@ export default [
     zhCN: "清幻剂",
     zhTW: "清幻劑",
     pronunciationJa: "せいげんざい",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
     notesEn: "Abyssal Corrosion Syndrome's antidote",
     notes: "「アビス侵蝕症候群」の治療薬",
     notesZh: "「渊蚀综合征」的解毒剂",
@@ -1220,7 +1220,7 @@ export default [
     zhCN: "豪宴热斗",
     zhTW: "豪宴熱鬥",
     pronunciationJa: "ねっとうのうたげ",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
 
   //
@@ -1232,7 +1232,7 @@ export default [
     zhCN: "狂猎",
     zhTW: "狂獵",
     notes: "アビスに冒された亡霊が出現する現象",
-    tags: [ "nodkrai" ], // The Wild Hunt is not an organization but a phenomenon or disaster, as explained in the game.
+    tags: ["nodkrai"], // The Wild Hunt is not an organization but a phenomenon or disaster, as explained in the game.
   },
   {
     en: "Kuuvahki",
@@ -1240,7 +1240,7 @@ export default [
     zhCN: "月矩力",
     zhTW: "月矩力",
     notes: "ナド・クライの至る所にある特殊な力。赤と青の光からエネルギーを得ることが出来る",
-    tags: [ "nodkrai" ],
+    tags: ["nodkrai"],
   },
   {
     en: "Relic",
@@ -1248,7 +1248,7 @@ export default [
     zhCN: "圣物",
     zhTW: "聖物",
     notes: "霜月の里に祀られていた宝物。月髄のこと",
-    tags: [ "nodkrai" ],
+    tags: ["nodkrai"],
   },
   {
     en: "Moon Marrow",
@@ -1256,7 +1256,7 @@ export default [
     zhCN: "月髓",
     zhTW: "月髓",
     notes: "霜月の里に祀られていた宝物。月の三女神の一人「恒月の女神」の遺骸",
-    tags: [ "nodkrai" ],
+    tags: ["nodkrai"],
   },
   {
     en: "Lucky Spin",
@@ -1264,7 +1264,7 @@ export default [
     zhCN: "好运速转",
     zhTW: "好運速轉",
     notes: "ナシャタウンの「スペランザ」敷地にある運勢占い",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
 
   // Snezhnaya
@@ -1274,7 +1274,7 @@ export default [
     zhCN: "影域",
     zhTW: "影域",
     pronunciationJa: "あんいき",
-    tags: [ "snezhnaya" ],
+    tags: ["snezhnaya"],
   },
   {
     en: "Kresnik's Torch",
@@ -1282,7 +1282,7 @@ export default [
     zhCN: "克什尼克之炬",
     zhTW: "克什尼克之炬",
     pronunciationJa: "クルースニクのろ",
-    tags: [ "snezhnaya" ],
+    tags: ["snezhnaya"],
   },
   {
     en: "Kresnik Kristall",
@@ -1290,7 +1290,7 @@ export default [
     zhCN: "克什尼克晶矿",
     zhTW: "克什尼克晶礦",
     pronunciationJa: "クルースニクしょうこう",
-    tags: [ "snezhnaya" ],
+    tags: ["snezhnaya"],
   },
   {
     en: "Cryo Dragon",
@@ -1298,7 +1298,7 @@ export default [
     zhCN: "冰龙",
     zhTW: "冰龍",
     pronunciationJa: "ひょうりゅう",
-    tags: [ "snezhnaya" ],
+    tags: ["snezhnaya"],
   },
 
   //
@@ -1319,7 +1319,7 @@ export default [
     zhCN: "飞船休眠仓",
     zhTW: "飛船休眠艙",
     pronunciationJa: "うちゅうせんスリープポッド",
-    tags: [ "nodkrai" ],
+    tags: ["nodkrai"],
   },
   {
     en: "Eternal Moon",

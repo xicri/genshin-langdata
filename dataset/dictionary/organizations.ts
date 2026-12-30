@@ -10,14 +10,14 @@ export default [
     zhCN: "冒险家协会",
     zhTW: "冒險家協會",
     pronunciationJa: "ぼうけんしゃきょうかい",
-    tags: [ "organization" ],
+    tags: ["organization"],
   },
   {
     en: "Fatui",
     ja: "ファデュイ",
     zhCN: "愚人众",
     zhTW: "愚人眾",
-    tags: [ "fatui", "organization" ],
+    tags: ["fatui", "organization"],
   },
 
   //
@@ -29,10 +29,10 @@ export default [
     zhCN: "西风骑士团",
     zhTW: "西風騎士團",
     pronunciationJa: "セピュロスきしだん",
-    tags: [ "mondstadt", "organization" ],
+    tags: ["mondstadt", "organization"],
     variants: {
-      ja: [ "騎士団" ],
-      en: [ "Knights of Favonious" ],
+      ja: ["騎士団"],
+      en: ["Knights of Favonious"],
     },
   },
   {
@@ -41,9 +41,9 @@ export default [
     zhCN: "西风教会",
     zhTW: "西風教會",
     pronunciationJa: "セピュロスきょうかい",
-    tags: [ "mondstadt", "organization", "facility" ],
+    tags: ["mondstadt", "organization", "facility"],
     variants: {
-      en: [ "Church of Favonious" ],
+      en: ["Church of Favonious"],
     },
   },
   {
@@ -51,21 +51,21 @@ export default [
     ja: "グンヒルド家",
     zhCN: "古恩希尔德家族",
     zhTW: "古恩希爾德家族",
-    tags: [ "organization" ],
+    tags: ["organization"],
   },
   {
     en: "Ragnvindr Clan",
     ja: "ラグヴィンド家",
     zhCN: "莱艮芬德家族",
     zhTW: "萊艮芬德家族",
-    tags: [ "organization" ],
+    tags: ["organization"],
   },
   {
     en: "Lawrence Clan",
     ja: "ローレンス家",
     zhCN: "劳伦斯家族",
     zhTW: "勞倫斯家族",
-    tags: [ "organization" ],
+    tags: ["organization"],
   },
   {
     en: "Benny's Adventure Team",
@@ -73,7 +73,7 @@ export default [
     zhCN: "班尼冒险团",
     zhTW: "班尼冒險團",
     pronunciationJa: "ベニーぼうけんだん",
-    tags: [ "mondstadt", "organization" ],
+    tags: ["mondstadt", "organization"],
   },
   {
     en: "Hexenzirkel",
@@ -81,7 +81,7 @@ export default [
     zhCN: "魔女会",
     zhTW: "魔女會",
     pronunciationJa: "まじょかい",
-    tags: [ "mondstadt", "organization" ],
+    tags: ["mondstadt", "organization"],
   },
   {
     en: "Sal Vindagnyr",
@@ -89,9 +89,8 @@ export default [
     zhCN: "沙尔·芬德尼尔",
     zhTW: "沙爾·芬德尼爾",
     notes: "ドラゴンスパインの位置にかつて存在していた王国",
-    tags: [ "mondstadt", "dragonspine", "location" ],
+    tags: ["mondstadt", "dragonspine", "location"],
   },
-  
 
   //
   // Liyue
@@ -103,9 +102,9 @@ export default [
     zhCN: "璃月七星",
     zhTW: "璃月七星",
     pronunciationJa: "りーゆぇしちせい",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
     variants: {
-      ja: [ "りーゆえしちせい" ],
+      ja: ["りーゆえしちせい"],
     },
   },
   // TODO need check
@@ -115,7 +114,7 @@ export default [
     zhCN: "千岩军",
     zhTW: "千岩軍",
     pronunciationJa: "せんがんぐん",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
   },
   {
     en: "Millelith Brigade",
@@ -123,7 +122,7 @@ export default [
     zhCN: "千岩团",
     zhTW: "千巖團",
     pronunciationJa: "せんがんだん",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
     notes: "千岩軍の前身",
     notesEn: "Predecessor of Millelith",
   },
@@ -133,7 +132,7 @@ export default [
     zhCN: "总务司",
     zhTW: "總務司",
     pronunciationJa: "そうむし",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
   },
   {
     en: "Huishan Hall",
@@ -141,7 +140,7 @@ export default [
     zhCN: "辉山厅",
     zhTW: "輝山廳",
     pronunciationJa: "きざんちょう",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
   },
   {
     en: "Shenglu Hall",
@@ -149,7 +148,7 @@ export default [
     zhCN: "盛露厅",
     zhTW: "盛露廳",
     pronunciationJa: "せいろちょう",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
   },
   {
     en: "Guhua Clan",
@@ -157,7 +156,7 @@ export default [
     zhCN: "古华派",
     zhTW: "古華派",
     pronunciationJa: "こかは",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
   },
   {
     en: "Feiyun Commerce Guild",
@@ -165,7 +164,7 @@ export default [
     zhCN: "飞云商会",
     zhTW: "飛雲商會",
     pronunciationJa: "ひうんしょうかい",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
   },
   {
     en: "The Crux Fleet",
@@ -173,7 +172,7 @@ export default [
     zhCN: "南十字船队",
     zhTW: "南十字船隊",
     pronunciationJa: "みなみじゅうじせんたい",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
     notes: "単に「南十字」(\"The Crux\") と略して表記される場合もある。",
   },
   {
@@ -182,7 +181,7 @@ export default [
     zhCN: "死兆星号",
     zhTW: "死兆星號",
     pronunciationJa: "しちょうせいごう",
-    tags: [ "liyue", "organization", "location", "facility" ],
+    tags: ["liyue", "organization", "location", "facility"],
     notes: "Alcor は北斗七星の近くにある星で、日本ではカタカナでアルコルと記されるが、異称として死兆星とも呼ばれる。",
   },
   {
@@ -191,7 +190,7 @@ export default [
     zhCN: "死兆星级二号舰",
     zhTW: "死兆星級二號艦",
     pronunciationJa: "しちょうせいごうきゅうにばんかん",
-    tags: [ "liyue", "organization", "facility", "event" ],
+    tags: ["liyue", "organization", "facility", "event"],
     notesEn: "One of a ship from Beidou's fleet appearing during the v6.5 (Luna Ⅵ) limited-time event \"Where Waves Meet the Reef\"",
     notes: "v6.5 (Luna Ⅵ) 期間限定イベント「波と岩礁の邂逅」に登場する、北斗の艦隊のうちの1隻",
   },
@@ -201,7 +200,7 @@ export default [
     zhCN: "云翰社",
     zhTW: "雲翰社",
     pronunciationJa: "うんかんしゃ",
-    tags: [ "liyue", "organization" ],
+    tags: ["liyue", "organization"],
   },
 
   //
@@ -213,7 +212,7 @@ export default [
     zhCN: "鸣神大社",
     zhTW: "鳴神大社",
     pronunciationJa: "なるかみおおやしろ",
-    tags: [ "inazuma", "organization", "location", "facility" ],
+    tags: ["inazuma", "organization", "location", "facility"],
   },
   {
     en: "Tri-Commission",
@@ -221,7 +220,7 @@ export default [
     zhCN: "三奉行",
     zhTW: "三奉行",
     pronunciationJa: "さんぶぎょう",
-    tags: [ "inazuma", "organization" ],
+    tags: ["inazuma", "organization"],
   },
   {
     en: "Kanjou Commission",
@@ -229,7 +228,7 @@ export default [
     zhCN: "勘定奉行",
     zhTW: "勘定奉行",
     pronunciationJa: "かんじょうぶぎょう",
-    tags: [ "inazuma", "organization" ],
+    tags: ["inazuma", "organization"],
   },
   {
     en: "Tenryou Commission",
@@ -237,7 +236,7 @@ export default [
     zhCN: "天领奉行",
     zhTW: "天領奉行",
     pronunciationJa: "てんりょうぶぎょう",
-    tags: [ "inazuma", "organization" ],
+    tags: ["inazuma", "organization"],
   },
   {
     en: "Yashiro Commission",
@@ -246,7 +245,7 @@ export default [
     zhTW: "社奉行",
     pronunciationJa: "しゃぶぎょう",
     notes: "日本語の読みは「やしろぶぎょう」ではなく「しゃぶぎょう」が正しい。",
-    tags: [ "inazuma", "organization" ],
+    tags: ["inazuma", "organization"],
   },
   {
     en: "Shuumatsuban",
@@ -254,14 +253,14 @@ export default [
     zhCN: "终末番",
     zhTW: "終末番",
     pronunciationJa: "しゅうまつばん",
-    tags: [ "inazuma", "organization" ],
+    tags: ["inazuma", "organization"],
   },
   {
     en: "Kamisato Clan",
     ja: "神里家",
     zhCN: "神里家",
     zhTW: "神里家",
-    tags: [ "organization" ],
+    tags: ["organization"],
   },
   {
     en: "Shogunate",
@@ -269,7 +268,7 @@ export default [
     zhCN: "幕府",
     zhTW: "幕府",
     pronunciationJa: "ばくふ",
-    tags: [ "inazuma", "organization" ],
+    tags: ["inazuma", "organization"],
   },
   {
     en: "resistance",
@@ -277,7 +276,7 @@ export default [
     zhCN: "反抗军",
     zhTW: "反抗軍",
     pronunciationJa: "ていこうぐん",
-    tags: [ "inazuma", "organization" ],
+    tags: ["inazuma", "organization"],
   },
   {
     en: "Arataki Gang",
@@ -285,7 +284,7 @@ export default [
     zhCN: "荒泷派",
     zhTW: "荒瀧派",
     pronunciationJa: "あらたきは",
-    tags: [ "inazuma", "organization" ],
+    tags: ["inazuma", "organization"],
   },
   {
     en: "Komaniya Express",
@@ -293,7 +292,7 @@ export default [
     zhCN: "狛荷屋",
     zhTW: "狛荷屋",
     pronunciationJa: "こまにや",
-    tags: [ "inazuma", "organization" ],
+    tags: ["inazuma", "organization"],
     notes: "綺良々の所属する配達会社",
     pinyins: [{ char: "狛", pron: "bo2" }],
     zhuyins: [{ char: "狛", pron: "ㄅㄛˊ" }],
@@ -305,7 +304,7 @@ export default [
     zhCN: "全能美食队",
     zhTW: "全能美食隊",
     pronunciationJa: "ぜんのうグルメチーム",
-    tags: [ "organization" ],
+    tags: ["organization"],
   },
 
   //
@@ -317,9 +316,9 @@ export default [
     zhCN: "须弥教令院",
     zhTW: "須彌教令院",
     pronunciationJa: "スメールきょうれいいん",
-    tags: [ "sumeru", "organization", "location", "facility" ],
+    tags: ["sumeru", "organization", "location", "facility"],
     variants: {
-      en: [ "Sumeru Academia" ],
+      en: ["Sumeru Academia"],
     },
     notes: "英語版では v2.8 で Sumeru Academia から変更された。",
   },
@@ -329,7 +328,7 @@ export default [
     zhCN: "教令院",
     zhTW: "教令院",
     pronunciationJa: "きょうれいいん",
-    tags: [ "sumeru", "organization", "location", "facility" ],
+    tags: ["sumeru", "organization", "location", "facility"],
     notes: "スメール教令院のマップ上の表記",
   },
   {
@@ -338,14 +337,14 @@ export default [
     zhCN: "巡林小队",
     zhTW: "巡林小隊",
     notes: "Forest Rangers は、ティナリやコレイの所属するスメールの組織。Rebel は、不定期開催の期間限定イベント「風の行方」(Windtrace) におけるかくれんぼの隠れる側。どちらも日本語では「レンジャー」となっている。",
-    tags: [ "sumeru", "organization", "event" ],
+    tags: ["sumeru", "organization", "event"],
   },
   {
     en: "Temple of Silence",
     ja: "沈黙の殿",
     zhCN: "缄默之殿",
     zhTW: "緘默之殿",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
   },
   {
     en: "Alliance of the Twenty-Nine Ocean Deys",
@@ -353,7 +352,7 @@ export default [
     zhCN: "二十九海洋代伊联盟",
     zhTW: "二十九海洋代伊聯盟",
     pronunciationJa: "にじゅうきゅうオーシャンデイズれんめい",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
     notes: "Dey とは、史実ではオスマン帝国支配下のアルジェリア、リビア、チュニジアなどの支配者に与えられた称号のこと。参考: [Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4_(%E3%82%AA%E3%82%B9%E3%83%9E%E3%83%B3%E5%B8%9D%E5%9B%BD))",
   },
   {
@@ -362,7 +361,7 @@ export default [
     pronunciationJa: "さんじゅうにんだん",
     zhCN: "三十人团",
     zhTW: "三十人團",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
   },
   {
     en: "Ayn Al-Ahmar",
@@ -370,7 +369,7 @@ export default [
     pronunciationJa: "アフマルのめ",
     zhCN: "阿赫玛尔之眼",
     zhTW: "阿赫瑪爾之眼",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
     notes: "神王のレリクス傘下のエルマイト旅団の1つ",
   },
   {
@@ -378,7 +377,7 @@ export default [
     ja: "金砂の旅",
     zhCN: "金砂之旅",
     zhTW: "金砂之旅",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
   },
   {
     en: "Blazing Beasts",
@@ -386,7 +385,7 @@ export default [
     zhCN: "炽光猎兽",
     zhTW: "熾光獵獸",
     pronunciationJa: "しこうのりょうじゅう",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
     notes: "ディシアの所属するエルマイト旅団",
   },
   {
@@ -395,7 +394,7 @@ export default [
     zhCN: "神王之遗",
     zhTW: "神王之遺",
     pronunciationJa: "しんのうのレリクス",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
     notes: "ディシアの伝説任務に登場するエルマイト旅団の1つ",
   },
   {
@@ -404,10 +403,10 @@ export default [
     zhCN: "阿赫玛尔之须",
     zhTW: "阿赫瑪爾之須",
     pronunciationJa: "アフマルのひげ",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
     notes: "神王のレリクス傘下のエルマイト旅団の1つ",
     variants: {
-      ja: [ "アフマルの髭", "アフマルの髯" ],
+      ja: ["アフマルの髭", "アフマルの髯"],
     },
   },
   {
@@ -416,7 +415,7 @@ export default [
     zhCN: "塔尼特部族",
     zhTW: "塔尼特部族",
     pronunciationJa: "タニットぶぞく",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
   },
 
   {
@@ -425,7 +424,7 @@ export default [
     zhCN: "矫论团",
     zhTW: "矯論團",
     pronunciationJa: "スケプティックだん",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
     notes: "\"Order of\" を省略し、単に \"Skeptics\" でスケプティック団のことを指す場合もある",
   },
   {
@@ -434,7 +433,7 @@ export default [
     zhCN: "「矫论团」成员",
     zhTW: "「矯論團」成員",
     pronunciationJa: "スケプティックだんメンバー",
-    tags: [ "sumeru", "title" ],
+    tags: ["sumeru", "title"],
   },
   {
     en: "Nagarjunites",
@@ -442,7 +441,7 @@ export default [
     zhCN: "那伽朱那团",
     zhTW: "那伽朱那團",
     pronunciationJa: "ナガルジュナだん",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
     notes: "スケプティック団の、雨林側からの呼び方",
   },
   {
@@ -451,14 +450,14 @@ export default [
     zhCN: "提纳勒人",
     zhTW: "提納勒人",
     pronunciationJa: "ティナルじん",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Valka Shuna",
     ja: "ワルカシュナ",
     zhCN: "巴螺迦修那",
     zhTW: "巴螺迦修那",
-    tags: [ "sumeru", "organization" ],
+    tags: ["sumeru", "organization"],
   },
 
   //
@@ -470,7 +469,7 @@ export default [
     zhCN: "枫丹科学院",
     zhTW: "楓丹科學院",
     pronunciationJa: "フォンテーヌかがくいん",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Fontaine Research Institute of Kinetic Energy Engineering",
@@ -478,7 +477,7 @@ export default [
     zhCN: "枫丹动能工程科学研究院",
     zhTW: "楓丹動能工程科學研究院",
     pronunciationJa: "フォンテーヌうんどうエネルギーこうがくかがくけんきゅういん",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
     notes: "フォンテーヌ科学院の正式名称",
   },
   {
@@ -487,7 +486,7 @@ export default [
     zhCN: "蒸汽鸟报",
     zhTW: "蒸汽鳥報",
     pronunciationJa: "スチームバードしんぶん",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "The Steambird publishing house",
@@ -495,7 +494,7 @@ export default [
     zhCN: "蒸汽鸟报社",
     zhTW: "蒸汽鳥報社",
     pronunciationJa: "スチームバードしんぶんしゃ",
-    tags: [ "fontaine", "organization", "facility" ],
+    tags: ["fontaine", "organization", "facility"],
   },
   {
     en: "Spina di Rosula",
@@ -503,7 +502,7 @@ export default [
     zhCN: "刺玫会",
     zhTW: "刺玫會",
     pronunciationJa: "スピナ・ディ・ロースラ",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Daydream Club",
@@ -511,7 +510,7 @@ export default [
     zhCN: "空想俱乐部",
     zhTW: "空想俱樂部",
     pronunciationJa: "くうそうクラブ",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Maison Gardiennage",
@@ -519,7 +518,7 @@ export default [
     zhCN: "执律庭",
     zhTW: "執律庭",
     pronunciationJa: "しつりつてい", // TODO Need Check
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Maison Ordalie",
@@ -527,7 +526,7 @@ export default [
     zhCN: "检律庭",
     zhTW: "檢律庭",
     pronunciationJa: "けんりつてい", // TODO Need Check
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Maison Gestion",
@@ -535,7 +534,7 @@ export default [
     zhCN: "复律庭",
     zhTW: "復律庭",
     pronunciationJa: "きょうりつてい", // TODO Need Check
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Special Security and Surveillance Patrol",
@@ -543,35 +542,35 @@ export default [
     zhCN: "特巡队",
     zhTW: "特巡隊",
     pronunciationJa: "とくじゅんたい", // TODO Need Check
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Gardes",
     ja: "警察隊",
     zhCN: "警备队",
     zhTW: "警備隊",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Marechaussee Phantom",
     ja: "マレショーセ・ファントム",
     zhCN: "逐影庭",
     zhTW: "逐影庭",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Hotel Bouffes d'ete",
     ja: "ブーフ・ド・エテの館",
     zhCN: "布法蒂公馆",
     zhTW: "布法蒂公館",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Confrerie of Cabriere",
     ja: "カブリエール商会",
     zhCN: "卡布里埃商会",
     zhTW: "卡布裡埃商會",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "The Narzissenkreuz Ordo",
@@ -579,7 +578,7 @@ export default [
     zhCN: "水仙十字结社",
     zhTW: "水仙十字結社",
     pronunciationJa: "すいせんじゅうじけっしゃ",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Narzissenkreuz Institute",
@@ -587,7 +586,7 @@ export default [
     zhCN: "水仙十字院",
     zhTW: "水仙十字院",
     pronunciationJa: "すいせんじゅうじいん",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "Liliacruces Forum",
@@ -595,7 +594,7 @@ export default [
     zhCN: "十字铃兰学会",
     zhTW: "十字鈴蘭學會",
     pronunciationJa: "じゅうじすずらんがっかい",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
   {
     en: "House of the Hearth",
@@ -603,7 +602,7 @@ export default [
     zhCN: "壁炉之家",
     zhTW: "壁爐之家",
     pronunciationJa: "ハウス・オブ・ハース",
-    tags: [ "fontaine", "fatui", "organization" ],
+    tags: ["fontaine", "fatui", "organization"],
     notes: "召使の運営する孤児院",
     notesEn: "An orphanage run by The Knave",
   },
@@ -614,7 +613,7 @@ export default [
     zhTW: "秩序水果團",
     pronunciationJa: "ちつじょのフルーツだん",
     notes: "宝盗団の一つ",
-    tags: [ "fontaine", "organization" ],
+    tags: ["fontaine", "organization"],
   },
 
   //
@@ -622,11 +621,11 @@ export default [
   //
   {
     en: "Saurian Relics Association",
-    ja: "龍の遺物研究会",  // Notes: この項目は「竜」ではなく「龍」の文字が使われている
+    ja: "龍の遺物研究会", // Notes: この項目は「竜」ではなく「龍」の文字が使われている
     zhCN: "龙遗物研究协会",
     zhTW: "龍遺物研究協會",
     pronunciationJa: "りゅうのいぶつけんきゅうかい",
-    tags: [ "natlan", "organization" ],
+    tags: ["natlan", "organization"],
   },
   {
     en: "\"Blood of Egungun\"",
@@ -635,7 +634,7 @@ export default [
     zhTW: "「沃貢貢之血」",
     pronunciationJa: "エグングンのち",
     notes: "イアンサが属する部族",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Tecpatl's Flintblades Adventure Team",
@@ -643,7 +642,7 @@ export default [
     zhCN: "「燧石之锋」冒险团",
     zhTW: "「燧石之鋒」冒険團",
     pronunciationJa: "すいせきのほこ ぼうけんだん",
-    tags: [ "natlan", "organization" ],
+    tags: ["natlan", "organization"],
   },
   {
     en: "\"Muratans\"",
@@ -651,7 +650,7 @@ export default [
     zhCN: "穆纳塔",
     zhTW: "穆納塔",
     notes: "世界任務「最後のテノチズトク人」で淵上から語られた情報でテノチズトク人の末裔。原神セレベンツ(漫画)のムーナタ人と同一民族",
-    tags: [ "natlan", "organization" ],
+    tags: ["natlan", "organization"],
   },
 
   //
@@ -662,7 +661,7 @@ export default [
     ja: "ライトキーバー",
     zhCN: "执灯人",
     zhTW: "執燈人",
-    tags: [ "nodkrai", "organization" ],
+    tags: ["nodkrai", "organization"],
   },
   {
     en: "Frostmoon Scions",
@@ -670,7 +669,7 @@ export default [
     zhCN: "霜月之子",
     zhTW: "霜月之子",
     pronunciationJa: "しもつきのこ",
-    tags: [ "nodkrai", "organization" ],
+    tags: ["nodkrai", "organization"],
   },
   {
     en: "Hyperborea",
@@ -678,7 +677,7 @@ export default [
     zhCN: "亥珀波瑞亚",
     zhTW: "亥珀波瑞亞",
     notes: "テイワット大陸の北方にかつて存在していた王国",
-    tags: [ "nodkrai", "snezhnaya", "location" ],
+    tags: ["nodkrai", "snezhnaya", "location"],
   },
   {
     en: "Dephi Pytho",
@@ -686,7 +685,7 @@ export default [
     zhCN: "德尔斐·皮托呢",
     zhTW: "德爾斐·皮托呢",
     notes: "テイワット大陸にかつて存在していた地名",
-    tags: [ "location" ],
+    tags: ["location"],
   },
   {
     en: "The Golden Beagle",
@@ -694,7 +693,7 @@ export default [
     zhCN: "黄金猪犬号",
     zhTW: "黃金豬犬號",
     notes: "伝説任務「予見鳥の章」で夢の中に出てきた船",
-    tags: [ "organization", "facility" ],
+    tags: ["organization", "facility"],
   },
   {
     en: "Atlas",
@@ -703,7 +702,7 @@ export default [
     zhTW: "阿特拉號",
     pronunciationJa: "アトラスごう",
     notes: "世界任務「海賊船の幽霊騒ぎ」などに出てくる難破船",
-    tags: [ "organization", "nodkrai", "facility" ],
+    tags: ["organization", "nodkrai", "facility"],
   },
   //
   // Snezhnaya
@@ -714,7 +713,7 @@ export default [
     zhCN: "冬契军",
     zhTW: "冬契軍",
     pronunciationJa: "ドルジーナ",
-    tags: [ "snezhnaya", "organization" ],
+    tags: ["snezhnaya", "organization"],
   },
   {
     en: "Izmaylov",
@@ -722,7 +721,7 @@ export default [
     zhCN: "伊兹梅洛",
     zhTW: "伊茲梅洛",
     notes: "ニコライ・パクハン・イズマイールが設立したギャング組織",
-    tags: [ "snezhnaya", "organization" ],
+    tags: ["snezhnaya", "organization"],
   },
   {
     en: "Hvergelmir",
@@ -730,14 +729,14 @@ export default [
     zhCN: "「谧源所」",
     zhTW: "「謐源所」",
     pronunciationJa: "フヴェルゲルミル",
-    tags: [ "snezhnaya", "organization" ],
+    tags: ["snezhnaya", "organization"],
   },
   {
     en: "Rokot",
     ja: "ロコット",
     zhCN: "呼啸社",
     zhTW: "呼嘯社",
-    tags: [ "snezhnaya", "organization" ],
+    tags: ["snezhnaya", "organization"],
   },
   {
     en: "Royal Energy Commission of Snezhnaya",
@@ -745,7 +744,7 @@ export default [
     zhCN: "至冬皇家能源协会",
     zhTW: "至冬皇家能源協會",
     pronunciationJa: "スネージナヤこうりつエネルギーきょうかい",
-    tags: [ "snezhnaya", "organization" ],
+    tags: ["snezhnaya", "organization"],
   },
   {
     en: "Snezhnaya Royal Railway Transport Bureau",
@@ -753,7 +752,7 @@ export default [
     zhCN: "至冬皇家轨道运输局",
     zhTW: "至冬皇家軌道運輸局",
     pronunciationJa: "スネージナヤこうりつきどううんゆきょく",
-    tags: [ "snezhnaya", "organization" ],
+    tags: ["snezhnaya", "organization"],
   },
   {
     en: "Transport Bureau",
@@ -763,7 +762,7 @@ export default [
     pronunciationJa: "うんゆきょく",
     notesEn: "Short name for the Snezhnaya Royal Railway Transport Bureau",
     notes: "スネージナヤ皇立軌道運輸局の略称",
-    tags: [ "snezhnaya", "organization" ],
+    tags: ["snezhnaya", "organization"],
   },
   {
     en: "Chicota",
@@ -772,7 +771,7 @@ export default [
     zhTW: "契科塔",
     notesEn: "Common name for the Snezhnaya Royal Railway Transport Bureau",
     notes: "スネージナヤ皇立軌道運輸局の通称",
-    tags: [ "snezhnaya", "organization" ],
+    tags: ["snezhnaya", "organization"],
   },
   {
     en: "Royal Military Academy",
@@ -780,10 +779,10 @@ export default [
     zhCN: "皇家軍事學院",
     zhTW: "皇家軍事學院",
     pronunciationJa: "ロイヤルぐんじアカデミー",
-    tags: [ "snezhnaya", "organization" ],
+    tags: ["snezhnaya", "organization"],
   },
   //
-  
+
   // Khaenri'ah
   //
   {
@@ -792,7 +791,7 @@ export default [
     zhCN: "赤月",
     zhTW: "赤月",
     pronunciationJa: "せきげつ",
-    tags: [ "khaenriah", "organization" ],
+    tags: ["khaenriah", "organization"],
     notes: "カールンイアの古代王朝",
   },
   {
@@ -801,7 +800,7 @@ export default [
     zhCN: "黑日",
     zhTW: "黑日",
     pronunciationJa: "こくじつ",
-    tags: [ "khaenriah", "organization" ],
+    tags: ["khaenriah", "organization"],
     notes: "カールンイアの古代王朝",
   },
   {
@@ -809,8 +808,8 @@ export default [
     ja: "深秘院",
     zhCN: "深秘院",
     zhTW: "深秘院",
-    pronunciationJa: "しんぴいん",  // Notes: 魔人任務「消えた月光に思いを馳せて」でのレインドットやソリンディスの発音より
-    tags: [ "khaenriah", "organization" ],
+    pronunciationJa: "しんぴいん", // Notes: 魔人任務「消えた月光に思いを馳せて」でのレインドットやソリンディスの発音より
+    tags: ["khaenriah", "organization"],
   },
   {
     en: "seminars under the tree",
@@ -818,6 +817,6 @@ export default [
     zhCN: "树下研讨会",
     zhTW: "樹下研討會",
     pronunciationJa: "じゅかのかい",
-    tags: [ "khaenriah", "organization" ],
+    tags: ["khaenriah", "organization"],
   },
 ] as const satisfies SourceWord[];

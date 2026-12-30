@@ -10,7 +10,7 @@ export default [
     notes: "英語ではなくラテン語らしい?",
     notesZh: "英文版为拉丁语。",
     notesZhTW: "英文版為拉丁語。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "How about we explore the area ahead of us later?",
@@ -21,7 +21,7 @@ export default [
     notes: "未実装エリアに入った時にパイモンが言うセリフ",
     notesZh: "进入未实装区域时派蒙说的话。",
     notesZhTW: "進入未實裝區域時派蒙說的話。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
 
   //
@@ -32,21 +32,21 @@ export default [
     ja: "全然違う! マスコット以下じゃないか!",
     zhCN: "完全不对！怎么还不如吉祥物啊！",
     zhTW: "完全不對！怎麼還不如吉祥物啊！",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "What do you mean \"hehe\"!?",
     ja: "「えへっ」てなんだよ…!!",
     zhCN: "「诶嘿」是什么意思啊…！！",
     zhTW: "「誒嘿」是什麼意思啊…！！",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "May the Anemo Archon protect you.",
     ja: "風神のご加護があらんことを。",
     zhCN: "愿风神护佑你。",
     zhTW: "願風神護佑你。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Dodge this!",
@@ -56,7 +56,7 @@ export default [
     notes: "ガイアの元素スキル発動時のセリフ",
     notesZh: "凯亚发动元素战技时的台词。",
     notesZhTW: "凱亞發動元素戰技時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Cool it!",
@@ -66,7 +66,7 @@ export default [
     notes: "ガイアの元素スキル発動時のセリフ",
     notesZh: "凯亚发动元素战技时的台词。",
     notesZhTW: "凱亞發動元素戰技時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Don't get frostbite.",
@@ -77,7 +77,7 @@ export default [
     notes: "ガイアの元素爆発発動時のセリフ。英語版では風邪ではなく凍傷になるなよ、と言っている。",
     notesZh: "凯亚发动元素爆发时的台词。英文版意思是「不要冻伤」。日文版意思是「不要感冒」。",
     notesZhTW: "凱亞發動元素爆發時的台詞。英文版意思是「不要凍傷」。日文版意思是「不要感冒」。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Oh, so sorry!",
@@ -87,7 +87,7 @@ export default [
     notes: "ガイアの元素爆発発動時のセリフ",
     notesZh: "凯亚发动元素爆发时的台词。",
     notesZhTW: "凱亞發動元素爆發時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "This moment will be frozen in time.",
@@ -98,7 +98,7 @@ export default [
     notes: "ガイアの元素爆発発動時のセリフ",
     notesZh: "凯亚发动元素爆发时的台词。",
     notesZhTW: "凱亞發動元素爆發時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "What's the hurry?",
@@ -109,7 +109,7 @@ export default [
     notes: "ガイアのダッシュ開始時のセリフ",
     notesZh: "凯亚开始冲刺时的台词。",
     notesZhTW: "凱亞開始衝刺時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "I'm not done...",
@@ -120,7 +120,7 @@ export default [
     notes: "ガイアの戦闘不能時のセリフ",
     notesZh: "战斗中凯亚倒下时的台词。",
     notesZhTW: "戰鬥中凱亞倒下時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "That was unexpected...",
@@ -131,7 +131,7 @@ export default [
     notes: "ガイアの戦闘不能時のセリフ",
     notesZh: "战斗中凯亚倒下时的台词。",
     notesZhTW: "戰鬥中凱亞倒下時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Steady as stone",
@@ -142,7 +142,7 @@ export default [
     notes: "ノエルの元素スキル発動時のセリフ。直訳は「石のように揺るぎない」。",
     notesZh: "诺艾尔发动元素战技时的台词。英文版直译是「像石头一样稳重」。",
     notesZhTW: "諾艾爾發動元素戰技時的台詞。英文版直譯是「像石頭一樣穩重」。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Shaken and stirred!",
@@ -153,9 +153,9 @@ export default [
     notes: "ディオナの元素スキル発動時のセリフ",
     notesZh: "迪奥娜发动元素战技时的台词。",
     notesZhTW: "迪奧娜發動元素戰技時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
     variants: {
-      ja: [ "コーシュケッピー" ],
+      ja: ["コーシュケッピー"],
     },
   },
   {
@@ -166,7 +166,7 @@ export default [
     notes: "ロサリアの元素爆発発動時のセリフ。日本語版のヴァーディクトは恐らく verdict で、裁判での陪審員の評決の意。",
     notesZh: "罗莎莉亚发动元素爆发时的台词。日文版「ヴァーディクト (verdict)」指的是法庭中陪审团的判决。",
     notesZhTW: "羅莎莉亞發動元素爆發時的台詞。日文版「ヴァーディクト (verdict)」指的是法庭中陪審團的判決。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Your verdict is...!",
@@ -177,7 +177,7 @@ export default [
     notes: "ディルックの元素爆発発動時のセリフ。verdict は、裁判での陪審員の評決の意。",
     notesZh: "迪卢克发动元素爆发时的台词。英文中「verdict」指的是法庭中陪审团的判决。",
     notesZhTW: "迪盧克發動元素爆發時的台詞。英文中「verdict」指的是法庭中陪審團的判決。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Time for ― retribution!",
@@ -188,7 +188,7 @@ export default [
     notes: "ディルックの元素爆発発動時のセリフ",
     notesZh: "迪卢克发动元素爆发时的台词。",
     notesZhTW: "迪盧克發動元素爆發時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Abiogenesis: Solar Isotoma",
@@ -209,7 +209,7 @@ export default [
     notes: "アルベドの元素スキル発動時のセリフ。スキル名としての「擬似陽華」は\"Solar Isotoma\"",
     notesZh: "阿贝多发动元素战技时的台词。英文版意为「创生」。",
     notesZhTW: "阿貝多發動元素戰技時的台詞。英文版意為「創生」。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
 
   //
@@ -224,7 +224,7 @@ export default [
     notes: "鍾離がモラを持っておらず支払いができない時にタルタリヤが発した言葉。\"allow me\" は何らかの手助けを申し出る時に使う丁寧な表現。魔神任務第一章第二幕「久遠の体との別れ」より",
     notesZh: "钟离没带摩拉时，「公子」说的话。英文版的「allow me」是一种礼貌的表达方式，表示提供帮助。此句在魔神任务 第一章·第二幕「辞行久远之躯」中出现。",
     notesZhTW: "鍾離沒帶摩拉時，「公子」說的話。英文版的「allow me」是一種禮貌的表達方式，表示提供幫助。此句在魔神任務 第一章·第二幕「辭行久遠之軀」中出現。",
-    tags: [ "dialogue", "liyue" ],
+    tags: ["dialogue", "liyue"],
   },
   {
     en: "Know my sword!",
@@ -235,7 +235,7 @@ export default [
     notes: "行秋の元素スキル発動時のセリフ",
     notesZh: "行秋发动元素战技时的台词。",
     notesZhTW: "行秋發動元素戰技時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Witness the power of Guhua!",
@@ -246,7 +246,7 @@ export default [
     notes: "行秋の元素爆発発動時のセリフ",
     notesZh: "行秋发动元素爆发时的台词。",
     notesZhTW: "行秋發動元素爆發時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Wrath of the Flame!",
@@ -257,7 +257,7 @@ export default [
     notes: "煙緋の元素爆発発動時のセリフ",
     notesZh: "烟绯发动元素爆发时的台词。",
     notesZhTW: "煙緋發動元素爆發時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "With sword comes shadow!",
@@ -268,7 +268,7 @@ export default [
     notes: "刻晴の元素爆発発動時のセリフ",
     notesZh: "刻晴发动元素爆发时的台词。",
     notesZhTW: "刻晴發動元素爆發時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Cut to the chase!",
@@ -280,10 +280,10 @@ export default [
     notesZh: "刻晴发动元素爆发时的台词。",
     notesZhTW: "刻晴發動元素爆發時的台詞。",
     variants: {
-      zhCN: [ "剑光如我，斩尽牛杂！" ],
-      zhTW: [ "劍光如我，斬盡牛雜！" ],
+      zhCN: ["剑光如我，斩尽牛杂！"],
+      zhTW: ["劍光如我，斬盡牛雜！"],
     },
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Evil conquering!",
@@ -296,11 +296,11 @@ export default [
     notes: "魈の元素爆発発動時のセリフ。「西洋鍋」という空耳で有名。",
     notesZh: "魈发动元素爆发时的台词。在日本因「西洋锅」的空耳而闻名。",
     notesZhTW: "魈發動元素爆發時的台詞。在日本因「西洋鍋」的空耳而聞名。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
     variants: {
-      ja: [ "西洋鍋" ],
-      zhCN: [ "劲腰傩舞" ],
-      zhTW: [ "勁腰儺舞" ],
+      ja: ["西洋鍋"],
+      zhCN: ["劲腰傩舞"],
+      zhTW: ["勁腰儺舞"],
     },
   },
   {
@@ -312,7 +312,7 @@ export default [
     notes: "魈の元素爆発発動時のセリフ",
     notesZh: "魈发动元素爆发时的台词。",
     notesZhTW: "魈發動元素爆發時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Time to go!",
@@ -322,7 +322,7 @@ export default [
     notes: "胡桃の元素爆発発動時のセリフ",
     notesZh: "胡桃发动元素爆发时的台词。",
     notesZhTW: "胡桃發動元素爆發時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "Order guide you.",
@@ -333,9 +333,9 @@ export default [
     notes: "鍾離の元素爆発発動時のセリフ。「天にチョーク」という空耳で有名。",
     notesZh: "钟离发动元素爆发时的台词。在日本因「天にチョーク」（天上有粉笔）的空耳而闻名。",
     notesZhTW: "鍾離發動元素爆發時的台詞。在日本因「天にチョーク」（天上有粉筆）的空耳而聞名。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
     variants: {
-      ja: [ "天にチョーク" ],
+      ja: ["天にチョーク"],
     },
   },
   {
@@ -347,14 +347,14 @@ export default [
     notes: "鍾離の元素爆発発動時のセリフ",
     notesZh: "钟离发动元素爆发时的台词。",
     notesZhTW: "鍾離發動元素爆發時的台詞。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "I will have order!",
     ja: "天動万象。",
     zhCN: "天动万象。",
     zhTW: "天動萬象。",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
   },
   {
     en: "While the Millelith stands guard, evil shall never prevail!",
@@ -362,7 +362,7 @@ export default [
     zhCN: "千岩牢固，重嶂不移。",
     zhTW: "千巖牢固，重嶂不移。",
     pronunciationJa: "せんがんろうこ、ゆるぎない",
-    tags: [ "dialogue", "liyue" ],
+    tags: ["dialogue", "liyue"],
   },
 
   //
@@ -374,7 +374,7 @@ export default [
     zhCN: "常道恢弘，鸣神永恒！",
     zhTW: "常道恢弘，鳴神永恆！",
     pronunciationJa: "じょうどうをかいこうせしは、えいえんなるなるかみなり",
-    tags: [ "dialogue", "inazuma" ],
+    tags: ["dialogue", "inazuma"],
     notes: "英語の直訳は「将軍とその永遠なる治世に栄光あれ」。九条裟羅の元素爆発発動時のセリフでもあるが、英語版では裟羅は \"Glory to the Shogun!\" までしか言わない。",
     notesZh: "九条裟罗发动元素爆发时的台词。英文版的直译是「将军和她永恒的统治万岁」。",
     notesZhTW: "九條裟羅發動元素爆發時的台詞。英文版的直譯是「將軍和她永恆的統治萬歲」。",
@@ -385,7 +385,7 @@ export default [
     zhCN: "无处可逃！",
     zhTW: "無處可逃！",
     pronunciationJa: "にげみちはありません",
-    tags: [ "dialogue" ],
+    tags: ["dialogue"],
     notes: "雷電将軍の元素スキル発動時のセリフ",
     notesZh: "雷电将军发动元素战技时的台词。",
     notesZhTW: "雷電將軍發動元素戰技時的台詞。",
@@ -400,7 +400,7 @@ export default [
     zhCN: "…世界…遗忘我…",
     zhTW: "…世界…遺忘我…",
     pronunciationJa: "せかいが…わたしを…わすれて…",
-    tags: [ "dialogue", "sumeru" ],
+    tags: ["dialogue", "sumeru"],
   },
   {
     en: "No? Not funny?",
@@ -408,7 +408,7 @@ export default [
     zhCN: "不好笑吗？",
     zhTW: "不好笑嗎？",
     pronunciationJa: "おもしろくないか",
-    tags: [ "dialogue", "sumeru" ],
+    tags: ["dialogue", "sumeru"],
     notes: "セノがダジャレを言ってウケなかった時のセリフ。v3.5 期間限定イベント「風花の吐息」(風花祭) より",
     notesZh: "赛诺说冷笑话没被逗乐时的台词。出自 v3.5 期间限定活动「风花的呼吸」（风花节）。",
   },
@@ -418,7 +418,7 @@ export default [
     zhCN: "很冷吗？我还好。",
     zhTW: "很冷嗎？我還好。",
     pronunciationJa: "さむいのか? おれはだいじょうぶだが",
-    tags: [ "dialogue", "sumeru" ],
+    tags: ["dialogue", "sumeru"],
     notes: "アルハイゼン構文の元ネタ。アルハイゼンの雪の日のボイスより",
     notesZh: "艾尔海森在雪天时的语音。",
     notesZhTW: "艾爾海森在雪天時的語音。",
@@ -433,7 +433,7 @@ export default [
     zhCN: "一路顺风",
     zhTW: "一路順風",
     pronunciationJa: "いってらっしゃい",
-    tags: [ "dialogue", "fontaine" ],
+    tags: ["dialogue", "fontaine"],
     notes: "リオセスリの元素爆発発動時のセリフ",
     notesZh: "莱欧斯利发动元素爆发时的台词。",
     notesZhTW: "萊歐斯利發動元素爆發時的台詞。",
@@ -443,7 +443,7 @@ export default [
     ja: "終わりが見えない…すごく寂しい…一体いつまで耐えればいいんだ…",
     zhCN: "好漫长…好孤独…还要多久…",
     zhTW: "好漫長…好孤獨…還要多久…",
-    tags: [ "fontaine", "dialogue" ],
+    tags: ["fontaine", "dialogue"],
     notesZh: "芙宁娜的内心独白。",
     notesZhTW: "芙寧娜的內心獨白。",
   },
@@ -456,7 +456,7 @@ export default [
     ja: "ナタのために",
     zhCN: "为了纳塔",
     zhTW: "為了納塔",
-    tags: [ "dialogue", "natlan" ],
+    tags: ["dialogue", "natlan"],
     notes: "ナタの戦士の気勢をあげるセリフ",
     notesZh: "纳塔战士们的口号。",
     notesZhTW: "納塔戰士們的口號。",

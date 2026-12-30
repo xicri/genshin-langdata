@@ -10,7 +10,7 @@ export default [
     zhCN: "枫原万叶",
     zhTW: "楓原萬葉",
     pronunciationJa: "かえではらかずは",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Yoimiya",
@@ -19,10 +19,10 @@ export default [
     zhTW: "宵宮",
     pronunciationJa: "よいみや",
     variants: {
-      zhCN: [ "霄宫" ],
-      zhTW: [ "霄宮" ],
+      zhCN: ["霄宫"],
+      zhTW: ["霄宮"],
     },
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Kamisato Ayaka",
@@ -30,11 +30,11 @@ export default [
     zhCN: "神里绫华",
     zhTW: "神里綾華",
     pronunciationJa: "かみさとあやか",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
     variants: {
-      ja: [ "神里綾香" ],
-      zhCN: [ "神里凌华" ],
-      zhTW: [ "神里凌華" ],
+      ja: ["神里綾香"],
+      zhCN: ["神里凌华"],
+      zhTW: ["神里凌華"],
     },
   },
   {
@@ -46,7 +46,7 @@ export default [
     notes: "トーマの神里綾華に対する呼び方",
     notesZh: "托马对神里绫华的称呼。",
     notesZhTW: "托馬對神里綾華的稱呼。",
-    tags: [ "inazuma", "how-to-call" ],
+    tags: ["inazuma", "how-to-call"],
   },
   {
     en: "Kamisato Ayato",
@@ -55,10 +55,10 @@ export default [
     zhTW: "神里綾人",
     pronunciationJa: "かみさとあやと",
     variants: {
-      zhCN: [ "神里凌人" ],
-      zhTW: [ "神里凌人" ],
+      zhCN: ["神里凌人"],
+      zhTW: ["神里凌人"],
     },
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "my lord",
@@ -69,16 +69,16 @@ export default [
     notes: "トーマの神里綾人に対する呼び方",
     notesZh: "托马对神里绫人的称呼。",
     notesZhTW: "托馬對神里綾人的稱呼。",
-    tags: [ "inazuma", "how-to-call" ],
+    tags: ["inazuma", "how-to-call"],
   },
   {
     en: "Thoma",
     ja: "トーマ",
     zhCN: "托马",
     zhTW: "托馬",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
     variants: {
-      ja: [ "トウマ" ],
+      ja: ["トウマ"],
     },
   },
   {
@@ -90,7 +90,7 @@ export default [
     notes: "神里家でのトーマの役職",
     notesZh: "托马在神里家中的职位。",
     notesZhTW: "托馬在神里家中的職位。",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
   },
   {
     en: "fixer",
@@ -101,7 +101,7 @@ export default [
     notes: "トーマは稲妻の「顔役」である。",
     notesZh: "托马自称为稻妻的地头蛇。",
     notesZhTW: "托馬自稱為稻妻的地頭蛇。",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
   },
   {
     en: "Sayu",
@@ -109,7 +109,7 @@ export default [
     zhCN: "早柚",
     zhTW: "早柚",
     pronunciationJa: "さゆ",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Yae Miko",
@@ -117,7 +117,7 @@ export default [
     zhCN: "八重神子",
     zhTW: "八重神子",
     pronunciationJa: "やえみこ",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Lady Yae",
@@ -125,7 +125,7 @@ export default [
     zhCN: "八重大人",
     zhTW: "八重大人",
     pronunciationJa: "やえさま",
-    tags: [ "inazuma", "how-to-call" ],
+    tags: ["inazuma", "how-to-call"],
     notes: "八重神子が部下などから呼ばれる際の敬称",
     notesZh: "八重神子的下属对其的敬称。",
     notesZhTW: "八重神子的下屬對其的敬稱。",
@@ -136,7 +136,7 @@ export default [
     zhCN: "玲珑油豆腐",
     zhTW: "玲瓏油豆腐",
     pronunciationJa: "こんこんあぶらあげ",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
     notes: "八重神子のハンドルネーム (?)",
   },
   {
@@ -145,7 +145,7 @@ export default [
     zhCN: "荒泷一斗",
     zhTW: "荒瀧一斗",
     pronunciationJa: "あらたきいっと",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Arataki \"Numero Uno\" Itto",
@@ -153,7 +153,7 @@ export default [
     zhCN: "荒泷天下第一斗",
     zhTW: "荒瀧天下第一斗",
     pronunciationJa: "あらたき・てんかだいいち・いっと",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
     notes: "Numero Uno はイタリア語で「ナンバーワン」の意。",
     notesZh: "「Numero Uno」是意大利文，即「Number One」，第一名的意思。",
     notesZhTW: "「Numero Uno」是義大利文，即「Number One」，第一名的意思。",
@@ -164,7 +164,7 @@ export default [
     zhCN: "放牛的",
     zhTW: "放牛的",
     pronunciationJa: "うしつかいやろう",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
     notes: "英語版は直訳すると「牛を放り投げる者」",
     notesZh: "日文「野郎」略有贬义，但也可作为亲切的称呼。与派蒙给温迪起的绰号「吟遊野郎」（卖唱的）相呼应。",
     notesZhTW: "日文「野郎」略有貶義，但也可作為親切的稱呼。與派蒙給溫迪起的綽號「吟遊野郎」（賣唱的）相呼應。",
@@ -175,7 +175,7 @@ export default [
     zhCN: "阿丑",
     zhTW: "阿醜",
     pronunciationJa: "うしお",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "beetle fighting",
@@ -183,7 +183,7 @@ export default [
     zhCN: "斗虫",
     zhTW: "鬥蟲",
     pronunciationJa: "むしずもう",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Kuki Shinobu",
@@ -191,14 +191,14 @@ export default [
     zhCN: "久岐忍",
     zhTW: "久岐忍",
     pronunciationJa: "くきしのぶ",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Gorou",
     ja: "ゴロー",
     zhCN: "五郎",
     zhTW: "五郎",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Sangonomiya Kokomi",
@@ -206,7 +206,7 @@ export default [
     zhCN: "珊瑚宫心海",
     zhTW: "珊瑚宮心海",
     pronunciationJa: "さんごのみやここみ",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Divine Priestess",
@@ -214,7 +214,7 @@ export default [
     zhCN: "现人神巫女",
     zhTW: "現人神巫女",
     pronunciationJa: "あらひとがみのみこ",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
   },
   {
     en: "Sole of the Deep",
@@ -222,7 +222,7 @@ export default [
     zhCN: "深海舌鲆鱼",
     zhTW: "深海舌鮃魚",
     pronunciationJa: "しんかいウシノシタ",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
     notes: "珊瑚宮心海のペンネーム",
     notesEn: "Sangonomiya Kokomi's pen name.",
     notesZh: "珊瑚宫心海的笔名。",
@@ -242,7 +242,7 @@ export default [
     ja: "(珊瑚宮心海や雷電将軍に対する尊称)",
     zhCN: "（对珊瑚宫心海或雷电将军的尊称）",
     zhTW: "（對珊瑚宮心海或雷電將軍的尊稱）",
-    tags: [ "inazuma", "how-to-call" ],
+    tags: ["inazuma", "how-to-call"],
     notes: "自らの主君を指す言葉であり、単に \"Her Excellency\" のみ、または \"Her Excellency, Sangonomiya\" のように名前の前に付けて用いる。一般用語としては「閣下」と訳されることが多く、高貴な人物に対して [Her/His/Your] Excellency が用いられる。",
     notesZh: "英文「Her Excellency」意为「阁下」，是对地位崇高的人的敬称，使用时可单独使用，也可以加在名字前面，如「Her Excellency, Sangonomiya」。",
     notesZhTW: "英文「Her Excellency」意為「閣下」，是對地位崇高的人的敬稱，使用時可單獨使用，也可以加在名字前面，如「Her Excellency, Sangonomiya」。",
@@ -269,7 +269,7 @@ export default [
     zhCN: "剑鱼二番队",
     zhTW: "劍魚二番隊",
     pronunciationJa: "メカジキにばんたい",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
   },
   {
     en: "Kujou Sara",
@@ -278,10 +278,10 @@ export default [
     zhTW: "九條裟羅",
     pronunciationJa: "くじょうさら",
     variants: {
-      zhCN: [ "九条纱罗" ],
-      zhTW: [ "九條紗羅" ],
+      zhCN: ["九条纱罗"],
+      zhTW: ["九條紗羅"],
     },
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
     pinyins: [{ char: "裟", pron: "sha1" }],
     zhuyins: [{ char: "裟", pron: "ㄕㄚ" }],
   },
@@ -291,7 +291,7 @@ export default [
     zhCN: "鹿野院平藏",
     zhTW: "鹿野院平藏",
     pronunciationJa: "しかのいんへいぞう",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Kirara",
@@ -299,7 +299,7 @@ export default [
     zhCN: "绮良良",
     zhTW: "綺良良",
     pronunciationJa: "きらら",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Urgent Neko Parcel",
@@ -307,7 +307,7 @@ export default [
     zhCN: "猫箱急件",
     zhTW: "貓箱急件",
     pronunciationJa: "ネコそうきゅうびん",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     notes: "綺良々が元素スキルで変身する、ダンボールのような箱に入ったネコの状態のこと",
     notesZh: "绮良良发动元素战技后化为的形态，箱子形状的猫。",
     notesZhTW: "綺良良施放元素戰技後化為的形態，箱子形狀的貓。",
@@ -317,7 +317,7 @@ export default [
     ja: "ニャルダモン",
     zhCN: "猫草豆蔻",
     zhTW: "貓草豆蔻",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     notes: "綺良々が元素爆発で生成するネコ型の草元素爆弾のこと",
     notesZh: "绮良良发动元素爆发后生成的猫咪形态的草元素炸弹。",
     notesZhTW: "綺良良施放元素爆發後生成的貓咪形狀的草元素炸彈。",
@@ -328,14 +328,14 @@ export default [
     zhCN: "雷电将军",
     zhTW: "雷電將軍",
     pronunciationJa: "らいでんしょうぐん",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Baal",
     ja: "バアル",
     zhCN: "巴尔",
     zhTW: "巴爾",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
     notesEn: "The first Electro Archon. Makoto's Goetic name.",
     notes: "初代雷神。眞の魔神名",
     notesZh: "初代雷神「真」的魔神名。",
@@ -346,7 +346,7 @@ export default [
     ja: "バアルゼブル",
     zhCN: "巴尔泽布",
     zhTW: "巴爾澤布",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
     notesEn: "The second Electro Archon. Ei's Goetic name.",
     notes: "二代目雷神。影の魔神名",
     notesZh: "二代雷神「影」的魔神名。",
@@ -357,7 +357,7 @@ export default [
     ja: "(雷電将軍に対する尊称)",
     zhCN: "（对雷电将军的尊称）",
     zhTW: "（對雷電將軍的尊稱）",
-    tags: [ "inazuma", "how-to-call" ],
+    tags: ["inazuma", "how-to-call"],
     notes: "一般的には「神よ、」などと呼びかける時に \"Almighty God, \" などと使う場合がある。",
     notesZh: "英文版中对雷电将军的尊称，在呼告时使用，类似「Almighty God, ...」。",
     notesZhTW: "英文版中對雷電將軍的尊稱，在呼告時使用，類似「Almighty God, ...」。",
@@ -367,10 +367,10 @@ export default [
     ja: "雷神",
     zhCN: "雷神",
     zhTW: "雷神",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
     pronunciationJa: "らいじん",
     variants: {
-      en: [ "Electro God", "God of Electro" ],  // Never used in-game
+      en: ["Electro God", "God of Electro"], // Never used in-game
     },
   },
   {
@@ -379,7 +379,7 @@ export default [
     zhCN: "一心净土",
     zhTW: "一心淨土",
     pronunciationJa: "いっしんじょうど",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Musou Isshin",
@@ -387,7 +387,7 @@ export default [
     zhCN: "梦想一心",
     zhTW: "夢想一心",
     pronunciationJa: "むそうのいっしん",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Ei",
@@ -395,7 +395,7 @@ export default [
     zhCN: "影",
     zhTW: "影",
     pronunciationJa: "えい",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
   {
     en: "Makoto",
@@ -403,7 +403,7 @@ export default [
     zhCN: "真",
     zhTW: "真",
     pronunciationJa: "まこと",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Magatsu Mitake Narukami no Mikoto",
@@ -411,7 +411,7 @@ export default [
     zhCN: "祸津御建鸣神命",
     zhTW: "禍津御建鳴神命",
     pronunciationJa: "まがつみたけなるかみのみこと",
-    tags: [ "inazuma", "title", "enemy-boss" ],
+    tags: ["inazuma", "title", "enemy-boss"],
   },
   {
     en: "Yumemizuki Mizuki",
@@ -419,7 +419,7 @@ export default [
     zhCN: "梦见月瑞希",
     zhTW: "夢見月瑞希",
     pronunciationJa: "ゆめみづきみずき",
-    tags: [ "inazuma", "character-main" ],
+    tags: ["inazuma", "character-main"],
   },
 
   //
@@ -432,7 +432,7 @@ export default [
     zhTW: "中野",
     pronunciationJa: "なかの",
     notes: "離島にいる勘定奉行の役人",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Obata",
@@ -441,7 +441,7 @@ export default [
     zhTW: "小畑",
     pronunciationJa: "おばた",
     notes: "離島にいる漁師",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kageyama",
@@ -450,7 +450,7 @@ export default [
     zhTW: "蔭山",
     pronunciationJa: "かげやま",
     notes: "離島にいる審査官",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Ebina Gonshirou",
@@ -459,7 +459,7 @@ export default [
     zhTW: "海老名權四郎",
     pronunciationJa: "えびなごんしろう",
     notes: "離島にいる勘定奉行の番頭",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Chitose",
@@ -468,7 +468,7 @@ export default [
     zhTW: "千世",
     pronunciationJa: "ちとせ",
     notes: "離島にいる諜報員。世界任務「特別なおみくじ」で「百代」や「玄冬林檎」と名乗っていたこともある",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Hiromi",
@@ -479,7 +479,7 @@ export default [
     notes: "世界任務「広海の守護」に登場する離島にいる勘定奉行の役人",
     notesZh: "世界任务「广海的守望」中的勘定奉行官员。",
     notesZhTW: "世界任務「廣海的守望」中的勘定奉行官員。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     // related: [ "hiromis-watch" ]
   },
   {
@@ -491,7 +491,7 @@ export default [
     notes: "世界任務「広海の守護」に登場する宝盗団員",
     notesZh: "世界任务「广海的守望」中的盗宝团成员。",
     notesZhTW: "世界任務「廣海的守望」中的盜寶團成員。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     // related: [ "hiromis-watch" ]
   },
   {
@@ -501,7 +501,7 @@ export default [
     zhTW: "久利須",
     pronunciationJa: "くりす",
     notes: "魔人任務「鳴神不動、恒常楽土」に登場する人物。離島にいる「万国商会」会長",
-    tags: [ "inazuma", "character-sub", "fontaine" ],
+    tags: ["inazuma", "character-sub", "fontaine"],
   },
   {
     en: "Werner",
@@ -509,7 +509,7 @@ export default [
     zhCN: "韦尔纳",
     zhTW: "韋爾納",
     notes: "魔人任務「鳴神不動、恒常楽土」に登場する人物",
-    tags: [ "inazuma", "character-sub", "mondstadt" ],
+    tags: ["inazuma", "character-sub", "mondstadt"],
   },
   {
     en: "Keijirou",
@@ -518,7 +518,7 @@ export default [
     zhTW: "慶次郎",
     pronunciationJa: "けいじろう",
     notes: "魔人任務「鳴神不動、恒常楽土」に登場する勘定奉行の役人",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yamashiro Kenta",
@@ -527,7 +527,7 @@ export default [
     zhTW: "山城健太",
     pronunciationJa: "やましろけんた",
     notes: "離島にいる「店舗募集中」の店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Karpillia",
@@ -535,7 +535,7 @@ export default [
     zhCN: "卡琵莉亚",
     zhTW: "卡琵莉亞",
     notes: "離島にいる「セーリングブリーズ」の店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kaede",
@@ -544,7 +544,7 @@ export default [
     zhTW: "楓",
     pronunciationJa: "かえで",
     notes: "離島にいる「天井屋」の店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Ryouko",
@@ -553,7 +553,7 @@ export default [
     zhTW: "涼子",
     pronunciationJa: "りょうこ",
     notes: "離島にいる屋台の店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Qiuyue",
@@ -562,7 +562,7 @@ export default [
     zhTW: "秋月",
     pronunciationJa: "しゅうげつ",
     notes: "離島にいる「楚瑜商行」支店長。【注意】日本語表示ではフォント制約により「瑜」の右下を「刂」表示できません",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Vahid",
@@ -570,7 +570,7 @@ export default [
     zhCN: "瓦希德",
     zhTW: "瓦希德",
     notes: "離島にいる「豊穣の願い」店主",
-    tags: [ "inazuma", "sumeru", "character-sub" ],
+    tags: ["inazuma", "sumeru", "character-sub"],
   },
   {
     en: "Sasano",
@@ -579,7 +579,7 @@ export default [
     zhTW: "笹野",
     pronunciationJa: "ささの",
     notes: "離島にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Tingting",
@@ -587,7 +587,7 @@ export default [
     zhCN: "婷婷",
     zhTW: "婷婷",
     notes: "離島にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yegor",
@@ -595,7 +595,7 @@ export default [
     zhCN: "叶戈尔",
     zhTW: "葉戈爾",
     notes: "離島にいる人物",
-    tags: [ "inazuma", "character-sub", "snezhnaya" ],
+    tags: ["inazuma", "character-sub", "snezhnaya"],
   },
   {
     en: "Xixi",
@@ -603,7 +603,7 @@ export default [
     zhCN: "西西",
     zhTW: "西西",
     notes: "離島にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kaiser",
@@ -611,7 +611,7 @@ export default [
     zhCN: "凯撒",
     zhTW: "凱撒",
     notes: "離島にいるネコ",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Robert",
@@ -619,7 +619,7 @@ export default [
     zhCN: "罗伯特",
     zhTW: "羅伯特",
     notes: "離島にいる人物",
-    tags: [ "inazuma", "character-sub", "mondstadt" ],
+    tags: ["inazuma", "character-sub", "mondstadt"],
   },
   {
     en: "Chiba",
@@ -628,7 +628,7 @@ export default [
     zhTW: "千葉",
     pronunciationJa: "ちば",
     notes: "離島にいる勘定奉行の役人",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yurika",
@@ -637,7 +637,7 @@ export default [
     zhTW: "百合華",
     pronunciationJa: "ゆりか",
     notes: "離島にいる審査官",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kobayashi",
@@ -646,7 +646,7 @@ export default [
     zhTW: "小林",
     pronunciationJa: "こばやし",
     notes: "離島にいる勘定奉行の役人",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Shinnojou",
@@ -655,7 +655,7 @@ export default [
     zhTW: "新之丞",
     pronunciationJa: "しんのじょう",
     notes: "離島にいる勘定奉行の役人",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yokoyama",
@@ -664,7 +664,7 @@ export default [
     zhTW: "橫山",
     pronunciationJa: "よこやま",
     notes: "離島にいる勘定奉行の役人",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Sasaki",
@@ -673,7 +673,7 @@ export default [
     zhTW: "佐佐木",
     pronunciationJa: "ささき",
     notes: "離島にいる勘定奉行の役人",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Hiiragi Chisato",
@@ -682,7 +682,7 @@ export default [
     zhTW: "柊千里",
     pronunciationJa: "ひいらぎちさと",
     notes: "離島にいる勘定奉行の当主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Hiiragi Shinsuke",
@@ -691,7 +691,7 @@ export default [
     zhTW: "柊慎介",
     pronunciationJa: "ひいらぎしんすけ",
     notes: "離島にいる勘定奉行のかつての当主。柊千里の父",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Shinozuka",
@@ -700,7 +700,7 @@ export default [
     zhTW: "篠塚",
     pronunciationJa: "しのづか",
     notes: "影向山の麓にいる作家",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Saimon Jirou",
@@ -709,7 +709,7 @@ export default [
     zhTW: "柴門二郎",
     pronunciationJa: "さいもんじろう",
     notes: "世界任務「農民の宝」に登場する人物。世界任務終了後は紺田村にいる",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Futaba",
@@ -718,7 +718,7 @@ export default [
     zhTW: "雙葉",
     pronunciationJa: "ふたば",
     notes: "紺田村にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Saimon Eri",
@@ -727,7 +727,7 @@ export default [
     zhTW: "柴門惠理",
     pronunciationJa: "さいもんえり",
     notes: "紺田村にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Saimon Katsumi",
@@ -736,7 +736,7 @@ export default [
     zhTW: "柴門克巳",
     pronunciationJa: "さいもんかつみ",
     notes: "紺田村にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Konda Densuke",
@@ -745,7 +745,7 @@ export default [
     zhTW: "紺田傳助",
     pronunciationJa: "こんだでんすけ",
     notes: "紺田村にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Imatani Saburou",
@@ -754,7 +754,7 @@ export default [
     zhTW: "今谷三郎",
     pronunciationJa: "いまたにさぶろう",
     notes: "紺田村にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Takeru",
@@ -763,7 +763,7 @@ export default [
     zhTW: "小猛",
     pronunciationJa: "たけし",
     notes: "紺田村にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Tejima",
@@ -772,7 +772,7 @@ export default [
     zhTW: "手島",
     pronunciationJa: "てじま",
     notes: "紺田村にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Inagi Hotomi",
@@ -781,7 +781,7 @@ export default [
     zhTW: "稻城螢美",
     pronunciationJa: "いなぎほとみ",
     notes: "鳴神大社にいる巫女",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yamada",
@@ -790,7 +790,7 @@ export default [
     zhTW: "山田",
     pronunciationJa: "やまだ",
     notes: "鳴神大社にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Enyashi Yukari",
@@ -798,7 +798,7 @@ export default [
     zhCN: "缘谷紫",
     zhTW: "緣谷紫",
     notes: "鳴神大社にいる巫女",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kanra",
@@ -807,7 +807,7 @@ export default [
     zhTW: "甘樂",
     pronunciationJa: "かんら",
     notes: "鳴神大社にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Gendou Ringo",
@@ -816,7 +816,7 @@ export default [
     zhTW: "玄冬林檎",
     pronunciationJa: "げんどうりんご",
     notes: "鳴神大社にいる巫女",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Lyudochka Snezhevna",
@@ -827,7 +827,7 @@ export default [
     notesEn: "A Fatui member appeared in the World Quest \"The Very Special Fortune Slip.\"",
     notesZh: "世界任务「特别的御神签」中的愚人众成员。",
     notesZhTW: "世界任務「特別的御神籤」中的愚人眾成員。",
-    tags: [ "inazuma", "fatui", "character-sub", "enemy" ],
+    tags: ["inazuma", "fatui", "character-sub", "enemy"],
   },
   {
     en: "Momoyo",
@@ -836,7 +836,7 @@ export default [
     zhTW: "百代",
     pronunciationJa: "ももよ",
     notes: "世界任務「特別なおみくじ」に登場する人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kano Nana",
@@ -845,7 +845,7 @@ export default [
     zhTW: "鹿野奈奈",
     pronunciationJa: "かのなな",
     notes: "鳴神大社にいる巫女",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Riku",
@@ -854,7 +854,7 @@ export default [
     zhTW: "陸",
     pronunciationJa: "りく",
     notes: "鳴神大社にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Miyuki",
@@ -863,7 +863,7 @@ export default [
     zhTW: "阿幸",
     pronunciationJa: "みゆき",
     notes: "鳴神大社にいる巫女",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kichiboushi",
@@ -871,7 +871,7 @@ export default [
     zhCN: "吉法师",
     zhTW: "吉法師",
     pronunciationJa: "きっぽうし",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "鎮守の森に住む妖狸",
     notesZh: "镇守之森的妖狸。",
     notesZhTW: "鎮守之森的妖狸。",
@@ -882,7 +882,7 @@ export default [
     zhCN: "证城",
     zhTW: "證城",
     pronunciationJa: "しょうじょう",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "鎮守の森に住む妖狸",
     notesZh: "镇守之森的妖狸。",
     notesZhTW: "鎮守之森的妖狸。",
@@ -893,7 +893,7 @@ export default [
     zhCN: "刑部小判",
     zhTW: "刑部小判",
     pronunciationJa: "ぎょうぶこばん",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "鎮守の森に住む妖狸",
     notesZh: "镇守之森的妖狸。",
     notesZhTW: "鎮守之森的妖狸。",
@@ -905,7 +905,7 @@ export default [
     zhTW: "宏達",
     pronunciationJa: "ひろたつ",
     notes: "神里屋敷にいる社奉行代行",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Hirano",
@@ -914,7 +914,7 @@ export default [
     zhTW: "平野",
     pronunciationJa: "ひらの",
     notes: "神里屋敷にいる社奉行代行",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Madarame Hyakubei",
@@ -923,7 +923,7 @@ export default [
     zhTW: "斑目百兵衛",
     pronunciationJa: "まだらめひゃくべえ",
     notes: "神里屋敷にいる社奉行代行",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Toda",
@@ -932,7 +932,7 @@ export default [
     zhTW: "戶田",
     pronunciationJa: "とだ",
     notes: "神里屋敷にいる巫女",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Furuta",
@@ -941,7 +941,7 @@ export default [
     zhTW: "古田",
     pronunciationJa: "ふるた",
     notes: "神里屋敷にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Koharu",
@@ -950,7 +950,7 @@ export default [
     zhTW: "小春",
     pronunciationJa: "はる",
     notes: "神里屋敷にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yasuda",
@@ -959,7 +959,7 @@ export default [
     zhTW: "安田",
     pronunciationJa: "やすだ",
     notes: "白狐の野にいる住民",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Wakamurasaki",
@@ -967,7 +967,7 @@ export default [
     zhCN: "若紫",
     zhTW: "若紫",
     pronunciationJa: "わかむらさき",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "白狐の野で四方八方の網を売ってくれる人物",
     notesZh: "「四方八方之网」的设计者。",
     notesZhTW: "「四方八方之網」的設計者。",
@@ -978,7 +978,7 @@ export default [
     zhCN: "鲸井椛",
     zhTW: "鯨井椛",
     pronunciationJa: "くじらいもみじ",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "白狐の野にいる稲妻の漁師",
     pinyins: [{ char: "椛", pron: "hua1" }],
     zhuyins: [{ char: "椛", pron: "ㄏㄨㄚ" }],
@@ -991,7 +991,7 @@ export default [
     zhTW: "博彦",
     pronunciationJa: "ひろひこ",
     notes: "甘金島にいる社奉行代行",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Sanden",
@@ -1000,7 +1000,7 @@ export default [
     zhTW: "三田",
     pronunciationJa: "さんだ",
     notes: "甘金島にいる商人",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Murakami",
@@ -1009,7 +1009,7 @@ export default [
     zhTW: "村上",
     pronunciationJa: "むらかみ",
     notes: "甘金島にいる屋台店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Takami",
@@ -1018,7 +1018,7 @@ export default [
     zhTW: "高美",
     pronunciationJa: "たかみ",
     notes: "甘金島にいる社奉行代行",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Andou",
@@ -1027,7 +1027,7 @@ export default [
     zhTW: "安藤",
     pronunciationJa: "あんどう",
     notes: "稲妻城にいる同心",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Midori",
@@ -1036,7 +1036,7 @@ export default [
     zhTW: "小綠",
     pronunciationJa: "みどり",
     notes: "稲妻城にいる同心",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kouichi",
@@ -1045,7 +1045,7 @@ export default [
     zhTW: "宏一",
     pronunciationJa: "こういち",
     notes: "稲妻城にいる同心",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kurosawa Kyounosuke",
@@ -1054,7 +1054,7 @@ export default [
     zhTW: "黑澤京之介",
     pronunciationJa: "くろさわきょうのすけ",
     notes: "稲妻城にいる与力",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Atsuko",
@@ -1063,7 +1063,7 @@ export default [
     zhTW: "竺子",
     pronunciationJa: "あつこ",
     notes: "璃月港または稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub", "liyue" ],
+    tags: ["inazuma", "character-sub", "liyue"],
   },
   {
     en: "Michiru",
@@ -1072,7 +1072,7 @@ export default [
     zhTW: "滿",
     pronunciationJa: "みちる",
     notes: "稲妻城にいる人物。竺子の母親",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yoh",
@@ -1081,7 +1081,7 @@ export default [
     zhTW: "曜",
     pronunciationJa: "よう",
     notes: "稲妻城にいる人物。竺子の父親",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Nishiguchi",
@@ -1090,7 +1090,7 @@ export default [
     zhTW: "西口",
     pronunciationJa: "にしぐち",
     notes: "稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yamaue",
@@ -1099,7 +1099,7 @@ export default [
     zhTW: "山上",
     pronunciationJa: "やまうえ",
     notes: "稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Tokunaga",
@@ -1108,7 +1108,7 @@ export default [
     zhTW: "德長",
     pronunciationJa: "とくなが",
     notes: "稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Naganohara Ryuunosuke",
@@ -1119,7 +1119,7 @@ export default [
     notes: "稲妻城にいる元花火職人。宵宮の父",
     notesZh: "宵宫的父亲。",
     notesZhTW: "宵宮的父親。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Hajime",
@@ -1128,7 +1128,7 @@ export default [
     zhTW: "阿創",
     pronunciationJa: "はじめ",
     notes: "稲妻城にいる「天目鍛冶屋」生徒",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Amenoma Tougo",
@@ -1137,7 +1137,7 @@ export default [
     zhTW: "天目十五",
     pronunciationJa: "あめのまとうご",
     notes: "稲妻城にいる「天目鍛冶屋」店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kiminami Anna",
@@ -1146,7 +1146,7 @@ export default [
     zhTW: "木南杏奈",
     pronunciationJa: "きみなみあんな",
     notes: "稲妻城にいる「木南料亭」店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Ryuuji",
@@ -1155,7 +1155,7 @@ export default [
     zhTW: "龍二",
     pronunciationJa: "りゅうじ",
     notes: "稲妻城にいる「万端珊瑚探偵所」探偵",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Sango",
@@ -1164,7 +1164,7 @@ export default [
     zhTW: "珊瑚",
     pronunciationJa: "さんご",
     notes: "稲妻城にいる「万端珊瑚探偵所」所長",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Domon",
@@ -1173,7 +1173,7 @@ export default [
     zhTW: "土門",
     pronunciationJa: "どもん",
     notes: "稲妻城にいる「明鏡止水流」道場主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Nanako",
@@ -1182,7 +1182,7 @@ export default [
     zhTW: "菜菜子",
     pronunciationJa: "ななこ",
     notes: "稲妻城にいる「明鏡止水流」門下生",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Onodera",
@@ -1191,7 +1191,7 @@ export default [
     zhTW: "小野寺",
     pronunciationJa: "おのでら",
     notes: "八重堂の編集者",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Aratani",
@@ -1200,7 +1200,7 @@ export default [
     zhTW: "荒谷",
     pronunciationJa: "あらたに",
     notes: "稲妻城にいる「八重堂」社員",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kuroda",
@@ -1209,7 +1209,7 @@ export default [
     zhTW: "黑田",
     pronunciationJa: "くろだ",
     notes: "稲妻城にいる「八重堂」編集",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Junkichi",
@@ -1218,7 +1218,7 @@ export default [
     zhTW: "順吉",
     pronunciationJa: "じゅんきち",
     notes: "デイリー任務「この小説…すごいのか?」などに登場する稲妻城にいる作家",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Shigeru",
@@ -1227,7 +1227,7 @@ export default [
     zhTW: "阿茂",
     pronunciationJa: "しげる",
     notes: "デイリー任務「この小説…すごいのか?」などに登場する稲妻城にいる「八重堂」編集",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Amano",
@@ -1236,7 +1236,7 @@ export default [
     zhTW: "天野",
     pronunciationJa: "あまの",
     notes: "稲妻城にいる同心",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Shouta",
@@ -1245,7 +1245,7 @@ export default [
     zhTW: "翔太",
     pronunciationJa: "しょうた",
     notes: "デイリー任務「神様よ、答えてくれますように!」などに登場する稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Sanada",
@@ -1254,7 +1254,7 @@ export default [
     zhTW: "真田",
     pronunciationJa: "さなだ",
     notes: "稲妻城にいる同心",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Aoi",
@@ -1263,7 +1263,7 @@ export default [
     zhTW: "葵",
     pronunciationJa: "あおい",
     notes: "稲妻城にいる「九十九物」店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kozue",
@@ -1272,7 +1272,7 @@ export default [
     zhTW: "梢",
     pronunciationJa: "こずえ",
     notes: "稲妻城にいる「木漏茶屋」店員",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Heihachi",
@@ -1281,7 +1281,7 @@ export default [
     zhTW: "平八",
     pronunciationJa: "へいはち",
     notes: "稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Ramsay",
@@ -1289,7 +1289,7 @@ export default [
     zhCN: "拉姆齐",
     zhTW: "拉姆齊",
     notes: "稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub", "snezhnaya" ],
+    tags: ["inazuma", "character-sub", "snezhnaya"],
   },
   {
     en: "Taroumaru",
@@ -1298,7 +1298,7 @@ export default [
     zhTW: "太郎丸",
     pronunciationJa: "たろうまる",
     notes: "稲妻城にいる「木漏茶屋」の看板犬",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Nobumori",
@@ -1307,7 +1307,7 @@ export default [
     zhTW: "信盛",
     pronunciationJa: "のぶもり",
     notes: "稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Nakanishi",
@@ -1316,7 +1316,7 @@ export default [
     zhTW: "中西",
     pronunciationJa: "なかにし",
     notes: "稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Shimura Kanbei",
@@ -1325,7 +1325,7 @@ export default [
     zhTW: "志村勘兵衛",
     pronunciationJa: "しむらかんべえ",
     notes: "稲妻城にいる「志村屋」店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yayoi Nanatsuki",
@@ -1334,7 +1334,7 @@ export default [
     zhTW: "彌生七月",
     pronunciationJa: "やよいななつき",
     notes: "稲妻城にいる「弥生漆器」店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Tomoki",
@@ -1343,7 +1343,7 @@ export default [
     zhTW: "智樹",
     pronunciationJa: "ともき",
     notes: "稲妻城にいる屋台の店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Furuya Noboru",
@@ -1352,7 +1352,7 @@ export default [
     zhTW: "古谷升",
     pronunciationJa: "ふるやのぼる",
     notes: "稲妻城にいる冒険者",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yukio",
@@ -1361,7 +1361,7 @@ export default [
     zhTW: "幸雄",
     pronunciationJa: "ゆきお",
     notes: "稲妻城にいる屋台の店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Aikawa Susumu",
@@ -1370,7 +1370,7 @@ export default [
     zhTW: "藍川丞",
     pronunciationJa: "あいかわすすむ",
     notes: "秋沙銭湯のオーナー",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Shiba Murasaki",
@@ -1379,7 +1379,7 @@ export default [
     zhTW: "柴葉紫",
     pronunciationJa: "しばむらさき",
     notes: "秋沙銭湯の店員",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Hyakujitsuhaku Shion",
@@ -1388,7 +1388,7 @@ export default [
     zhTW: "百日白白音",
     pronunciationJa: "ひゃくじつはくしおん",
     notes: "秋沙銭湯の店員",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Tang Wen",
@@ -1396,7 +1396,7 @@ export default [
     zhCN: "汤雯",
     zhTW: "湯雯",
     notes: "デイリー任務「故郷の味」などに登場する稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub", "liyue" ],
+    tags: ["inazuma", "character-sub", "liyue"],
   },
   {
     en: "Yuzu",
@@ -1405,7 +1405,7 @@ export default [
     zhTW: "柚子",
     pronunciationJa: "ゆず",
     notes: "デイリー任務「この小説…問題あり?」などに登場する稲妻城にいる冒険者",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Rie",
@@ -1414,7 +1414,7 @@ export default [
     zhTW: "梨繪",
     pronunciationJa: "りえ",
     notes: "デイリー任務「この小説…問題あり?」などに登場する稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Matsumoto",
@@ -1423,7 +1423,7 @@ export default [
     zhTW: "松本",
     pronunciationJa: "まつもと",
     notes: "稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Mikoshi Genichirou",
@@ -1432,7 +1432,7 @@ export default [
     zhTW: "御輿源一郎",
     pronunciationJa: "みこしげんいちろう",
     notes: "稲妻城にいる「根付の源」店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Oda Tarou",
@@ -1441,7 +1441,7 @@ export default [
     zhTW: "太田太郎",
     pronunciationJa: "おおたたろう",
     notes: "世界任務「セイライの旧事」に登場する稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Ogura Mio",
@@ -1450,7 +1450,7 @@ export default [
     zhTW: "小倉澪",
     pronunciationJa: "おぐらみお",
     notes: "稲妻城にいる「小倉屋」店主",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Takeda",
@@ -1459,7 +1459,7 @@ export default [
     zhTW: "武田",
     pronunciationJa: "たけだ",
     notes: "稲妻城にいる冒険者",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Satou",
@@ -1468,7 +1468,7 @@ export default [
     zhTW: "佐藤",
     pronunciationJa: "さとう",
     notes: "稲妻城にいる冒険者",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Uesugi",
@@ -1477,7 +1477,7 @@ export default [
     zhTW: "上杉",
     pronunciationJa: "うえすぎ",
     notes: "稲妻城にいる同心",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Owada",
@@ -1486,7 +1486,7 @@ export default [
     zhTW: "大和田",
     pronunciationJa: "おおわだ",
     notes: "稲妻城にいる同心",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kujou Kamaji",
@@ -1495,7 +1495,7 @@ export default [
     zhTW: "九條鐮治",
     pronunciationJa: "くじょうかまじ",
     notes: "伝説任務「天下人の章」などに登場する九条家の名代",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Inoue",
@@ -1504,7 +1504,7 @@ export default [
     zhTW: "井上",
     pronunciationJa: "いのうえ",
     notes: "稲妻城にいる与力",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Yata Kouki",
@@ -1513,7 +1513,7 @@ export default [
     zhTW: "矢田幸喜",
     pronunciationJa: "やたこうき",
     notes: "稲妻城にいる与力",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Watanabe",
@@ -1522,7 +1522,7 @@ export default [
     zhTW: "渡邊",
     pronunciationJa: "わたなべ",
     notes: "稲妻城にいる同心",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Ikeda Soushirou",
@@ -1531,7 +1531,7 @@ export default [
     zhTW: "池田總四郎",
     pronunciationJa: "いけだそうしろう",
     notes: "稲妻城にいる人物",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Mikoshi Genjirou",
@@ -1540,7 +1540,7 @@ export default [
     zhTW: "御輿源次郎",
     pronunciationJa: "みこしげんじろう",
     notes: "稲妻城にいる与力",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Naoe Hisamasa",
@@ -1549,7 +1549,7 @@ export default [
     zhTW: "直江久政",
     pronunciationJa: "なおえひさまさ",
     notes: "稲妻城にいる旗本",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Matsukawa Souzen",
@@ -1558,7 +1558,7 @@ export default [
     zhTW: "松川宗全",
     pronunciationJa: "まつかわそうぜん",
     notes: "稲妻城にいる政所執事",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Takatsukasa Tomohide",
@@ -1567,7 +1567,7 @@ export default [
     zhTW: "鷹司朝秀",
     pronunciationJa: "たかつかさともひで",
     notes: "稲妻城にいる納銭方",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Mikawa Akane",
@@ -1576,7 +1576,7 @@ export default [
     zhTW: "三河茜",
     pronunciationJa: "みかわあかね",
     notes: "稲妻城にいる御湯奉行",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Shima Masaoki",
@@ -1585,7 +1585,7 @@ export default [
     zhTW: "島政興",
     pronunciationJa: "しままさおき",
     notes: "稲妻城にいる旗本",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Asakura",
@@ -1594,7 +1594,7 @@ export default [
     zhTW: "朝倉",
     pronunciationJa: "あさくら",
     notes: "デイリー任務「精進すべき武芸」「止まらぬ鍛練」などに登場する稲妻城にいる同心",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Takeshi",
@@ -1603,7 +1603,7 @@ export default [
     zhTW: "毅",
     pronunciationJa: "たけし",
     notes: "稲妻城にいる奥詰衆",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Saizou",
@@ -1612,7 +1612,7 @@ export default [
     zhTW: "才藏",
     pronunciationJa: "さいぞう",
     notes: "稲妻城にいる奥詰衆",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Nagaoka Hidemitsu",
@@ -1621,7 +1621,7 @@ export default [
     zhTW: "長岡秀滿",
     pronunciationJa: "ながおかひでみつ",
     notes: "稲妻城にいる執事代",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kitsune Saiguu",
@@ -1629,9 +1629,9 @@ export default [
     zhCN: "狐斋宫",
     zhTW: "狐齋宮",
     pronunciationJa: "きつねさいぐう",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     variants: {
-      ja: [ "狐齋宮", "狐斉宮", "狐齊宮" ],
+      ja: ["狐齋宮", "狐斉宮", "狐齊宮"],
     },
   },
   {
@@ -1640,10 +1640,10 @@ export default [
     zhCN: "花散里",
     zhTW: "花散裡",
     pronunciationJa: "はなちるさと",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     variants: {
-      ja: [ "かざり" ],
-      en: [ "Kazari" ],
+      ja: ["かざり"],
+      en: ["Kazari"],
     },
     notes: "以前は英語版では \"Kazari\" となっていたが、v2.7で修正された。",
     notesZh: "英文版曾错译为「Kazari」，但在 v2.7 中被修正了。",
@@ -1655,7 +1655,7 @@ export default [
     zhCN: "柊弘嗣",
     zhTW: "柊弘嗣",
     pronunciationJa: "ひいらぎひろし",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     pinyins: [{ char: "柊", pron: "zhong1" }],
     zhuyins: [{ char: "柊", pron: "ㄓㄨㄥ" }],
   },
@@ -1665,14 +1665,14 @@ export default [
     zhCN: "五百藏",
     zhTW: "五百藏",
     pronunciationJa: "いおろい",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Xavier",
     ja: "グザヴィエ",
     zhCN: "泽维尔",
     zhTW: "澤維爾",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "空想クラブの一員",
     notesZh: "空想俱乐部的成员。",
     notesZhTW: "空想俱樂部的成員。",
@@ -1682,7 +1682,7 @@ export default [
     ja: "ルー",
     zhCN: "阿瑠",
     zhTW: "阿瑠",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     pinyins: [{ char: "瑠", pron: "liu2" }],
     zhuyins: [{ char: "瑠", pron: "ㄌㄧㄡˊ" }],
   },
@@ -1691,7 +1691,7 @@ export default [
     ja: "カマ",
     zhCN: "阿釜",
     zhTW: "阿釜",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Sumida",
@@ -1700,21 +1700,21 @@ export default [
     zhTW: "墨田",
     pronunciationJa: "すみだ",
     notes: "世界任務「霧海紀行」に登場する作家",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kapatcir",
     ja: "カパッチリ",
     zhCN: "卡帕奇莉",
     zhTW: "卡帕奇莉",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kanna Kapatcir",
     ja: "カンナ・カパッチリ",
     zhCN: "菅名卡帕奇莉",
     zhTW: "菅名卡帕奇莉",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Thunderbird",
@@ -1722,14 +1722,14 @@ export default [
     zhCN: "雷鸟",
     zhTW: "雷鳥",
     pronunciationJa: "らいちょう",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Orobashi / Orobaxi",
     ja: "オロバシ",
     zhCN: "奥罗巴斯",
     zhTW: "奧羅巴斯",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "v2.1 以降、Orobashi と Orobaxi の両表記が混在している",
     notesZh: "v2.1 起，英文版混用「Orobashi」和「Orobaxi」。",
     notesZhTW: "v2.1 起，英文版混用「Orobashi」和「Orobaxi」。",
@@ -1739,12 +1739,12 @@ export default [
     ja: "オロバシノミコト",
     zhCN: "远吕羽氏尊",
     zhTW: "遠呂羽氏尊",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "「オロバシ」については、v2.1 以降 Orobashi と Orobaxi の両表記が混在しているが、「オロバシノミコト」については \"Orobaxi no Mikoto\" と表記されている箇所は見つかっていない",
     notesZh: "虽然英文版自 v2.1 起混用「Orobashi」和「Orobaxi」，但「远吕羽氏尊」在英文版中还是统一译作「Orobashi no Mikoto」。",
     notesZhTW: "雖然英文版自 v2.1 起混用「Orobashi」和「Orobaxi」，但「遠呂羽氏尊」在英文版中還是統一譯作「Orobashi no Mikoto」。",
     variants: {
-      en: [ "Orobaxi no Mikoto" ],  // Never used in-game
+      en: ["Orobaxi no Mikoto"], // Never used in-game
     },
   },
   {
@@ -1753,7 +1753,7 @@ export default [
     zhCN: "渊上",
     zhTW: "淵上",
     pronunciationJa: "えんじょう",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Aru",
@@ -1761,14 +1761,14 @@ export default [
     zhCN: "亚琉",
     zhTW: "亞琉",
     pronunciationJa: "ある",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Abrax",
     ja: "アブラクサス",
     zhCN: "阿布拉克",
     zhTW: "阿布拉克",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Aberaku",
@@ -1776,14 +1776,14 @@ export default [
     zhCN: "阿倍良久",
     zhTW: "阿倍良久",
     pronunciationJa: "あべらく",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Erebos",
     ja: "エレボス",
     zhCN: "厄瑞玻斯",
     zhTW: "厄瑞玻斯",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Eboshi",
@@ -1791,14 +1791,14 @@ export default [
     zhCN: "乌帽子",
     zhTW: "烏帽子",
     pronunciationJa: "えぼし",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Clymene",
     ja: "久利由売",
     zhCN: "久利由卖",
     zhTW: "久利由賣",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "世界任務「パエトーンたちはみな踊る」に登場するキャラクター",
     notesEn: "A character appeared in the World Quest \"The Phaethons' Syrtos.\"",
     notesZh: "世界任务「法厄同们全跳舞」中的登场角色。",
@@ -1810,7 +1810,7 @@ export default [
     zhCN: "伊达",
     zhTW: "伊達",
     pronunciationJa: "だて",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "世界任務「伊達の挑戦状」に登場するキャラクター",
     notesZh: "世界任务「伊达的挑战状」中的登场角色。",
     notesZhTW: "世界任務「伊達的挑戰狀」中的登場角色。",
@@ -1821,7 +1821,7 @@ export default [
     zhCN: "宫地",
     zhTW: "宮地",
     pronunciationJa: "みやじ",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "世界任務「三色の帳面」に登場するキャラクター。英語名は Miyaji の誤訳と思われる",
     notesZh: "世界任务「三色档案」中的登场角色。英文版错将「宮地」（Miyaji）译成了「Michiya」。",
     notesZhTW: "世界任務「三色檔案」中的登場角色。英文版錯將「宮地」（Miyaji）譯成了「Michiya」。",
@@ -1831,7 +1831,7 @@ export default [
     ja: "スパルタクス",
     zhCN: "斯巴达克",
     zhTW: "斯巴達克",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Supada no Hiko",
@@ -1839,7 +1839,7 @@ export default [
     zhCN: "须婆达之彦",
     zhTW: "須婆達之彥",
     pronunciationJa: "すぱだのひこ",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
     notes: "スパルタクスの稲妻式の名前",
     notesZh: "斯巴达克的稻妻式名字。",
     notesZhTW: "斯巴達克的稻妻式名字。",
@@ -1850,7 +1850,7 @@ export default [
     zhCN: "哲平",
     zhTW: "哲平",
     pronunciationJa: "てっぺい",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Xudong",
@@ -1860,7 +1860,7 @@ export default [
     notes: "全能グルメチームの一員",
     notesZh: "全能美食队的成员。",
     notesZhTW: "全能美食隊的成員。",
-    tags: [ "character-sub" ],
+    tags: ["character-sub"],
   },
   {
     en: "Julie",
@@ -1870,7 +1870,7 @@ export default [
     notes: "全能グルメチームの一員",
     notesZh: "全能美食队的成员。",
     notesZhTW: "全能美食隊的成員。",
-    tags: [ "character-sub" ],
+    tags: ["character-sub"],
   },
   {
     en: "Parvaneh",
@@ -1880,7 +1880,7 @@ export default [
     notes: "全能グルメチームの一員",
     notesZh: "全能美食队的成员。",
     notesZhTW: "全能美食隊的成員。",
-    tags: [ "character-sub" ],
+    tags: ["character-sub"],
   },
   {
     en: "Kamei Munehisa",
@@ -1891,7 +1891,7 @@ export default [
     notes: "全能グルメチームの一員",
     notesZh: "全能美食队的成员。",
     notesZhTW: "全能美食隊的成員。",
-    tags: [ "character-sub" ],
+    tags: ["character-sub"],
   },
   {
     en: "Neko",
@@ -1899,7 +1899,7 @@ export default [
     zhCN: "寝子",
     zhTW: "寢子",
     pronunciationJa: "ねこ",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Self-Proclaimed \"Provisional Head Priestess of the Asase Shrine\"",
@@ -1907,7 +1907,7 @@ export default [
     zhCN: "自称「浅濑神社代宫司」",
     zhTW: "自稱「淺瀨神社代宮司」",
     pronunciationJa: "じしょうあさせじんじゃのだいりぐうじ",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
   },
   {
     en: "Nameless",
@@ -1915,7 +1915,7 @@ export default [
     zhCN: "无名",
     zhTW: "無名",
     pronunciationJa: "むめい",
-    tags: [ "inazuma", "title" ],
+    tags: ["inazuma", "title"],
   },
   {
     en: "\"Masanori\"",
@@ -1923,7 +1923,7 @@ export default [
     zhCN: "「公义」",
     zhTW: "「公義」",
     pronunciationJa: "まさのり",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kid Kujirai",
@@ -1931,7 +1931,7 @@ export default [
     zhCN: "鲸井小弟",
     zhTW: "鯨井小弟",
     pronunciationJa: "くじらいぼうや",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Susan",
@@ -1942,21 +1942,21 @@ export default [
     notes: "ランダムクエスト「カシャッ!」で登場する観光客",
     notesZh: "观光客。",
     notesZhTW: "觀光客。",
-    tags: [ "inazuma", "sumeru", "mondstadt", "character-sub" ],
+    tags: ["inazuma", "sumeru", "mondstadt", "character-sub"],
   },
   {
     en: "Hanbei",
     ja: "範兵衛",
     zhCN: "范兵卫",
     zhTW: "範兵衛",
-    tags: [ "inazuma", "sumeru", "character-sub" ],
+    tags: ["inazuma", "sumeru", "character-sub"],
   },
   {
     en: "foreign attaché",
     ja: "遠国御用",
     zhCN: "远国御用",
     zhTW: "遠國御用",
-    tags: [ "inazuma", "sumeru", "title" ],
+    tags: ["inazuma", "sumeru", "title"],
   },
   {
     en: "Emura Ichigensai",
@@ -1967,7 +1967,7 @@ export default [
     notes: "伝説任務「獏枕の章」に登場する人物",
     notesZh: "梦见月瑞希的传说任务 貘枕之章·第一幕「食梦者的忧郁」中的登场角色。",
     notesZhTW: "夢見月瑞希的傳說任務 貘枕之章·第一幕「食夢者的憂鬱」中的登場角色。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Emura Chuuya",
@@ -1978,7 +1978,7 @@ export default [
     notes: "伝説任務「獏枕の章」に登場する人物。江村一玄斎の本名",
     notesZh: "梦见月瑞希的传说任务 貘枕之章·第一幕「食梦者的忧郁」中的登场角色。江村一玄斋的本名。",
     notesZhTW: "夢見月瑞希的傳說任務 貘枕之章·第一幕「食夢者的憂鬱」中的登場角色。江村一玄齋的本名。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Kanai",
@@ -1989,7 +1989,7 @@ export default [
     notes: "伝説任務「獏枕の章」に登場する人物",
     notesZh: "梦见月瑞希的传说任务 貘枕之章·第一幕「食梦者的忧郁」中的登场角色。",
     notesZhTW: "夢見月瑞希的傳說任務 貘枕之章·第一幕「食夢者的憂鬱」中的登場角色。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Susukida",
@@ -2000,7 +2000,7 @@ export default [
     notes: "伝説任務「獏枕の章」に登場する人物",
     notesZh: "梦见月瑞希的传说任务 貘枕之章·第一幕「食梦者的忧郁」中的登场角色。",
     notesZhTW: "夢見月瑞希的傳說任務 貘枕之章·第一幕「食夢者的憂鬱」中的登場角色。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Umihiko",
@@ -2011,7 +2011,7 @@ export default [
     notes: "伝説任務「獏枕の章」に登場する人物",
     notesZh: "梦见月瑞希的传说任务 貘枕之章·第一幕「食梦者的忧郁」中的登场角色。",
     notesZhTW: "夢見月瑞希的傳說任務 貘枕之章·第一幕「食夢者的憂鬱」中的登場角色。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Nightmare-monsters",
@@ -2022,7 +2022,7 @@ export default [
     notes: "伝説任務「獏枕の章」に登場する妖怪",
     notesZh: "梦见月瑞希的传说任务 貘枕之章·第一幕「食梦者的忧郁」中的妖怪。",
     notesZhTW: "夢見月瑞希的傳說任務 貘枕之章·第一幕「食夢者的憂鬱」中的妖怪。",
-    tags: [ "inazuma", "character-sub", "title", "how-to-call" ],
+    tags: ["inazuma", "character-sub", "title", "how-to-call"],
   },
   {
     en: "Kuroyume",
@@ -2032,7 +2032,7 @@ export default [
     notes: "伝説任務「獏枕の章」に登場する妖怪",
     notesZh: "梦见月瑞希的传说任务 貘枕之章·第一幕「食梦者的忧郁」中的妖怪。",
     notesZhTW: "夢見月瑞希的傳說任務 貘枕之章·第一幕「食夢者的憂鬱」中的妖怪。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Mikoshi Chiyo",
@@ -2043,7 +2043,7 @@ export default [
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」など稲妻の過去の物語に登場する鬼",
     notesZh: "v5.4 活动「三川游艺绮梦谭」动画中出现，鬼族少女，雷电将军麾下的爱将。",
     notesZhTW: "v5.4 活動「三川遊藝綺夢譚」動畫中出現，鬼族少女，雷電將軍麾下的愛將。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Sasayuri",
@@ -2054,7 +2054,7 @@ export default [
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」など稲妻の過去の物語に登場する天狗",
     notesZh: "v5.4 活动「三川游艺绮梦谭」动画中出现，天狗，雷电将军麾下的爱将。",
     notesZhTW: "v5.4 活動「三川遊藝綺夢譚」動畫中出現，天狗，雷電將軍麾下的愛將。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
   {
     en: "Takuya",
@@ -2065,7 +2065,7 @@ export default [
     notes: "荒瀧一斗の伝説任務「天ノ牛の章」、v5.4 期間限定イベント「三川遊芸夢綺譚」に登場する鬼",
     notesZh: "荒泷一斗的传说任务 天牛之章·第一幕「赤金魂」、v5.4 活动「三川游艺绮梦谭」中的登场角色，青鬼后裔。",
     notesZhTW: "荒瀧一斗的傳說任務 天牛之章·第一幕「赤金魂」、v5.4 活動「三川遊藝綺夢譚」中的登場角色，青鬼後裔。",
-    tags: [ "inazuma", "character-sub" ],
+    tags: ["inazuma", "character-sub"],
   },
 
 ] as const satisfies SourceWord[];

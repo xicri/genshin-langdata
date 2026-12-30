@@ -48,7 +48,7 @@ export default [
     zhCN: "魔神",
     zhTW: "魔神",
     pronunciationJa: "まじん",
-    tags: [ "title" ],
+    tags: ["title"],
     notes: "七神を「(元素名)神」(例: 風神) と呼ぶ場合に関しては Archon (例: Anemo Archon) と God (例: Anemo God, God of Anemo) の両表記が混在している一方で、それ以外の魔神については God でのみ表記され、Archon は用いられない。(例: 塩の魔神/God of Salt, 塵の魔神/God of Dust) そのため、God は七神を含めた魔神全般を指すのに対し、Archon は七神のみを指す言葉であると推測される。但し、「魔神戦争」(Archon War) や「魔神任務」(Archon Quest) など、「魔神」が \"Archon\" と訳されている箇所もある。Archon が七神のみを指しているという前提に基づけば、これらは英語版では「七神を決めるための戦争」「七神を訪ねる任務」というニュアンスが込められていると解釈することも可能である。",
   },
   {
@@ -64,7 +64,7 @@ export default [
     zhCN: "应急食品",
     zhTW: "應急食品",
     pronunciationJa: "ひじょうしょく",
-    tags: [ "title" ],
+    tags: ["title"],
   },
   {
     en: "Ley Line",
@@ -79,7 +79,7 @@ export default [
     zhCN: "七神 / 尘世七执政",
     zhTW: "七神 / 塵世七執政",
     pronunciationJa: "しちしん / ぞくせのしちしっせい",
-    tags: [ "title" ],
+    tags: ["title"],
     notes: "英語版には俗世の七執政に対応する訳語はなく、七神と同様に The Seven と表される",
   },
   {
@@ -102,7 +102,7 @@ export default [
     zhCN: "自由",
     zhTW: "自由",
     pronunciationJa: "じゆう",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "contract",
@@ -110,7 +110,7 @@ export default [
     zhCN: "契约",
     zhTW: "契約",
     pronunciationJa: "けいやく",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "eternity",
@@ -118,7 +118,7 @@ export default [
     zhCN: "永恒",
     zhTW: "永恆",
     pronunciationJa: "えいえん",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "wisdom",
@@ -126,7 +126,7 @@ export default [
     zhCN: "智慧",
     zhTW: "智慧",
     pronunciationJa: "ちえ",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "justice",
@@ -134,7 +134,7 @@ export default [
     zhCN: "正义",
     zhTW: "正義",
     pronunciationJa: "せいぎ",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
 
   //
@@ -146,7 +146,7 @@ export default [
     zhCN: "天空之琴",
     zhTW: "天空之琴",
     pronunciationJa: "てんくうのライアー",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Ludi Harpastum",
@@ -154,7 +154,7 @@ export default [
     zhCN: "羽球节",
     zhTW: "羽球節",
     pronunciationJa: "バドルドーさい",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "harpastum / harpasta",
@@ -162,7 +162,7 @@ export default [
     zhCN: "羽球",
     zhTW: "羽球",
     notes: "恐らく harpastum が単数形、harpasta が複数形。原義はローマ帝国時代の球技を意味するラテン語。",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Dandelion Wine",
@@ -170,9 +170,9 @@ export default [
     zhCN: "蒲公英酒",
     zhTW: "蒲公英酒",
     pronunciationJa: "ダンデライオンしゅ",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
     variants: {
-      ja: [ "ダンデライオン酒", "ダンディライオン酒", "ダンディライオンしゅ" ],
+      ja: ["ダンデライオン酒", "ダンディライオン酒", "ダンディライオンしゅ"],
     },
   },
 
@@ -184,7 +184,7 @@ export default [
     ja: "仙人",
     zhCN: "仙人",
     zhTW: "仙人",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
     notes: "Adeptus が単数形、Adepti が複数形",
   },
   {
@@ -193,7 +193,7 @@ export default [
     zhCN: "三眼五显仙人",
     zhTW: "三眼五顯仙人",
     pronunciationJa: "さんがんごけんせんにん",
-    tags: [ "liyue", "title" ],
+    tags: ["liyue", "title"],
     notes: "単数の場合は the mighty and illuminated adeptus",
   },
   {
@@ -202,7 +202,7 @@ export default [
     zhCN: "请仙",
     zhTW: "請仙",
     pronunciationJa: "げいせんぎしき",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Rite of Parting",
@@ -210,7 +210,7 @@ export default [
     zhCN: "送仙典仪",
     zhTW: "送仙典儀",
     pronunciationJa: "そうせんぎしき",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Exuvia",
@@ -218,7 +218,7 @@ export default [
     zhCN: "仙祖法蜕",
     zhTW: "仙祖法蛻",
     pronunciationJa: "せんぞのなきがら",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "karma",
@@ -226,7 +226,7 @@ export default [
     zhCN: "业障",
     zhTW: "業障",
     pronunciationJa: "ごっしょう",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Wrath of the Rock",
@@ -234,14 +234,14 @@ export default [
     zhCN: "食岩之罚",
     zhTW: "食巖之罰",
     pronunciationJa: "いわくいのけい",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Cocogoat",
     ja: "ココナッツヒツジ",
     zhCN: "椰羊",
     zhTW: "椰羊",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Li style",
@@ -249,7 +249,7 @@ export default [
     zhCN: "璃菜",
     zhTW: "璃菜",
     pronunciationJa: "りーさい",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Yue style",
@@ -257,7 +257,7 @@ export default [
     zhCN: "月菜",
     zhTW: "月菜",
     pronunciationJa: "ゆえさい",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "ascension ceremony",
@@ -265,7 +265,7 @@ export default [
     zhCN: "升空仪式",
     zhTW: "升空儀式",
     pronunciationJa: "しょうくうぎしき",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "The Divine Damsel of Devastation",
@@ -273,7 +273,7 @@ export default [
     zhCN: "神女劈观",
     zhTW: "神女劈觀",
     pronunciationJa: "しんにょへきかん",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Plaustrite",
@@ -281,7 +281,7 @@ export default [
     zhCN: "浮生石",
     zhTW: "浮生石",
     pronunciationJa: "ふじょうのいし",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Sunset Vermillionite",
@@ -289,7 +289,7 @@ export default [
     zhCN: "鸣霞浮生石",
     zhTW: "鳴霞浮生石",
     pronunciationJa: "めいかふじょういし",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Wonder Core",
@@ -297,7 +297,7 @@ export default [
     zhCN: "千奇核心",
     zhTW: "千奇核心",
     pronunciationJa: "せんきかくしん",
-    tags: [ "liyue", "item" ],
+    tags: ["liyue", "item"],
   },
   {
     en: "Adepti Sigil",
@@ -305,7 +305,7 @@ export default [
     zhCN: "仙家符箓",
     zhTW: "仙家符籙",
     pronunciationJa: "せんかじゅふ",
-    tags: [ "liyue", "item" ],
+    tags: ["liyue", "item"],
   },
   {
     en: "The Crux Clash",
@@ -313,7 +313,7 @@ export default [
     zhCN: "南十字武斗会",
     zhTW: "南十字武鬥會",
     pronunciationJa: "みなみじゅうじぶとうかい",
-    tags: [ "liyue", "inazuma" ],
+    tags: ["liyue", "inazuma"],
   },
   {
     en: "Adeptus name",
@@ -321,17 +321,17 @@ export default [
     zhCN: "仙名 / 仙号",
     zhTW: "仙名 / 仙號",
     pronunciationJa: "せんめい / せんごう",
-    tags: [ "liyue", "title" ],
+    tags: ["liyue", "title"],
     notes: "仙人に対しての称号。日本語や中国語の会話で、パイモンは留雲借風真君に申鶴の「仙名」を尋ね、塵歌壺でマルは自分の「仙号」は…と語っている。人型とそれ以外で使い分けている模様。英語ではどちらも同じ",
     notesZh: "对隐士的称号。在中文和日语的对话中，派蒙向留云借风真君询问申鹤的「仙名」，在尘歌壶中，阿圆说他的「仙号」是。人形生物和其他类型之间的用法似乎有所不同。在英语中，两者的待遇相同",
   },
   {
-    en: "Adeptal energy",  // notes: 閑雲の伝説任務「四方山話」の電光両輪疾走機での説明など、一番多く使われている英語表記
+    en: "Adeptal energy", // notes: 閑雲の伝説任務「四方山話」の電光両輪疾走機での説明など、一番多く使われている英語表記
     ja: "仙力",
     zhCN: "仙力",
     zhTW: "仙力",
     pronunciationJa: "せんりき",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
     notes: "仙力の英語訳としては adeptal energy が最もよく使われているが、その他 \"their strength to man it\" や \"a portion of their strength\" などの表現も用いられる",
     variants: {
       en: [
@@ -350,7 +350,7 @@ export default [
     zhCN: "眼狩令",
     zhTW: "眼狩令",
     pronunciationJa: "めがりれい",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Sakoku Decree",
@@ -358,7 +358,7 @@ export default [
     zhCN: "锁国令",
     zhTW: "鎖國令",
     pronunciationJa: "さこくれい",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     notes: "単に「鎖国」とだけ言う場合、\"lockdown\" と表現される場合もある",
   },
   {
@@ -367,11 +367,11 @@ export default [
     zhCN: "无想的一刀",
     zhTW: "無想的一刀",
     pronunciationJa: "むそうのひとたち",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     variants: {
-      ja: [ "無相の一太刀", "無双の一太刀" ],
-      zhCN: [ "五香的一刀" ],
-      zhTW: [ "五香的一刀" ],
+      ja: ["無相の一太刀", "無双の一太刀"],
+      zhCN: ["五香的一刀"],
+      zhTW: ["五香的一刀"],
     },
   },
   {
@@ -380,7 +380,7 @@ export default [
     zhCN: "雷电五传",
     zhTW: "雷電五傳",
     pronunciationJa: "らいでんごかでん",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     notes: "稲妻の刀鍛冶の流派5つを指す。英語版ではローマ字表記そのままのため、five schools of the craft という注釈が付く場合がある",
   },
   {
@@ -389,7 +389,7 @@ export default [
     zhCN: "天目流",
     zhTW: "天目流",
     pronunciationJa: "あめのまりゅう",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     notes: "雷電五箇伝の1つ",
   },
   {
@@ -398,7 +398,7 @@ export default [
     zhCN: "雷之三重巴",
     zhTW: "雷之三重巴",
     pronunciationJa: "かみなりのみつどもえ",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "perch",
@@ -406,21 +406,21 @@ export default [
     zhCN: "栖木",
     zhTW: "棲木",
     pronunciationJa: "とまりぎ",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Maushiro",
     ja: "マウシロ",
     zhCN: "木簧笛",
     zhTW: "木簧笛",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Sunchildren",
     ja: "太陽の子",
     zhCN: "太阳之子",
     zhTW: "太陽之子",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     notes: "「パエトーン」とルビが振られており同義",
     notesEn: "This word is used with a ruby \"Phaethons\", so Sunchildren and Phaethons are same meaning.",
   },
@@ -429,17 +429,17 @@ export default [
     ja: "パエトーン",
     zhCN: "法厄同",
     zhTW: "法厄同",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     notes: "「太陽の子」に対して「パエトーン」とルビが振られており同義",
     notesEn: "This word is used as a ruby for \"Sunchildren\", so Sunchildren and Phaethons are same meaning.",
   },
   {
     en: "Youkai powers",
-    ja: "妖力",  // notes: 八重神子のキャラクターストーリー4や綺良々のボイス「神の目」について…で語られている
+    ja: "妖力", // notes: 八重神子のキャラクターストーリー4や綺良々のボイス「神の目」について…で語られている
     zhCN: "妖力",
     zhTW: "妖力",
     pronunciationJa: "ようりょく",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
 
   //
@@ -450,7 +450,7 @@ export default [
     ja: "学派 / 学院",
     zhCN: "学派 / 学院",
     zhTW: "學派 / 學院",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "英語版では学派も学院も区別されずに Darshan と呼ばれているようである。原義はサンスクリット語で (特に聖人や神像などを) 見ること",
   },
   {
@@ -458,14 +458,14 @@ export default [
     ja: "六大学派",
     zhCN: "六大学派",
     zhTW: "六大學派",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Amurta",
     ja: "生論派 / アムリタ学院",
     zhCN: "生论派 / 阿弥利多学院",
     zhTW: "生論派 / 阿彌利多學院",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "英語版では「生論派」と「アムリタ学院」は区別されていないようである。\"Amurta Darshan\" と Darshan (学派 / 学院) を付けて表記される場合もある",
   },
   {
@@ -473,7 +473,7 @@ export default [
     ja: "明論派 / ルタワヒスト学院",
     zhCN: "明论派 / 梨多梵谛学院",
     zhTW: "明論派 / 梨多梵諦學院",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "英語版では「明論派」と「ルタワヒスト学院」は区別されていないようである。\"Rtawahist Darshan\" と Darshan (学派 / 学院) を付けて表記される場合もある",
   },
   {
@@ -481,7 +481,7 @@ export default [
     ja: "素論派 / スパンタマッド学院",
     zhCN: "素论派 / 悉般多摩学院",
     zhTW: "素論派 / 悉般多摩學院",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "英語版では「素論派」と「スパンタマッド学院」は区別されていないようである。\"Spantamad Darshan\" と Darshan (学派 / 学院) を付けて表記される場合もあると思われる",
   },
   {
@@ -489,7 +489,7 @@ export default [
     ja: "ダリオッシュ",
     zhCN: "游学者", // TODO: Need check
     zhTW: "遊學者", // TODO: Need check
-    tags: [ "sumeru", "title" ],
+    tags: ["sumeru", "title"],
     notes: "遊学者を意味する言葉。スメール教令院の素論派に多いとされる",
   },
   {
@@ -497,7 +497,7 @@ export default [
     ja: "知論派 / ハルヴァタット学院",
     zhCN: "知论派 / 室罗婆耽学院",
     zhTW: "知論派 / 室羅婆耽學院",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "英語版では「知論派」と「ハルヴァタット学院」は区別されていないようである。\"Haravatat Darshan\" と Darshan (学派 / 学院) を付けて表記される場合もあると思われる",
   },
   {
@@ -505,7 +505,7 @@ export default [
     ja: "因論派 / ヴァフマナ学院",
     zhCN: "因论派 / 伐护末那学院",
     zhTW: "因論派 / 伐護末那學院",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "英語版では「因論派」と「ヴァフマナ学院」は区別されていないようである。\"Vahumana Darshan\" と Darshan (学派 / 学院) を付けて表記される場合もあると思われる",
   },
   {
@@ -513,7 +513,7 @@ export default [
     ja: "妙論派 / クシャレワー学院",
     zhCN: "妙论派 / 刹诃伐罗学院",
     zhTW: "妙論派 / 剎訶伐羅學院",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "英語版では「妙論派」と「クシャレワー学院」は区別されていないようである。\"Kshahrewar Darshan\" と Darshan (学派 / 学院) を付けて表記される場合もあると思われる",
   },
   {
@@ -521,49 +521,49 @@ export default [
     ja: "アーカーシャ",
     zhCN: "虚空",
     zhTW: "虛空",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Akasha Terminal",
     ja: "アーカーシャ端末",
     zhCN: "虚空终端",
     zhTW: "虛空終端",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Neo Akasha Terminal",
     ja: "新型アーカーシャ端末",
     zhCN: "新型虚空终端",
     zhTW: "新型虛空終端",
-    tags: [ "object", "sumeru" ],
+    tags: ["object", "sumeru"],
   },
   {
     en: "Mahamata",
     ja: "教令官",
     zhCN: "教令官",
     zhTW: "教令官",
-    tags: [ "title", "sumeru" ],
+    tags: ["title", "sumeru"],
   },
   {
     en: "Spirit Borneol",
     ja: "パラハァム",
     zhCN: "灵酚香",
     zhTW: "靈酚香",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Satyavada Life",
     ja: "サティアワダライフ",
     zhCN: "林居狂语期",
     zhTW: "林居狂語期",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Paripurna Life",
     ja: "パリプーナライフ",
     zhCN: "寂静圆满期",
     zhTW: "寂靜圓滿期",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Sabzeruz Festival",
@@ -572,7 +572,7 @@ export default [
     zhTW: "花神誕日 / 花神誕祭",
     pronunciationJa: "かしんたんじつ / かしんたんさい",
     notes: "英語版では両者は区別されていないように思われる",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "samsara cycle",
@@ -581,7 +581,7 @@ export default [
     zhTW: "輪迴",
     pronunciationJa: "りんね",
     notes: "現実の仏教・ジャイナ教における「輪廻」も \"Saṃsāra\" と呼ばれる",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Jnagarbha Day",
@@ -589,7 +589,7 @@ export default [
     zhCN: "识藏日",
     zhTW: "識藏日",
     pronunciationJa: "ジュニャーナガルバのひ",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Knowledge Capsule / Canned Knowledge",
@@ -597,7 +597,7 @@ export default [
     zhCN: "罐装知识",
     zhTW: "罐裝知識",
     pronunciationJa: "かんづめちしき",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Divine Knowledge Capsule",
@@ -605,28 +605,28 @@ export default [
     zhCN: "神明罐装知识",
     zhTW: "神明罐裝知識",
     pronunciationJa: "かみのかんづめちしき",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Grand Conservator",
     ja: "グランドキュレーター",
     zhCN: "大掌书",
     zhTW: "大掌書",
-    tags: [ "title", "sumeru" ],
+    tags: ["title", "sumeru"],
   },
   {
     en: "Dastur",
     ja: "ダステア",
     zhCN: "陀裟多",
     zhTW: "陀裟多",
-    tags: [ "title", "sumeru" ],
+    tags: ["title", "sumeru"],
   },
   {
     en: "Dev",
     ja: "ディフ",
     zhCN: "迪弗",
     zhTW: "迪弗",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "スメールの言葉で、「魔物」を指す",
   },
   // ▼▼ Aranaras' language ▼▼
@@ -635,7 +635,7 @@ export default [
     ja: "ナラ",
     zhCN: "那菈",
     zhTW: "那菈",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アランナラの言葉で「人」",
     pinyins: [{ char: "菈", pron: "la1" }],
     zhuyins: [{ char: "菈", pron: "ㄌㄚ" }],
@@ -645,14 +645,14 @@ export default [
     ja: "ウツァヴ祭",
     zhCN: "无忧节",
     zhTW: "無憂節",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Big Iron Chunks",
     ja: "大鉄塊",
     zhCN: "大铁块",
     zhTW: "大鐵塊",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アランナラの言葉で遺跡機械のこと",
   },
   {
@@ -660,7 +660,7 @@ export default [
     ja: "マラーナ",
     zhCN: "无留陀",
     zhTW: "無留陀",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アランナラの言葉で死域のこと",
   },
   {
@@ -668,7 +668,7 @@ export default [
     ja: "ヴァーナ",
     zhCN: "桓那",
     zhTW: "桓那",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アランナラの言葉で「森」",
     pinyins: [{ char: "桓", pron: "huan2" }],
     zhuyins: [{ char: "桓", pron: "ㄏㄨㄢˊ" }],
@@ -678,7 +678,7 @@ export default [
     ja: "ワルカ",
     zhCN: "巴螺迦",
     zhTW: "巴螺迦",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アランナラの言葉で「砂」",
   },
   {
@@ -686,7 +686,7 @@ export default [
     ja: "アランラカラリ",
     zhCN: "兰迦拉梨",
     zhTW: "蘭迦拉梨",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アランナラの持つ技",
   },
   // ▲▲ Aranaras' language ▲▲
@@ -696,7 +696,7 @@ export default [
     zhCN: "雨林",
     zhTW: "雨林",
     pronunciationJa: "うりん",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "砂漠に対して、スメール東部の雨林エリアや、そこに住んでいる、または出身の人間を示す",
     examples: [{
       en: "Besides, who knows how the people in the rainforest will treat her?",
@@ -712,7 +712,7 @@ export default [
     ja: "グラマパラ",
     zhCN: "守村人",
     zhTW: "守村人",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アアル村に追放された、精神に異常をきたした学者のこと",
   },
   {
@@ -720,21 +720,21 @@ export default [
     ja: "大マッハマシン",
     zhCN: "大风机关",
     zhTW: "大風機關",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Gurabad",
     ja: "ジュラバド",
     zhCN: "居尔城",
     zhTW: "居爾城",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "the Hive",
     ja: "蜂の巣",
     zhCN: "蜂巢",
     zhTW: "蜂巢",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アルハイゼンの伝説任務で、シラージが構築した集団",
   },
   {
@@ -742,7 +742,7 @@ export default [
     ja: "ハイブマインド",
     zhCN: "集群意识",
     zhTW: "集群意識",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アルハイゼンの伝説任務で、シラージが開発した仕組み",
   },
   {
@@ -750,7 +750,7 @@ export default [
     ja: "希望の壁",
     zhCN: "希望之壁",
     zhTW: "希望之壁",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "ディシアが孤児院に寄付した資金に付けた名前",
   },
   {
@@ -759,7 +759,7 @@ export default [
     zhCN: "焚真之天象",
     zhTW: "焚真之天象",
     pronunciationJa: "ふんしんのてんしょう",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "甘露花海の万種母樹の上空にできた、トゥニギの黒淵と繋がっている巨大な穴",
   },
   {
@@ -768,7 +768,7 @@ export default [
     zhCN: "甘露 / 甘露活水",
     zhTW: "甘露 / 甘露活水",
     pronunciationJa: "かんろ / かんろかっすい",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Azosite",
@@ -776,7 +776,7 @@ export default [
     zhCN: "阿索斯物质",
     zhTW: "阿索斯物質",
     pronunciationJa: "アゾスぶっしつ",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
   },
   {
     en: "Rite of Chinvat",
@@ -784,7 +784,7 @@ export default [
     zhCN: "离渡之仪",
     zhTW: "離渡之儀",
     pronunciationJa: "チンワトのぎ",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "世界任務「善悪のクヴァレナ」で執り行う、トゥニギの黒淵から万種母樹内部への道を開くための儀式",
   },
   {
@@ -793,7 +793,7 @@ export default [
     zhCN: "祭水之仪",
     zhTW: "祭水之儀",
     pronunciationJa: "アブゾーアのぎ",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "世界任務「善悪のクヴァレナ」で執り行う、焚真の天象を閉じるための儀式",
   },
 
@@ -806,7 +806,7 @@ export default [
     zhCN: "律偿混能",
     zhTW: "律償混能",
     pronunciationJa: "りっしょうこんごうエネルギー",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "serial disappearances of young women",
@@ -814,7 +814,7 @@ export default [
     zhCN: "少女连环失踪案",
     zhTW: "少女連環失蹤案",
     pronunciationJa: "れんぞくしょうじょしっそうじけん",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     // related: [ "prelude-of-blancheur-and-noirceur", "as-light-rain-falls-without-reason" ]
   },
   {
@@ -823,14 +823,14 @@ export default [
     zhCN: "原始胎海之水",
     zhTW: "原始胎海之水",
     pronunciationJa: "げんしたいかいのみず",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Sinthe",
     ja: "ロシ",
     zhCN: "乐斯",
     zhTW: "樂斯",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     notes: "かつてポワソン町で流行った、麻薬のような飲み物",
   },
   {
@@ -839,7 +839,7 @@ export default [
     zhCN: "人间百态",
     zhTW: "人間百態",
     pronunciationJa: "じんせいいろいろ",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     notes: "スチームバード新聞の読者投稿コーナー。フォンテーヌの評判任務はここに投稿されたものが依頼となっている。",
   },
   {
@@ -848,7 +848,7 @@ export default [
     zhCN: "揭示之书",
     zhTW: "揭示之書",
     pronunciationJa: "けいじのしょ",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Looking Glass",
@@ -856,7 +856,7 @@ export default [
     zhCN: "谜镜",
     zhTW: "謎鏡",
     pronunciationJa: "なぞのかがみ",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "world-formula",
@@ -864,7 +864,7 @@ export default [
     zhCN: "世界式",
     zhTW: "世界式",
     pronunciationJa: "せかいしき",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "the Sponsian",
@@ -872,14 +872,14 @@ export default [
     zhCN: "斯彭西安号",
     zhTW: "斯彭西安號",
     pronunciationJa: "スポンジアンごう",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "Remuria",
     ja: "レムリア",
     zhCN: "雷穆利亚",
     zhTW: "雷穆利亞",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
 
   //
@@ -891,7 +891,7 @@ export default [
     zhCN: "归火圣夜巡礼",
     zhTW: "歸火聖夜巡禮",
     pronunciationJa: "きかせいやのじゅんれい",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "\"Night Warden Wars\"",
@@ -899,23 +899,23 @@ export default [
     zhCN: "巡夜者战争",
     zhTW: "巡夜者戰爭",
     pronunciationJa: "よじゅんしゃのせんそう",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
-    en: "Night Wars",  // Notes:【原神】ストーリームービー「夜明け前」の字幕で確認
+    en: "Night Wars", // Notes:【原神】ストーリームービー「夜明け前」の字幕で確認
     ja: "夜猟者の戦争",
     zhCN: "狩夜者战争",
     zhTW: "狩夜者戰爭",
     pronunciationJa: "やりょうしゃのせんそう",
-    tags: [ "natlan" ],
+    tags: ["natlan"],
   },
   {
     en: "Ode of Resurrection",
     ja: "反魂の詩",
     zhCN: "还魂诗",
     zhTW: "還魂詩",
-    pronunciationJa: "はんごんのうた",  // Notes:【原神】ストーリームービー「夜明け前」のボイスで確認
-    tags: [ "natlan" ],
+    pronunciationJa: "はんごんのうた", // Notes:【原神】ストーリームービー「夜明け前」のボイスで確認
+    tags: ["natlan"],
   },
 
   //
@@ -926,7 +926,7 @@ export default [
     ja: "執行官 / ファトゥス",
     zhCN: "执行官",
     zhTW: "執行官",
-    tags: [ "fatui", "title" ],
+    tags: ["fatui", "title"],
     notes: "ファデュイの執行官を指す。",
     examples: [{
       en: "Eighth of the Fatui Harbingers",
@@ -940,7 +940,7 @@ export default [
     ja: "炎水",
     zhCN: "火水",
     zhTW: "火水",
-    tags: [ "snezhnaya" ],
+    tags: ["snezhnaya"],
   },
 
   //
@@ -952,14 +952,14 @@ export default [
     zhCN: "命运的织机",
     zhTW: "命運的織機",
     pronunciationJa: "うんめいのしょっき",
-    tags: [ "khaenriah" ],
+    tags: ["khaenriah"],
   },
   {
     en: "Inteyvat",
     ja: "インテイワット",
     zhCN: "因提瓦特",
     zhTW: "因提瓦特",
-    tags: [ "khaenriah" ],
+    tags: ["khaenriah"],
   },
   {
     en: "curse of immortality",
@@ -967,7 +967,7 @@ export default [
     zhCN: "不死诅咒",
     zhTW: "不死詛咒",
     notes: "ダインスレイヴなど一部のカーンルイア人が掛けられた呪い",
-    tags: [ "khaenriah" ],
+    tags: ["khaenriah"],
   },
 
   //
@@ -998,6 +998,6 @@ export default [
     zhCN: "魔水",
     zhTW: "魔水",
     pronunciationJa: "ますい",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 ] as const satisfies SourceWord[];

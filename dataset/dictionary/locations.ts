@@ -9,7 +9,7 @@ export default [
     ja: "テイワット",
     zhCN: "提瓦特",
     zhTW: "提瓦特",
-    tags: [ "location" ],
+    tags: ["location"],
   },
   {
     en: "Celestia",
@@ -17,7 +17,7 @@ export default [
     zhCN: "天空岛",
     zhTW: "天空島",
     pronunciationJa: "てんくうのしま",
-    tags: [ "location" ],
+    tags: ["location"],
   },
 
   //
@@ -28,10 +28,10 @@ export default [
     ja: "モンド",
     zhCN: "蒙德",
     zhTW: "蒙德",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
     notes: "「モンド城」も単に Mondstadt と表現される。(「城」の意味が省略されている。)",
     variants: {
-      ja: [ "モンド城" ],
+      ja: ["モンド城"],
     },
   },
   {
@@ -57,7 +57,7 @@ export default [
     zhCN: "坠星山谷",
     zhTW: "墜星山谷",
     pronunciationJa: "ほしおちのたに",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Stormbearer Point",
@@ -65,7 +65,7 @@ export default [
     zhCN: "望风角",
     zhTW: "望風角",
     pronunciationJa: "ぼうふうかいかく",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Stormbearer Mountains",
@@ -73,7 +73,7 @@ export default [
     zhCN: "望风山地",
     zhTW: "望風山地",
     pronunciationJa: "ぼうふうさんち",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Starfell Lake",
@@ -81,7 +81,7 @@ export default [
     zhCN: "星落湖",
     zhTW: "星落湖",
     pronunciationJa: "ほしおとしのみずうみ",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Whispering Woods",
@@ -89,7 +89,7 @@ export default [
     zhCN: "低语森林",
     zhTW: "低語森林",
     pronunciationJa: "ささやきのもり",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Cider Lake",
@@ -97,7 +97,7 @@ export default [
     zhCN: "果酒湖",
     zhTW: "果酒湖",
     pronunciationJa: "シードルこ",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Starsnatch Cliff",
@@ -105,7 +105,7 @@ export default [
     zhCN: "摘星崖",
     zhTW: "摘星崖",
     pronunciationJa: "ほしひろいのがけ",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Thousand Winds Temple",
@@ -113,7 +113,7 @@ export default [
     zhCN: "千风神殿",
     zhTW: "千風神殿",
     pronunciationJa: "せんぷうのしんでん",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
 
   {
@@ -122,7 +122,7 @@ export default [
     zhCN: "风啸山坡",
     zhTW: "風嘯山坡",
     pronunciationJa: "かぜうなりのおか",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Windrise",
@@ -130,7 +130,7 @@ export default [
     zhCN: "风起地",
     zhTW: "風起地",
     pronunciationJa: "かぜたちのち",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Falcon Coast",
@@ -138,7 +138,7 @@ export default [
     zhCN: "鹰翔海滩",
     zhTW: "鷹翔海灘",
     pronunciationJa: "たかとびのはま",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Dadaupa Gorge",
@@ -146,7 +146,7 @@ export default [
     zhCN: "达达乌帕谷",
     zhTW: "達達烏帕谷",
     pronunciationJa: "ダダウパのたに",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Cape Oath",
@@ -154,7 +154,7 @@ export default [
     zhCN: "誓言岬",
     zhTW: "誓言岬",
     pronunciationJa: "ちかいのみさき",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
     pinyins: [{ char: "岬", pron: "jia3" }],
     zhuyins: [{ char: "岬", pron: "ㄐㄧㄚˇ" }],
   },
@@ -165,7 +165,7 @@ export default [
     zhCN: "苍风高地",
     zhTW: "蒼風高地",
     pronunciationJa: "そうふうのこうち",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Springvale",
@@ -173,14 +173,14 @@ export default [
     zhCN: "清泉镇",
     zhTW: "清泉鎮",
     pronunciationJa: "きよいずみちょう",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Dawn Winery",
     ja: "アカツキワイナリー",
     zhCN: "晨曦酒庄",
     zhTW: "晨曦酒莊",
-    tags: [ "mondstadt", "location", "organization" ],
+    tags: ["mondstadt", "location", "organization"],
   },
   {
     en: "Wolvendom",
@@ -188,7 +188,7 @@ export default [
     zhCN: "奔狼岭",
     zhTW: "奔狼嶺",
     pronunciationJa: "ほうろうりょう",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Drunkard Gorge",
@@ -196,7 +196,7 @@ export default [
     zhCN: "醉汉峡",
     zhTW: "醉漢峽",
     pronunciationJa: "すいかんきょう",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
 
   {
@@ -205,7 +205,7 @@ export default [
     zhCN: "明冠山地",
     zhTW: "明冠山地",
     pronunciationJa: "めいかんさんち",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Brightcrown Canyon",
@@ -213,7 +213,7 @@ export default [
     zhCN: "明冠峡",
     zhTW: "明冠峽",
     pronunciationJa: "めいかんきょうこく",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Stormterror's Lair",
@@ -221,14 +221,14 @@ export default [
     zhCN: "风龙废墟",
     zhTW: "風龍廢墟",
     pronunciationJa: "ふうりゅうはいきょ",
-    tags: [ "mondstadt", "location", "domain" ],
+    tags: ["mondstadt", "location", "domain"],
   },
   {
     en: "Dragonspine",
     ja: "ドラゴンスパイン",
     zhCN: "龙脊雪山",
     zhTW: "龍脊雪山",
-    tags: [ "dragonspine", "location" ],
+    tags: ["dragonspine", "location"],
   },
   {
     en: "Snow-Covered Path",
@@ -236,7 +236,7 @@ export default [
     zhCN: "覆雪之路",
     zhTW: "覆雪之路",
     pronunciationJa: "せきせつのみち",
-    tags: [ "dragonspine", "location" ],
+    tags: ["dragonspine", "location"],
   },
   {
     en: "Entombed City - Ancient Palace",
@@ -244,7 +244,7 @@ export default [
     zhCN: "雪葬之都·旧宫",
     zhTW: "雪葬之都·舊宮",
     pronunciationJa: "せっそうのみやこ・きゅうぐう",
-    tags: [ "dragonspine", "location" ],
+    tags: ["dragonspine", "location"],
   },
   {
     en: "Skyfrost Nail",
@@ -252,7 +252,7 @@ export default [
     zhCN: "寒天之钉",
     zhTW: "寒天之釘",
     pronunciationJa: "さむぞらのくぎ",
-    tags: [ "dragonspine", "location" ],
+    tags: ["dragonspine", "location"],
   },
   {
     en: "Starglow Cavern",
@@ -260,7 +260,7 @@ export default [
     zhCN: "星荧洞窟",
     zhTW: "星熒洞窟",
     pronunciationJa: "ほしほたるのどうくつ",
-    tags: [ "dragonspine", "location" ],
+    tags: ["dragonspine", "location"],
   },
   {
     en: "Wyrmrest Valley",
@@ -268,7 +268,7 @@ export default [
     zhCN: "眠龙谷",
     zhTW: "眠龍谷",
     pronunciationJa: "りゅうみんのたに",
-    tags: [ "dragonspine", "location" ],
+    tags: ["dragonspine", "location"],
   },
   {
     en: "Entombed City - Outskirts",
@@ -276,21 +276,21 @@ export default [
     zhCN: "雪葬之都·近郊",
     zhTW: "雪葬之都·近郊",
     pronunciationJa: "せっそうのみやこ・きんこう", // Source: https://twitter.com/Genshin_7/status/1337370367535411202
-    tags: [ "dragonspine", "location" ],
+    tags: ["dragonspine", "location"],
   },
   {
     en: "Millhaven",
     ja: "ミルハーヴェン",
     zhCN: "风车镇",
     zhTW: "風車鎮",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Dornman Port",
     ja: "ドーンマンポート / 荊夫港",
     zhCN: "荆夫港",
     zhTW: "荊夫港",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
     notes: "日本語版ではドーンマンポート (モンド城外のジョーンズが言及) と荊夫港 (千風の神殿南のヘンリーモートンが言及) と表記揺れがある。",
   },
   {
@@ -299,7 +299,7 @@ export default [
     zhCN: "疗养院旧址",
     zhTW: "療養院舊址",
     pronunciationJa: "りょうようじょあとち",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Windrest Peak",
@@ -307,7 +307,7 @@ export default [
     zhCN: "风息山",
     zhTW: "風息山",
     pronunciationJa: "かぜやみのやま",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
 
   {
@@ -316,7 +316,7 @@ export default [
     zhCN: "泉之境",
     zhTW: "泉之境",
     pronunciationJa: "いずみのさかい",
-    tags: [ "location" ],
+    tags: ["location"],
     notes: "モンドの冒険者スタンレーがかつて訪れたという地域",
   },
   {
@@ -325,7 +325,7 @@ export default [
     zhCN: "马斯克礁",
     zhTW: "馬斯克礁",
     pronunciationJa: "マスクしょう",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   //
   // Temple of Space
@@ -336,7 +336,7 @@ export default [
     zhCN: "切片轄域·陶",
     zhTW: "切片轄域·陶",
     pronunciationJa: "だんぺんりょういきタウ",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Temple of Space",
@@ -344,7 +344,7 @@ export default [
     zhCN: "空之神殿",
     zhTW: "空之神殿",
     pronunciationJa: "くうのしんでん",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Path of the Forgotten World",
@@ -352,7 +352,7 @@ export default [
     zhCN: "遗世之路",
     zhTW: "遺世之路",
     pronunciationJa: "わすれられたせかいへのみち",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Pillar Haill Central Zone",
@@ -360,7 +360,7 @@ export default [
     zhCN: "柱殿中央区",
     zhTW: "柱殿中央區",
     pronunciationJa: "せんちゅうちゅうおうえりあ",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Mahavaipulya Chamber",
@@ -368,7 +368,7 @@ export default [
     zhCN: "大方广",
     zhTW: "大方廣",
     pronunciationJa: "たいほうこう",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Desert Pavilion",
@@ -376,7 +376,7 @@ export default [
     zhCN: "沙上楼阁",
     zhTW: "砂上樓閣",
     pronunciationJa: "さじょうのろうかく",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Luyang Academy",
@@ -384,7 +384,7 @@ export default [
     zhCN: "麓阳书院",
     zhTW: "麓陽書院",
     pronunciationJa: "ろようしょいん",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Apathic Interval",
@@ -392,7 +392,7 @@ export default [
     zhCN: "无想之间",
     zhTW: "無想之間",
     pronunciationJa: "むそうのま",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
   {
     en: "Cage of Suchness",
@@ -400,7 +400,7 @@ export default [
     zhCN: "非有非无之笼",
     zhTW: "非有非無之籠",
     pronunciationJa: "ひうひむのおり",
-    tags: [ "mondstadt", "location" ],
+    tags: ["mondstadt", "location"],
   },
 
   //
@@ -412,9 +412,9 @@ export default [
     zhCN: "璃月",
     zhTW: "璃月",
     pronunciationJa: "リーユェ",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     variants: {
-      ja: [ "リーユエ", "離月" ],
+      ja: ["リーユエ", "離月"],
     },
   },
   {
@@ -423,9 +423,9 @@ export default [
     zhCN: "璃月港",
     zhTW: "璃月港",
     pronunciationJa: "リーユェこう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     variants: {
-      ja: [ "リーユエこう" ],
+      ja: ["リーユエこう"],
     },
   },
   {
@@ -435,7 +435,7 @@ export default [
     zhTW: "琅玕",
     notes: "層岩巨淵の位置に、かつて存在していた国",
     pronunciationJa: "ろうかん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Feiyun Slope",
@@ -443,7 +443,7 @@ export default [
     zhCN: "绯云坡",
     zhTW: "緋雲坡",
     pronunciationJa: "ひうんのおか",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Chihu Rock",
@@ -453,7 +453,7 @@ export default [
     notes: "中国語の「螭虎岩」は古い時代の表記で、現在は簡略化されて「吃虎岩」と表記されるようになったという設定",
     notesZh: "此地曾名为螭虎岩，但随着时间流逝百姓将此地简化为了吃虎岩。特此说明。",
     pronunciationJa: "ちこがん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     pinyins: [{ char: "螭", pron: "chi1" }],
     zhuyins: [{ char: "螭", pron: "ㄔ" }],
   },
@@ -463,7 +463,7 @@ export default [
     zhCN: "群玉阁",
     zhTW: "群玉閣",
     pronunciationJa: "ぐんぎょくかく",
-    tags: [ "liyue", "location", "facility" ],
+    tags: ["liyue", "location", "facility"],
   },
   {
     en: "Blackcliff Forge",
@@ -471,14 +471,14 @@ export default [
     zhCN: "黑岩厂",
     zhTW: "黑巖廠",
     pronunciationJa: "こくがんじょう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Pearl Galley",
     ja: "珠鈿舫",
     zhCN: "珠钿舫",
     zhTW: "珠鈿舫",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     pinyins: [{ char: "钿", pron: "dian4" }, { char: "舫", pron: "fang3" }],
     zhuyins: [{ char: "鈿", pron: "ㄉㄧㄢˋ" }, { char: "舫", pron: "ㄈㄤˇ" }],
   },
@@ -488,7 +488,7 @@ export default [
     zhCN: "黄金屋",
     zhTW: "黃金屋",
     pronunciationJa: "おうごんや",
-    tags: [ "liyue", "location", "domain", "facility" ],
+    tags: ["liyue", "location", "domain", "facility"],
   },
 
   {
@@ -497,7 +497,7 @@ export default [
     zhCN: "璃沙郊",
     zhTW: "璃沙郊",
     pronunciationJa: "りしゃこう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Mt. Tianheng",
@@ -505,7 +505,7 @@ export default [
     zhCN: "天衡山",
     zhTW: "天衡山",
     pronunciationJa: "てんこうざん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Qingxu Pool",
@@ -513,7 +513,7 @@ export default [
     zhCN: "青墟浦",
     zhTW: "青墟浦",
     pronunciationJa: "せいきょうら",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Lingju Pass",
@@ -521,7 +521,7 @@ export default [
     zhCN: "灵矩关",
     zhTW: "靈矩關",
     pronunciationJa: "れいくかん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Dunyu Ruins",
@@ -529,7 +529,7 @@ export default [
     zhCN: "遁玉陵",
     zhTW: "遁玉陵",
     pronunciationJa: "とんぎょくのおか",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
 
   {
@@ -538,7 +538,7 @@ export default [
     zhCN: "琼玑野",
     zhTW: "瓊璣野",
     pronunciationJa: "けいきや",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Guili Plains",
@@ -546,7 +546,7 @@ export default [
     zhCN: "归离原",
     zhTW: "歸離原",
     pronunciationJa: "きりはら",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Mingyun Village",
@@ -554,7 +554,7 @@ export default [
     zhCN: "明蕴镇",
     zhTW: "明蘊鎮",
     pronunciationJa: "めいうんちょう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Yaoguang Shoal",
@@ -562,7 +562,7 @@ export default [
     zhCN: "瑶光滩",
     zhTW: "瑤光灘",
     pronunciationJa: "ようこうのはま",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Sal Terrae",
@@ -570,7 +570,7 @@ export default [
     zhCN: "地中之盐",
     zhTW: "地中之鹽",
     pronunciationJa: "ちちゅうのしお",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
 
   {
@@ -579,9 +579,9 @@ export default [
     zhCN: "珉林",
     zhTW: "珉林",
     pronunciationJa: "みんりん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     variants: {
-      ja: [ "びんりん" ],
+      ja: ["びんりん"],
     },
     pinyins: [{ char: "珉", pron: "min2" }],
     zhuyins: [{ char: "珉", pron: "ㄇㄧㄣˊ" }],
@@ -592,7 +592,7 @@ export default [
     zhCN: "渌华池",
     zhTW: "淥華池",
     pronunciationJa: "ろくかのいけ",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     pinyins: [{ char: "渌", pron: "lu4" }],
     zhuyins: [{ char: "淥", pron: "ㄌㄨˋ" }],
   },
@@ -602,7 +602,7 @@ export default [
     zhCN: "天遒谷",
     zhTW: "天遒谷",
     pronunciationJa: "てんきゅうのたに",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Cuijue Slope",
@@ -610,7 +610,7 @@ export default [
     zhCN: "翠玦坡",
     zhTW: "翠玦坡",
     pronunciationJa: "すいけつざか",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     pinyins: [{ char: "玦", pron: "jue2" }],
     zhuyins: [{ char: "玦", pron: "ㄐㄩㄝˊ" }],
   },
@@ -620,7 +620,7 @@ export default [
     zhCN: "绝云间",
     zhTW: "絕雲間",
     pronunciationJa: "ぜつうんのま",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Nantianmen",
@@ -628,7 +628,7 @@ export default [
     zhCN: "南天门",
     zhTW: "南天門",
     pronunciationJa: "なんてんもん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Mt. Hulao",
@@ -636,7 +636,7 @@ export default [
     zhCN: "琥牢山",
     zhTW: "琥牢山",
     pronunciationJa: "ころうざん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Qingyun Peak",
@@ -644,7 +644,7 @@ export default [
     zhCN: "庆云顶",
     zhTW: "慶雲頂",
     pronunciationJa: "けいうんちょう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Huaguang Stone Forest",
@@ -652,7 +652,7 @@ export default [
     zhCN: "华光林",
     zhTW: "華光林",
     pronunciationJa: "かこうのりん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Mt. Aocang",
@@ -660,7 +660,7 @@ export default [
     zhCN: "奥藏山",
     zhTW: "奧藏山",
     pronunciationJa: "おくぞうさん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     pinyins: [{ char: "藏", pron: "cang2" }],
     zhuyins: [{ char: "藏", pron: "ㄘㄤˊ" }],
   },
@@ -671,7 +671,7 @@ export default [
     zhCN: "碧水原",
     zhTW: "碧水原",
     pronunciationJa: "へきすいのはら",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Wangshu Inn",
@@ -679,7 +679,7 @@ export default [
     zhCN: "望舒客栈",
     zhTW: "望舒客棧",
     pronunciationJa: "ぼうじょりょかん",
-    tags: [ "liyue", "location", "facility" ],
+    tags: ["liyue", "location", "facility"],
   },
   {
     en: "Dihua Marsh",
@@ -687,7 +687,7 @@ export default [
     zhCN: "荻花洲",
     zhTW: "荻花洲",
     pronunciationJa: "てきかしゅう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     pinyins: [{ char: "荻", pron: "di2" }],
     zhuyins: [{ char: "荻", pron: "ㄉㄧˊ" }],
   },
@@ -697,7 +697,7 @@ export default [
     zhCN: "石门",
     zhTW: "石門",
     pronunciationJa: "せきもん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Wuwang Hill",
@@ -705,7 +705,7 @@ export default [
     zhCN: "无妄坡",
     zhTW: "無妄坡",
     pronunciationJa: "むぼうのおか",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Qingce Village",
@@ -713,7 +713,7 @@ export default [
     zhCN: "轻策庄",
     zhTW: "輕策莊",
     pronunciationJa: "けいさくそう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
 
   {
@@ -722,7 +722,7 @@ export default [
     zhCN: "云来海",
     zhTW: "雲來海",
     pronunciationJa: "うんらいのうみ",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Guyun Stone Forest",
@@ -730,7 +730,7 @@ export default [
     zhCN: "孤云阁",
     zhTW: "孤雲閣",
     pronunciationJa: "こうんかく",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
 
   {
@@ -739,7 +739,7 @@ export default [
     zhCN: "翘英庄",
     zhTW: "翹英莊",
     pronunciationJa: "ぎょうえいそう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Chenyu Vale",
@@ -747,7 +747,7 @@ export default [
     zhCN: "沉玉谷",
     zhTW: "沉玉谷",
     pronunciationJa: "ちんぎょくのたに", // TODO Need Check
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
 
   {
@@ -756,7 +756,7 @@ export default [
     zhCN: "层岩巨渊",
     zhTW: "層岩巨淵",
     pronunciationJa: "そうがんきょえん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     notes: "chasm は「チャズム」ではなく「キャズム」と発音することに注意。原義は「深い裂け目」",
   },
   {
@@ -765,7 +765,7 @@ export default [
     zhCN: "伏鳌谷",
     zhTW: "伏鰲谷",
     pronunciationJa: "ふごうのたに",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "The Surface",
@@ -773,7 +773,7 @@ export default [
     zhCN: "地面矿区",
     zhTW: "地面礦區",
     pronunciationJa: "ちじょうこうく",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "The Chasm's Maw",
@@ -781,7 +781,7 @@ export default [
     zhCN: "巨渊之口",
     zhTW: "巨淵之口",
     pronunciationJa: "きょえんほらぐち",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Cinnabar Cliff",
@@ -789,7 +789,7 @@ export default [
     zhCN: "丹砂崖",
     zhTW: "丹砂崖",
     pronunciationJa: "たんしゃがい",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Glaze Peak",
@@ -797,7 +797,7 @@ export default [
     zhCN: "琉璃峰",
     zhTW: "琉璃峰",
     pronunciationJa: "るりほう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Tiangong Gorge",
@@ -805,7 +805,7 @@ export default [
     zhCN: "天工峡",
     zhTW: "天工峽",
     pronunciationJa: "てんこうきょう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Lumberpick Valley",
@@ -813,7 +813,7 @@ export default [
     zhCN: "采樵谷",
     zhTW: "採樵谷",
     pronunciationJa: "さいしょうのたに",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "The Chasm: Underground Mines",
@@ -821,7 +821,7 @@ export default [
     zhCN: "层岩巨渊·地下矿区",
     zhTW: "層岩巨淵·地下礦區",
     pronunciationJa: "そうがんきょえん・ちかこうく",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Ad-Hoc Main Tunnel",
@@ -829,7 +829,7 @@ export default [
     zhCN: "临时主矿道",
     zhTW: "臨時主礦道",
     pronunciationJa: "りんじほんこう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "The Serpent's Cave",
@@ -837,7 +837,7 @@ export default [
     zhCN: "巨蛇岩洞",
     zhTW: "巨蛇巖洞",
     pronunciationJa: "きょじゃがんけつ",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "The Chasm: Main Mining Area",
@@ -845,7 +845,7 @@ export default [
     zhCN: "巨渊主矿区",
     zhTW: "巨淵主礦區",
     pronunciationJa: "きょえんしゅこうく",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Underground Waterway",
@@ -853,7 +853,7 @@ export default [
     zhCN: "地下水泽",
     zhTW: "地下水澤",
     pronunciationJa: "ちかしつげん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Stony Halls",
@@ -861,7 +861,7 @@ export default [
     zhCN: "崎岖石厅",
     zhTW: "崎嶇石廳",
     pronunciationJa: "けわしきせきどう",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Nameless Ruins",
@@ -869,7 +869,7 @@ export default [
     zhCN: "无名遗迹",
     zhTW: "無名遺蹟",
     pronunciationJa: "むめいいせき",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "The Glowing Narrows",
@@ -877,7 +877,7 @@ export default [
     zhCN: "荧光狭道",
     zhTW: "熒光狹道",
     pronunciationJa: "けいこうあいろ",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Yilong Wharf",
@@ -885,7 +885,7 @@ export default [
     zhCN: "遗珑埠",
     zhTW: "遺瓏埠",
     pronunciationJa: "いろうふ",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Mt. Mingyuan",
@@ -893,7 +893,7 @@ export default [
     zhCN: "暝垣山",
     zhTW: "暝垣山",
     pronunciationJa: "めいえんさん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Mt. Lingmeng",
@@ -901,14 +901,14 @@ export default [
     zhCN: "灵濛山",
     zhTW: "靈濛山",
     pronunciationJa: "れいもうさん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Wangshan Hall",
     ja: "王山庁",
     zhCN: "王山厅",
     zhTW: "王山廳",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
     notes: "霊濛山に存在する「古華派」の本拠地",
   },
   {
@@ -917,7 +917,7 @@ export default [
     zhCN: "宝玦口",
     zhTW: "寶玦口",
     pronunciationJa: "ほうけつのくち",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Chenlong Cleft",
@@ -925,7 +925,7 @@ export default [
     zhCN: "沉珑渊",
     zhTW: "沉瓏淵",
     pronunciationJa: "ちんろうえん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Lingshu Courtyard",
@@ -933,7 +933,7 @@ export default [
     zhCN: "灵枢庭",
     zhTW: "靈樞庭",
     pronunciationJa: "れいくのにわ",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Teatree Slope",
@@ -941,7 +941,7 @@ export default [
     zhCN: "古茶树坡",
     zhTW: "古茶樹坡",
     pronunciationJa: "ろうちゃじゅのおか",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Yaodie Valley",
@@ -949,7 +949,7 @@ export default [
     zhCN: "药蝶谷",
     zhTW: "藥蝶谷",
     pronunciationJa: "やくちょうのたに",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Chizhang Wall",
@@ -957,7 +957,7 @@ export default [
     zhCN: "赤璋城垣",
     zhTW: "赤璋城垣",
     pronunciationJa: "せきしょうのいしがき",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Chiwang Terrace",
@@ -965,7 +965,7 @@ export default [
     zhCN: "赤望台",
     zhTW: "赤望臺",
     pronunciationJa: "せきぼうだい",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Carp's Rest",
@@ -973,7 +973,7 @@ export default [
     zhCN: "锦落庭",
     zhTW: "錦落庭",
     pronunciationJa: "きんらくのにわ",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
   {
     en: "Mt. Xuanlian",
@@ -981,7 +981,7 @@ export default [
     zhCN: "悬练山",
     zhTW: "懸練山",
     pronunciationJa: "けんれんざん",
-    tags: [ "liyue", "location" ],
+    tags: ["liyue", "location"],
   },
 
   //
@@ -993,7 +993,7 @@ export default [
     zhCN: "稻妻",
     zhTW: "稻妻",
     pronunciationJa: "いなずま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Inazuman",
@@ -1001,7 +1001,7 @@ export default [
     zhCN: "稻妻人 / 稻妻的",
     zhTW: "稻妻人 / 稻妻的",
     pronunciationJa: "いなずまじん / いなずまの",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     notes: "元々 Inazuman は非公式にプレイヤーの間で使われる言葉であったが、その後トーマのキャラクター実戦紹介動画でこの語が使われ、公式な訳となった。現実の「○○人」を示す言葉の中には、Japanese や Chinese など複数形にはならないものもあるが、Inazuman は 複数形 Inazumans をとる。",
     examples: [
       {
@@ -1026,7 +1026,7 @@ export default [
     zhCN: "鸣神岛",
     zhTW: "鳴神島",
     pronunciationJa: "なるかみじま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Inazuma City",
@@ -1034,7 +1034,7 @@ export default [
     zhCN: "稻妻城",
     zhTW: "稻妻城",
     pronunciationJa: "いなずまじょう",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     notes: "英語版では「城」が \"City\" となっている。",
   },
   {
@@ -1043,7 +1043,7 @@ export default [
     zhCN: "绀田村",
     zhTW: "紺田村",
     pronunciationJa: "こんだむら",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     pinyins: [{ char: "绀", pron: "gan4" }],
     zhuyins: [{ char: "紺", pron: "ㄍㄢˋ" }],
   },
@@ -1053,7 +1053,7 @@ export default [
     zhCN: "白狐之野",
     zhTW: "白狐之野",
     pronunciationJa: "びゃっこのや",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Amakane Island",
@@ -1061,7 +1061,7 @@ export default [
     zhCN: "甘金岛",
     zhTW: "甘金島",
     pronunciationJa: "あまかねじま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Chinju Forest",
@@ -1069,7 +1069,7 @@ export default [
     zhCN: "镇守之森",
     zhTW: "鎮守之森",
     pronunciationJa: "ちんじゅのもり",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Mt. Yougou",
@@ -1077,7 +1077,7 @@ export default [
     zhCN: "影向山",
     zhTW: "影向山",
     pronunciationJa: "ようごうざん",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Kamisato Estate",
@@ -1085,7 +1085,7 @@ export default [
     zhCN: "神里屋敷",
     zhTW: "神里屋敷",
     pronunciationJa: "かみさとやしき",
-    tags: [ "inazuma", "location", "facility" ],
+    tags: ["inazuma", "location", "facility"],
   },
   {
     en: "Ritou",
@@ -1093,7 +1093,7 @@ export default [
     zhCN: "离岛",
     zhTW: "離島",
     pronunciationJa: "りとう",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Araumi",
@@ -1101,7 +1101,7 @@ export default [
     zhCN: "荒海",
     zhTW: "荒海",
     pronunciationJa: "あらうみ",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Jinren Island",
@@ -1109,7 +1109,7 @@ export default [
     zhCN: "刃连岛",
     zhTW: "刃連島",
     pronunciationJa: "じんれんじま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
 
   {
@@ -1118,7 +1118,7 @@ export default [
     zhCN: "神无冢",
     zhTW: "神無冢",
     pronunciationJa: "かんなづか",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Tatarasuna",
@@ -1126,7 +1126,7 @@ export default [
     zhCN: "踏鞴砂",
     zhTW: "踏鞴砂",
     pronunciationJa: "たたらすな",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     pinyins: [{ char: "鞴", pron: "bei4" }],
     zhuyins: [{ char: "鞴", pron: "ㄅㄟˋ" }],
   },
@@ -1136,7 +1136,7 @@ export default [
     zhCN: "御影炉心",
     zhTW: "御影爐心",
     pronunciationJa: "みかげろしん",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Kujou Encampment",
@@ -1144,7 +1144,7 @@ export default [
     zhCN: "九条阵屋",
     zhTW: "九條陣屋",
     pronunciationJa: "くじょうじんや",
-    tags: [ "inazuma", "location", "facility" ],
+    tags: ["inazuma", "location", "facility"],
   },
 
   {
@@ -1153,7 +1153,7 @@ export default [
     zhCN: "名椎滩",
     zhTW: "名椎灘",
     pronunciationJa: "なづちのはま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     pinyins: [{ char: "椎", pron: "zhui1" }],
     zhuyins: [{ char: "椎", pron: "ㄓㄨㄟ" }],
   },
@@ -1164,7 +1164,7 @@ export default [
     zhCN: "八酝岛",
     zhTW: "八醞島",
     pronunciationJa: "ヤシオリじま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     pinyins: [{ char: "酝", pron: "yun4" }],
     zhuyins: [{ char: "醞", pron: "ㄩㄣˋ" }],
   },
@@ -1174,9 +1174,9 @@ export default [
     zhCN: "无想刃狭间",
     zhTW: "無想刃狹間",
     pronunciationJa: "むそうじんはざま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     variants: {
-      ja: [ "無双刃狭間", "無相刃狭間" ],
+      ja: ["無双刃狭間", "無相刃狭間"],
     },
   },
   {
@@ -1185,7 +1185,7 @@ export default [
     zhCN: "藤兜砦",
     zhTW: "藤兜砦",
     pronunciationJa: "ふじとうとりで",
-    tags: [ "inazuma", "location", "facility" ],
+    tags: ["inazuma", "location", "facility"],
     pinyins: [{ char: "砦", pron: "zhai4" }],
     zhuyins: [{ char: "砦", pron: "ㄓㄞˋ" }],
   },
@@ -1195,7 +1195,7 @@ export default [
     zhCN: "无明砦",
     zhTW: "無明砦",
     pronunciationJa: "むみょうとりで",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     pinyins: [{ char: "砦", pron: "zhai4" }],
     zhuyins: [{ char: "砦", pron: "ㄓㄞˋ" }],
   },
@@ -1205,7 +1205,7 @@ export default [
     zhCN: "绯木村",
     zhTW: "緋木村",
     pronunciationJa: "ひぎむら",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Serpent's Head",
@@ -1213,7 +1213,7 @@ export default [
     zhCN: "蛇神之首",
     zhTW: "蛇神之首",
     pronunciationJa: "へびがみのくび",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Jakotsu Mine",
@@ -1221,7 +1221,7 @@ export default [
     zhCN: "蛇骨矿洞",
     zhTW: "蛇骨礦洞",
     pronunciationJa: "じゃこつこうこう",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
 
   {
@@ -1230,7 +1230,7 @@ export default [
     zhCN: "海祇岛",
     zhTW: "海祇島",
     pronunciationJa: "わたつみじま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     pinyins: [{ char: "祇", pron: "qi2" }],
     zhuyins: [{ char: "祇", pron: "ㄑㄧˊ" }],
   },
@@ -1240,7 +1240,7 @@ export default [
     zhCN: "珊瑚宫",
     zhTW: "珊瑚宮",
     pronunciationJa: "さんごのみや",
-    tags: [ "inazuma", "location", "facility" ],
+    tags: ["inazuma", "location", "facility"],
   },
   {
     en: "Bourou Village",
@@ -1248,7 +1248,7 @@ export default [
     zhCN: "望泷村",
     zhTW: "望瀧村",
     pronunciationJa: "ぼうろうむら",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Mouun Shrine",
@@ -1256,7 +1256,7 @@ export default [
     zhCN: "矇云神社",
     zhTW: "矇雲神社",
     pronunciationJa: "もううんじんじゃ",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Suigetsu Pool",
@@ -1264,7 +1264,7 @@ export default [
     zhCN: "水月池",
     zhTW: "水月池",
     pronunciationJa: "すいげつち",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
 
   {
@@ -1273,7 +1273,7 @@ export default [
     zhCN: "渊下宫",
     zhTW: "淵下宮",
     pronunciationJa: "えんかのみや",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "The Serpent's Bowels",
@@ -1281,7 +1281,7 @@ export default [
     zhCN: "蛇肠之道",
     zhTW: "蛇腸之道",
     pronunciationJa: "じゃちょうのみち",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "The Narrows",
@@ -1289,7 +1289,7 @@ export default [
     zhCN: "狭间之街",
     zhTW: "狹間之街",
     pronunciationJa: "はざまのまち",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Dainichi Mikoshi",
@@ -1297,7 +1297,7 @@ export default [
     zhCN: "大日御舆",
     zhTW: "大日御輿",
     pronunciationJa: "だいにちみこし",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Evernight Temple",
@@ -1305,7 +1305,7 @@ export default [
     zhCN: "常夜灵庙",
     zhTW: "常夜靈廟",
     pronunciationJa: "とこよれいびょう",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "The Serpent's Heart",
@@ -1313,7 +1313,7 @@ export default [
     zhCN: "蛇心之地",
     zhTW: "蛇心之地",
     pronunciationJa: "じゃしんのち",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Vishap Research Lab",
@@ -1321,7 +1321,7 @@ export default [
     zhCN: "龙蜥研究所",
     zhTW: "龍蜥研究所",
     pronunciationJa: "ヴィシャップけんきゅうじょ",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
 
   {
@@ -1330,7 +1330,7 @@ export default [
     zhCN: "清籁岛",
     zhTW: "清籟島",
     pronunciationJa: "セイライじま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Fort Hiraumi",
@@ -1338,7 +1338,7 @@ export default [
     zhCN: "平海砦",
     zhTW: "平海砦",
     pronunciationJa: "ひらうみとりで",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     pinyins: [{ char: "砦", pron: "zhai4" }],
     zhuyins: [{ char: "砦", pron: "ㄓㄞˋ" }],
   },
@@ -1348,9 +1348,9 @@ export default [
     zhCN: "越石村",
     zhTW: "越石村",
     pronunciationJa: "こせきむら",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     variants: {
-      ja: [ "こしこくむら" ],
+      ja: ["こしこくむら"],
     },
   },
   {
@@ -1359,7 +1359,7 @@ export default [
     zhCN: "「清籁丸」",
     zhTW: "「清籟丸」",
     pronunciationJa: "セイライまる",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Asase Shrine",
@@ -1367,7 +1367,7 @@ export default [
     zhCN: "浅濑神社",
     zhTW: "淺瀨神社",
     pronunciationJa: "あさせじんじゃ",
-    tags: [ "inazuma", "location", "facility" ],
+    tags: ["inazuma", "location", "facility"],
   },
   {
     en: "Amakumo Peak",
@@ -1377,7 +1377,7 @@ export default [
     pronunciationJa: "あまくもとうげ",
     pinyins: [{ char: "峠", pron: "qia3" }],
     zhuyins: [{ char: "峠", pron: "ㄑㄧㄚˇ" }],
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
 
   {
@@ -1386,7 +1386,7 @@ export default [
     zhCN: "鹤观",
     zhTW: "鶴觀",
     pronunciationJa: "つるみ",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Shirikoro Peak",
@@ -1394,7 +1394,7 @@ export default [
     zhCN: "知比山",
     zhTW: "知比山",
     pronunciationJa: "シリコロやま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Oina Beach",
@@ -1402,7 +1402,7 @@ export default [
     zhCN: "笈名海滨",
     zhTW: "笈名海濱",
     pronunciationJa: "オイナかいがん",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Chirai Shrine",
@@ -1410,7 +1410,7 @@ export default [
     zhCN: "千来神祠",
     zhTW: "千來神祠",
     pronunciationJa: "チライしゃでん",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Autake Plains",
@@ -1418,7 +1418,7 @@ export default [
     zhCN: "逢岳之野",
     zhTW: "逢嶽之野",
     pronunciationJa: "アウタケへいげん",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Mt. Kanna",
@@ -1426,7 +1426,7 @@ export default [
     zhCN: "菅名山",
     zhTW: "菅名山",
     pronunciationJa: "カンナざん",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
     pinyins: [{ char: "菅", pron: "jian1" }],
     zhuyins: [{ char: "菅", pron: "ㄐㄧㄢ" }],
   },
@@ -1436,7 +1436,7 @@ export default [
     zhCN: "茂知祭场",
     zhTW: "茂知祭場",
     pronunciationJa: "モシリさいじょう",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
   {
     en: "Wakukau Shoal",
@@ -1444,7 +1444,7 @@ export default [
     zhCN: "惑饲滩",
     zhTW: "惑飼灘",
     pronunciationJa: "ワクカウはま",
-    tags: [ "inazuma", "location" ],
+    tags: ["inazuma", "location"],
   },
 
   //
@@ -1455,7 +1455,7 @@ export default [
     ja: "スメール",
     zhCN: "须弥",
     zhTW: "須彌",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1463,35 +1463,35 @@ export default [
     ja: "スメールシティ",
     zhCN: "须弥城",
     zhTW: "須彌城",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Treasures Street",
     ja: "トレジャーストリート",
     zhCN: "宝商街",
     zhTW: "寶商街",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Grand Bazaar",
     ja: "グランドバザール",
     zhCN: "大巴扎",
     zhTW: "大巴扎",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Sanctuary of Surasthana",
     ja: "スラサタンナ聖処",
     zhCN: "净善宫",
     zhTW: "淨善宮",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Razan Garden",
     ja: "ラザンガーデン",
     zhCN: "寂静园",
     zhTW: "寂靜園",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1500,7 +1500,7 @@ export default [
     zhCN: "道成林",
     zhTW: "道成林",
     pronunciationJa: "アビディアのもり",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Gandharva Ville",
@@ -1508,9 +1508,9 @@ export default [
     zhCN: "化城郭",
     zhTW: "化城郭",
     pronunciationJa: "ガンダルヴァーむら",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     variants: {
-      ja: [ "ガンダルヴァ村" ],
+      ja: ["ガンダルヴァ村"],
     },
   },
   {
@@ -1519,7 +1519,7 @@ export default [
     zhCN: "香醉坡",
     zhTW: "香醉坡",
     pronunciationJa: "ガンダおか",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Chinvat Ravine",
@@ -1527,7 +1527,7 @@ export default [
     zhCN: "离渡谷",
     zhTW: "離渡谷",
     pronunciationJa: "チンワトきょうこく",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Yazadaha Pool",
@@ -1535,7 +1535,7 @@ export default [
     zhCN: "天臂池",
     zhTW: "天臂池",
     pronunciationJa: "ヤザダハいけ",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1544,7 +1544,7 @@ export default [
     zhCN: "阿陀河谷",
     zhTW: "阿陀河谷",
     pronunciationJa: "アルダラビかこく",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Port Ormos",
@@ -1552,7 +1552,7 @@ export default [
     zhCN: "奥摩斯港",
     zhTW: "奧摩斯港",
     pronunciationJa: "オルモスこう",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Vimara Village",
@@ -1560,7 +1560,7 @@ export default [
     zhCN: "维摩庄",
     zhTW: "維摩莊",
     pronunciationJa: "ヴィマラむら",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Devantaka Mountain",
@@ -1568,14 +1568,14 @@ export default [
     zhCN: "降诸魔山",
     zhTW: "降諸魔山",
     pronunciationJa: "デーヴァーンタカやま",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Dev's Cavern",
     ja: "ディフ旧窟",
     zhCN: "迪弗旧窟",
     zhTW: "迪弗舊窟",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1584,7 +1584,7 @@ export default [
     zhCN: "护世森",
     zhTW: "護世森",
     pronunciationJa: "ローカパーラみつりん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Mawtiyima Forest",
@@ -1592,14 +1592,14 @@ export default [
     zhCN: "无郁稠林",
     zhTW: "無鬱稠林",
     pronunciationJa: "マウティーマちゅうりん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "The Palace of Alcazarzaray",
     ja: "アルカサルザライパレス",
     zhCN: "卡萨扎莱宫",
     zhTW: "卡薩扎萊宮",
-    tags: [ "sumeru", "location", "facility" ],
+    tags: ["sumeru", "location", "facility"],
   },
   {
     en: "Chatrakam Cave",
@@ -1607,7 +1607,7 @@ export default [
     zhCN: "茸蕈窟",
     zhTW: "茸蕈窟",
     pronunciationJa: "チャトラカムどうくつ",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -1617,14 +1617,14 @@ export default [
     ja: "アシャヴァンレルム",
     zhCN: "善见地",
     zhTW: "善見地",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Pardis Dhyai",
     ja: "パルディスディアイ",
     zhCN: "禅那园",
     zhTW: "禪那園",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Yasna Monument",
@@ -1632,7 +1632,7 @@ export default [
     zhCN: "谒颂幽境",
     zhTW: "謁頌幽境",
     pronunciationJa: "ヤスナゆうきょう",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "谒", pron: "ye4" }],
     zhuyins: [{ char: "謁", pron: "ㄧㄝˋ" }],
   },
@@ -1642,7 +1642,7 @@ export default [
     zhCN: "水天丛林",
     zhTW: "水天叢林",
     pronunciationJa: "アパームそうりん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Ruins of Dahri",
@@ -1650,7 +1650,7 @@ export default [
     zhCN: "荼诃之座",
     zhTW: "荼訶之座",
     pronunciationJa: "ダーリいせき",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Caravan Ribat",
@@ -1658,7 +1658,7 @@ export default [
     zhCN: "喀万驿",
     zhTW: "喀萬驛",
     pronunciationJa: "キャラバンしゅくえき",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Grove of Dreams",
@@ -1666,7 +1666,7 @@ export default [
     zhCN: "梦景林莽",
     zhTW: "夢景林莽",
     pronunciationJa: "ゆめのはやし",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "The Rain's End",
@@ -1674,7 +1674,7 @@ export default [
     zhCN: "雨的尽头",
     zhTW: "雨的盡頭",
     pronunciationJa: "あめのはて",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1683,7 +1683,7 @@ export default [
     zhCN: "二净甸",
     zhTW: "二淨甸",
     pronunciationJa: "ヴィシュッダへんど",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Fane of Ashvattha",
@@ -1691,7 +1691,7 @@ export default [
     zhCN: "觉王之殿",
     zhTW: "覺王之殿",
     pronunciationJa: "アシュヴァッタしんでん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1699,7 +1699,7 @@ export default [
     ja: "ヴァナラーナ",
     zhCN: "桓那兰那",
     zhTW: "桓那蘭那",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "桓", pron: "huan2" }],
     zhuyins: [{ char: "桓", pron: "ㄏㄨㄢˊ" }],
   },
@@ -1708,7 +1708,7 @@ export default [
     ja: "マハヴァナラーナパナ",
     zhCN: "玛哈桓那兰那薜那",
     zhTW: "瑪哈桓那蘭那薜那",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "アランナラの言葉で、夢の中のヴァナラーナを指す",
     pinyins: [{ char: "桓", pron: "huan2" }],
     zhuyins: [{ char: "桓", pron: "ㄏㄨㄢˊ" }],
@@ -1720,14 +1720,14 @@ export default [
     zhCN: "失落的苗圃",
     zhTW: "失落的苗圃",
     pronunciationJa: "うしなわれたなえはた",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Old Vanarana",
     ja: "かつてのヴァナラーナ",
     zhCN: "往昔的桓那兰那",
     zhTW: "往昔的桓那蘭那",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "桓", pron: "huan2" }],
     zhuyins: [{ char: "桓", pron: "ㄏㄨㄢˊ" }],
   },
@@ -1736,14 +1736,14 @@ export default [
     ja: "砂に埋もれし故郷",
     zhCN: "沙中故里",
     zhTW: "沙中故里",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Land of Grounded Dreams",
     ja: "失夢の国土",
     zhCN: "失梦的国土",
     zhTW: "失夢的國土",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1752,7 +1752,7 @@ export default [
     zhCN: "下风蚀地",
     zhTW: "下風蝕地",
     pronunciationJa: "しもふうしょくち",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Aaru Village",
@@ -1760,7 +1760,7 @@ export default [
     zhCN: "阿如村",
     zhTW: "阿如村",
     pronunciationJa: "アアルむら",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Eye of the Sands",
@@ -1768,7 +1768,7 @@ export default [
     zhCN: "沙之眼",
     zhTW: "沙之眼",
     pronunciationJa: "すなノめ",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "世界任務「黄金の眠り」の途中で、聖顕殿に変化する。",
   },
   {
@@ -1777,7 +1777,7 @@ export default [
     pronunciationJa: "せいけんでん",
     zhCN: "圣显厅",
     zhTW: "聖顯廳",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "世界任務「黄金の眠り」の途中で、砂の目から変化する。",
   },
   {
@@ -1786,7 +1786,7 @@ export default [
     zhCN: "舍身步道",
     zhTW: "捨身步道",
     pronunciationJa: "しゃしんのみち",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "世界任務「黄金の眠り」の途中で、捨身の坑に変化する。",
   },
   {
@@ -1795,7 +1795,7 @@ export default [
     pronunciationJa: "しゃしんのこう",
     zhCN: "舍身陷坑",
     zhTW: "捨身陷坑",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "世界任務「黄金の眠り」の途中で、捨身の道から変化する。",
   },
   {
@@ -1803,14 +1803,14 @@ export default [
     ja: "ダールアルシファ",
     zhCN: "活力之家",
     zhTW: "活力之家",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Lamb-Devourer Rock",
     ja: "羊呑の岩",
     zhCN: "吞羊岩",
     zhTW: "吞羊巖",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1819,7 +1819,7 @@ export default [
     zhCN: "上风蚀地",
     zhTW: "上風蝕地",
     pronunciationJa: "かみふうしょくち",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Valley of Dahri",
@@ -1827,14 +1827,14 @@ export default [
     zhCN: "荼诃落谷",
     zhTW: "荼訶落谷",
     pronunciationJa: "ダーリのたに",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Sobek Oasis",
     ja: "ソベクオアシス",
     zhCN: "丰饶绿洲",
     zhTW: "豐饒綠洲",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1843,7 +1843,7 @@ export default [
     zhCN: "列柱沙原",
     zhTW: "列柱沙原",
     pronunciationJa: "れっちゅうすなはら",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Khemenu Temple",
@@ -1851,7 +1851,7 @@ export default [
     zhCN: "秘仪圣殿",
     zhTW: "秘儀聖殿",
     pronunciationJa: "ひぎせいでん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "The Dune of Carouses",
@@ -1859,7 +1859,7 @@ export default [
     zhCN: "饱饮之丘",
     zhTW: "飽飲之丘",
     pronunciationJa: "ほういんのおか",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "The Dune of Elusion",
@@ -1867,7 +1867,7 @@ export default [
     zhCN: "避让之丘",
     zhTW: "避讓之丘",
     pronunciationJa: "ひじょうのおか",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "The Dune of Magma",
@@ -1875,7 +1875,7 @@ export default [
     zhCN: "铄石之丘",
     zhTW: "鑠石之丘",
     pronunciationJa: "しゃくせきのおか",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "铄", pron: "shuo4" }],
     zhuyins: [{ char: "鑠", pron: "ㄕㄨㄛˋ" }],
   },
@@ -1885,7 +1885,7 @@ export default [
     zhCN: "赤王陵",
     zhTW: "赤王陵",
     pronunciationJa: "キングデシェレトのれいびょう",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Opet Hall",
@@ -1893,7 +1893,7 @@ export default [
     zhCN: "祝祭厅",
     zhTW: "祝祭廳",
     pronunciationJa: "しゅくさいでん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "Opet の原義はエジプトの祭り。参照: [ブリタニカ](https://www.britannica.com/topic/Opet-Egyptian-festival)",
   },
   {
@@ -1901,14 +1901,14 @@ export default [
     ja: "秤罪主殿",
     zhCN: "衡准大厅",
     zhTW: "衡準大廳",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Duat Hall",
     ja: "冥途殿",
     zhCN: "渡厄厅",
     zhTW: "渡厄廳",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "Duat はエジプト神話における死後の世界を指す。参照: [Wikipedia](https://en.wikipedia.org/wiki/Duat)",
   },
   {
@@ -1916,7 +1916,7 @@ export default [
     ja: "権杖殿",
     zhCN: "权杖厅",
     zhTW: "權杖廳",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "sekhem scepter という、古代エジプトの権力者が持っていた儀式用の杖が存在する。参考: [Wikipedia](https://en.wikipedia.org/wiki/Sekhem_scepter)",
   },
   {
@@ -1924,7 +1924,7 @@ export default [
     ja: "アアルの影",
     zhCN: "阿如的倒影",
     zhTW: "阿如的倒影",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1933,7 +1933,7 @@ export default [
     zhCN: "大赤沙海",
     zhTW: "大赤沙海",
     pronunciationJa: "だいせきさかい",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -1942,7 +1942,7 @@ export default [
     zhCN: "千壑沙地",
     zhTW: "千壑沙地",
     pronunciationJa: "せんじんのさばく",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Tanit Camps",
@@ -1950,7 +1950,7 @@ export default [
     zhCN: "塔尼特露营地",
     zhTW: "塔尼特露營地",
     pronunciationJa: "タニットろえいち",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Wadi Al-Majuj",
@@ -1958,7 +1958,7 @@ export default [
     zhCN: "巨人峡谷",
     zhTW: "巨人峽谷",
     pronunciationJa: "アル・マジュジきょうこく",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "The Temples Forsaken",
@@ -1966,7 +1966,7 @@ export default [
     zhCN: "神弃殿阁",
     zhTW: "神棄殿閣",
     pronunciationJa: "かみにすてられたでんかく",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "世界任務「ビルキースの哀歌」の途中で「神の碁盤」に変化する",
   },
   {
@@ -1975,7 +1975,7 @@ export default [
     zhCN: "「神的棋盘」",
     zhTW: "「神的棋盤」",
     pronunciationJa: "かみのごばん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "世界任務「ビルキースの哀歌」の途中で神に捨てられた殿閣から変化する",
   },
   {
@@ -1984,7 +1984,7 @@ export default [
     zhCN: "亡者狭廊",
     zhTW: "亡者狹廊",
     pronunciationJa: "もうじゃきょうろ",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "The Sands of Al-Azif",
@@ -1992,7 +1992,7 @@ export default [
     zhCN: "啁哳之沙",
     zhTW: "啁哳之沙",
     pronunciationJa: "アル・アジフのすな",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "啁", pron: "zhao1" }, { char: "哳", pron: "zha1" }],
     zhuyins: [{ char: "啁", pron: "ㄓㄠ" }, { char: "哳", pron: "ㄓㄚ" }],
   },
@@ -2002,7 +2002,7 @@ export default [
     zhCN: "愚妄行宫",
     zhTW: "愚妄行宮",
     pronunciationJa: "アル・インキダのあんぐう",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Dunes of Steel",
@@ -2010,7 +2010,7 @@ export default [
     zhCN: "镔铁沙丘",
     zhTW: "鑌鐵沙丘",
     pronunciationJa: "せいこうのさきゅう",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "镔", pron: "bin1" }],
     zhuyins: [{ char: "鑌", pron: "ㄅㄧㄣ" }],
   },
@@ -2020,7 +2020,7 @@ export default [
     zhCN: "达马山",
     zhTW: "達馬山",
     pronunciationJa: "ダマーヴァンドさん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Wounded Shin Valley",
@@ -2028,7 +2028,7 @@ export default [
     zhCN: "折胫谷",
     zhTW: "折脛谷",
     pronunciationJa: "しっきゃくのたに",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "The Sands of Three Canals",
@@ -2036,7 +2036,7 @@ export default [
     zhCN: "「三运河之地」",
     zhTW: "「三運河之地」",
     pronunciationJa: "さんうんがのち",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Debris of Panjvahe",
@@ -2044,14 +2044,14 @@ export default [
     zhCN: "「五绿洲」的孑遗",
     zhTW: "「五綠洲」的孑遺",
     pronunciationJa: "ごだいオアシスのいこう",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Wenut Tunnels",
     ja: "ウェネトトンネル",
     zhCN: "沙虫隧道",
     zhTW: "沙蟲隧道",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Gurabad's Ruin - Temple of Deshret",
@@ -2059,7 +2059,7 @@ export default [
     zhCN: "居尔城墟·赤王神殿",
     zhTW: "居爾城墟·赤王神殿",
     pronunciationJa: "ジュラバドはいと・キングデシェレトしんでん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Liloupar's Cell",
@@ -2067,7 +2067,7 @@ export default [
     zhCN: "镇灵监牢",
     zhTW: "鎮靈監牢",
     pronunciationJa: "ジンニーろうごく",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Bayt Al-Hayah",
@@ -2075,7 +2075,7 @@ export default [
     zhCN: "生命之殿",
     zhTW: "生命之殿",
     pronunciationJa: "アル・ハヤーきゅうでん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Bayt Al-Muazzam",
@@ -2083,7 +2083,7 @@ export default [
     zhCN: "君王之殿",
     zhTW: "君王之殿",
     pronunciationJa: "アル・ムアザンきゅうでん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Bayt Al-Sukr",
@@ -2091,7 +2091,7 @@ export default [
     zhCN: "酣乐之殿",
     zhTW: "酣樂之殿",
     pronunciationJa: "アル・スークルきゅうでん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "酣", pron: "han1" }, { char: "乐", pron: "le4" }],
     zhuyins: [{ char: "酣", pron: "ㄏㄢ" }, { char: "樂", pron: "ㄌㄜˋ" }],
   },
@@ -2101,7 +2101,7 @@ export default [
     zhCN: "「赤王的水晶杯」",
     zhTW: "「赤王的水晶杯」",
     pronunciationJa: "キングデシェレトのすいしょうはい",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "The Orchard of Pairidaeza / Eternal Oasis",
@@ -2109,7 +2109,7 @@ export default [
     zhCN: "永恒绿洲",
     zhTW: "永恆綠洲",
     pronunciationJa: "えいえんのオアシス",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "マップ上の表記としては The Orchard of Pairidaeza となっているが、一部テキストにおいては Eternal Oasis と表記されている箇所もある",
   },
 
@@ -2118,7 +2118,7 @@ export default [
     ja: "蒼漠の囿土",
     zhCN: "苍漠囿土",
     zhTW: "蒼漠囿土",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "囿", pron: "you4" }],
     zhuyins: [{ char: "囿", pron: "ㄧㄡˋ" }],
   },
@@ -2129,7 +2129,7 @@ export default [
     pronunciationJa: "あらいしのそうばく",
     zhCN: "荒石苍漠",
     zhTW: "荒石蒼漠",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Temir Mountains",
@@ -2137,7 +2137,7 @@ export default [
     zhCN: "铁穆山",
     zhTW: "鐵穆山",
     pronunciationJa: "てつなざん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Tunigi Hollow",
@@ -2145,7 +2145,7 @@ export default [
     zhCN: "荼泥黑渊",
     zhTW: "荼泥黑淵",
     pronunciationJa: "トゥニギのこくえん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Gate of Zulqarnain",
@@ -2153,7 +2153,7 @@ export default [
     zhCN: "阻勒隘",
     zhTW: "阻勒隘",
     pronunciationJa: "ドゥル・カルナインとうげ",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Samudra Coast",
@@ -2161,7 +2161,7 @@ export default [
     zhCN: "聚香海岸",
     zhTW: "聚香海岸",
     pronunciationJa: "サムドラかいがん",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Hangeh Afrasiyab",
@@ -2169,7 +2169,7 @@ export default [
     zhCN: "逾渊地墟",
     zhTW: "逾淵地墟",
     pronunciationJa: "アフラシアブどうくつ",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -2178,7 +2178,7 @@ export default [
     pronunciationJa: "ファラクケルトのその",
     zhCN: "浮罗囿",
     zhTW: "浮羅囿",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "囿", pron: "you4" }],
     zhuyins: [{ char: "囿", pron: "ㄧㄡˋ" }],
   },
@@ -2188,7 +2188,7 @@ export default [
     zhCN: "甘露花海",
     zhTW: "甘露花海",
     pronunciationJa: "かんろかかい",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "Vourukasha はゾロアスター教における神話上の地名。",
   },
   {
@@ -2197,7 +2197,7 @@ export default [
     zhCN: "锋刃林泽",
     zhTW: "鋒刃林澤",
     pronunciationJa: "アシパトラ・ヴァナのぬま",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Hills of Barsom",
@@ -2205,7 +2205,7 @@ export default [
     zhCN: "跋松顶",
     zhTW: "跋松頂",
     pronunciationJa: "バルソムのおか",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     pinyins: [{ char: "跋", pron: "ba2" }],
     zhuyins: [{ char: "跋", pron: "ㄅㄚˊ" }],
   },
@@ -2214,7 +2214,7 @@ export default [
     ja: "トゥライトゥーラ",
     zhCN: "图莱杜拉",
     zhTW: "圖萊杜拉",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   // Underground
   {
@@ -2223,7 +2223,7 @@ export default [
     zhCN: "精石铜城",
     zhTW: "精石銅城",
     pronunciationJa: "アル・ヌハスのみやこ",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
   {
     en: "Chemin Oublie",
@@ -2231,7 +2231,7 @@ export default [
     zhCN: "遗忘之路",
     zhTW: "遺忘之路",
     pronunciationJa: "わすれられしみち",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
     notes: "スメールのファラクケルトの園と、フォンテーヌのロマリタイムハーバーを繋ぐトンネル。英語名は「忘れられし道」をフランス語で表現していると思われる",
   },
 
@@ -2241,7 +2241,7 @@ export default [
     zhCN: "花海",
     zhTW: "花海",
     pronunciationJa: "かかい",
-    tags: [ "sumeru", "location" ], // TODO Check if location is appropriate tag
+    tags: ["sumeru", "location"], // TODO Check if location is appropriate tag
   },
   {
     en: "Sunyata Lake",
@@ -2249,7 +2249,7 @@ export default [
     zhCN: "净觉湖",
     zhTW: "淨覺湖",
     pronunciationJa: "シューニャターこ",
-    tags: [ "sumeru", "location" ], // TODO Check if location is appropriate tag
+    tags: ["sumeru", "location"], // TODO Check if location is appropriate tag
   },
 
   {
@@ -2258,7 +2258,7 @@ export default [
     zhCN: "拜达港",
     zhTW: "拜達港",
     pronunciationJa: "バイダこう",
-    tags: [ "sumeru", "location" ],
+    tags: ["sumeru", "location"],
   },
 
   {
@@ -2266,7 +2266,7 @@ export default [
     ja: "ダーリ",
     zhCN: "荼诃",
     zhTW: "荼訶",
-    tags: [ "sumeru", "khaenriah", "location" ],
+    tags: ["sumeru", "khaenriah", "location"],
     notes: "スメールの言葉でカーンルイアを指す",
   },
   {
@@ -2275,7 +2275,7 @@ export default [
     zhCN: "荼诃人 / 荼诃的",
     zhTW: "荼訶人 / 荼訶的",
     pronunciationJa: "ダーリじん / ダーリの",
-    tags: [ "sumeru", "khaenriah" ],
+    tags: ["sumeru", "khaenriah"],
     notes: "スメールの言葉でカーンルイアを指す言葉「ダーリ」(Dahri) の派生型",
   },
 
@@ -2287,14 +2287,14 @@ export default [
     ja: "フォンテーヌ",
     zhCN: "枫丹",
     zhTW: "楓丹",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Fontainian",
     ja: "フォンテーヌ人 / フォンテーヌの",
     zhCN: "枫丹人 / 枫丹的",
     zhTW: "楓丹人 / 楓丹的",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     examples: [{
       en: "Recollections of a Fontainian",
       ja: "とあるフォンテーヌ人の思い出",
@@ -2309,7 +2309,7 @@ export default [
     zhCN: "枫丹廷区",
     zhTW: "楓丹廷區",
     pronunciationJa: "フォンテーヌていちく",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Court of Fontaine",
@@ -2317,21 +2317,21 @@ export default [
     zhCN: "枫丹廷",
     zhTW: "楓丹廷",
     pronunciationJa: "フォンテーヌてい",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Palais Mermonia",
     ja: "パレ・メルモニア",
     zhCN: "沫芒宫",
     zhTW: "沫芒宮",
-    tags: [ "fontaine", "location", "facility" ],
+    tags: ["fontaine", "location", "facility"],
   },
   {
     en: "Court Region Waterway Hub",
     ja: "廷地区アクアロード・ターミナル",
     zhCN: "廷区水道枢纽",
     zhTW: "廷區水道樞紐",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Vasari Passage",
@@ -2339,28 +2339,28 @@ export default [
     zhCN: "瓦萨里回廊",
     zhTW: "瓦薩里迴廊",
     pronunciationJa: "ヴァザーリかいろう",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Quartier Lyonnais",
     ja: "リヨンエリア",
     zhCN: "利奥奈区",
     zhTW: "利奧奈區",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Quartier Narbonnais",
     ja: "ナルボンヌエリア",
     zhCN: "纳博内区",
     zhTW: "納博內區",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Fleuve Cendre",
     ja: "サーンドル河",
     zhCN: "灰河",
     zhTW: "灰河",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Erinnyes",
@@ -2368,14 +2368,14 @@ export default [
     zhCN: "伊黎耶岛",
     zhTW: "伊黎耶島",
     pronunciationJa: "エリニュスとう",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Marcotte Station",
     ja: "ポート・マルコット",
     zhCN: "茉洁站",
     zhTW: "茉潔站",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Fountain of Lucine",
@@ -2383,7 +2383,7 @@ export default [
     zhCN: "露景泉",
     zhTW: "露景泉",
     pronunciationJa: "ルキナのいずみ",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Opera Epiclese",
@@ -2391,7 +2391,7 @@ export default [
     zhCN: "欧庇克莱歌剧院",
     zhTW: "歐庇克萊歌劇院",
     pronunciationJa: "エピクレシスかげきじょう",
-    tags: [ "fontaine", "location", "facility" ],
+    tags: ["fontaine", "location", "facility"],
     notes: "Epiclese は恐らくフランス語の Épiclèse が原義で、これは英語に訳すと Epiclesis となる。キリスト教において、ミサなど儀式での祈りを意味する言葉。参考: [Wikipedia ― エピクレーシス](https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%94%E3%82%AF%E3%83%AC%E3%83%BC%E3%82%B7%E3%82%B9)",
   },
   {
@@ -2400,7 +2400,7 @@ export default [
     zhCN: "歌剧院",
     zhTW: "歌劇院",
     pronunciationJa: "かげきじょう",
-    tags: [ "fontaine", "location", "facility" ],
+    tags: ["fontaine", "location", "facility"],
     notes: "エピクレシス歌劇場の略称",
   },
 
@@ -2410,14 +2410,14 @@ export default [
     zhCN: "白露区",
     zhTW: "白露區",
     pronunciationJa: "ブローちく",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Romaritime Harbor",
     ja: "ロマリタイムハーバー",
     zhCN: "海露港",
     zhTW: "海露港",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Poisson",
@@ -2425,28 +2425,28 @@ export default [
     zhCN: "白淞镇",
     zhTW: "白淞鎮",
     pronunciationJa: "ポワソンちょう",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "West Slopes of Mont Automnequi",
     ja: "ウェスト・オトンヌキ",
     zhCN: "秋分山西侧",
     zhTW: "秋分山西側",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Mont Automnequi",
     ja: "モン・オトンヌキ",
     zhCN: "秋分山",
     zhTW: "秋分山",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Poisson Tunnel",
     ja: "ポワソントンネル",
     zhCN: "白淞隧道",
     zhTW: "白淞隧道",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
 
   {
@@ -2455,14 +2455,14 @@ export default [
     zhCN: "苍晶区",
     zhTW: "蒼晶區",
     pronunciationJa: "ベリルちく",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Elynas",
     ja: "エリナス",
     zhCN: "厄里那斯",
     zhTW: "厄裡那斯",
-    tags: [ "fontaine", "location", "character-sub" ],
+    tags: ["fontaine", "location", "character-sub"],
   },
   {
     en: "Merusea Village",
@@ -2470,7 +2470,7 @@ export default [
     zhCN: "海沫村",
     zhTW: "海沫村",
     pronunciationJa: "メリュシーむら",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "\"A Very Warm Place\"",
@@ -2478,7 +2478,7 @@ export default [
     zhCN: "「特别温暖的地方」",
     zhTW: "「特別溫暖的地方」",
     pronunciationJa: "とてもあったかいばしょ",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "\"A Lonely Place\"",
@@ -2486,7 +2486,7 @@ export default [
     zhCN: "「寂寞的地方」",
     zhTW: "「寂寞的地方」",
     pronunciationJa: "さみしいばしょ",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "\"A Very Bright Place\"",
@@ -2494,7 +2494,7 @@ export default [
     zhCN: "「很明亮的地方」",
     zhTW: "「很明亮的地方」",
     pronunciationJa: "とてもあかるいばしょ",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Nice to Meet You",
@@ -2502,7 +2502,7 @@ export default [
     zhCN: "很高兴见到你",
     zhTW: "很高興見到你",
     pronunciationJa: "であえてうれしい",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
 
   {
@@ -2510,7 +2510,7 @@ export default [
     ja: "万水の源・グレート・フォンテーヌ・レイク",
     zhCN: "万水之源·大枫丹湖",
     zhTW: "萬水之源·大楓丹湖",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Elton Trench",
@@ -2518,7 +2518,7 @@ export default [
     zhCN: "埃尔顿海沟",
     zhTW: "埃爾頓海溝",
     pronunciationJa: "エルトンかいこう",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Salacia Plain",
@@ -2526,7 +2526,7 @@ export default [
     zhCN: "塞洛海原",
     zhTW: "塞洛海原",
     pronunciationJa: "サラシアうなばら",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Chemin de L'Espoir",
@@ -2534,7 +2534,7 @@ export default [
     zhCN: "希望之路",
     zhTW: "希望之路",
     pronunciationJa: "きぼうのみち",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Thalatta Submarine Canyon",
@@ -2542,7 +2542,7 @@ export default [
     zhCN: "塔拉塔海谷",
     zhTW: "塔拉塔海谷",
     pronunciationJa: "タラッタかいていこく",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Institute of Natural Philosophy",
@@ -2550,7 +2550,7 @@ export default [
     zhCN: "自然哲学学院",
     zhTW: "自然哲學學院",
     pronunciationJa: "しぜんてつがくがくいん",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Annapausis",
@@ -2558,7 +2558,7 @@ export default [
     zhCN: "安眠处",
     zhTW: "安眠處",
     pronunciationJa: "あんみんのち",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
     notes: "Annapausis はギリシャ語で「休み」の意",
   },
 
@@ -2568,7 +2568,7 @@ export default [
     zhCN: "黎翡区",
     zhTW: "黎翡區",
     pronunciationJa: "リフィーちく",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Fortress of Meropide",
@@ -2576,7 +2576,7 @@ export default [
     zhCN: "梅洛彼得堡",
     zhTW: "梅洛彼得堡",
     pronunciationJa: "メロピデようさい",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
 
   {
@@ -2585,7 +2585,7 @@ export default [
     zhCN: "枫丹动能工程科学研究院区",
     zhTW: "楓丹動能工程科學研究院區",
     pronunciationJa: "フォンテーヌうんどうエネルギーこうがくかがくけんきゅういんちく",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
 
   {
@@ -2594,28 +2594,28 @@ export default [
     zhCN: "佩特莉可",
     zhTW: "佩特莉可",
     pronunciationJa: "ペトリコールちょう",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Morte Region",
     ja: "モルテ地区",
     zhCN: "莫尔泰区",
     zhTW: "莫爾泰區",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Erinnyes Forest",
     ja: "エリニュス山林地区",
     zhCN: "伊黎耶林区",
     zhTW: "伊黎耶林區",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Mont Esus East",
     ja: "イースト・エスス山麓",
     zhCN: "芒索斯山东麓",
     zhTW: "芒索斯山東麓",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Central Laboratory Ruins",
@@ -2623,28 +2623,28 @@ export default [
     zhCN: "中央实验室遗址",
     zhTW: "中央實驗室遺址",
     pronunciationJa: "ちゅうおうじっけんしつあとち",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "New Fontaine Research Institute",
     ja: "新フォンテーヌ科学院",
     zhCN: "新枫丹科学院",
     zhTW: "新楓丹科學院",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Loch Urania",
     ja: "ウラニア湖",
     zhCN: "优兰尼娅湖",
     zhTW: "優蘭尼婭湖",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Weeping Willow of the Lake",
     ja: "湖中のウィーピングウィロー",
     zhCN: "湖中垂柳",
     zhTW: "湖中垂柳",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Foggy Forest Path",
@@ -2652,35 +2652,35 @@ export default [
     zhCN: "幽林雾道",
     zhTW: "幽林霧道",
     pronunciationJa: "きりのゆうりんどう",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Lumidouce Harbor",
     ja: "ルミドゥースハーバー",
     zhCN: "柔灯港",
     zhTW: "柔燈港",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Fort Charybdis Ruins",
     ja: "カリュブディス砦跡",
     zhCN: "卡布狄斯堡遗迹",
     zhTW: "卡布狄斯堡遺蹟",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "East Slopes of Mont Automnequi",
     ja: "イースト・オトンヌキ",
     zhCN: "秋分山东侧",
     zhTW: "秋分山東側",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Tower of Ipsissimus",
     ja: "イプシシマスの塔",
     zhCN: "自体自身之塔",
     zhTW: "自體自身之塔",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Nostoi Region",
@@ -2688,7 +2688,7 @@ export default [
     zhCN: "诺思托伊区",
     zhTW: "諾思託伊區",
     pronunciationJa: "ノストイちく",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Faded Castle",
@@ -2696,7 +2696,7 @@ export default [
     zhCN: "褪色古堡",
     zhTW: "褪色古堡",
     pronunciationJa: "いろあせたしろ",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Sea of Bygone Eras",
@@ -2704,7 +2704,7 @@ export default [
     zhCN: "旧日之海",
     zhTW: "舊日之海",
     pronunciationJa: "おうじつのうみ",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Initinum Iani",
@@ -2712,21 +2712,21 @@ export default [
     zhCN: "雅努斯之门",
     zhTW: "雅努斯之門",
     pronunciationJa: "ヤヌスのもん",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Hortus Euergetis",
     ja: "ホルトゥス・ユーゲレティス",
     zhCN: "优恩花园",
     zhTW: "優恩花園",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Alta Semita",
     ja: "アルタ・セミタ",
     zhCN: "崇高大道",
     zhTW: "崇高大道",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Clivus Capitolinus",
@@ -2734,7 +2734,7 @@ export default [
     zhCN: "卡皮托林山",
     zhTW: "卡皮託林山",
     pronunciationJa: "アピトリヌスさん",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "Collegium Phonascorum",
@@ -2742,7 +2742,7 @@ export default [
     zhCN: "谐律院",
     zhTW: "諧律院",
     pronunciationJa: "かいりついん",
-    tags: [ "fontaine", "location" ],
+    tags: ["fontaine", "location"],
   },
   {
     en: "The Wingalet",
@@ -2751,7 +2751,7 @@ export default [
     zhTW: "維恩歌萊號",
     pronunciationJa: "ウィンガレットごう",
     notes: "メロピデ要塞で建造された飛行艦船",
-    tags: [ "fontaine", "location", "facility", "organization" ],
+    tags: ["fontaine", "location", "facility", "organization"],
   },
 
   //
@@ -2762,7 +2762,7 @@ export default [
     ja: "ナタ",
     zhCN: "纳塔",
     zhTW: "納塔",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Night Kingdom",
@@ -2770,7 +2770,7 @@ export default [
     zhCN: "夜神之国",
     zhTW: "夜神之國",
     pronunciationJa: "やがみのくに",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Tequemecam Valley",
@@ -2778,7 +2778,7 @@ export default [
     zhCN: "坚岩隘谷",
     zhTW: "堅巖隘谷",
     pronunciationJa: "テケメカンのたに",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "\"Children of Echoes\"",
@@ -2786,7 +2786,7 @@ export default [
     zhCN: "「回声之子」",
     zhTW: "「回聲之子」",
     pronunciationJa: "こだまのこ",
-    tags: [ "natlan", "location", "organization" ],
+    tags: ["natlan", "location", "organization"],
   },
   {
     en: "Sulfurous Veins",
@@ -2794,7 +2794,7 @@ export default [
     zhCN: "硫晶支脉",
     zhTW: "硫晶支脈",
     pronunciationJa: "りゅうしょうのしみゃく",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Rift in the Mountains",
@@ -2802,7 +2802,7 @@ export default [
     zhCN: "山脉的横裂",
     zhTW: "山脈的橫裂",
     pronunciationJa: "さんみゃくのきれつ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Waterlogged Ruins",
@@ -2810,7 +2810,7 @@ export default [
     zhCN: "漫水的古迹",
     zhTW: "漫水的古蹟",
     pronunciationJa: "すいぼついせき",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Land of Myriad Megaliths",
@@ -2818,7 +2818,7 @@ export default [
     zhCN: "众岩之里",
     zhTW: "眾巖之裡",
     pronunciationJa: "まんがんのち",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Tepeacac Rise",
@@ -2826,7 +2826,7 @@ export default [
     zhCN: "隆崛坡",
     zhTW: "隆崛坡",
     pronunciationJa: "テペアカクざか",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Basin of Unnumbered Flames",
@@ -2834,7 +2834,7 @@ export default [
     zhCN: "万火之瓯",
     zhTW: "萬火之甌",
     pronunciationJa: "ばんかのほとぎ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Huitztli Hill",
@@ -2842,7 +2842,7 @@ export default [
     zhCN: "柴薪之丘",
     zhTW: "柴薪之丘",
     pronunciationJa: "ウィッツトリのおか",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Stadium of the Sacred Flame",
@@ -2850,7 +2850,7 @@ export default [
     zhCN: "圣火竞技场",
     zhTW: "聖火競技場",
     pronunciationJa: "せいかきょうぎじょう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Stadium of the Sacred Flame: Chuwen Fair",
@@ -2858,7 +2858,7 @@ export default [
     zhCN: "圣火竞技场·楚汶市集",
     zhTW: "聖火競技場·楚汶市集",
     pronunciationJa: "せいかきょうぎじょうチュエンマーケット",
-    tags: [ "natlan", "location", "facility" ],
+    tags: ["natlan", "location", "facility"],
   },
   {
     en: "Stadium of the Sacred Flame: Temple of Pax",
@@ -2866,7 +2866,7 @@ export default [
     zhCN: "圣火竞技场·帕克斯神庙",
     zhTW: "聖火競技場·帕克斯神廟",
     pronunciationJa: "せいかきょうぎじょうパックスしんでん",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Tablet of Tona",
@@ -2874,7 +2874,7 @@ export default [
     zhCN: "煅石之轮",
     zhTW: "煅石之輪",
     pronunciationJa: "しゃくせきのえんばん",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Speaker's Chamber",
@@ -2882,7 +2882,7 @@ export default [
     zhCN: "话事处",
     zhTW: "話事處",
     pronunciationJa: "だんわしつ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Coatepec Mountain",
@@ -2890,7 +2890,7 @@ export default [
     zhCN: "踞石山",
     zhTW: "踞石山",
     pronunciationJa: "コアテペックさん",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "\"Scions of the Canopy\"",
@@ -2898,7 +2898,7 @@ export default [
     zhCN: "「悬木人」",
     zhTW: "「懸木人」",
     pronunciationJa: "かがりぎのたみ",
-    tags: [ "natlan", "location", "organization" ],
+    tags: ["natlan", "location", "organization"],
   },
   {
     en: "Teticpac Peak",
@@ -2906,7 +2906,7 @@ export default [
     zhCN: "彩石顶",
     zhTW: "彩石頂",
     pronunciationJa: "さいしょうのいただき",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Ancestral Temple",
@@ -2914,7 +2914,7 @@ export default [
     zhCN: "祖遗庙宇",
     zhTW: "祖遺廟宇",
     pronunciationJa: "せんじんのしんでん",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Abandoned Temple's Sanctuary of Offerings",
@@ -2923,7 +2923,7 @@ export default [
     zhTW: "遺留廟宇的祭奠所",
     pronunciationJa: "のこされたしんでんのとむらうば",
     notes: "世界任務「夜に帰す夜」で開放される先人の神殿の地下",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Phlogiston Extraction Research Center",
@@ -2931,7 +2931,7 @@ export default [
     zhCN: "燃素开采研究所",
     zhTW: "燃素開採研究所",
     pronunciationJa: "ねんそさいくつけんきゅうじょ",
-    tags: [ "natlan", "location", "facility" ],
+    tags: ["natlan", "location", "facility"],
   },
   {
     en: "Toyac Springs",
@@ -2939,7 +2939,7 @@ export default [
     zhCN: "涌流地",
     zhTW: "湧流地",
     pronunciationJa: "トヤックげんせんち",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "\"People of the Springs\"",
@@ -2947,7 +2947,7 @@ export default [
     zhCN: "「流泉之众」",
     zhTW: "「流泉之眾」",
     pronunciationJa: "りゅうせんのしゅう",
-    tags: [ "natlan", "location", "organization" ],
+    tags: ["natlan", "location", "organization"],
   },
   {
     en: "Ameyalco Waters",
@@ -2955,7 +2955,7 @@ export default [
     zhCN: "溶水域",
     zhTW: "溶水域",
     pronunciationJa: "アメヤルコのすいいき",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "The Upper Sanctum",
@@ -2963,7 +2963,7 @@ export default [
     zhCN: "浮土静界",
     zhTW: "浮土靜界",
     pronunciationJa: "せいじゃくのふゆうとう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Firethief's Secret Isle",
@@ -2971,7 +2971,7 @@ export default [
     zhCN: "窃火者密岛",
     zhTW: "竊火者密島",
     pronunciationJa: "とうえんしゃのひとう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "\"Flower-Feather Clan\"",
@@ -2979,7 +2979,7 @@ export default [
     zhCN: "「花羽会」",
     zhTW: "「花羽會」",
     pronunciationJa: "かよくのつどい", // Source of Japanese pronunciation: Introduction for Chasca by Balam, an organizer of Pilgrimage, in Archon Quest Chapter 5 Act 1
-    tags: [ "natlan", "location", "organization" ],
+    tags: ["natlan", "location", "organization"],
   },
   {
     en: "\"Masters of the Night-Wind\"",
@@ -2987,7 +2987,7 @@ export default [
     zhCN: "「烟谜主」",
     zhTW: "「煙謎主」",
     pronunciationJa: "めいえんのあるじ",
-    tags: [ "natlan", "location", "organization" ],
+    tags: ["natlan", "location", "organization"],
   },
   {
     en: "\"Collective of Plenty\"",
@@ -2995,7 +2995,7 @@ export default [
     zhCN: "「沃陆之邦」",
     zhTW: "「沃陸之邦」",
     pronunciationJa: "ほうじょうのくに",
-    tags: [ "natlan", "location", "organization" ],
+    tags: ["natlan", "location", "organization"],
   },
   {
     en: "Quahuacan Cliff",
@@ -3003,7 +3003,7 @@ export default [
     zhCN: "翘枝崖",
     zhTW: "翹枝崖",
     pronunciationJa: "クァワカンだんがい",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Malinalco Grotto",
@@ -3011,7 +3011,7 @@ export default [
     zhCN: "荧草窟",
     zhTW: "熒草窟",
     pronunciationJa: "マリナルコどうくつ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Xalac Vale",
@@ -3019,7 +3019,7 @@ export default [
     zhCN: "漫曛谷",
     zhTW: "漫曛谷",
     pronunciationJa: "シャラクのたに",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Scorchwind Trial Grounds",
@@ -3027,7 +3027,7 @@ export default [
     zhCN: "焚风试炼处",
     zhTW: "焚風試煉處",
     pronunciationJa: "ふうえんのしけんじょう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Sacrificial Altar of Enigmatic Land",
@@ -3035,14 +3035,14 @@ export default [
     zhCN: "谜土祭祀场",
     zhTW: "謎土祭祀場",
     pronunciationJa: "めいどのさいしじょう", // TODO need check
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Ochkanatlan",
     ja: "オシカ・ナタ",
     zhCN: "奥奇卡纳塔",
     zhTW: "奧奇卡納塔",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Furnace of Fiery Embers",
@@ -3050,7 +3050,7 @@ export default [
     zhCN: "烬火炽燃所",
     zhTW: "燼火熾燃所",
     pronunciationJa: "じんかじょうじんのち",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Ashflow Street",
@@ -3058,7 +3058,7 @@ export default [
     zhCN: "流灰之街",
     zhTW: "流灰之街",
     pronunciationJa: "アッシュフローがい",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Vision Serpent's Sanctum",
@@ -3066,7 +3066,7 @@ export default [
     zhCN: "幻蛇之宫",
     zhTW: "幻蛇之宮",
     pronunciationJa: "げんじゃのきゅうでん", // TODO need check
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Vucub Caquix Tower",
@@ -3074,7 +3074,7 @@ export default [
     zhCN: "火鹦之塔",
     zhTW: "火鸚之塔",
     pronunciationJa: "カキシュのとう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Old Core of Chu'ulel",
@@ -3082,7 +3082,7 @@ export default [
     zhCN: "旧日的统律之心",
     zhTW: "舊日的統律之心",
     pronunciationJa: "せきじつのとうりつのこころ", // TODO need check
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Core of Chu'ulel",
@@ -3090,7 +3090,7 @@ export default [
     zhCN: "统律之心",
     zhTW: "統律之心",
     pronunciationJa: "とうりつのこころ", // TODO need check
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Cradle of Fleeting Dreams",
@@ -3098,14 +3098,14 @@ export default [
     zhCN: "空梦的起始",
     zhTW: "空夢的起始",
     pronunciationJa: "げんむのクレイドル", // TODO need check
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Nursery of Nightmares",
     ja: "ナーサリー・オブ・ナイトメア",
     zhCN: "噩梦的温床",
     zhTW: "噩夢的溫床",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Isle of Tozoz",
@@ -3113,7 +3113,7 @@ export default [
     zhCN: "托佐兹之岛",
     zhTW: "託佐茲之島",
     pronunciationJa: "トゾスとう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Legendary Tonatiuh",
@@ -3121,7 +3121,7 @@ export default [
     zhCN: "传说中的天蛇船",
     zhTW: "傳說中的天蛇船",
     pronunciationJa: "でんせつのてんじゃのふね",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Tecoloapan Bay",
@@ -3129,7 +3129,7 @@ export default [
     zhCN: "浮羽之湾",
     zhTW: "浮羽之灣",
     pronunciationJa: "テコロアパンわん",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Atocpan",
@@ -3137,14 +3137,14 @@ export default [
     zhCN: "安饶之野",
     zhTW: "安饒之野",
     pronunciationJa: "アトクパンのだいち",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Resonating Arena",
     ja: "エコーアリーナ",
     zhCN: "逐响擂台",
     zhTW: "逐響擂臺",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Fallingstart Fields",
@@ -3152,7 +3152,7 @@ export default [
     zhCN: "石火坠陨处",
     zhTW: "石火墜隕處",
     pronunciationJa: "せいがんのついらくち",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Skyfire Circlet",
@@ -3160,7 +3160,7 @@ export default [
     zhCN: "天火之冠",
     zhTW: "天火之冠",
     pronunciationJa: "てんえんのかんむり",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Remnants of Tetenanco",
@@ -3168,7 +3168,7 @@ export default [
     zhCN: "孑遗的留迹",
     zhTW: "孑遺的留跡",
     pronunciationJa: "レムナントいせき",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Ancient Mountain Path",
@@ -3176,7 +3176,7 @@ export default [
     zhCN: "觐山古道",
     zhTW: "覲山古道",
     pronunciationJa: "えつざんのこじょう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Ancient Sacred Mountain",
@@ -3184,7 +3184,7 @@ export default [
     zhCN: "远古圣山",
     zhTW: "遠古聖山",
     pronunciationJa: "いにしえのせいざん",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Summoning Hall",
@@ -3192,7 +3192,7 @@ export default [
     zhCN: "候召的厅堂",
     zhTW: "候召的廳堂",
     pronunciationJa: "じゅめいのでん",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Sea of Shifting Sentience",
@@ -3200,7 +3200,7 @@ export default [
     zhCN: "分流识海",
     zhTW: "分流識海",
     pronunciationJa: "ちをさずけるうみ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Flame-Melding Ritual Grounds",
@@ -3208,7 +3208,7 @@ export default [
     zhCN: "聚火祭验所",
     zhTW: "聚火祭驗所",
     pronunciationJa: "しゅうえんのさいじょう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Ruined Armament Workshop",
@@ -3216,14 +3216,14 @@ export default [
     zhCN: "支离武备所",
     zhTW: "支離武備所",
     pronunciationJa: "ぶきこうぼうのあとち",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Heart of Force Inversion",
     ja: "リバース・ハート",
     zhCN: "方向逆心",
     zhTW: "方向逆心",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Pseudostar Pedestal",
@@ -3231,14 +3231,14 @@ export default [
     zhCN: "拟星的台座",
     zhTW: "擬星的臺座",
     pronunciationJa: "ぎじてんたいのだいざ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Esoteric Arrays",
     ja: "エソテリック・アレイ",
     zhCN: "衍木阵列",
     zhTW: "衍木陣列",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Chamber of Deliberation",
@@ -3246,7 +3246,7 @@ export default [
     zhCN: "审议之庭",
     zhTW: "審議之庭",
     pronunciationJa: "しんぎのにわ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Temple of Cascading Color",
@@ -3254,7 +3254,7 @@ export default [
     zhCN: "虹雨的祭祀庭",
     zhTW: "虹雨的祭祀庭",
     pronunciationJa: "こううのさいてい",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Ch'upikaq Tajin",
@@ -3262,7 +3262,7 @@ export default [
     zhCN: "楚普卡塔津",
     zhTW: "楚普卡塔津",
     notes: "「虹雨の祭庭」の正式名称",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   // Easybreeze Holiday Resort(Tenochtzitoc) in natlan
   {
@@ -3270,16 +3270,16 @@ export default [
     ja: "テノチズトク",
     zhCN: "特诺奇兹托克",
     zhTW: "特諾奇茲托克",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Easybreeze Holiday Resort",
-    ja: "のびのびリゾート",  // Note: "のびのびリゾート"を伝説任務と紹介しているメディアもあるが、ゲームの伝説任務一覧に表示されないため、今はクエストから除外
+    ja: "のびのびリゾート", // Note: "のびのびリゾート"を伝説任務と紹介しているメディアもあるが、ゲームの伝説任務一覧に表示されないため、今はクエストから除外
     zhCN: "悠悠度假村",
     zhTW: "悠悠度假村",
     notesEn: "Name of the resort in Tenochtzitoc",
     notes: "「テノチズトク」のリゾート地としての名称",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Colorfall Cave",
@@ -3287,7 +3287,7 @@ export default [
     zhCN: "彩彩洞",
     zhTW: "彩彩洞",
     pronunciationJa: "カラフルどうくつ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Easybreeze Market",
@@ -3295,7 +3295,7 @@ export default [
     zhCN: "悠悠集市",
     zhTW: "悠悠集市",
     pronunciationJa: "カラフルどうくつ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Colorfall Cliffs",
@@ -3303,7 +3303,7 @@ export default [
     zhCN: "彩彩崖",
     zhTW: "彩彩崖",
     pronunciationJa: "カラフルがけ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Huha Hill",
@@ -3311,7 +3311,7 @@ export default [
     zhCN: "呼呼丘",
     zhTW: "呼呼丘",
     pronunciationJa: "ひゅうひゅうおか",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Wavey Bay",
@@ -3319,7 +3319,7 @@ export default [
     zhCN: "浪浪湾",
     zhTW: "浪浪灣",
     pronunciationJa: "ざぶざぶわん",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Concealed Land of Enigmas",
@@ -3327,7 +3327,7 @@ export default [
     zhCN: "隐匿的谜土",
     zhTW: "隱匿的謎土",
     pronunciationJa: "かくされしなぞのち",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Guiztli Rudge",
@@ -3335,7 +3335,7 @@ export default [
     zhCN: "刺梨岩",
     zhTW: "刺梨岩",
     pronunciationJa: "パインとうげ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Vlla Guiztli",
@@ -3343,7 +3343,7 @@ export default [
     zhCN: "刺梨镇",
     zhTW: "刺梨鎮",
     pronunciationJa: "パインちょう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Guiztli Path",
@@ -3351,14 +3351,14 @@ export default [
     zhCN: "刺梨小径",
     zhTW: "刺梨小徑",
     pronunciationJa: "パインのこみち",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Castle Joquiratto",
     ja: "チョトタスタウン",
     zhCN: "「乔克力」宫",
     zhTW: "「喬克力」宮",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Tele Isle",
@@ -3366,7 +3366,7 @@ export default [
     zhCN: "提提岛",
     zhTW: "提提島",
     pronunciationJa: "ティティとう",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
   {
     en: "Brewblossom Stores",
@@ -3374,7 +3374,7 @@ export default [
     zhCN: "醅幽蜜库",
     zhTW: "醅幽蜜庫",
     pronunciationJa: "ブリューじょうぞうしょ",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
   },
 
   {
@@ -3383,7 +3383,7 @@ export default [
     zhCN: "烬寂海",
     zhTW: "燼寂海",
     pronunciationJa: "じんじゃくかい",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
     notes: "モンドの冒険者スタンレーがかつて訪れたという地域。五百年前に燼寂海の汚染が拡散するのを防ぐため、ウェンティが時間軸から吹き飛ばしたため、地図から消えている",
   },
   {
@@ -3392,7 +3392,7 @@ export default [
     zhCN: "「无风之地」",
     zhTW: "「無風之地」",
     pronunciationJa: "むふうのち",
-    tags: [ "natlan", "location" ],
+    tags: ["natlan", "location"],
     notes: "燼寂海のことを指す",
   },
 
@@ -3404,7 +3404,7 @@ export default [
     ja: "ナド・クライ",
     zhCN: "挪德卡莱",
     zhTW: "挪德卡萊",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Paha Isle",
@@ -3412,7 +3412,7 @@ export default [
     zhCN: "帕哈岛",
     zhTW: "帕哈島",
     pronunciationJa: "パハとう",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Final Night Cemetery",
@@ -3420,7 +3420,7 @@ export default [
     zhCN: "终夜长茔",
     zhTW: "終夜長塋",
     pronunciationJa: "よあかしのはか",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "North Harbor",
@@ -3428,14 +3428,14 @@ export default [
     zhCN: "北港",
     zhTW: "北港",
     pronunciationJa: "きたのみなと",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Maroon Basin",
     ja: "クリムゾン・ソルトマーシュ",
     zhCN: "緋沙鹽沼",
     zhTW: "緋沙鹽沼",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Kuuvahki Experimental Design Bureau",
@@ -3443,7 +3443,7 @@ export default [
     zhCN: "月矩力试验设计局",
     zhTW: "月矩力試驗設計局",
     pronunciationJa: "クーヴァキじっけんせっけいきょく",
-    tags: [ "nodkrai", "location", "organization", "facility" ],
+    tags: ["nodkrai", "location", "organization", "facility"],
   },
   {
     en: "South Harbor",
@@ -3451,7 +3451,7 @@ export default [
     zhCN: "南港",
     zhTW: "南港",
     pronunciationJa: "みなみのみなと",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Hiisi Island",
@@ -3459,7 +3459,7 @@ export default [
     zhCN: "希汐岛",
     zhTW: "希汐島",
     pronunciationJa: "ヒーシとう",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Sanctum of the Oathkeeper",
@@ -3467,7 +3467,7 @@ export default [
     zhCN: "守誓者的圣所",
     zhTW: "守誓者的聖所",
     pronunciationJa: "ちかいをまもるもののせいち",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Silvermoon Hall",
@@ -3475,7 +3475,7 @@ export default [
     zhCN: "银月之庭",
     zhTW: "銀月之庭",
     pronunciationJa: "ぎんげつのにわ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Light-Bathed Platform",
@@ -3483,7 +3483,7 @@ export default [
     zhCN: "沐光之台",
     zhTW: "沐光之臺",
     pronunciationJa: "よっこうのだいち",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Crab Tsar's Palace",
@@ -3491,14 +3491,14 @@ export default [
     zhCN: "蟹之主的宫殿",
     zhTW: "蟹之主的宮殿",
     pronunciationJa: "かにのあるじのきゅうでん",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Thunderclap Reef",
     ja: "グレートサンダーリーフ",
     zhCN: "雷圖礁",
     zhTW: "雷图礁",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Frostmoon Enclave",
@@ -3506,7 +3506,7 @@ export default [
     zhCN: "霜月之坊",
     zhTW: "霜月之坊",
     pronunciationJa: "そうげつのさと",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Lempo Isle",
@@ -3514,7 +3514,7 @@ export default [
     zhCN: "伦波岛",
     zhTW: "倫波島",
     pronunciationJa: "レンポとう",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Nothing Passage",
@@ -3522,14 +3522,14 @@ export default [
     zhCN: "空寂走廊",
     zhTW: "空寂走廊",
     pronunciationJa: "くうじゃくのかいろう",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Starsand Shoal",
     ja: "スターダストビーチ",
     zhCN: "星砂滩",
     zhTW: "星砂灘",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Blue Amber Lake",
@@ -3537,7 +3537,7 @@ export default [
     zhCN: "蓝珀湖",
     zhTW: "藍珀湖",
     pronunciationJa: "あおいこはく",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Eye of Kratti",
@@ -3545,7 +3545,7 @@ export default [
     zhCN: "刻拉蒂之眼",
     zhTW: "刻拉蒂之眼",
     pronunciationJa: "ケラティのめ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Barrowmoss Barrens",
@@ -3553,7 +3553,7 @@ export default [
     zhCN: "苔骨荒原",
     zhTW: "苔骨荒原",
     pronunciationJa: "ボーンモスこうげん",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Clink-Clank Krumkake Craftshop",
@@ -3561,14 +3561,14 @@ export default [
     zhCN: "叮铃哐啷蛋卷工坊",
     zhTW: "叮鈴哐啷蛋卷工坊",
     pronunciationJa: "カチャカチャ・クルムカケこうぼう",
-    tags: [ "nodkrai", "location", "organization" ],
+    tags: ["nodkrai", "location", "organization"],
   },
   {
     en: "Nasha Town",
     ja: "ナシャタウン",
     zhCN: "那夏镇",
     zhTW: "那夏鎮",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Voidsea Outlook",
@@ -3576,14 +3576,14 @@ export default [
     zhCN: "虚海望",
     zhTW: "虛海望",
     pronunciationJa: "うみをのぞめぬみね",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Piramida",
     ja: "ピラミダ",
     zhCN: "皮拉米达城",
     zhTW: "皮拉米達城",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Dreadshade Mire",
@@ -3591,7 +3591,7 @@ export default [
     zhCN: "噩影泽地",
     zhTW: "噩影澤地",
     pronunciationJa: "やくえいのぬまち",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Meeting Point: The Witch's Garden",
@@ -3599,7 +3599,7 @@ export default [
     zhCN: "聚所·魔女的花园",
     zhTW: "聚所·魔女的花園",
     pronunciationJa: "つどいのば・まじょのらくえん",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Wavechaser Plain",
@@ -3607,7 +3607,7 @@ export default [
     zhCN: "逐浪野",
     zhTW: "逐浪野",
     pronunciationJa: "なみおいのとうげ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Pillar of Embla",
@@ -3615,7 +3615,7 @@ export default [
     zhCN: "厄布拉神柱",
     zhTW: "厄布拉神柱",
     pronunciationJa: "エンブラのはしら",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Wing of Keres",
@@ -3623,7 +3623,7 @@ export default [
     zhCN: "凯雷丝之翼",
     zhTW: "凱雷絲之翼",
     pronunciationJa: "ケーレスのつばさ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Favonius Keep",
@@ -3631,14 +3631,14 @@ export default [
     zhCN: "西风戍垒",
     zhTW: "西風戍壘",
     pronunciationJa: "エピュロスのとりで",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Cliffwatch Camp",
     ja: "クリフサイド・キャンプ",
     zhCN: "望崖营壁",
     zhTW: "望崖營壁",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Armvartnir",
@@ -3646,7 +3646,7 @@ export default [
     zhCN: "安瓦蒂尼尔湖",
     zhTW: "安瓦蒂尼爾湖",
     pronunciationJa: "アームスヴァルトニルこ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Ashveil Peak",
@@ -3654,7 +3654,7 @@ export default [
     zhCN: "烟硌山峰",
     zhTW: "煙硌山峰",
     pronunciationJa: "えんうんのやま",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Kipumaki Cliff",
@@ -3662,7 +3662,7 @@ export default [
     zhCN: "苦壑崖",
     zhTW: "苦壑崖",
     pronunciationJa: "キプマキのがけ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Special Territory Research Institute",
@@ -3670,7 +3670,7 @@ export default [
     zhCN: "特辖地研究所",
     zhTW: "特轄地研究所",
     pronunciationJa: "とくべつかんかつくけんけんきゅうじょ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Curatorium of Secrets",
@@ -3678,14 +3678,14 @@ export default [
     zhCN: "秘闻馆",
     zhTW: "秘聞館",
     pronunciationJa: "ひぶんのやかた",
-    tags: [ "nodkrai", "location", "organization" ],
+    tags: ["nodkrai", "location", "organization"],
   },
   {
     en: "Misty Shoal",
     ja: "淡靄の渚",
     zhCN: "雾灵渚",
     zhTW: "霧靈渚",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Dunanna Forward Station",
@@ -3693,7 +3693,7 @@ export default [
     zhCN: "杜南纳前进站",
     zhTW: "杜南納前進站",
     pronunciationJa: "ドゥナナぜんしょうステーション",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Dark Side of the Moon",
@@ -3701,7 +3701,7 @@ export default [
     zhCN: "月之暗面",
     zhTW: "月之暗面",
     pronunciationJa: "つきのうらがわ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Archaeolune Storm Research Center",
@@ -3709,7 +3709,7 @@ export default [
     zhCN: "古月风暴研究所",
     zhTW: "古月風暴研究所",
     pronunciationJa: "こげつのあらしけんきゅうじょ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Bubble Pool",
@@ -3717,7 +3717,7 @@ export default [
     zhCN: "浮沤泊",
     zhTW: "浮漚泊",
     pronunciationJa: "うたかたのち",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Golden Hall",
@@ -3725,7 +3725,7 @@ export default [
     zhCN: "金屋",
     zhTW: "金屋",
     pronunciationJa: "おうごんのやかた",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Nuur Stone Circle",
@@ -3733,7 +3733,7 @@ export default [
     zhCN: "努尔寂石阵列",
     zhTW: "努爾寂石陣列",
     pronunciationJa: "ヌールのせきちゅうぐん",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "The Eye of Ibni-Belum",
@@ -3741,7 +3741,7 @@ export default [
     zhCN: "伊比尼伯龙之眼",
     zhTW: "伊比尼伯龍之眼",
     pronunciationJa: "イビニベルンのめ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Traveler's Crater",
@@ -3749,7 +3749,7 @@ export default [
     zhCN: "旅者环形山",
     zhTW: "旅者環形山",
     pronunciationJa: "たびびとのクレーター",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Ungien's Circle",
@@ -3757,14 +3757,14 @@ export default [
     zhCN: "乌吉恩圈",
     zhTW: "烏吉恩圈",
     pronunciationJa: "ウージエンせいたいけん",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Curtain-Form Blackbody Containment Lab",
     ja: "幕状黒色物質収容実験室",
     zhCN: "幕形态黑体物质笼实验室",
     zhTW: "幕形態黑體物質籠實驗室",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Moontide Sea",
@@ -3772,7 +3772,7 @@ export default [
     zhCN: "月荡海",
     zhTW: "月蕩海",
     pronunciationJa: "ゆうげつのうみ",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
   },
   {
     en: "Moongazer",
@@ -3780,7 +3780,7 @@ export default [
     zhCN: "望月者号",
     zhTW: "望月者號",
     pronunciationJa: "かんげつしゃごう",
-    tags: [ "nodkrai", "location" ],
+    tags: ["nodkrai", "location"],
     notesEn: "Spaceship heading to Frostmoon",
     notes: "霜月に向かう宇宙船",
   },
@@ -3793,7 +3793,7 @@ export default [
     ja: "スネージナヤ",
     zhCN: "至冬",
     zhTW: "至冬",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Volkodlak Tundra",
@@ -3801,14 +3801,14 @@ export default [
     zhCN: "古兽冰原",
     zhTW: "古獸冰原",
     pronunciationJa: "こじゅうのひょうげん",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Sretomorozsk",
     ja: "スレトモロスク",
     zhCN: "凝露镇",
     zhTW: "凝露鎮",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Huntsman's Cabin",
@@ -3816,7 +3816,7 @@ export default [
     zhCN: "巡猎者木屋",
     zhTW: "巡獵者木屋",
     pronunciationJa: "かりゅうどのこや",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Rankova Zorya",
@@ -3824,7 +3824,7 @@ export default [
     zhCN: "曙光车站",
     zhTW: "曙光車站",
     pronunciationJa: "ザーリャえき",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Flamefeather Valley",
@@ -3832,7 +3832,7 @@ export default [
     zhCN: "焰羽谷",
     zhTW: "焰羽谷",
     pronunciationJa: "えんよくのたに",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Okurov",
@@ -3840,7 +3840,7 @@ export default [
     zhCN: "奥古洛夫镇",
     zhTW: "奧古洛夫鎮",
     pronunciationJa: "オクーロフのむら",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Teeming Mire",
@@ -3848,7 +3848,7 @@ export default [
     zhCN: "生栖树沼",
     zhTW: "生棲樹沼",
     pronunciationJa: "せいめいそくのじゅかい",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Everfrozen Earth",
@@ -3856,28 +3856,28 @@ export default [
     zhCN: "永凝冻土",
     zhTW: "永凝凍土",
     pronunciationJa: "ひょうけつのとうど",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Morepesok",
     ja: "モレペソク",
     zhCN: "海屑镇",
     zhTW: "海屑鎮",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Central Station",
     ja: "セントラルステーション",
     zhCN: "列车总站",
     zhTW: "列車總站",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Snezhnograd",
     ja: "スネージナヤ・グラード",
     zhCN: "至冬堡",
     zhTW: "至冬堡",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Druzhna HQ",
@@ -3885,7 +3885,7 @@ export default [
     zhCN: "「冬契军」总部",
     zhTW: "「冬契軍」總部",
     pronunciationJa: "ドルジーナほんぶ",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "The Korolevskiy Theater",
@@ -3893,14 +3893,14 @@ export default [
     zhCN: "科洛列夫茨基剧院",
     zhTW: "科洛列夫茨基劇院",
     pronunciationJa: "コロレフスキーげきじょう",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Glupov",
     ja: "グルポフ",
     zhCN: "格鲁波夫",
     zhTW: "格魯波夫",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Zolnyy",
@@ -3908,7 +3908,7 @@ export default [
     zhCN: "炉灰区",
     zhTW: "爐灰區",
     pronunciationJa: "ゾルヌィく",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Kresnik's Burning Heart",
@@ -3916,7 +3916,7 @@ export default [
     zhCN: "克什尼克的炉心",
     zhTW: "克什尼克的爐心",
     pronunciationJa: "クルースニクのろしん",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Sanctuary of Grief",
@@ -3924,7 +3924,7 @@ export default [
     zhCN: "悲悼的圣所",
     zhTW: "悲悼的聖所",
     pronunciationJa: "あいとうのせいいき",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Fellfrost Peak",
@@ -3932,14 +3932,14 @@ export default [
     zhCN: "霜殛寒峰",
     zhTW: "霜殛寒峰",
     pronunciationJa: "しもつくみね",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Svetloledovka",
     ja: "スヴェトロレドフカ",
     zhCN: "彩冰镇",
     zhTW: "彩冰鎮",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "House of Hesperides",
@@ -3947,7 +3947,7 @@ export default [
     zhCN: "赫斯珀利德斯之馆",
     zhTW: "赫斯珀利德斯之館",
     pronunciationJa: "ヘスペリデスのやかた",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Jack Frost Village",
@@ -3955,7 +3955,7 @@ export default [
     zhCN: "霜精的村落",
     zhTW: "霜精的村落",
     pronunciationJa: "ジャックフロストのむら",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Tidesong Cavern",
@@ -3963,7 +3963,7 @@ export default [
     zhCN: "汐歌洞窟",
     zhTW: "汐歌洞窟",
     pronunciationJa: "しおさいのどうくつ",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "White Birch Snowgrave",
@@ -3971,7 +3971,7 @@ export default [
     zhCN: "白桦雪葬地",
     zhTW: "白樺雪葬地",
     pronunciationJa: "しらかばのせっそうち",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Pilgrimage to the Sacred Gorge",
@@ -3979,21 +3979,21 @@ export default [
     zhCN: "谒圣山峡",
     zhTW: "謁聖山峽",
     pronunciationJa: "せいちじゅんれいのたに",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Pale Crown Palace",
     ja: "ペールクラウンパレス",
     zhCN: "白冕宫",
     zhTW: "白冕宮",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Zapolyarny Palace",
     ja: "スネージナヤパレス",
     zhCN: "至冬宫",
     zhTW: "至冬宮",
-    tags: [ "snezhnaya", "location", "facility" ],
+    tags: ["snezhnaya", "location", "facility"],
     notes: "Zapolyarny はロシア北西部に実在する町の名前",
   },
   {
@@ -4001,7 +4001,7 @@ export default [
     ja: "オルジェイナヤ・パラタ",
     zhCN: "军械宫",
     zhTW: "軍械宮",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Byaroza Station",
@@ -4009,14 +4009,14 @@ export default [
     zhCN: "雪桦车站",
     zhTW: "雪樺車站",
     pronunciationJa: "スノウバーチえき",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Novokitezhgrad",
     ja: "ノヴォキッチェヴ",
     zhCN: "新基捷城",
     zhTW: "新基捷城",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Royal Railway Transport Bureau",
@@ -4024,7 +4024,7 @@ export default [
     zhCN: "皇家轨道运输局",
     zhTW: "皇家軌道運輸局",
     pronunciationJa: "こうりつきどううんゆきょく",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Downtown Novokitezhgrad",
@@ -4032,7 +4032,7 @@ export default [
     zhCN: "新基捷城市区",
     zhTW: "新基捷城市區",
     pronunciationJa: "ノヴォキッチェヴしがいち",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Kristall Refinery",
@@ -4040,7 +4040,7 @@ export default [
     zhCN: "晶矿精炼厂",
     zhTW: "晶礦精煉廠",
     pronunciationJa: "しょうこうせいれんじょ",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Crystal-Tree Grotto",
@@ -4048,14 +4048,14 @@ export default [
     zhCN: "晶树溶洞",
     zhTW: "晶鉱樹洞",
     pronunciationJa: "しょうこうじゅどう",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Teplo Oasis",
     ja: "テプロオアシス",
     zhCN: "特普洛绿洲",
     zhTW: "特普洛綠洲",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Kresnik Kristall Mines",
@@ -4063,7 +4063,7 @@ export default [
     zhCN: "克什尼克矿区",
     zhTW: "克什尼克礦區",
     pronunciationJa: "クルースニクこうく",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Hallowed Plain",
@@ -4071,7 +4071,7 @@ export default [
     zhCN: "慈皑圣原",
     zhTW: "慈皚聖原",
     pronunciationJa: "じひふかきせいげん",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Star-Piercing Canyon",
@@ -4079,7 +4079,7 @@ export default [
     zhCN: "星贯长峡",
     zhTW: "星貫長峽",
     pronunciationJa: "ほしぬきのきょうこく",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Wingspan Peak",
@@ -4087,7 +4087,7 @@ export default [
     zhCN: "如翼之峰",
     zhTW: "如翼之峰",
     pronunciationJa: "つばさのみね",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Where Shadows Drift and Flow in the Mine Depths",
@@ -4095,14 +4095,14 @@ export default [
     zhCN: "矿底的阴影浮流之地",
     zhTW: "礦底的陰影浮流之地",
     pronunciationJa: "こうせきのそこにうかぶかげのち",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "The Central Hub",
     ja: "「セントラル」",
     zhCN: "「大枢纽」",
     zhTW: "「大樞紐」",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Port Belovodye",
@@ -4110,7 +4110,7 @@ export default [
     zhCN: "贝洛沃迪港",
     zhTW: "貝洛沃迪港",
     pronunciationJa: "ベロヴォディこう",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Old Kitezhgrad",
@@ -4118,7 +4118,7 @@ export default [
     zhCN: "旧基捷城",
     zhTW: "舊基捷城",
     pronunciationJa: "きゅうキッチェヴ",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Hollow of the Ancient Scaled One",
@@ -4126,14 +4126,14 @@ export default [
     zhCN: "古鳞者空窟",
     zhTW: "古鱗者空窟",
     pronunciationJa: "いにしえのりんくつ",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Palace of Glacial Reflections",
     ja: "グレイシャル・ミラーパレス",
     zhCN: "冰映之镜宫",
     zhTW: "冰映之鏡宮",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Ruins Beyond the Mirror",
@@ -4141,7 +4141,7 @@ export default [
     zhCN: "镜面外的弃墟",
     zhTW: "鏡面外的棄墟",
     pronunciationJa: "きょうめんのそとのはいきょ",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Hall Beyond the Mirror",
@@ -4149,7 +4149,7 @@ export default [
     zhCN: "镜面外的厅堂",
     zhTW: "鏡面外的廳堂",
     pronunciationJa: "きょうめんのそとのひろま",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
   {
     en: "Corridor Beyond the Mirror",
@@ -4157,7 +4157,7 @@ export default [
     zhCN: "镜面外的廊道",
     zhTW: "鏡面外的廊道",
     pronunciationJa: "きょうめんのそとのかいろう",
-    tags: [ "snezhnaya", "location" ],
+    tags: ["snezhnaya", "location"],
   },
 
   //
@@ -4168,7 +4168,7 @@ export default [
     ja: "カーンルイア",
     zhCN: "坎瑞亚",
     zhTW: "坎瑞亞",
-    tags: [ "khaenriah", "location" ],
+    tags: ["khaenriah", "location"],
   },
   {
     en: "Khaenri'ahn",
@@ -4176,6 +4176,6 @@ export default [
     zhCN: "坎瑞亚人 / 坎瑞亚的",
     zhTW: "坎瑞亞人 / 坎瑞亞的",
     pronunciationJa: "カーンルイアじん / カーンルイアの",
-    tags: [ "khaenriah" ],
+    tags: ["khaenriah"],
   },
 ] as const satisfies SourceWord[];

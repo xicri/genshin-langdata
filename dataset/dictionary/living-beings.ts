@@ -7,7 +7,7 @@ export default [
     zhCN: "元素生命",
     zhTW: "元素生命",
     pronunciationJa: "げんそせいめい",
-    tags: [ "living-being" ],
+    tags: ["living-being"],
   },
   {
     en: "Seelie",
@@ -15,7 +15,7 @@ export default [
     zhCN: "仙灵",
     zhTW: "仙靈",
     pronunciationJa: "せんれい",
-    tags: [ "living-being" ],
+    tags: ["living-being"],
   },
   {
     en: "Seelie Court",
@@ -23,7 +23,7 @@ export default [
     zhCN: "仙灵之庭",
     zhTW: "仙靈之庭",
     pronunciationJa: "せんれいのにわ",
-    tags: [ "object" ],
+    tags: ["object"],
   },
   {
     en: "Warming Seelie",
@@ -31,7 +31,7 @@ export default [
     zhCN: "温暖仙灵",
     zhTW: "溫暖仙靈",
     pronunciationJa: "おんだんせんれい",
-    tags: [ "living-being", "dragonspine" ],
+    tags: ["living-being", "dragonspine"],
   },
   {
     en: "Electro Seelie",
@@ -39,14 +39,14 @@ export default [
     zhCN: "雷灵",
     zhTW: "雷靈",
     pronunciationJa: "らいれい",
-    tags: [ "living-being", "inazuma" ],
+    tags: ["living-being", "inazuma"],
   },
   {
     en: "Luminous Seelie",
     ja: "光彩仙霊",
     zhCN: "发光仙灵", // TODO Need Check
     zhTW: "發光仙靈", // TODO Need Check
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
   },
   // TODO Need Check
   {
@@ -55,7 +55,7 @@ export default [
     zhCN: "晶蝶",
     zhTW: "晶蝶",
     pronunciationJa: "しょうちょう",
-    tags: [ "living-being" ],
+    tags: ["living-being"],
   },
   {
     en: "Anemo Crystalfly",
@@ -63,7 +63,7 @@ export default [
     zhCN: "风晶蝶",
     zhTW: "風晶蝶",
     pronunciationJa: "かぜしょうちょう",
-    tags: [ "living-being", "mondstadt" ],
+    tags: ["living-being", "mondstadt"],
   },
   {
     en: "Geo Crystalfly",
@@ -71,7 +71,7 @@ export default [
     zhCN: "岩晶蝶",
     zhTW: "巖晶蝶",
     pronunciationJa: "いわしょうちょう",
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
   },
   {
     en: "Cryo Crystalfly",
@@ -79,7 +79,7 @@ export default [
     zhCN: "冰晶蝶",
     zhTW: "冰晶蝶",
     pronunciationJa: "こおりしょうちょう",
-    tags: [ "living-being", "dragonspine" ],
+    tags: ["living-being", "dragonspine"],
   },
   {
     en: "Electro Crystalfly",
@@ -87,7 +87,7 @@ export default [
     zhCN: "雷晶蝶",
     zhTW: "雷晶蝶",
     pronunciationJa: "かみなりしょうちょう",
-    tags: [ "living-being", "inazuma" ],
+    tags: ["living-being", "inazuma"],
   },
   {
     en: "Dendro Crystalfly",
@@ -95,7 +95,7 @@ export default [
     zhCN: "草晶蝶",
     zhTW: "草晶蝶",
     pronunciationJa: "くさしょうちょう",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
   {
     en: "Hydro Crystalfly",
@@ -103,7 +103,7 @@ export default [
     zhCN: "水晶蝶",
     zhTW: "水晶蝶",
     pronunciationJa: "みずしょうちょう", // TODO Need Check
-    tags: [ "living-being", "fontaine" ],
+    tags: ["living-being", "fontaine"],
   },
   {
     en: "Forest Boar",
@@ -111,10 +111,10 @@ export default [
     zhCN: "野林猪",
     zhTW: "野林豬",
     variants: {
-      zhCN: [ "野猪" ],
-      zhTW: [ "野豬" ],
+      zhCN: ["野猪"],
+      zhTW: ["野豬"],
     },
-    tags: [ "living-being" ],
+    tags: ["living-being"],
   },
   {
     en: "Snowboar",
@@ -122,7 +122,7 @@ export default [
     zhCN: "雪猪",
     zhTW: "雪豬",
     pronunciationJa: "ゆきのイノシシ",
-    tags: [ "living-being" ],
+    tags: ["living-being"],
   },
   {
     en: "Great Snowboar King",
@@ -130,9 +130,9 @@ export default [
     zhCN: "大雪猪王",
     zhTW: "大雪豬王",
     pronunciationJa: "ゆきのイノシシおう",
-    tags: [ "living-being", "enemy" ],
+    tags: ["living-being", "enemy"],
     variants: {
-      ja: [ "イノシシ王" ],
+      ja: ["イノシシ王"],
     },
   },
   {
@@ -140,7 +140,7 @@ export default [
     ja: "キノシシ",
     zhCN: "蕈猪",
     zhTW: "蕈豬",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -150,7 +150,7 @@ export default [
     zhCN: "盗宝鼬",
     zhTW: "盜寶鼬",
     pronunciationJa: "ほうとうイタチ",
-    tags: [ "living-being" ],
+    tags: ["living-being"],
   },
   {
     en: "Amateur Weasel Thief",
@@ -158,7 +158,7 @@ export default [
     zhCN: "新手盗宝鼬",
     zhTW: "新手盜寶鼬",
     pronunciationJa: "ほうとうイタチ・しんまい",
-    tags: [ "living-being" ],
+    tags: ["living-being"],
   },
   {
     en: "Hoarder Weasel Thief",
@@ -166,7 +166,7 @@ export default [
     zhCN: "藏金盗宝鼬",
     zhTW: "藏金盜寶鼬",
     pronunciationJa: "ほうとうイタチ・ちゅうけん",
-    tags: [ "living-being" ],
+    tags: ["living-being"],
   },
   {
     en: "Golden Weasel Thief",
@@ -174,21 +174,21 @@ export default [
     zhCN: "大黄金盗宝鼬",
     zhTW: "大黃金盜寶鼬",
     pronunciationJa: "ほうとうイタチ・おうごん",
-    tags: [ "living-being" ],
+    tags: ["living-being"],
   },
   {
     en: "Bluethunder Weasel",
     ja: "青雷イタチ",
     zhCN: "青雷鼬",
     zhTW: "青雷鼬",
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
   },
   {
     en: "Quicksand Unagi",
     ja: "流砂ウナギ",
     zhCN: "流沙鳗鳗",
     zhTW: "流沙鰻鰻",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
 
   //
@@ -200,7 +200,7 @@ export default [
     zhCN: "雪狐",
     zhTW: "雪狐",
     pronunciationJa: "ゆききつね",
-    tags: [ "living-being", "mondstadt" ],
+    tags: ["living-being", "mondstadt"],
   },
   {
     en: "Northland Cat",
@@ -208,7 +208,7 @@ export default [
     zhCN: "北地猫",
     zhTW: "北地貓",
     pronunciationJa: "ほくちショートヘア",
-    tags: [ "living-being", "mondstadt" ],
+    tags: ["living-being", "mondstadt"],
   },
 
   //
@@ -220,7 +220,7 @@ export default [
     zhCN: "朱喙鹈鹕",
     zhTW: "朱喙鵜鶘",
     pronunciationJa: "あかくちばしぺりかん",
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
   },
   {
     en: "Fluff-Fleece Goat",
@@ -228,7 +228,7 @@ export default [
     zhCN: "柔柔羊",
     zhTW: "柔柔羊",
     pronunciationJa: "ふわふわやぎ",
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
   },
   {
     en: "Jadestone Turtle",
@@ -236,7 +236,7 @@ export default [
     zhCN: "玉璜龟",
     zhTW: "玉璜龜",
     pronunciationJa: "ぎょくごうがめ",
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
   },
   {
     en: "Venerable Jadestone Turtle",
@@ -244,7 +244,7 @@ export default [
     zhCN: "玉璜古龟",
     zhTW: "玉璜古龜",
     pronunciationJa: "ぎょくごうこがめ",
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
     notes: "遺瓏埠北部の湾内に生息する巨大亀",
     notesZh: "一只生活在遗珑埠以北海湾的巨龟",
   },
@@ -254,14 +254,14 @@ export default [
     zhCN: "秋绒鸭",
     zhTW: "秋絨鴨",
     pronunciationJa: "しゅううかも", // TODO Need Check
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
   },
   {
     en: "Jade Heartfeather Bass",
     ja: "ヒスイのハートフェザースズキ",
     zhCN: "玉玉心羽鲈",
     zhTW: "玉玉心羽鱸",
-    tags: [ "living-being", "liyue", "item" ],
+    tags: ["living-being", "liyue", "item"],
   },
 
   //
@@ -272,7 +272,7 @@ export default [
     ja: "吉光虫",
     zhCN: "吉光虫",
     zhTW: "吉光蟲",
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
   },
   {
     en: "Malachitin Lumibug",
@@ -280,7 +280,7 @@ export default [
     zhCN: "珉光虫",
     zhTW: "珉光蟲",
     pronunciationJa: "ぎょくこうちゅう",
-    tags: [ "living-being", "liyue" ],
+    tags: ["living-being", "liyue"],
   },
 
   //
@@ -292,14 +292,14 @@ export default [
     zhCN: "妖狸",
     zhTW: "妖狸",
     pronunciationJa: "ばけだぬき / ようり",
-    tags: [ "living-being", "inazuma" ],
+    tags: ["living-being", "inazuma"],
   },
   {
     en: "Violet Ibis",
     ja: "スミレトキ",
     zhCN: "菫鹮",
     zhTW: "菫䴉",
-    tags: [ "living-being", "inazuma" ],
+    tags: ["living-being", "inazuma"],
   },
   // Enkanomiya
   {
@@ -308,7 +308,7 @@ export default [
     zhCN: "冥鱼",
     zhTW: "冥魚",
     pronunciationJa: "めいぎょ", // TODO Need Check
-    tags: [ "living-being", "inazuma" ],
+    tags: ["living-being", "inazuma"],
   },
 
   //
@@ -319,14 +319,14 @@ export default [
     ja: "アランナラ",
     zhCN: "兰那罗",
     zhTW: "蘭那羅",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
   {
     en: "Dusk Bird",
     ja: "瞑彩鳥",
     zhCN: "暝彩鸟",
     zhTW: "暝彩鳥",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
   {
     en: "Sumpter Beast",
@@ -334,7 +334,7 @@ export default [
     zhCN: "驮兽",
     zhTW: "馱獸",
     pronunciationJa: "だじゅう",
-    tags: [ "living-being", "enemy", "sumeru" ],
+    tags: ["living-being", "enemy", "sumeru"],
     pinyins: [{ char: "驮", pron: "tuo2" }],
     zhuyins: [{ char: "馱", pron: "ㄊㄨㄛˊ" }],
   },
@@ -344,7 +344,7 @@ export default [
     zhCN: "牦牦驮兽",
     zhTW: "犛犛馱獸",
     pronunciationJa: "モジャモジャだじゅう",
-    tags: [ "living-being", "enemy", "sumeru" ],
+    tags: ["living-being", "enemy", "sumeru"],
     pinyins: [{ char: "牦", pron: "mao2" }, { char: "驮", pron: "tuo2" }],
     zhuyins: [{ char: "犛", pron: "ㄇㄠˊ" }, { char: "馱", pron: "ㄊㄨㄛˊ" }],
   },
@@ -354,7 +354,7 @@ export default [
     zhCN: "骆骆驮兽",
     zhTW: "駱駱馱獸",
     pronunciationJa: "ラクラクだじゅう",
-    tags: [ "living-being", "enemy", "sumeru" ],
+    tags: ["living-being", "enemy", "sumeru"],
   },
   {
     en: "Rishboland Tiger",
@@ -362,35 +362,35 @@ export default [
     zhCN: "长鬓虎",
     zhTW: "長鬢虎",
     pronunciationJa: "リシュボランとら",
-    tags: [ "living-being", "enemy", "sumeru" ],
+    tags: ["living-being", "enemy", "sumeru"],
   },
   {
     en: "Spinocrocodile",
     ja: "スピノクロコ",
     zhCN: "棘冠鳄",
     zhTW: "棘冠鱷",
-    tags: [ "living-being", "enemy" ],
+    tags: ["living-being", "enemy"],
   },
   {
     en: "Scorpion",
     ja: "サソリ",
     zhCN: "毒蝎",
     zhTW: "毒蠍",
-    tags: [ "living-being", "enemy", "sumeru" ],
+    tags: ["living-being", "enemy", "sumeru"],
   },
   {
     en: "Red Vulture",
     ja: "赤鷲",
     zhCN: "赤鹫",
     zhTW: "赤鷲",
-    tags: [ "living-being", "enemy" ],
+    tags: ["living-being", "enemy"],
   },
   {
     en: "Flying Serpent",
     ja: "トビヘビ",
     zhCN: "飞蛇",
     zhTW: "飛蛇",
-    tags: [ "living-being", "enemy", "sumeru" ],
+    tags: ["living-being", "enemy", "sumeru"],
   },
 
   {
@@ -398,14 +398,14 @@ export default [
     ja: "ゲーターキング",
     zhCN: "鳄鱼大王",
     zhTW: "鱷魚大王",
-    tags: [ "living-being", "enemy", "sumeru" ],
+    tags: ["living-being", "enemy", "sumeru"],
   },
   {
     en: "Rishboland Raja",
     ja: "リシュボラン虎のラージャ",
     zhCN: "长鬓虎罗阇",
     zhTW: "長鬢虎羅闍",
-    tags: [ "living-being", "enemy", "sumeru" ],
+    tags: ["living-being", "enemy", "sumeru"],
     pinyins: [{ char: "阇", pron: "du1" }],
     zhuyins: [{ char: "闍", pron: "ㄉㄨ" }],
   },
@@ -414,7 +414,7 @@ export default [
     ja: "駄獣大王",
     zhCN: "驮兽大王",
     zhTW: "馱獸大王",
-    tags: [ "living-being", "enemy", "sumeru" ],
+    tags: ["living-being", "enemy", "sumeru"],
   },
 
   {
@@ -422,7 +422,7 @@ export default [
     ja: "ジンニー",
     zhCN: "镇灵",
     zhTW: "鎮靈",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
   {
     en: "Signal Spirit",
@@ -430,7 +430,7 @@ export default [
     zhCN: "风之厄灵",
     zhTW: "風之厄靈",
     pronunciationJa: "かぜのあくりょう",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
   {
     en: "Pari",
@@ -438,7 +438,7 @@ export default [
     zhCN: "花灵",
     zhTW: "花靈",
     pronunciationJa: "かれい",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
   {
     en: "Khvarena",
@@ -446,7 +446,7 @@ export default [
     pronunciationJa: "れいこう",
     zhCN: "灵光",
     zhTW: "靈光",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
   {
     en: "countless motes of Khvarena",
@@ -454,7 +454,7 @@ export default [
     pronunciationJa: "れいこうひゃくしゅ",
     zhCN: "灵光百种",
     zhTW: "靈光百種",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
     notes: "英語では霊光と区別されずに、単に Khvarena として表現される場合もある",
   },
   {
@@ -463,14 +463,14 @@ export default [
     zhCN: "灵芯",
     zhTW: "靈芯",
     pronunciationJa: "れいしん", // TODO Need Check
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
   {
     en: "Residual Pari of the Forest",
     ja: "谷木の残霊",
     zhCN: "谷木的残灵",
     zhTW: "谷木的殘靈",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
   },
   {
     en: "Khvarena Mayfly",
@@ -478,7 +478,7 @@ export default [
     zhCN: "灵光游蜉",
     zhTW: "靈光遊蜉",
     pronunciationJa: "れいこうカゲロウ",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
     notes: "触れると散開し、時間内に3つ集めて元の場所に戻すことで宝箱をもらえる生物",
   },
   {
@@ -487,7 +487,7 @@ export default [
     zhCN: "甘露游蜉",
     zhTW: "甘露遊蜉",
     pronunciationJa: "かんろカゲロウ", // TODO Need Check
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
     notes: "夜にシューニャター花の周りにいる生物",
   },
   {
@@ -495,7 +495,7 @@ export default [
     ja: "テントガメ",
     zhCN: "玳龟",
     zhTW: "玳龜",
-    tags: [ "living-being", "sumeru" ],
+    tags: ["living-being", "sumeru"],
     pinyins: [{ char: "玳", pron: "dai4" }],
     zhuyins: [{ char: "玳", pron: "ㄉㄞˋ" }],
   },
@@ -510,9 +510,9 @@ export default [
     zhTW: "純水精靈",
     pronunciationJa: "じゅんすいせいれい",
     variants: {
-      ja: [ "純粋精霊" ],
+      ja: ["純粋精霊"],
     },
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Melusine",
@@ -521,28 +521,28 @@ export default [
     zhTW: "美露莘",
     pinyins: [{ char: "莘", pron: "xin1" }],
     zhuyins: [{ char: "莘", pron: "ㄒㄧㄣ" }],
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Guard Poodle",
     ja: "ガードドッグ",
     zhCN: "卫兵犬",
     zhTW: "衛兵犬",
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Gentleman Poodle",
     ja: "ジェントルドッグ",
     zhCN: "绅士犬",
     zhTW: "紳士犬",
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Lady Poodle",
     ja: "レディドッグ",
     zhCN: "淑女犬",
     zhTW: "淑女犬",
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Redcrown Finch",
@@ -550,21 +550,21 @@ export default [
     zhCN: "红冠雀",
     zhTW: "紅冠雀",
     pronunciationJa: "あかカンムリガラ",
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Umbrellafinch",
     ja: "カサガラ",
     zhCN: "伞雀",
     zhTW: "傘雀",
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Magenta Fantail Pigeon",
     ja: "マゼンタクジャクバト",
     zhCN: "洋红扇尾鸽",
     zhTW: "洋紅扇尾鴿",
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Violetgold Angler Gull",
@@ -572,7 +572,7 @@ export default [
     zhCN: "紫金渔鸥",
     zhTW: "紫金漁鷗",
     pronunciationJa: "しきんオオズグロカモメ",
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Bullet Barnacle",
@@ -580,7 +580,7 @@ export default [
     zhCN: "子弹藤壶",
     zhTW: "子彈藤壺",
     pronunciationJa: "だんがんフジツボ",
-    tags: [ "living-being", "object", "fontaine" ],
+    tags: ["living-being", "object", "fontaine"],
   },
   {
     en: "Barnacle Bullet",
@@ -588,7 +588,7 @@ export default [
     zhCN: "藤壶子弹",
     zhTW: "藤壺子彈",
     pronunciationJa: "フジツボだんがん",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     // related: [ "bullet-barnacle" ]
   },
 
@@ -601,120 +601,120 @@ export default [
     zhCN: "大灵",
     zhTW: "大靈",
     pronunciationJa: "たいれい",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Blue Mountain Spoonbill",
     ja: "アオヤマヘラサギ",
     zhCN: "山蓝琵鹭",
     zhTW: "山藍琵鷺",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Red Flamingo",
     ja: "赤フラミンゴ",
     zhCN: "赤鹳",
     zhTW: "赤鸛",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Halberd-Crest Bird",
     ja: "ハルバード・サイチョウ",
     zhCN: "戟冠鸟",
     zhTW: "戟冠鳥",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Thick-Feathered Ruffed Pheasant",
     ja: "エリマキキジ",
     zhCN: "厚羽围脖雉",
     zhTW: "厚羽圍脖雉",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Flowcurrent Bird",
     ja: "漂流ペンギン",
     zhCN: "浮流鸟",
     zhTW: "浮流鳥",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Flowfire Bird",
     ja: "浮燃ペンギン",
     zhCN: "浮燃鸟",
     zhTW: "浮燃鳥",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Brown Deer",
     ja: "ブラウンディア",
     zhCN: "棕鹿",
     zhTW: "棕鹿",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Alpaca",
     ja: "モコモコ駄獣",
     zhCN: "绵驮兽",
     zhTW: "綿馱獸",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Capybara",
     ja: "カピバラ",
     zhCN: "豚兽",
     zhTW: "豚獸",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Long-Necked Rhino",
     ja: "クビナガライノ",
     zhCN: "长颈角犀",
     zhTW: "長頸角犀",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Flying Squirrel",
     ja: "フライングモモンガ",
     zhCN: "飞鼯",
     zhTW: "飛鼯",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Pyro Crystalfly",
     ja: "炎晶蝶",
     zhCN: "火晶蝶",
     zhTW: "火晶蝶",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Phlogiston Aphid",
     ja: "燃素ミツムシ",
     zhCN: "燃素蜜虫",
     zhTW: "燃素蜜蟲",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Crystal Beetle",
     ja: "クリスタルビートル",
     zhCN: "固晶甲虫",
     zhTW: "固晶甲蟲",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Cacaua Goat",
     ja: "ショコアトルヤギ",
     zhCN: "苦苦羊",
     zhTW: "苦苦羊",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Ancient Scarlet-Plume Finch",
     ja: "朱羽ヤマガラ・古種",
     zhCN: "朱羽古团雀",
     zhTW: "朱羽古團雀",
-    pronunciationJa: "しゅばねやまがら・こしゅ",  // TODO Need Check
-    tags: [ "natlan", "living-being" ],
+    pronunciationJa: "しゅばねやまがら・こしゅ", // TODO Need Check
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Ancient Firewalker Spoonbill",
@@ -722,7 +722,7 @@ export default [
     zhCN: "游炎古琵鹭",
     zhTW: "遊炎古琵鷺",
     pronunciationJa: "トモシビヘラサギ・こしゅ",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Ancient Glazeback Turtle",
@@ -730,7 +730,7 @@ export default [
     zhCN: "琉背古彩龟",
     zhTW: "琉背古彩龜",
     pronunciationJa: "りゅうさいガメ・こしゅ",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Monetoo",
@@ -738,7 +738,7 @@ export default [
     zhCN: "幻写灵",
     zhTW: "幻寫靈",
     pronunciationJa: "げんしゃれい",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
   {
     en: "Asha",
@@ -746,7 +746,7 @@ export default [
     zhCN: "阿夏",
     zhTW: "阿夏",
     notes: "のびのびリゾートに生息する変わった幻写霊",
-    tags: [ "natlan", "living-being" ],
+    tags: ["natlan", "living-being"],
   },
 
   //
@@ -758,16 +758,16 @@ export default [
     zhCN: "嗅嗅鼹鼠",
     zhTW: "嗅嗅鼹鼠",
     notes: "世界任務「転職はいつも不安になる」に登場するモグラ",
-    tags: [ "nodkrai", "living-being", "quest-world" ],
+    tags: ["nodkrai", "living-being", "quest-world"],
   },
   {
     en: "Tassel Jelly",
     ja: "花房クラゲ",
     zhCN: "花缨水母",
     zhTW: "花纓水母",
-    pronunciationJa: "はなぶさクラゲ",  // TODO Need Check
+    pronunciationJa: "はなぶさクラゲ", // TODO Need Check
     notes: "月下見聞「空へと飛ぶ約束」に登場する空中浮遊クラゲ",
-    tags: [ "nodkrai", "living-being", "quest-selenic" ],
+    tags: ["nodkrai", "living-being", "quest-selenic"],
   },
   {
     en: "Luonnotar",
@@ -775,7 +775,7 @@ export default [
     zhCN: "努昂诺塔",
     zhTW: "努昂諾塔",
     notes: "魔人任務「白銀の浪と蒼林の舞」に登場する月霊",
-    tags: [ "nodkrai", "living-being", "quest-archon" ],
+    tags: ["nodkrai", "living-being", "quest-archon"],
   },
   {
     en: "Kuuhenki",
@@ -784,7 +784,7 @@ export default [
     zhTW: "月靈",
     pronunciationJa: "げつれい",
     notes: "ナド・クライに生息する仙霊",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Dualblaze Longplume Ibis",
@@ -792,7 +792,7 @@ export default [
     zhCN: "双辉长翎鹮",
     zhTW: "雙輝長翎䴉",
     pronunciationJa: "しょううトキ",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Crimson-Necked Longplume Ibis",
@@ -800,7 +800,7 @@ export default [
     zhCN: "丹颈长翎鹮",
     zhTW: "丹頸長翎䴉",
     pronunciationJa: "あかくびちょううトキ",
-    tags: [ "nodkrai", "living-being", "sereniteapot" ],
+    tags: ["nodkrai", "living-being", "sereniteapot"],
   },
   {
     en: "Azure-Necked Longplume Ibis",
@@ -808,7 +808,7 @@ export default [
     zhCN: "青颈长翎鹮",
     zhTW: "青頸長翎䴉",
     pronunciationJa: "あおくびちょううトキ",
-    tags: [ "nodkrai", "living-being", "sereniteapot" ],
+    tags: ["nodkrai", "living-being", "sereniteapot"],
   },
   {
     en: "Puffin",
@@ -816,7 +816,7 @@ export default [
     zhCN: "海崖鹦",
     zhTW: "海崖鸚",
     pronunciationJa: "てりばねトキ",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Snow Weasel",
@@ -824,7 +824,7 @@ export default [
     zhCN: "雪隐鼬",
     zhTW: "雪隱鼬",
     pronunciationJa: "ゆきがくれのイタチ",
-    tags: [ "living-being", "sereniteapot" ],
+    tags: ["living-being", "sereniteapot"],
   },
   {
     en: "Red-Tailed Weasel",
@@ -832,7 +832,7 @@ export default [
     zhCN: "红尾鼬",
     zhTW: "紅尾鼬",
     pronunciationJa: "あかおイタチ",
-    tags: [ "living-being", "sereniteapot" ],
+    tags: ["living-being", "sereniteapot"],
   },
   {
     en: "Boot Weasel",
@@ -840,7 +840,7 @@ export default [
     zhCN: "靴子鼬",
     zhTW: "靴子鼬",
     pronunciationJa: "ブーツイタチ",
-    tags: [ "living-being", "sereniteapot" ],
+    tags: ["living-being", "sereniteapot"],
   },
   {
     en: "Masked Weasel",
@@ -848,7 +848,7 @@ export default [
     zhCN: "面具鼬",
     zhTW: "面具鼬",
     pronunciationJa: "かめんイタチ",
-    tags: [ "living-being", "sereniteapot" ],
+    tags: ["living-being", "sereniteapot"],
   },
   {
     en: "Chestnut Goat",
@@ -856,7 +856,7 @@ export default [
     zhCN: "栗栗羊",
     zhTW: "慄慄羊",
     pronunciationJa: "くりかわヤギ",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Chestnut Goat: Berry Jam",
@@ -864,7 +864,7 @@ export default [
     zhCN: "栗栗羊·莓莓果酱",
     zhTW: "慄慄羊·莓莓果醬",
     pronunciationJa: "くりかわヤギベリージャム",
-    tags: [ "nodkrai", "living-being", "sereniteapot" ],
+    tags: ["nodkrai", "living-being", "sereniteapot"],
   },
   {
     en: "Chestnut Goat: Cool Mint",
@@ -872,7 +872,7 @@ export default [
     zhCN: "栗栗羊·冰冰薄荷",
     zhTW: "慄慄羊·冰冰薄荷",
     pronunciationJa: "くりかわヤギヒンヤリミント",
-    tags: [ "nodkrai", "living-being", "sereniteapot" ],
+    tags: ["nodkrai", "living-being", "sereniteapot"],
   },
   {
     en: "Dusky Goat",
@@ -880,56 +880,56 @@ export default [
     zhCN: "暮暮羊",
     zhTW: "暮暮羊",
     pronunciationJa: "たそがれヤギ",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Chic Badger",
     ja: "モサモサアナグマ",
     zhCN: "帔髦獾",
     zhTW: "帔髦獾",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Rimehorn Deer",
     ja: "ツノシカ",
     zhCN: "凛角鹿",
     zhTW: "凜角鹿",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Moonglow Firefly",
     ja: "月蛍",
     zhCN: "月萤虫",
     zhTW: "月螢蟲",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Atapetra Conch",
     ja: "古代シーマイマイ",
     zhCN: "古石螺",
     zhTW: "古石螺",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Rock Crab",
     ja: "岩ヤドカニ",
     zhCN: "岩居蟹",
     zhTW: "岩居蟹",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Crimson Rock Crab",
     ja: "赤岩ヤドカニ",
     zhCN: "赤红岩居蟹",
     zhTW: "赤紅岩居蟹",
-    tags: [ "nodkrai", "living-being", "sereniteapot" ],
+    tags: ["nodkrai", "living-being", "sereniteapot"],
   },
   {
     en: "Azure Rock Crab",
     ja: "青岩ヤドカニ",
     zhCN: "碧蓝岩居蟹",
     zhTW: "碧藍岩居蟹",
-    tags: [ "nodkrai", "living-being", "sereniteapot" ],
+    tags: ["nodkrai", "living-being", "sereniteapot"],
   },
   {
     en: "Sun Crab",
@@ -937,7 +937,7 @@ export default [
     zhCN: "太阳蟹",
     zhTW: "太陽蟹",
     pronunciationJa: "たいようガニ",
-    tags: [ "living-being", "sereniteapot" ],
+    tags: ["living-being", "sereniteapot"],
   },
   {
     en: "Ocean Crab",
@@ -945,7 +945,7 @@ export default [
     zhCN: "海蓝蟹",
     zhTW: "海藍蟹",
     pronunciationJa: "こんじょうガニ",
-    tags: [ "living-being", "sereniteapot" ],
+    tags: ["living-being", "sereniteapot"],
   },
   {
     en: "Pale Red Crab",
@@ -953,42 +953,42 @@ export default [
     zhCN: "薄红蟹",
     zhTW: "薄紅蟹",
     pronunciationJa: "うすべにガニ",
-    tags: [ "living-being", "sereniteapot" ],
+    tags: ["living-being", "sereniteapot"],
   },
   {
-    en: "Frostfin Whale",   // memo: Although classified as fish, they should be considered as living beings organisms because they cannot be harmed or caught.
+    en: "Frostfin Whale", // memo: Although classified as fish, they should be considered as living beings organisms because they cannot be harmed or caught.
     ja: "フロストフィンイルカ",
     zhCN: "霜鳍鲸",
     zhTW: "霜鰭鯨",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Blunthorn Rhino",
     ja: "ノロツノライノ",
     zhCN: "钝角犀",
     zhTW: "鈍角犀",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Mandragora",
     ja: "マンドラゴラ",
     zhCN: "曼陀草",
     zhTW: "曼陀草",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Slothsheep",
     ja: "ネムリヒツジ",
     zhCN: "獭懒羊",
     zhTW: "獺懶羊",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Thornback Gecko",
     ja: "ヒカリトゲヤモリ",
     zhCN: "芒脊守宫",
     zhTW: "芒脊守宮",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Pale-Furred Wolf",
@@ -996,7 +996,7 @@ export default [
     zhCN: "苍绒狼",
     zhTW: "蒼絨狼",
     pronunciationJa: "はいあおオオカミ",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Radiant Glacial Wolf",
@@ -1004,7 +1004,7 @@ export default [
     zhCN: "蕴光凛狼",
     zhTW: "蘊光凜狼",
     pronunciationJa: "しゅうこうのりんろう",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
   {
     en: "Cinderneck Stork",
@@ -1012,7 +1012,7 @@ export default [
     zhCN: "灰颈鹳",
     zhTW: "灰頸鸛",
     pronunciationJa: "かいしゅフラミンゴ",
-    tags: [ "nodkrai", "living-being" ],
+    tags: ["nodkrai", "living-being"],
   },
 
   //
@@ -1024,7 +1024,7 @@ export default [
     zhCN: "风仙",
     zhTW: "風仙",
     pronunciationJa: "ヴィラ",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Domovoy",
@@ -1032,7 +1032,7 @@ export default [
     zhCN: "矮灵",
     zhTW: "矮靈",
     pronunciationJa: "ドモヴォーイ",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Leshy",
@@ -1040,7 +1040,7 @@ export default [
     zhCN: "树妖",
     zhTW: "樹妖",
     pronunciationJa: "レイシー",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Volkodlak",
@@ -1048,7 +1048,7 @@ export default [
     zhCN: "兽怪",
     zhTW: "獸怪",
     pronunciationJa: "ヴァルクドラグ",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Snegovik",
@@ -1056,7 +1056,7 @@ export default [
     zhCN: "雪精",
     zhTW: "雪精",
     pronunciationJa: "スニェガヴィーク",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Jack Frost",
@@ -1064,14 +1064,14 @@ export default [
     zhCN: "霜精",
     zhTW: "霜精",
     pronunciationJa: "ジャックフロスト",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Lantern Fae",
     ja: "ランプのフェイ",
     zhCN: "灯之妖精",
     zhTW: "燈之妖精",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Sirens",
@@ -1079,7 +1079,7 @@ export default [
     zhCN: "海妖",
     zhTW: "海妖",
     pronunciationJa: "セイレーン",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Augury Birds",
@@ -1087,7 +1087,7 @@ export default [
     zhCN: "谶鸟",
     zhTW: "讖鳥",
     pronunciationJa: "アルコノスト",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "White Sumpter Beast",
@@ -1095,7 +1095,7 @@ export default [
     zhCN: "白驮兽",
     zhTW: "白馱獸",
     pronunciationJa: "ホワイトだじゅう",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Severelk",
@@ -1103,42 +1103,42 @@ export default [
     zhCN: "雪驼鹿",
     zhTW: "雪駝鹿",
     pronunciationJa: "きたヘラジカ",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Polyarbear",
     ja: "ユキグマ",
     zhCN: "极地熊",
     zhTW: "極地熊",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Fuzzbadger",
     ja: "モフモフアナグマ",
     zhCN: "茸茸獾",
     zhTW: "茸茸獾",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Fluffahog",
     ja: "モコモコネズミ",
     zhCN: "软猬兽",
     zhTW: "軟蝟獸",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Nochhornowl",
     ja: "ヨルミミズク",
     zhCN: "夜角鸮",
     zhTW: "夜角鴞",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Red-Bellied Plover",
     ja: "アカハラチドリ",
     zhCN: "赤腹兰鸻",
     zhTW: "赤腹蘭鴴",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Ledobug",
@@ -1146,7 +1146,7 @@ export default [
     zhCN: "冰魄虫",
     zhTW: "冰魄蟲",
     pronunciationJa: "ひょうこんちゅう",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
   {
     en: "Kristall Bug",
@@ -1154,6 +1154,6 @@ export default [
     zhCN: "晶矿虫",
     zhTW: "晶礦蟲",
     pronunciationJa: "しょうこうちゅう",
-    tags: [ "living-being", "snezhnaya" ],
+    tags: ["living-being", "snezhnaya"],
   },
 ] as const satisfies SourceWord[];

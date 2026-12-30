@@ -2,7 +2,7 @@ import { expect, test } from "vitest";
 import tags from "../dist/tags.json" with { type: "json" };
 
 test("property values of tag JSON complies the format.", async () => {
-  for (const [ tag, { en, ja, title }] of Object.entries(tags)) {
+  for (const [tag, { en, ja, title }] of Object.entries(tags)) {
     expect(typeof en).toBe("string");
     expect(typeof ja).toBe("string");
     expect(typeof title).toBe("object");

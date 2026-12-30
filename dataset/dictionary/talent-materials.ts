@@ -7,7 +7,7 @@ export default [
     zhCN: "「自由」的教导",
     zhTW: "「自由」的教導",
     pronunciationJa: "じゆうのおしえ",
-    tags: [ "talent-material", "mondstadt" ],
+    tags: ["talent-material", "mondstadt"],
   },
   {
     en: "Guide to Freedom",
@@ -15,7 +15,7 @@ export default [
     zhCN: "「自由」的指引",
     zhTW: "「自由」的指引",
     pronunciationJa: "じゆうのみちびき",
-    tags: [ "talent-material", "mondstadt" ],
+    tags: ["talent-material", "mondstadt"],
   },
   {
     en: "Philosophies of Freedom",
@@ -23,7 +23,7 @@ export default [
     zhCN: "「自由」的哲学",
     zhTW: "「自由」的哲學",
     pronunciationJa: "じゆうのてつがく",
-    tags: [ "talent-material", "mondstadt" ],
+    tags: ["talent-material", "mondstadt"],
   },
   {
     en: "Teachings of Resistance",
@@ -31,7 +31,7 @@ export default [
     zhCN: "「抗争」的教导",
     zhTW: "「抗爭」的教導",
     pronunciationJa: "こうそうのおしえ",
-    tags: [ "talent-material", "mondstadt" ],
+    tags: ["talent-material", "mondstadt"],
   },
   {
     en: "Guide to Resistance",
@@ -39,7 +39,7 @@ export default [
     zhCN: "「抗争」的指引",
     zhTW: "「抗爭」的指引",
     pronunciationJa: "こうそうのみちびき",
-    tags: [ "talent-material", "mondstadt" ],
+    tags: ["talent-material", "mondstadt"],
   },
   {
     en: "Philosophies of Resistance",
@@ -47,7 +47,7 @@ export default [
     zhCN: "「抗争」的哲学",
     zhTW: "「抗爭」的哲學",
     pronunciationJa: "こうそうのてつがく",
-    tags: [ "talent-material", "mondstadt" ],
+    tags: ["talent-material", "mondstadt"],
   },
   {
     en: "Teachings of Ballad",
@@ -55,7 +55,7 @@ export default [
     zhCN: "「诗文」的教导",
     zhTW: "「詩文」的教導",
     pronunciationJa: "しぶんのおしえ",
-    tags: [ "talent-material", "mondstadt" ],
+    tags: ["talent-material", "mondstadt"],
   },
   {
     en: "Guide to Ballad",
@@ -63,7 +63,7 @@ export default [
     zhCN: "「诗文」的指引",
     zhTW: "「詩文」的指引",
     pronunciationJa: "しぶんのみちびき",
-    tags: [ "talent-material", "mondstadt" ],
+    tags: ["talent-material", "mondstadt"],
   },
   {
     en: "Philosophies of Ballad",
@@ -71,7 +71,7 @@ export default [
     zhCN: "「诗文」的哲学",
     zhTW: "「詩文」的哲學",
     pronunciationJa: "しぶんのてつがく",
-    tags: [ "talent-material", "mondstadt" ],
+    tags: ["talent-material", "mondstadt"],
   },
   {
     en: "Ascended Sample: Knight",
@@ -79,7 +79,7 @@ export default [
     zhCN: "升扬样本·骑士",
     zhTW: "升揚樣本·騎士",
     pronunciationJa: "しょうようのサンプルナイト",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
   },
   {
     en: "Ascended Sample: Queen",
@@ -87,7 +87,7 @@ export default [
     zhCN: "升扬样本·王族",
     zhTW: "升揚樣本·王族",
     pronunciationJa: "しょうようのサンプルおうぞく",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
   },
   {
     en: "Ascended Sample: Rook",
@@ -95,7 +95,7 @@ export default [
     zhCN: "升扬样本·战车",
     zhTW: "升揚樣本·戰車",
     pronunciationJa: "しょうようのサンプルルーク",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
   },
   {
     en: "Teachings of Prosperity",
@@ -103,7 +103,7 @@ export default [
     zhCN: "「繁荣」的教导",
     zhTW: "「繁榮」的教導",
     pronunciationJa: "はんえいのおしえ",
-    tags: [ "talent-material", "liyue" ],
+    tags: ["talent-material", "liyue"],
   },
   {
     en: "Guide to Prosperity",
@@ -111,7 +111,7 @@ export default [
     zhCN: "「繁荣」的指引",
     zhTW: "「繁榮」的指引",
     pronunciationJa: "はんえいのみちびき",
-    tags: [ "talent-material", "liyue" ],
+    tags: ["talent-material", "liyue"],
   },
   {
     en: "Philosophies of Prosperity",
@@ -119,7 +119,7 @@ export default [
     zhCN: "「繁荣」的哲学",
     zhTW: "「繁榮」的哲學",
     pronunciationJa: "はんえいのてつがく",
-    tags: [ "talent-material", "liyue" ],
+    tags: ["talent-material", "liyue"],
   },
   {
     en: "Teachings of Diligence",
@@ -127,7 +127,7 @@ export default [
     zhCN: "「勤劳」的教导",
     zhTW: "「勤勞」的教導",
     pronunciationJa: "きんろうのおしえ",
-    tags: [ "talent-material", "liyue" ],
+    tags: ["talent-material", "liyue"],
   },
   {
     en: "Guide to Diligence",
@@ -135,7 +135,7 @@ export default [
     zhCN: "「勤劳」的指引",
     zhTW: "「勤勞」的指引",
     pronunciationJa: "きんろうのみちびき",
-    tags: [ "talent-material", "liyue" ],
+    tags: ["talent-material", "liyue"],
   },
   {
     en: "Philosophies of Diligence",
@@ -143,7 +143,7 @@ export default [
     zhCN: "「勤劳」的哲学",
     zhTW: "「勤勞」的哲學",
     pronunciationJa: "きんろうのてつがく",
-    tags: [ "talent-material", "liyue" ],
+    tags: ["talent-material", "liyue"],
   },
   {
     en: "Teachings of Gold",
@@ -151,7 +151,7 @@ export default [
     zhCN: "「黄金」的教导",
     zhTW: "「黃金」的教導",
     pronunciationJa: "おうごんのおしえ",
-    tags: [ "talent-material", "liyue" ],
+    tags: ["talent-material", "liyue"],
   },
   {
     en: "Guide to Gold",
@@ -159,7 +159,7 @@ export default [
     zhCN: "「黄金」的指引",
     zhTW: "「黃金」的指引",
     pronunciationJa: "おうごんのみちびき",
-    tags: [ "talent-material", "liyue" ],
+    tags: ["talent-material", "liyue"],
   },
   {
     en: "Philosophies of Gold",
@@ -167,7 +167,7 @@ export default [
     zhCN: "「黄金」的哲学",
     zhTW: "「黃金」的哲學",
     pronunciationJa: "おうごんのてつがく",
-    tags: [ "talent-material", "liyue" ],
+    tags: ["talent-material", "liyue"],
   },
   {
     en: "Teachings of Transience",
@@ -175,7 +175,7 @@ export default [
     zhCN: "「浮世」的教导",
     zhTW: "「浮世」的教導",
     pronunciationJa: "うきよのおしえ",
-    tags: [ "talent-material", "inazuma" ],
+    tags: ["talent-material", "inazuma"],
   },
   {
     en: "Guide to Transience",
@@ -183,7 +183,7 @@ export default [
     zhCN: "「浮世」的指引",
     zhTW: "「浮世」的指引",
     pronunciationJa: "うきよのみちびき",
-    tags: [ "talent-material", "inazuma" ],
+    tags: ["talent-material", "inazuma"],
   },
   {
     en: "Philosophies of Transience",
@@ -191,7 +191,7 @@ export default [
     zhCN: "「浮世」的哲学",
     zhTW: "「浮世」的哲學",
     pronunciationJa: "うきよのてつがく",
-    tags: [ "talent-material", "inazuma" ],
+    tags: ["talent-material", "inazuma"],
   },
   {
     en: "Teachings of Elegance",
@@ -199,7 +199,7 @@ export default [
     zhCN: "「风雅」的教导",
     zhTW: "「風雅」的教導",
     pronunciationJa: "ふうがのおしえ",
-    tags: [ "talent-material", "inazuma" ],
+    tags: ["talent-material", "inazuma"],
   },
   {
     en: "Guide to Elegance",
@@ -207,7 +207,7 @@ export default [
     zhCN: "「风雅」的指引",
     zhTW: "「風雅」的指引",
     pronunciationJa: "ふうがのみちびき",
-    tags: [ "talent-material", "inazuma" ],
+    tags: ["talent-material", "inazuma"],
   },
   {
     en: "Philosophies of Elegance",
@@ -215,7 +215,7 @@ export default [
     zhCN: "「风雅」的哲学",
     zhTW: "「風雅」的哲學",
     pronunciationJa: "ふうがのてつがく",
-    tags: [ "talent-material", "inazuma" ],
+    tags: ["talent-material", "inazuma"],
   },
   {
     en: "Teachings of Light",
@@ -223,7 +223,7 @@ export default [
     zhCN: "「天光」的教导",
     zhTW: "「天光」的教導",
     pronunciationJa: "てんこうのおしえ",
-    tags: [ "talent-material", "inazuma" ],
+    tags: ["talent-material", "inazuma"],
   },
   {
     en: "Guide to Light",
@@ -231,7 +231,7 @@ export default [
     zhCN: "「天光」的指引",
     zhTW: "「天光」的指引",
     pronunciationJa: "てんこうのみちびき",
-    tags: [ "talent-material", "inazuma" ],
+    tags: ["talent-material", "inazuma"],
   },
   {
     en: "Philosophies of Light",
@@ -239,7 +239,7 @@ export default [
     zhCN: "「天光」的哲学",
     zhTW: "「天光」的哲學",
     pronunciationJa: "てんこうのてつがく",
-    tags: [ "talent-material", "inazuma" ],
+    tags: ["talent-material", "inazuma"],
   },
   {
     en: "Teachings of Admonition",
@@ -247,7 +247,7 @@ export default [
     zhCN: "「诤言」的教导",
     zhTW: "「諍言」的教導",
     pronunciationJa: "ちゅうげんのおしえ",
-    tags: [ "talent-material", "sumeru" ],
+    tags: ["talent-material", "sumeru"],
     pinyins: [{ char: "诤", pron: "zheng4" }],
     zhuyins: [{ char: "諍", pron: "ㄓㄥˋ" }],
   },
@@ -257,7 +257,7 @@ export default [
     zhCN: "「诤言」的指引",
     zhTW: "「諍言」的指引",
     pronunciationJa: "ちゅうげんのみちびき",
-    tags: [ "talent-material", "sumeru" ],
+    tags: ["talent-material", "sumeru"],
     pinyins: [{ char: "诤", pron: "zheng4" }],
     zhuyins: [{ char: "諍", pron: "ㄓㄥˋ" }],
   },
@@ -267,7 +267,7 @@ export default [
     zhCN: "「诤言」的哲学",
     zhTW: "「諍言」的哲學",
     pronunciationJa: "ちゅうげんのてつがく",
-    tags: [ "talent-material", "sumeru" ],
+    tags: ["talent-material", "sumeru"],
     pinyins: [{ char: "诤", pron: "zheng4" }],
     zhuyins: [{ char: "諍", pron: "ㄓㄥˋ" }],
   },
@@ -277,7 +277,7 @@ export default [
     zhCN: "「巧思」的教导",
     zhTW: "「巧思」的教導",
     pronunciationJa: "そういのおしえ",
-    tags: [ "talent-material", "sumeru" ],
+    tags: ["talent-material", "sumeru"],
   },
   {
     en: "Guide to Ingenuity",
@@ -285,7 +285,7 @@ export default [
     zhCN: "「巧思」的指引",
     zhTW: "「巧思」的指引",
     pronunciationJa: "そういのみちびき",
-    tags: [ "talent-material", "sumeru" ],
+    tags: ["talent-material", "sumeru"],
   },
   {
     en: "Philosophies of Ingenuity",
@@ -293,7 +293,7 @@ export default [
     zhCN: "「巧思」的哲学",
     zhTW: "「巧思」的哲學",
     pronunciationJa: "そういのてつがく",
-    tags: [ "talent-material", "sumeru" ],
+    tags: ["talent-material", "sumeru"],
   },
   {
     en: "Teachings of Praxis",
@@ -301,7 +301,7 @@ export default [
     zhCN: "「笃行」的教导",
     zhTW: "「篤行」的教導",
     pronunciationJa: "とっこうのおしえ",
-    tags: [ "talent-material", "sumeru" ],
+    tags: ["talent-material", "sumeru"],
   },
   {
     en: "Guide to Praxis",
@@ -309,7 +309,7 @@ export default [
     zhCN: "「笃行」的指引",
     zhTW: "「篤行」的指引",
     pronunciationJa: "とっこうのみちびき",
-    tags: [ "talent-material", "sumeru" ],
+    tags: ["talent-material", "sumeru"],
   },
   {
     en: "Philosophies of Praxis",
@@ -317,7 +317,7 @@ export default [
     zhCN: "「笃行」的哲学",
     zhTW: "「篤行」的哲學",
     pronunciationJa: "とっこうのてつがく",
-    tags: [ "talent-material", "sumeru" ],
+    tags: ["talent-material", "sumeru"],
   },
   {
     en: "Teachings of Equity",
@@ -325,7 +325,7 @@ export default [
     zhCN: "「公平」的教导",
     zhTW: "「公平」的教導",
     pronunciationJa: "こうへいのおしえ",
-    tags: [ "talent-material", "fontaine" ],
+    tags: ["talent-material", "fontaine"],
   },
   {
     en: "Guide to Equity",
@@ -333,7 +333,7 @@ export default [
     zhCN: "「公平」的指引",
     zhTW: "「公平」的指引",
     pronunciationJa: "こうへいのみちびき",
-    tags: [ "talent-material", "fontaine" ],
+    tags: ["talent-material", "fontaine"],
   },
   {
     en: "Philosophies of Equity",
@@ -341,7 +341,7 @@ export default [
     zhCN: "「公平」的哲学",
     zhTW: "「公平」的哲學",
     pronunciationJa: "こうへいのてつがく",
-    tags: [ "talent-material", "fontaine" ],
+    tags: ["talent-material", "fontaine"],
   },
   {
     en: "Teachings of Order",
@@ -349,7 +349,7 @@ export default [
     zhCN: "「秩序」的教导",
     zhTW: "「秩序」的教導",
     pronunciationJa: "ちつじょのおしえ",
-    tags: [ "talent-material", "fontaine" ],
+    tags: ["talent-material", "fontaine"],
   },
   {
     en: "Guide to Order",
@@ -357,7 +357,7 @@ export default [
     zhCN: "「秩序」的指引",
     zhTW: "「秩序」的指引",
     pronunciationJa: "ちつじょのみちびき",
-    tags: [ "talent-material", "fontaine" ],
+    tags: ["talent-material", "fontaine"],
   },
   {
     en: "Philosophies of Order",
@@ -365,7 +365,7 @@ export default [
     zhCN: "「秩序」的哲学",
     zhTW: "「秩序」的哲學",
     pronunciationJa: "ちつじょのてつがく",
-    tags: [ "talent-material", "fontaine" ],
+    tags: ["talent-material", "fontaine"],
   },
   {
     en: "Teachings of Justice",
@@ -373,7 +373,7 @@ export default [
     zhCN: "「正义」的教导",
     zhTW: "「正義」的教導",
     pronunciationJa: "せいぎのおしえ",
-    tags: [ "talent-material", "fontaine" ],
+    tags: ["talent-material", "fontaine"],
   },
   {
     en: "Guide to Justice",
@@ -381,7 +381,7 @@ export default [
     zhCN: "「正义」的指引",
     zhTW: "「正義」的指引",
     pronunciationJa: "せいぎのみちびき",
-    tags: [ "talent-material", "fontaine" ],
+    tags: ["talent-material", "fontaine"],
   },
   {
     en: "Philosophies of Justice",
@@ -389,7 +389,7 @@ export default [
     zhCN: "「正义」的哲学",
     zhTW: "「正義」的哲學",
     pronunciationJa: "せいぎのてつがく",
-    tags: [ "talent-material", "fontaine" ],
+    tags: ["talent-material", "fontaine"],
   },
   {
     en: "Teachings of Contention",
@@ -397,7 +397,7 @@ export default [
     zhCN: "「角逐」的教导",
     zhTW: "「角逐」的教導",
     pronunciationJa: "かくちくのおしえ",
-    tags: [ "talent-material", "natlan" ],
+    tags: ["talent-material", "natlan"],
   },
   {
     en: "Guide to Contention",
@@ -405,7 +405,7 @@ export default [
     zhCN: "「角逐」的指引",
     zhTW: "「角逐」的指引",
     pronunciationJa: "かくちくのみちびき",
-    tags: [ "talent-material", "natlan" ],
+    tags: ["talent-material", "natlan"],
   },
   {
     en: "Philosophies of Contention",
@@ -413,7 +413,7 @@ export default [
     zhCN: "「角逐」的哲学",
     zhTW: "「角逐」的哲學",
     pronunciationJa: "かくちくのてつがく",
-    tags: [ "talent-material", "natlan" ],
+    tags: ["talent-material", "natlan"],
   },
   {
     en: "Teachings of Kindling",
@@ -421,7 +421,7 @@ export default [
     zhCN: "「焚燔」的教导",
     zhTW: "「焚燔」的教導",
     pronunciationJa: "ふんじんのおしえ",
-    tags: [ "talent-material", "natlan" ],
+    tags: ["talent-material", "natlan"],
   },
   {
     en: "Guide to Kindling",
@@ -429,7 +429,7 @@ export default [
     zhCN: "「焚燔」的指引",
     zhTW: "「焚燔」的指引",
     pronunciationJa: "ふんじんのみちびき",
-    tags: [ "talent-material", "natlan" ],
+    tags: ["talent-material", "natlan"],
   },
   {
     en: "Philosophies of Kindling",
@@ -437,7 +437,7 @@ export default [
     zhCN: "「焚燔」的哲学",
     zhTW: "「焚燔」的哲學",
     pronunciationJa: "ふんじんのてつがく",
-    tags: [ "talent-material", "natlan" ],
+    tags: ["talent-material", "natlan"],
   },
   {
     en: "Teachings of Conflict",
@@ -445,7 +445,7 @@ export default [
     zhCN: "「纷争」的教导",
     zhTW: "「紛爭」的教導",
     pronunciationJa: "ふんそうのおしえ",
-    tags: [ "talent-material", "natlan" ],
+    tags: ["talent-material", "natlan"],
   },
   {
     en: "Guide to Conflict",
@@ -453,7 +453,7 @@ export default [
     zhCN: "「纷争」的指引",
     zhTW: "「紛爭」的指引",
     pronunciationJa: "ふんそうのみちびき",
-    tags: [ "talent-material", "natlan" ],
+    tags: ["talent-material", "natlan"],
   },
   {
     en: "Philosophies of Conflict",
@@ -461,7 +461,7 @@ export default [
     zhCN: "「纷争」的哲学",
     zhTW: "「紛爭」的哲學",
     pronunciationJa: "ふんそうのてつがく",
-    tags: [ "talent-material", "natlan" ],
+    tags: ["talent-material", "natlan"],
   },
   {
     en: "Teachings of Moonlight",
@@ -469,7 +469,7 @@ export default [
     zhCN: "「月光」的教导",
     zhTW: "「月光」的教導",
     pronunciationJa: "げっこうのおしえ",
-    tags: [ "talent-material", "nodkrai" ],
+    tags: ["talent-material", "nodkrai"],
   },
   {
     en: "Guide to Moonlight",
@@ -477,7 +477,7 @@ export default [
     zhCN: "「月光」的指引",
     zhTW: "「月光」的指引",
     pronunciationJa: "げっこうのみちびき",
-    tags: [ "talent-material", "nodkrai" ],
+    tags: ["talent-material", "nodkrai"],
   },
   {
     en: "Philosophies of Moonlight",
@@ -485,7 +485,7 @@ export default [
     zhCN: "「月光」的哲学",
     zhTW: "「月光」的哲學",
     pronunciationJa: "げっこうのてつがく",
-    tags: [ "talent-material", "nodkrai" ],
+    tags: ["talent-material", "nodkrai"],
   },
   {
     en: "Teachings of Elysium",
@@ -493,7 +493,7 @@ export default [
     zhCN: "「乐园」的教导",
     zhTW: "「樂園」的教導",
     pronunciationJa: "らくえんのおしえ",
-    tags: [ "talent-material", "nodkrai" ],
+    tags: ["talent-material", "nodkrai"],
   },
   {
     en: "Guide to Elysium",
@@ -501,7 +501,7 @@ export default [
     zhCN: "「乐园」的指引",
     zhTW: "「樂園」的指引",
     pronunciationJa: "らくえんのみちびき",
-    tags: [ "talent-material", "nodkrai" ],
+    tags: ["talent-material", "nodkrai"],
   },
   {
     en: "Philosophies of Elysium",
@@ -509,7 +509,7 @@ export default [
     zhCN: "「乐园」的哲学",
     zhTW: "「樂園」的哲學",
     pronunciationJa: "らくえんのてつがく",
-    tags: [ "talent-material", "nodkrai" ],
+    tags: ["talent-material", "nodkrai"],
   },
   {
     en: "Teachings of Vagrancy",
@@ -517,7 +517,7 @@ export default [
     zhCN: "「浪迹」的教导",
     zhTW: "「浪跡」的教導",
     pronunciationJa: "るろうのおしえ",
-    tags: [ "talent-material", "nodkrai" ],
+    tags: ["talent-material", "nodkrai"],
   },
   {
     en: "Guide to Vagrancy",
@@ -525,7 +525,7 @@ export default [
     zhCN: "「浪迹」的指引",
     zhTW: "「浪跡」的指引",
     pronunciationJa: "るろうのみちびき",
-    tags: [ "talent-material", "nodkrai" ],
+    tags: ["talent-material", "nodkrai"],
   },
   {
     en: "Philosophies of Vagrancy",
@@ -533,7 +533,7 @@ export default [
     zhCN: "「浪迹」的哲学",
     zhTW: "「浪跡」的哲學",
     pronunciationJa: "るろうのてつがく",
-    tags: [ "talent-material", "nodkrai" ],
+    tags: ["talent-material", "nodkrai"],
   },
 
   {
@@ -542,7 +542,7 @@ export default [
     zhCN: "「慈爱」的教导",
     zhTW: "「慈愛」的教導",
     pronunciationJa: "じあいのおしえ",
-    tags: [ "talent-material", "snezhnaya" ],
+    tags: ["talent-material", "snezhnaya"],
   },
   {
     en: "Guide to Charity",
@@ -550,7 +550,7 @@ export default [
     zhCN: "「慈爱」的指引",
     zhTW: "「慈愛」的指引",
     pronunciationJa: "じあいのみちびき",
-    tags: [ "talent-material", "snezhnaya" ],
+    tags: ["talent-material", "snezhnaya"],
   },
   {
     en: "Philosophies of Charity",
@@ -558,7 +558,7 @@ export default [
     zhCN: "「慈爱」的哲学",
     zhTW: "「慈愛」的哲學",
     pronunciationJa: "じあいのてつがく",
-    tags: [ "talent-material", "snezhnaya" ],
+    tags: ["talent-material", "snezhnaya"],
   },
   {
     en: "Teachings of Fortitude",
@@ -566,7 +566,7 @@ export default [
     zhCN: "「坚忍」的教导",
     zhTW: "「堅忍」的教導",
     pronunciationJa: "ふくつのおしえ",
-    tags: [ "talent-material", "snezhnaya" ],
+    tags: ["talent-material", "snezhnaya"],
   },
   {
     en: "Guide to Fortitude",
@@ -574,7 +574,7 @@ export default [
     zhCN: "「坚忍」的指引",
     zhTW: "「堅忍」的指引",
     pronunciationJa: "ふくつのみちびき",
-    tags: [ "talent-material", "snezhnaya" ],
+    tags: ["talent-material", "snezhnaya"],
   },
   {
     en: "Philosophies of Fortitude",
@@ -582,7 +582,7 @@ export default [
     zhCN: "「坚忍」的哲学",
     zhTW: "「堅忍」的哲學",
     pronunciationJa: "ふくつのてつがく",
-    tags: [ "talent-material", "snezhnaya" ],
+    tags: ["talent-material", "snezhnaya"],
   },
   {
     en: "Teachings of Glory",
@@ -590,7 +590,7 @@ export default [
     zhCN: "「荣光」的教导",
     zhTW: "「榮光」的教導",
     pronunciationJa: "えいこうのおしえ",
-    tags: [ "talent-material", "snezhnaya" ],
+    tags: ["talent-material", "snezhnaya"],
   },
   {
     en: "Guide to Glory",
@@ -598,7 +598,7 @@ export default [
     zhCN: "「荣光」的指引",
     zhTW: "「榮光」的指引",
     pronunciationJa: "えいこうのみちびき",
-    tags: [ "talent-material", "snezhnaya" ],
+    tags: ["talent-material", "snezhnaya"],
   },
   {
     en: "Philosophies of Glory",
@@ -606,7 +606,7 @@ export default [
     zhCN: "「荣光」的哲学",
     zhTW: "「榮光」的哲學",
     pronunciationJa: "えいこうのてつがく",
-    tags: [ "talent-material", "snezhnaya" ],
+    tags: ["talent-material", "snezhnaya"],
   },
 
   {
@@ -615,11 +615,11 @@ export default [
     zhCN: "智识之冕",
     zhTW: "智識之冕",
     pronunciationJa: "ちえのかんむり",
-    tags: [ "talent-material" ],
+    tags: ["talent-material"],
     variants: {
-      ja: [ "王冠", "冠" ],
-      zhCN: [ "皇冠" ],
-      zhTW: [ "皇冠" ],
+      ja: ["王冠", "冠"],
+      zhCN: ["皇冠"],
+      zhTW: ["皇冠"],
     },
   },
 ] as const satisfies SourceWord[];

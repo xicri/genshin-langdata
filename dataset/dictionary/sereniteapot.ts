@@ -7,7 +7,7 @@ export default [
     zhCN: "尘歌壶",
     zhTW: "塵歌壺",
     pronunciationJa: "じんかつぼ",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
     variants: {
       ja: [
         "壺",
@@ -15,9 +15,9 @@ export default [
         "塵歌壷",
         "壷",
       ],
-      en: [ "teapot", "tea pot", "pot" ],
-      zhCN: [ "壶", "茶壶", "诚哥壶" ],
-      zhTW: [ "壺", "茶壺", "誠哥壺" ],
+      en: ["teapot", "tea pot", "pot"],
+      zhCN: ["壶", "茶壶", "诚哥壶"],
+      zhTW: ["壺", "茶壺", "誠哥壺"],
     },
   },
   {
@@ -26,7 +26,7 @@ export default [
     zhCN: "化种匣",
     zhTW: "化種匣",
     pronunciationJa: "たねのはこ",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Vial of Adeptal Speed",
@@ -34,14 +34,14 @@ export default [
     zhCN: "仙速瓶",
     zhTW: "仙速瓶",
     pronunciationJa: "せんそくびん",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Tubby",
     ja: "マル",
     zhCN: "阿圆",
     zhTW: "阿圓",
-    tags: [ "sereniteapot", "character-sub" ],
+    tags: ["sereniteapot", "character-sub"],
   },
   {
     en: "Rain Calmer",
@@ -49,7 +49,7 @@ export default [
     zhCN: "销虹霁雨真君",
     zhTW: "銷虹霽雨真君",
     pronunciationJa: "しょうこうせいうしんくん",
-    tags: [ "sereniteapot", "title" ],
+    tags: ["sereniteapot", "title"],
     notesEn: "Tubby's adeptus name and title",
     notes: "マルの称号・仙号",
     notesZh: "阿圆的称号·仙号",
@@ -59,7 +59,7 @@ export default [
     ja: "ウル",
     zhCN: "阿嘟",
     zhTW: "阿嘟",
-    tags: [ "sereniteapot", "character-sub" ],
+    tags: ["sereniteapot", "character-sub"],
   },
   {
     en: "Jade Seeker",
@@ -67,7 +67,7 @@ export default [
     zhCN: "寻瑰纳琦真君",
     zhTW: "尋瑰納琦真君",
     pronunciationJa: "じんかいのうきしんくん",
-    tags: [ "sereniteapot", "title" ],
+    tags: ["sereniteapot", "title"],
     notesEn: "Chubby's adeptus name and title",
     notes: "ウルの称号・仙号",
     notesZh: "阿嘟的称号·仙号",
@@ -78,7 +78,7 @@ export default [
     zhCN: "周游百宝",
     zhTW: "周遊百寶",
     pronunciationJa: "しゅうゆうひゃっか",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Teapot Traveling Salesman",
@@ -86,7 +86,7 @@ export default [
     zhCN: "周游壶灵",
     zhTW: "周遊壺靈",
     pronunciationJa: "しゅうゆうするつぼのせいれい",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Realm Currency",
@@ -94,7 +94,7 @@ export default [
     zhCN: "洞天宝钱",
     zhTW: "洞天寶錢",
     pronunciationJa: "どうてんほうせん",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "furnishing",
@@ -102,17 +102,17 @@ export default [
     zhCN: "摆设",
     zhTW: "擺設",
     pronunciationJa: "ちょうどひん",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Radiant Spincrystal",
     ja: "旋曜玉帛",
     zhCN: "旋曜玉帛",
     zhTW: "旋曜玉帛",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
     notes: "通称「パイン飴」",
     variants: {
-      ja: [ "パイン飴", "パインアメ" ],
+      ja: ["パイン飴", "パインアメ"],
     },
   },
   {
@@ -121,7 +121,7 @@ export default [
     zhCN: "摹本",
     zhTW: "摹本",
     pronunciationJa: "もほん",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
     notes: "他のプレイヤーの塵歌壺をコピーする機能",
   },
 
@@ -134,7 +134,7 @@ export default [
     zhCN: "蓝色染料",
     zhTW: "藍色染料",
     pronunciationJa: "あおいろのせんりょう",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Yellow Dye",
@@ -142,7 +142,7 @@ export default [
     zhCN: "黄色染料",
     zhTW: "黃色染料",
     pronunciationJa: "きいろのせんりょう",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Red Dye",
@@ -150,7 +150,7 @@ export default [
     zhCN: "红色染料",
     zhTW: "紅色染料",
     pronunciationJa: "あかいろのせんりょう",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Fabric",
@@ -158,7 +158,7 @@ export default [
     zhCN: "布匹",
     zhTW: "布匹",
     pronunciationJa: "ぬのざい",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Fir Wood",
@@ -166,7 +166,7 @@ export default [
     zhCN: "杉木",
     zhTW: "杉木",
     pronunciationJa: "すぎざい",
-    tags: [ "sereniteapot", "mondstadt" ],
+    tags: ["sereniteapot", "mondstadt"],
     pinyins: [{ char: "杉", pron: "sha1" }],
     zhuyins: [{ char: "杉", pron: "ㄕㄚ" }],
   },
@@ -176,7 +176,7 @@ export default [
     zhCN: "垂香木",
     zhTW: "垂香木",
     pronunciationJa: "じょうこうざい",
-    tags: [ "sereniteapot", "mondstadt" ],
+    tags: ["sereniteapot", "mondstadt"],
   },
   {
     en: "Bamboo Segment",
@@ -184,7 +184,7 @@ export default [
     zhCN: "竹节",
     zhTW: "竹節",
     pronunciationJa: "たけざい",
-    tags: [ "sereniteapot", "liyue" ],
+    tags: ["sereniteapot", "liyue"],
   },
   {
     en: "Sandbearer Wood",
@@ -192,7 +192,7 @@ export default [
     zhCN: "却砂木",
     zhTW: "卻砂木",
     pronunciationJa: "きゃくさざい",
-    tags: [ "sereniteapot", "liyue" ],
+    tags: ["sereniteapot", "liyue"],
   },
   {
     en: "Pine Wood",
@@ -200,7 +200,7 @@ export default [
     zhCN: "松木",
     zhTW: "松木",
     pronunciationJa: "まつざい",
-    tags: [ "sereniteapot", "dragonspine" ],
+    tags: ["sereniteapot", "dragonspine"],
   },
   {
     en: "Cuihua Wood",
@@ -208,7 +208,7 @@ export default [
     zhCN: "萃华木",
     zhTW: "萃華木",
     pronunciationJa: "すいかざい",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Birch Wood",
@@ -216,7 +216,7 @@ export default [
     zhCN: "桦木",
     zhTW: "樺木",
     pronunciationJa: "かばざい",
-    tags: [ "sereniteapot", "mondstadt" ],
+    tags: ["sereniteapot", "mondstadt"],
   },
   {
     en: "Yumemiru Wood",
@@ -224,7 +224,7 @@ export default [
     zhCN: "梦见木",
     zhTW: "夢見木",
     pronunciationJa: "ゆめみざい",
-    tags: [ "sereniteapot", "inazuma" ],
+    tags: ["sereniteapot", "inazuma"],
   },
   {
     en: "Maple Wood",
@@ -232,7 +232,7 @@ export default [
     zhCN: "枫木",
     zhTW: "楓木",
     pronunciationJa: "かえでざい",
-    tags: [ "sereniteapot", "inazuma" ],
+    tags: ["sereniteapot", "inazuma"],
   },
   {
     en: "Aralia Wood",
@@ -240,7 +240,7 @@ export default [
     zhCN: "孔雀木",
     zhTW: "孔雀木",
     pronunciationJa: "くじゃくざい",
-    tags: [ "sereniteapot", "inazuma" ],
+    tags: ["sereniteapot", "inazuma"],
   },
   {
     en: "Otogi Wood",
@@ -248,35 +248,35 @@ export default [
     zhCN: "御伽木",
     zhTW: "御伽木",
     pronunciationJa: "おとぎざい",
-    tags: [ "sereniteapot", "inazuma" ],
+    tags: ["sereniteapot", "inazuma"],
   },
   {
     en: "Brightwood",
     ja: "輝光材",
     zhCN: "辉木",
     zhTW: "輝木",
-    tags: [ "sereniteapot", "sumeru" ],
+    tags: ["sereniteapot", "sumeru"],
   },
   {
     en: "Karmaphala Wood",
     ja: "業果材",
     zhCN: "业果木",
     zhTW: "業果木",
-    tags: [ "sereniteapot", "sumeru" ],
+    tags: ["sereniteapot", "sumeru"],
   },
   {
     en: "Adhigama Wood",
     ja: "証悟材",
     zhCN: "证悟木",
     zhTW: "證悟木",
-    tags: [ "sereniteapot", "sumeru" ],
+    tags: ["sereniteapot", "sumeru"],
   },
   {
     en: "Athel Wood",
     ja: "タマリスク材",
     zhCN: "柽木",
     zhTW: "檉木",
-    tags: [ "sereniteapot", "sumeru" ],
+    tags: ["sereniteapot", "sumeru"],
     pinyins: [{ char: "柽", pron: "cheng1" }],
     zhuyins: [{ char: "檉", pron: "ㄔㄥ" }],
   },
@@ -285,7 +285,7 @@ export default [
     ja: "ヤシ材",
     zhCN: "刺葵木",
     zhTW: "刺葵木",
-    tags: [ "sereniteapot", "sumeru" ],
+    tags: ["sereniteapot", "sumeru"],
   },
   {
     en: "Mallow Wood",
@@ -293,7 +293,7 @@ export default [
     zhCN: "悬铃木",
     zhTW: "懸鈴木",
     pronunciationJa: "マロウざい",
-    tags: [ "sereniteapot", "fontaine" ],
+    tags: ["sereniteapot", "fontaine"],
   },
   {
     en: "Linden Wood",
@@ -301,7 +301,7 @@ export default [
     zhCN: "椴木",
     zhTW: "椴木",
     pronunciationJa: "ぼだいじゅざい",
-    tags: [ "sereniteapot", "fontaine" ],
+    tags: ["sereniteapot", "fontaine"],
   },
   {
     en: "Cypress Wood",
@@ -309,7 +309,7 @@ export default [
     zhCN: "香柏木",
     zhTW: "香柏木",
     pronunciationJa: "コウハクジュざい",
-    tags: [ "sereniteapot", "fontaine" ],
+    tags: ["sereniteapot", "fontaine"],
   },
   {
     en: "Torch Wood",
@@ -317,7 +317,7 @@ export default [
     zhCN: "炬木",
     zhTW: "炬木",
     pronunciationJa: "トーチざい",
-    tags: [ "sereniteapot", "fontaine" ],
+    tags: ["sereniteapot", "fontaine"],
   },
   {
     en: "Ash Wood",
@@ -325,7 +325,7 @@ export default [
     zhCN: "白梣木",
     zhTW: "白梣木",
     pronunciationJa: "ホワイトアッシュざい",
-    tags: [ "sereniteapot", "fontaine" ],
+    tags: ["sereniteapot", "fontaine"],
   },
   {
     en: "Flammabomb Wood",
@@ -333,7 +333,7 @@ export default [
     zhCN: "燃爆木",
     zhTW: "燃爆木",
     pronunciationJa: "フレイムボムざい",
-    tags: [ "sereniteapot", "natlan" ],
+    tags: ["sereniteapot", "natlan"],
   },
   {
     en: "Peach Palm Wood",
@@ -341,7 +341,7 @@ export default [
     zhCN: "桃椰子木",
     zhTW: "桃椰子木",
     pronunciationJa: "ピーチココナッツざい",
-    tags: [ "sereniteapot", "natlan" ],
+    tags: ["sereniteapot", "natlan"],
   },
   {
     en: "White Chestnut Oak Wood",
@@ -349,7 +349,7 @@ export default [
     zhCN: "白栗栎木",
     zhTW: "白慄櫟木",
     pronunciationJa: "ホワイトオークざい",
-    tags: [ "sereniteapot", "natlan" ],
+    tags: ["sereniteapot", "natlan"],
   },
   {
     en: "Ashen Aratiku Wood",
@@ -357,7 +357,7 @@ export default [
     zhCN: "灰灰楼林木",
     zhTW: "灰灰樓林木",
     pronunciationJa: "アッシェンロリニアざい",
-    tags: [ "sereniteapot", "natlan" ],
+    tags: ["sereniteapot", "natlan"],
   },
   {
     en: "Silver Fir Wood",
@@ -365,7 +365,7 @@ export default [
     zhCN: "银冷杉木",
     zhTW: "銀冷杉木",
     pronunciationJa: "シルバーシダーざい",
-    tags: [ "sereniteapot", "nodkrai" ],
+    tags: ["sereniteapot", "nodkrai"],
   },
   {
     en: "Alder Wood",
@@ -373,7 +373,7 @@ export default [
     zhCN: "桤木",
     zhTW: "榿木",
     pronunciationJa: "ミネバリざい",
-    tags: [ "sereniteapot", "nodkrai" ],
+    tags: ["sereniteapot", "nodkrai"],
   },
 
   //
@@ -384,14 +384,14 @@ export default [
     ja: "華麗なる千の響き・繚繞",
     zhCN: "千籁至音·缪绕",
     zhTW: "千籟至音·繆繞",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
   },
   {
     en: "Euphonium Unbound: Soaring",
     ja: "華麗なる千の響き・飄揚",
     zhCN: "千籁至音·飖扬",
     zhTW: "千籟至音·颻揚",
-    tags: [ "sereniteapot" ],
+    tags: ["sereniteapot"],
     pinyins: [{ char: "飖", pron: "yao2" }],
     zhuyins: [{ char: "颻", pron: "ㄧㄠˊ" }],
   },

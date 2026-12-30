@@ -7,7 +7,7 @@ export default [
     zhCN: "飓风之种",
     zhTW: "颶風之種",
     pronunciationJa: "ぼうふうのたね",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "無相の風のドロップアイテム",
   },
   {
@@ -16,7 +16,7 @@ export default [
     zhCN: "雷光棱镜",
     zhTW: "雷光稜鏡",
     pronunciationJa: "らいこうのプリズム",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "無相の雷のドロップアイテム",
   },
   {
@@ -25,7 +25,7 @@ export default [
     zhCN: "晶凝之华",
     zhTW: "晶凝之華",
     pronunciationJa: "ぎょうけつのはな",
-    tags: [ "drop-boss", "dragonspine" ],
+    tags: ["drop-boss", "dragonspine"],
     notes: "無相の氷のドロップアイテム",
   },
   {
@@ -34,7 +34,7 @@ export default [
     zhCN: "玄岩之塔",
     zhTW: "玄巖之塔",
     pronunciationJa: "げんがんのとう",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "無相の岩のドロップアイテム",
   },
   {
@@ -43,7 +43,7 @@ export default [
     zhCN: "阴燃之珠",
     zhTW: "陰燃之珠",
     pronunciationJa: "いんねんのたま",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "無相の炎のドロップアイテム",
   },
   {
@@ -52,7 +52,7 @@ export default [
     zhCN: "排异之露",
     zhTW: "排異之露",
     pronunciationJa: "はいたのつゆ",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "無相の水のドロップアイテム",
   },
   {
@@ -61,7 +61,7 @@ export default [
     zhCN: "灭诤草蔓",
     zhTW: "滅諍草蔓",
     pronunciationJa: "めつじょうのつる",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "無相の草のドロップアイテム。滅諍とは仏教の戒律の一種で、僧団内での裁判規定のようなもの。参照: [Wikipedia](https://ja.wikipedia.org/wiki/%E6%BB%85%E8%AB%8D)",
     pinyins: [{ char: "诤", pron: "zheng4" }],
     zhuyins: [{ char: "諍", pron: "ㄓㄥˋ" }],
@@ -72,7 +72,7 @@ export default [
     zhCN: "极寒之核",
     zhTW: "極寒之核",
     pronunciationJa: "ごっかんのコア",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "急凍樹のドロップアイテム",
   },
   {
@@ -81,7 +81,7 @@ export default [
     zhCN: "堕天的落羽",
     zhTW: "墮天的落羽",
     pronunciationJa: "だてんのはね",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "守護者・堕天のドロップアイテム",
   },
   {
@@ -90,7 +90,7 @@ export default [
     zhCN: "常燃火种",
     zhTW: "常燃火種",
     pronunciationJa: "じょうねんのひだね",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "爆炎樹のドロップアイテム",
   },
   {
@@ -98,7 +98,7 @@ export default [
     ja: "隠雷の実",
     zhCN: "藏雷野实",
     zhTW: "藏雷野實",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "迅電樹のドロップアイテム",
   },
   {
@@ -107,7 +107,7 @@ export default [
     zhCN: "净水之心",
     zhTW: "淨水之心",
     pronunciationJa: "じょうすいのこころ",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "純水精霊ローデシアのドロップアイテム",
   },
   {
@@ -116,7 +116,7 @@ export default [
     zhCN: "雷霆数珠",
     zhTW: "雷霆數珠",
     pronunciationJa: "らいていのねんじゅ",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "雷音権現のドロップアイテム",
   },
   {
@@ -125,7 +125,7 @@ export default [
     zhCN: "未熟之玉",
     zhTW: "未熟之玉",
     pronunciationJa: "みじゅくのぎょくせき",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "エンシェントヴィシャップ・岩のドロップアイテム",
   },
   {
@@ -133,7 +133,7 @@ export default [
     ja: "符文の歯車",
     zhCN: "符文之齿",
     zhTW: "符文之齒",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "遺跡サーペントのドロップアイテム",
   },
   {
@@ -142,7 +142,7 @@ export default [
     zhCN: "魔偶机芯",
     zhTW: "魔偶機芯",
     pronunciationJa: "まぐうのしん",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "魔偶剣鬼のドロップアイテム",
   },
   {
@@ -151,7 +151,7 @@ export default [
     zhCN: "恒常机关之芯",
     zhTW: "恆常機關之芯",
     pronunciationJa: "こうじょうからくりのしん",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "恒常からくり陣形のドロップアイテム",
   },
   {
@@ -160,7 +160,7 @@ export default [
     zhCN: "兽境王器",
     zhTW: "獸境王器",
     pronunciationJa: "じゅういきおうき",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "黄金王獣のドロップアイテム",
   },
   {
@@ -168,7 +168,7 @@ export default [
     ja: "ドラゴエアのニセヒレ",
     zhCN: "龙嗣伪鳍",
     zhTW: "龍嗣偽鰭",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "アビサルヴィシャップの群れのドロップアイテム",
   },
   {
@@ -176,7 +176,7 @@ export default [
     ja: "茸王の鉤状のくちばし",
     zhCN: "蕈王钩喙",
     zhTW: "蕈王鉤喙",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "マッシュラプトルのドロップアイテム",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -187,7 +187,7 @@ export default [
     zhCN: "永续机芯",
     zhTW: "永續機芯",
     pronunciationJa: "えいぞくコア",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "兆載永劫ドレイクのドロップアイテム",
   },
   {
@@ -196,7 +196,7 @@ export default [
     zhCN: "导光四面体",
     zhTW: "導光四面體",
     pronunciationJa: "どうこうしめんたい",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "半永久統制マトリックスのドロップアイテム",
   },
   {
@@ -204,7 +204,7 @@ export default [
     ja: "蒼礫蕊羽",
     zhCN: "苍砾蕊羽",
     zhTW: "蒼礫蕊羽",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "風蝕ウェネトのドロップアイテム",
   },
   {
@@ -213,7 +213,7 @@ export default [
     zhCN: "常暗圆环",
     zhTW: "常暗圓環",
     pronunciationJa: "とこやみのわ",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "深罪の浸礼者のドロップアイテム",
   },
   {
@@ -222,7 +222,7 @@ export default [
     zhCN: "奇械发条备件·歌裴莉娅",
     zhTW: "奇械發條備件·歌裴莉婭",
     pronunciationJa: "きかいぶひん・コッペリア",
-    tags: [ "drop-boss", "fontaine" ],
+    tags: ["drop-boss", "fontaine"],
     notes: "氷風組曲・コッペリアのドロップアイテム",
   },
   {
@@ -231,7 +231,7 @@ export default [
     zhCN: "奇械发条备件·科培琉司",
     zhTW: "奇械發條備件·科培琉司",
     pronunciationJa: "きかいぶひん・コペリウス",
-    tags: [ "drop-boss", "fontaine" ],
+    tags: ["drop-boss", "fontaine"],
     notes: "氷風組曲・コペリウスのドロップアイテム",
   },
   {
@@ -240,7 +240,7 @@ export default [
     zhCN: "帝皇的决断",
     zhTW: "帝皇的決斷",
     pronunciationJa: "ていおうのけつだん",
-    tags: [ "drop-boss", "fontaine" ],
+    tags: ["drop-boss", "fontaine"],
     notes: "鉄甲熔炎帝王のドロップアイテム",
   },
 
@@ -255,7 +255,7 @@ export default [
     zhCN: "东风之翎",
     zhTW: "東風之翎",
     pronunciationJa: "とうふうのはね",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "風魔龍トワリンのドロップアイテム",
   },
   {
@@ -264,7 +264,7 @@ export default [
     zhCN: "东风之爪",
     zhTW: "東風之爪",
     pronunciationJa: "とうふうのつめ",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "風魔龍トワリンのドロップアイテム",
   },
   {
@@ -273,7 +273,7 @@ export default [
     zhCN: "东风的吐息",
     zhTW: "東風的吐息",
     pronunciationJa: "とうふうのといき",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "風魔龍トワリンのドロップアイテム",
   },
   // Andrius
@@ -283,7 +283,7 @@ export default [
     zhCN: "北风之尾",
     zhTW: "北風之尾",
     pronunciationJa: "きたかぜのしっぽ",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "アンドリアスのドロップアイテム",
   },
   {
@@ -292,7 +292,7 @@ export default [
     zhCN: "北风之环",
     zhTW: "北風之環",
     pronunciationJa: "きたかぜのリング",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "アンドリアスのドロップアイテム",
   },
   {
@@ -300,7 +300,7 @@ export default [
     ja: "北風の魂箱",
     zhCN: "北风的魂匣",
     zhTW: "北風的魂匣",
-    tags: [ "drop-boss", "mondstadt" ],
+    tags: ["drop-boss", "mondstadt"],
     notes: "アンドリアスのドロップアイテム",
   },
   // Childe
@@ -310,7 +310,7 @@ export default [
     zhCN: "吞天之鲸·只角",
     zhTW: "吞天之鯨·只角",
     pronunciationJa: "どんてんのくじら・しかく",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "公子タルタリヤのドロップアイテム",
   },
   {
@@ -319,7 +319,7 @@ export default [
     zhCN: "魔王之刃·残片",
     zhTW: "魔王之刃·殘片",
     pronunciationJa: "まおうのやいば・ざんぺん",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "公子タルタリヤのドロップアイテム",
   },
   {
@@ -328,7 +328,7 @@ export default [
     zhCN: "武炼之魂·孤影",
     zhTW: "武煉之魂·孤影",
     pronunciationJa: "ぶれんのたましい・こえい",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "公子タルタリヤのドロップアイテム",
   },
   // Azhdaha
@@ -338,7 +338,7 @@ export default [
     zhCN: "龙王之冕",
     zhTW: "龍王之冕",
     pronunciationJa: "りゅうおうのかんむり",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "若陀龍王のドロップアイテム",
   },
   {
@@ -347,7 +347,7 @@ export default [
     zhCN: "血玉之枝",
     zhTW: "血玉之枝",
     pronunciationJa: "けつぎょくのえだ",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "若陀龍王のドロップアイテム",
   },
   {
@@ -356,7 +356,7 @@ export default [
     zhCN: "鎏金之鳞",
     zhTW: "鎏金之鱗",
     pronunciationJa: "ときんのうろこ",
-    tags: [ "drop-boss", "liyue" ],
+    tags: ["drop-boss", "liyue"],
     notes: "若陀龍王のドロップアイテム",
     pinyins: [{ char: "鎏", pron: "liu2" }],
     zhuyins: [{ char: "鎏", pron: "ㄌㄧㄡˊ" }],
@@ -368,7 +368,7 @@ export default [
     zhCN: "灰烬之心",
     zhTW: "灰燼之心",
     pronunciationJa: "かいじんのこころ",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "淑女のドロップアイテム",
   },
   {
@@ -377,7 +377,7 @@ export default [
     zhCN: "狱火之蝶",
     zhTW: "獄火之蝶",
     pronunciationJa: "ごくえんのちょう",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "淑女のドロップアイテム",
   },
   {
@@ -386,7 +386,7 @@ export default [
     zhCN: "熔毁之刻",
     zhTW: "熔燬之刻",
     pronunciationJa: "ようめつのとき",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "淑女のドロップアイテム",
   },
   // Magatsu Mitake Narukami no Mikoto
@@ -395,7 +395,7 @@ export default [
     ja: "凶将の手眼",
     zhCN: "凶将之手眼",
     zhTW: "兇將之手眼",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "禍津御建鳴神命のドロップアイテム",
   },
   {
@@ -403,7 +403,7 @@ export default [
     ja: "禍神の禊涙",
     zhCN: "祸神之禊泪",
     zhTW: "禍神之禊淚",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "禍津御建鳴神命のドロップアイテム",
     pinyins: [{ char: "禊", pron: "xi4" }],
     zhuyins: [{ char: "禊", pron: "ㄒㄧˋ" }],
@@ -413,7 +413,7 @@ export default [
     ja: "万劫の真意",
     zhCN: "万劫之真意",
     zhTW: "萬劫之真意",
-    tags: [ "drop-boss", "inazuma" ],
+    tags: ["drop-boss", "inazuma"],
     notes: "禍津御建鳴神命のドロップアイテム",
   },
   // Shouki no Kami
@@ -422,7 +422,7 @@ export default [
     ja: "傀儡の糸",
     zhCN: "傀儡的悬丝",
     zhTW: "傀儡的懸絲",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "正機の神 (スカラマシュ) のドロップアイテム",
   },
   {
@@ -430,7 +430,7 @@ export default [
     ja: "無心の淵鏡",
     zhCN: "无心的渊镜",
     zhTW: "無心的淵鏡",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "正機の神 (スカラマシュ) のドロップアイテム",
   },
   {
@@ -438,7 +438,7 @@ export default [
     ja: "空行の虚鈴",
     zhCN: "空行的虚铃",
     zhTW: "空行的虛鈴",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "正機の神 (スカラマシュ) のドロップアイテム",
   },
   // Guardian of Apep's Oasis
@@ -448,7 +448,7 @@ export default [
     zhCN: "生长天地之蕨草",
     zhTW: "生長天地之蕨草",
     pronunciationJa: "てんちにはえるわらび",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "アペプのオアシス守護者のドロップアイテム",
   },
   {
@@ -457,7 +457,7 @@ export default [
     zhCN: "原初绿洲之初绽",
     zhTW: "原初綠洲之初綻",
     pronunciationJa: "げんしょのオアシスのはつざき",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "アペプのオアシス守護者のドロップアイテム",
   },
   {
@@ -466,7 +466,7 @@ export default [
     zhCN: "亘古树海之一瞬",
     zhTW: "亙古樹海之一瞬",
     pronunciationJa: "たいこのじゅかいのいっしゅん",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "アペプのオアシス守護者のドロップアイテム",
     pinyins: [{ char: "亘", pron: "gen4" }],
     zhuyins: [{ char: "亙", pron: "ㄍㄣˋ" }],
@@ -477,7 +477,7 @@ export default [
     zhCN: "赝作的树脂",
     zhTW: "赝作的树脂",
     pronunciationJa: "いつわりのじゅし",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "左道の真諦者(ドットーレ)のドロップアイテム",
   },
   {
@@ -486,7 +486,7 @@ export default [
     zhCN: "扭曲的枯枝",
     zhTW: "扭曲的枯枝",
     pronunciationJa: "わいきょくしたかれえだ",
-    tags: [ "drop-boss", "sumeru" ],
+    tags: ["drop-boss", "sumeru"],
     notes: "左道の真諦者(ドットーレ)のドロップアイテム",
   },
   {
@@ -494,8 +494,8 @@ export default [
     ja: "冒涜の新芽",
     zhCN: "亵渎的新芽",
     zhTW: "褻瀆的新芽",
-    pronunciationJa: "ぼうとくのしんめ",  // TODO need check
-    tags: [ "drop-boss", "sumeru" ],
+    pronunciationJa: "ぼうとくのしんめ", // TODO need check
+    tags: ["drop-boss", "sumeru"],
     notes: "左道の真諦者(ドットーレ)のドロップアイテム",
   },
   {
@@ -503,21 +503,21 @@ export default [
     ja: "光なき糸",
     zhCN: "无光丝线",
     zhTW: "無光絲線",
-    tags: [ "fontaine", "drop-boss" ],
+    tags: ["fontaine", "drop-boss"],
   },
   {
     en: "Lightless Eye of the Maelstrom",
     ja: "光なき渦の眼",
     zhCN: "无光涡眼",
     zhTW: "無光渦眼",
-    tags: [ "fontaine", "drop-boss" ],
+    tags: ["fontaine", "drop-boss"],
   },
   {
     en: "Lightless Mass",
     ja: "光なき一塊",
     zhCN: "无光质块",
     zhTW: "無光質塊",
-    tags: [ "fontaine", "drop-boss" ],
+    tags: ["fontaine", "drop-boss"],
   },
   {
     en: "Cloudseam Scale",
@@ -525,7 +525,7 @@ export default [
     zhCN: "凝云鳞甲",
     zhTW: "凝雲鱗甲",
     pronunciationJa: "ぎょううんのりんこう",
-    tags: [ "liyue", "drop-boss" ],
+    tags: ["liyue", "drop-boss"],
     notes: "山隠れの猊獣のドロップアイテム",
   },
   {
@@ -533,7 +533,7 @@ export default [
     ja: "金色の旋律の断章",
     zhCN: "金色旋律的断章",
     zhTW: "金色旋律的斷章",
-    tags: [ "fontaine", "drop-boss" ],
+    tags: ["fontaine", "drop-boss"],
   },
   {
     en: "Silken Feather",
@@ -541,7 +541,7 @@ export default [
     zhCN: "丝织之羽",
     zhTW: "絲織之羽",
     pronunciationJa: "きぬおりのはね",
-    tags: [ "fontaine", "drop-boss" ],
+    tags: ["fontaine", "drop-boss"],
   },
   {
     en: "Denial and Judgment",
@@ -549,7 +549,7 @@ export default [
     zhCN: "否定裁断",
     zhTW: "否定裁斷",
     pronunciationJa: "ひていとさいけつ",
-    tags: [ "fontaine", "drop-boss" ],
+    tags: ["fontaine", "drop-boss"],
   },
   {
     en: "Fading Candle",
@@ -557,7 +557,7 @@ export default [
     zhCN: "残火灯烛",
     zhTW: "殘火燈燭",
     pronunciationJa: "ざんかのとうそく",
-    tags: [ "fontaine", "drop-boss" ],
+    tags: ["fontaine", "drop-boss"],
   },
   {
     en: "Overripe Flamegranate",
@@ -565,7 +565,7 @@ export default [
     zhCN: "过熟的火榴果",
     zhTW: "過熟的火榴果",
     pronunciationJa: "フレイムグレネードらんねつ",
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Mark of the Binding Blessing",
@@ -573,7 +573,7 @@ export default [
     zhCN: "受祝所缚之印",
     zhTW: "受祝所縛之印",
     pronunciationJa: "しゅくふくのばくいん",
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Gold-Inscribed Secret Source Core",
@@ -581,7 +581,7 @@ export default [
     zhCN: "秘刻金纹的源核",
     zhTW: "秘刻金紋的源核",
     pronunciationJa: "きんもんのきざまれたげんかく",
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Ensnaring Gaze",
@@ -589,7 +589,7 @@ export default [
     zhCN: "深邃纠缠的凝视",
     zhTW: "深邃糾纏的凝視",
     pronunciationJa: "しんえんとからみあうまなざし", // TODO need check
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Talisman of the Enigmatic Land",
@@ -597,7 +597,7 @@ export default [
     zhCN: "谜土的护符",
     zhTW: "謎土的護符",
     pronunciationJa: "めいどのごふ", // TODO need check
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Eroded Horn",
@@ -605,7 +605,7 @@ export default [
     zhCN: "蚀灭的灵犀",
     zhTW: "蝕滅的靈犀",
     pronunciationJa: "しょくめつのえんかく", // TODO need check
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Eroded Sunfire",
@@ -613,7 +613,7 @@ export default [
     zhCN: "蚀灭的阳焰",
     zhTW: "蝕滅的陽焰",
     pronunciationJa: "しょくめつのかげろう", // TODO need check
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Eroded Scale-Feather",
@@ -621,7 +621,7 @@ export default [
     zhCN: "蚀灭的鳞羽",
     zhTW: "蝕滅的鱗羽",
     pronunciationJa: "しょくめつのうりん", // TODO need check
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Sparkless Statue Core",
@@ -629,7 +629,7 @@ export default [
     zhCN: "龙像的无智核",
     zhTW: "龍像的無智核",
     pronunciationJa: "りゅうぞうのむちなるコア",
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Secret Source Airflow Accumulator",
@@ -637,7 +637,7 @@ export default [
     zhCN: "秘源积气喉",
     zhTW: "秘源積氣喉",
     pronunciationJa: "ひげんのちくあつき",
-    tags: [ "natlan", "drop-boss" ],
+    tags: ["natlan", "drop-boss"],
   },
   {
     en: "Precision Kuuvahki Stamping Die",
@@ -645,7 +645,7 @@ export default [
     zhCN: "精密型月矩力冲鸭模具",
     zhTW: "精密型月矩力衝鴨模具",
     pronunciationJa: "せいみつクーヴァキダックかながた",
-    tags: [ "nodkrai", "drop-boss" ],
+    tags: ["nodkrai", "drop-boss"],
   },
   {
     en: "Lightbearing Scale-Feather",
@@ -653,7 +653,7 @@ export default [
     zhCN: "承光的鳞羽",
     zhTW: "承光的鱗羽",
     pronunciationJa: "さいこうのりんう",
-    tags: [ "nodkrai", "drop-boss" ],
+    tags: ["nodkrai", "drop-boss"],
   },
   {
     en: "Radiant Antler",
@@ -661,7 +661,7 @@ export default [
     zhCN: "漫光的辉角",
     zhTW: "漫光的輝角",
     pronunciationJa: "まんしょうのきかく",
-    tags: [ "nodkrai", "drop-boss" ],
+    tags: ["nodkrai", "drop-boss"],
   },
   {
     en: "Cyclic Military Kuuvahki Core",
@@ -669,7 +669,7 @@ export default [
     zhCN: "循环式军用月矩核心",
     zhTW: "循環式軍用月矩核心",
     pronunciationJa: "ぐんようじゅんかんしきクーヴィキコア",
-    tags: [ "nodkrai", "drop-boss" ],
+    tags: ["nodkrai", "drop-boss"],
   },
   {
     en: "Elixir of the Heretic",
@@ -677,7 +677,7 @@ export default [
     zhCN: "异端的瓶剂",
     zhTW: "異端的瓶劑",
     pronunciationJa: "いたんのやくびん",
-    tags: [ "drop-boss", "nodkrai" ],
+    tags: ["drop-boss", "nodkrai"],
   },
   {
     en: "Mask of the Virtuous Doctor",
@@ -685,7 +685,7 @@ export default [
     zhCN: "医的假面",
     zhTW: "賢醫的假面",
     pronunciationJa: "けんいのかめん",
-    tags: [ "drop-boss", "nodkrai" ],
+    tags: ["drop-boss", "nodkrai"],
   },
   {
     en: "Madman's Restraint",
@@ -693,14 +693,14 @@ export default [
     zhCN: "狂人的约束",
     zhTW: "狂人的約束",
     pronunciationJa: "きょうじんのせいやく",
-    tags: [ "drop-boss", "nodkrai" ],
+    tags: ["drop-boss", "nodkrai"],
   },
   {
     en: "Shattered Stability Anchor",
     ja: "砕けたアンカー",
     zhCN: "破碎的稳定锚",
     zhTW: "破碎的穩定錨",
-    tags: [ "drop-boss", "snezhnaya" ],
+    tags: ["drop-boss", "snezhnaya"],
   },
   {
     en: "Damaged Flint",
@@ -708,6 +708,6 @@ export default [
     zhCN: "破损的燧石",
     zhTW: "破損的燧石",
     pronunciationJa: "かけたひうちいし",
-    tags: [ "drop-boss", "snezhnaya" ],
+    tags: ["drop-boss", "snezhnaya"],
   },
 ] as const satisfies SourceWord[];

@@ -7,7 +7,7 @@ export default [
     zhCN: "璀璨原钻",
     zhTW: "璀璨原鑽",
     pronunciationJa: "かがやくダイヤ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Agnidus Agate Gemstone",
@@ -15,7 +15,7 @@ export default [
     zhCN: "燃愿玛瑙",
     zhTW: "燃願瑪瑙",
     pronunciationJa: "えんがんのアゲート",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Agnidus Agate Chunk",
@@ -23,7 +23,7 @@ export default [
     zhCN: "燃愿玛瑙块",
     zhTW: "燃願瑪瑙塊",
     pronunciationJa: "えんがんのアゲート・かたまり",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Agnidus Agate Fragment",
@@ -31,7 +31,7 @@ export default [
     zhCN: "燃愿玛瑙断片",
     zhTW: "燃願瑪瑙斷片",
     pronunciationJa: "えんがんのアゲート・かけら",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Agnidus Agate Sliver",
@@ -39,7 +39,7 @@ export default [
     zhCN: "燃愿玛瑙碎屑",
     zhTW: "燃願瑪瑙碎屑",
     pronunciationJa: "えんがんのアゲート・さいせつ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Varunada Lazurite Gemstone",
@@ -47,7 +47,7 @@ export default [
     zhCN: "涤净青金",
     zhTW: "滌淨青金",
     pronunciationJa: "ちょうめいなラピスラズリ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Varunada Lazurite Chunk",
@@ -55,7 +55,7 @@ export default [
     zhCN: "涤净青金块",
     zhTW: "滌淨青金塊",
     pronunciationJa: "ちょうめいなラピスラズリ・かたまり",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Varunada Lazurite Fragment",
@@ -63,7 +63,7 @@ export default [
     zhCN: "涤净青金断片",
     zhTW: "滌淨青金斷片",
     pronunciationJa: "ちょうめいなラピスラズリ・かけら",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Varunada Lazurite Sliver",
@@ -71,7 +71,7 @@ export default [
     zhCN: "涤净青金碎屑",
     zhTW: "滌淨青金碎屑",
     pronunciationJa: "ちょうめいなラピスラズリ・さいせつ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Vajrada Amethyst Gemstone",
@@ -79,7 +79,7 @@ export default [
     zhCN: "最胜紫晶",
     zhTW: "最勝紫晶",
     pronunciationJa: "さいしょうのアメシスト",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Vajrada Amethyst Chunk",
@@ -87,7 +87,7 @@ export default [
     zhCN: "最胜紫晶块",
     zhTW: "最勝紫晶塊",
     pronunciationJa: "さいしょうのアメシスト・かたまり",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Vajrada Amethyst Fragment",
@@ -95,7 +95,7 @@ export default [
     zhCN: "最胜紫金断片",
     zhTW: "最勝紫金斷片",
     pronunciationJa: "さいしょうのアメシスト・かけら",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Vajrada Amethyst Sliver",
@@ -103,7 +103,7 @@ export default [
     zhCN: "最胜紫金碎屑",
     zhTW: "最勝紫金碎屑",
     pronunciationJa: "さいしょうのアメシスト・さいせつ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Vayuda Turquoise Gemstone",
@@ -111,7 +111,7 @@ export default [
     zhCN: "自在松石",
     zhTW: "自在松石",
     pronunciationJa: "じゆうのターコイズ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Vayuda Turquoise Chunk",
@@ -119,7 +119,7 @@ export default [
     zhCN: "自在松石块",
     zhTW: "自在松石塊",
     pronunciationJa: "じゆうのターコイズ・かたまり",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Vayuda Turquoise Fragment",
@@ -127,7 +127,7 @@ export default [
     zhCN: "自在松石断片",
     zhTW: "自在松石斷片",
     pronunciationJa: "じゆうのターコイズ・かけら",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Vayuda Turquoise Sliver",
@@ -135,7 +135,7 @@ export default [
     zhCN: "自在松石碎屑",
     zhTW: "自在松石碎屑",
     pronunciationJa: "じゆうのターコイズ・さいせつ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Shivada Jade Gemstone",
@@ -143,7 +143,7 @@ export default [
     zhCN: "哀叙冰玉",
     zhTW: "哀敘冰玉",
     pronunciationJa: "あいせつなアイスクリスタル",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Shivada Jade Chunk",
@@ -151,7 +151,7 @@ export default [
     zhCN: "哀叙冰玉块",
     zhTW: "哀敘冰玉塊",
     pronunciationJa: "あいせつなアイスクリスタル・かたまり",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Shivada Jade Fragment",
@@ -159,7 +159,7 @@ export default [
     zhCN: "哀叙冰玉断片",
     zhTW: "哀敘冰玉斷片",
     pronunciationJa: "あいせつなアイスクリスタル・かけら",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Shivada Jade Sliver",
@@ -167,7 +167,7 @@ export default [
     zhCN: "哀叙冰玉碎屑",
     zhTW: "哀敘冰玉碎屑",
     pronunciationJa: "あいせつなアイスクリスタル・さいせつ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Prithiva Topaz Gemstone",
@@ -175,7 +175,7 @@ export default [
     zhCN: "坚牢黄玉",
     zhTW: "堅牢黃玉",
     pronunciationJa: "けんろうなトパーズ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Prithiva Topaz Chunk",
@@ -183,7 +183,7 @@ export default [
     zhCN: "坚牢黄玉块",
     zhTW: "堅牢黃玉塊",
     pronunciationJa: "けんろうなトパーズ・かたまり",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Prithiva Topaz Fragment",
@@ -191,7 +191,7 @@ export default [
     zhCN: "坚牢黄玉断片",
     zhTW: "堅牢黃玉斷片",
     pronunciationJa: "けんろうなトパーズ・かけら",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Prithiva Topaz Sliver",
@@ -199,7 +199,7 @@ export default [
     zhCN: "坚牢黄玉碎屑",
     zhTW: "堅牢黃玉碎屑",
     pronunciationJa: "けんろうなトパーズ・さいせつ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Nagadus Emerald Gemstone",
@@ -207,7 +207,7 @@ export default [
     zhCN: "生长碧翡",
     zhTW: "生長碧翡",
     pronunciationJa: "せいちょうのエメラルド",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Nagadus Emerald Chunk",
@@ -215,7 +215,7 @@ export default [
     zhCN: "生长碧翡块",
     zhTW: "生長碧翡塊",
     pronunciationJa: "せいちょうのエメラルド・かたまり",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Nagadus Emerald Fragment",
@@ -223,7 +223,7 @@ export default [
     zhCN: "生长碧翡断片",
     zhTW: "生長碧翡斷片",
     pronunciationJa: "せいちょうのエメラルド・かけら",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
   {
     en: "Nagadus Emerald Sliver",
@@ -231,6 +231,6 @@ export default [
     zhCN: "生长碧翡碎屑",
     zhTW: "生長碧翡碎屑",
     pronunciationJa: "せいちょうのエメラルド・さいせつ",
-    tags: [ "gemstone" ],
+    tags: ["gemstone"],
   },
 ] as const satisfies SourceWord[];

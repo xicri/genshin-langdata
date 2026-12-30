@@ -7,14 +7,14 @@ export default [
     zhCN: "精英",
     zhTW: "精英",
     pronunciationJa: "せいえい",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "local legend",
     ja: "地方伝説",
     zhCN: "地方传奇",
     zhTW: "地方傳奇",
-    tags: [ "enemy", "enemy-legend" ],
+    tags: ["enemy", "enemy-legend"],
     notesEn: "Legendary enemies scattered throughout Teyvat",
     notes: "テイワット内に点在する伝説の敵",
   },
@@ -25,7 +25,7 @@ export default [
     ja: "スライム",
     zhCN: "史莱姆",
     zhTW: "史萊姆",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Pyro Slime",
@@ -33,7 +33,7 @@ export default [
     zhCN: "火史莱姆",
     zhTW: "火史萊姆",
     pronunciationJa: "ほのおスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Large Pyro Slime",
@@ -41,7 +41,7 @@ export default [
     zhCN: "大型火史莱姆",
     zhTW: "大型火史萊姆",
     pronunciationJa: "おおがたほのおスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hydro Slime",
@@ -49,7 +49,7 @@ export default [
     zhCN: "水史莱姆",
     zhTW: "水史萊姆",
     pronunciationJa: "みずスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Large Hydro Slime",
@@ -57,7 +57,7 @@ export default [
     zhCN: "大型水史莱姆",
     zhTW: "大型水史萊姆",
     pronunciationJa: "おおがたみずスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Anemo Slime",
@@ -65,7 +65,7 @@ export default [
     zhCN: "风史莱姆",
     zhTW: "風史萊姆",
     pronunciationJa: "かぜスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Large Anemo Slime",
@@ -73,7 +73,7 @@ export default [
     zhCN: "大型风史莱姆",
     zhTW: "大型風史萊姆",
     pronunciationJa: "おおがたかぜスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Electro Slime",
@@ -81,7 +81,7 @@ export default [
     zhCN: "雷史莱姆",
     zhTW: "雷史萊姆",
     pronunciationJa: "かみなりスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Large Electro Slime",
@@ -89,7 +89,7 @@ export default [
     zhCN: "大型雷史莱姆",
     zhTW: "大型雷史萊姆",
     pronunciationJa: "おおがたかみなりスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Mutant Electro Slime",
@@ -97,7 +97,7 @@ export default [
     zhCN: "变异雷史莱姆",
     zhTW: "變異雷史萊姆",
     pronunciationJa: "へんいかみなりスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Dendro Slime",
@@ -105,7 +105,7 @@ export default [
     zhCN: "草史莱姆",
     zhTW: "草史萊姆",
     pronunciationJa: "くさスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Large Dendro Slime",
@@ -113,7 +113,7 @@ export default [
     zhCN: "大型草史莱姆",
     zhTW: "大型草史萊姆",
     pronunciationJa: "おおがたくさスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Cryo Slime",
@@ -121,7 +121,7 @@ export default [
     zhCN: "冰史莱姆",
     zhTW: "冰史萊姆",
     pronunciationJa: "こおりスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Large Cryo Slime",
@@ -129,7 +129,7 @@ export default [
     zhCN: "大型冰史莱姆",
     zhTW: "大型冰史萊姆",
     pronunciationJa: "おおがたこおりスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Geo Slime",
@@ -137,7 +137,7 @@ export default [
     zhCN: "岩史莱姆",
     zhTW: "巖史萊姆",
     pronunciationJa: "いわスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Large Geo Slime",
@@ -145,7 +145,7 @@ export default [
     zhCN: "大型岩史莱姆",
     zhTW: "大型巖史萊姆",
     pronunciationJa: "おおがたいわスライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
 
   // Specters
@@ -154,7 +154,7 @@ export default [
     ja: "フライム",
     zhCN: "漂浮灵",
     zhTW: "漂浮靈",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hydro Specter",
@@ -162,7 +162,7 @@ export default [
     pronunciationJa: "みずフライム",
     zhCN: "水漂浮灵",
     zhTW: "水漂浮靈",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Anemo Specter",
@@ -170,7 +170,7 @@ export default [
     pronunciationJa: "かぜフライム",
     zhCN: "风漂浮灵",
     zhTW: "風漂浮靈",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Geo Specter",
@@ -178,7 +178,7 @@ export default [
     pronunciationJa: "いわフライム",
     zhCN: "岩漂浮灵",
     zhTW: "巖漂浮靈",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Cryo Specter",
@@ -186,7 +186,7 @@ export default [
     pronunciationJa: "こおりフライム",
     zhCN: "冰漂浮灵",
     zhTW: "冰漂浮靈",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Electro Specter",
@@ -194,7 +194,7 @@ export default [
     pronunciationJa: "かみなりフライム",
     zhCN: "雷漂浮灵",
     zhTW: "雷漂浮靈",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Pyro Specter",
@@ -202,7 +202,7 @@ export default [
     pronunciationJa: "ほのおフライム",
     zhCN: "火漂浮灵",
     zhTW: "火漂浮靈",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Dendro Specter",
@@ -210,7 +210,7 @@ export default [
     zhCN: "草漂浮灵",
     zhTW: "草漂浮靈",
     pronunciationJa: "くさフライム",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
 
   // Hilichurls
@@ -220,7 +220,7 @@ export default [
     zhCN: "丘丘人",
     zhTW: "丘丘人",
     notes: "Hil\"i\"churl であることに注意",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hilichurl Fighter",
@@ -229,7 +229,7 @@ export default [
     zhTW: "打手丘丘人",
     pronunciationJa: "ヒルチャール・せんし",
     notes: "木の棒を持ったヒルチャール",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hilichurl Berserker",
@@ -238,7 +238,7 @@ export default [
     zhTW: "衝鋒丘丘人",
     pronunciationJa: "ヒルチャール・とっしん",
     notes: "火の点いた棒を持って突進してくるヒルチャール",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Wooden Shield Hilichurl Guard",
@@ -246,7 +246,7 @@ export default [
     zhCN: "木盾丘丘人",
     zhTW: "木盾丘丘人",
     pronunciationJa: "ヒルチャール・もくじゅん",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Rock Shield Hilichurl Guard",
@@ -254,7 +254,7 @@ export default [
     zhCN: "岩盾丘丘人",
     zhTW: "巖盾丘丘人",
     pronunciationJa: "ヒルチャール・がんじゅん",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Ice Shield Hilichurl Guard",
@@ -262,7 +262,7 @@ export default [
     zhCN: "冰盾丘丘人",
     zhTW: "冰盾丘丘人",
     pronunciationJa: "ヒルチャール・ひょうじゅん",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hilichurl Shooter",
@@ -271,28 +271,28 @@ export default [
     zhTW: "射手丘丘人",
     pronunciationJa: "ヒルチャール・しゃしゅ",
     notes: "矢を打ってくるヒルチャールの総称",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Pyro Hilichurl Shooter",
     ja: "ヒルチャール・炎矢",
     zhCN: "火箭丘丘人",
     zhTW: "火箭丘丘人",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Cryo Hilichurl Shooter",
     ja: "ヒルチャール・氷矢",
     zhCN: "冰箭丘丘人",
     zhTW: "冰箭丘丘人",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Electro Hilichurl Shooter",
     ja: "ヒルチャール・雷矢",
     zhCN: "雷箭丘丘人",
     zhTW: "雷箭丘丘人",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hilichurl Grenadier",
@@ -301,7 +301,7 @@ export default [
     zhTW: "爆彈丘丘人",
     pronunciationJa: "ヒルチャール・ばくだん",
     notes: "炎スライムを投げてくるヒルチャール",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Cryo Hilichurl Grenadier",
@@ -309,7 +309,7 @@ export default [
     zhCN: "冰弹丘丘人",
     zhTW: "冰彈丘丘人",
     pronunciationJa: "ヒルチャール・ひょうだん",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Electro Hilichurl Grenadier",
@@ -317,14 +317,14 @@ export default [
     zhCN: "雷弹丘丘人",
     zhTW: "雷彈丘丘人",
     pronunciationJa: "ヒルチャール・らいだん",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Samachurl",
     ja: "ヒルチャールシャーマン",
     zhCN: "丘丘萨满",
     zhTW: "丘丘薩滿",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hydro Samachurl",
@@ -332,7 +332,7 @@ export default [
     zhCN: "水丘丘萨满",
     zhTW: "水丘丘薩滿",
     pronunciationJa: "ヒルチャールシャーマン・みず",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Anemo Samachurl",
@@ -340,7 +340,7 @@ export default [
     zhCN: "风丘丘萨满",
     zhTW: "風丘丘薩滿",
     pronunciationJa: "ヒルチャールシャーマン・かぜ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Electro Samachurl",
@@ -348,7 +348,7 @@ export default [
     zhCN: "雷丘丘萨满",
     zhTW: "雷丘丘薩滿",
     pronunciationJa: "ヒルチャールシャーマン・かみなり",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Dendro Samachurl",
@@ -356,7 +356,7 @@ export default [
     zhCN: "草丘丘萨满",
     zhTW: "草丘丘薩滿",
     pronunciationJa: "ヒルチャールシャーマン・くさ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Cryo Samachurl",
@@ -364,7 +364,7 @@ export default [
     zhCN: "冰丘丘萨满",
     zhTW: "冰丘丘薩滿",
     pronunciationJa: "ヒルチャールシャーマン・こおり",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Geo Samachurl",
@@ -372,7 +372,7 @@ export default [
     zhCN: "岩丘丘萨满",
     zhTW: "巖丘丘薩滿",
     pronunciationJa: "ヒルチャールシャーマン・いわ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Mitachurl",
@@ -381,7 +381,7 @@ export default [
     zhTW: "丘丘暴徒",
     pronunciationJa: "ヒルチャールぼうと",
     notes: "通称「デカチャール」",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Wooden Shieldwall Mitachurl",
@@ -390,7 +390,7 @@ export default [
     zhTW: "木盾丘丘暴徒",
     pronunciationJa: "ヒルチャールぼうと・もくじゅん",
     notes: "通称「デカチャール」",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Rock Shieldwall Mitachurl",
@@ -399,7 +399,7 @@ export default [
     zhTW: "巖盾丘丘暴徒",
     pronunciationJa: "ヒルチャールぼうと・がんじゅん",
     notes: "通称「デカチャール」",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Ice Shieldwall Mitachurl",
@@ -408,7 +408,7 @@ export default [
     zhTW: "冰盾丘丘暴徒",
     pronunciationJa: "ヒルチャールぼうと・ひょうじゅん",
     notes: "通称「デカチャール」",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Blazing Axe Mitachurl",
@@ -417,7 +417,7 @@ export default [
     zhTW: "火斧丘丘暴徒",
     pronunciationJa: "ヒルチャールぼうと・えんふ",
     notes: "通称「デカチャール」",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Crackling Axe Mitachurl",
@@ -426,7 +426,7 @@ export default [
     zhTW: "雷斧丘丘暴徒",
     pronunciationJa: "ヒルチャールぼうと・らいふ",
     notes: "通称「デカチャール」",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Stonehide Lawachurl",
@@ -435,7 +435,7 @@ export default [
     zhTW: "丘丘巖盔王",
     pronunciationJa: "ヒルチャール・いわかぶとのおう",
     notes: "通称「デカチャール」",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Frostarm Lawachurl",
@@ -444,7 +444,7 @@ export default [
     zhTW: "丘丘霜鎧王",
     pronunciationJa: "ヒルチャール・しもよろいのおう",
     notes: "通称「デカチャール」",
-    tags: [ "enemy", "dragonspine" ],
+    tags: ["enemy", "dragonspine"],
   },
   {
     en: "Thunderhelm Lawachurl",
@@ -453,7 +453,7 @@ export default [
     zhTW: "丘丘雷兜王",
     pronunciationJa: "ヒルチャール・かみなりかぶとのおう",
     notes: "通称「デカチャール」",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hilichurl Chieftain",
@@ -462,7 +462,7 @@ export default [
     zhTW: "丘丘王",
     pronunciationJa: "ヒルチャールおうじゃ",
     notes: "ヒルチャール・○○の王の総称。通称「デカチャール」。",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Unusual Hilichurl",
@@ -470,11 +470,11 @@ export default [
     zhCN: "奇怪的丘丘人",
     zhTW: "奇怪的丘丘人",
     pronunciationJa: "かわったヒルチャール",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
     variants: {
-      ja: [ "変なヒルチャール", "へんなヒルチャール" ],
-      zhCN: [ "大伟丘" ],
-      zhTW: [ "大偉丘" ],
+      ja: ["変なヒルチャール", "へんなヒルチャール"],
+      zhCN: ["大伟丘"],
+      zhTW: ["大偉丘"],
     },
   },
   {
@@ -482,21 +482,21 @@ export default [
     ja: "ヒルチャールレンジャー",
     zhCN: "丘丘游侠",
     zhTW: "丘丘遊俠",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Anemo Hilichurl Rogue",
     ja: "ヒルチャールレンジャー・風",
     zhCN: "丘丘风行游侠",
     zhTW: "丘丘風行遊俠",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hydro Hilichurl Rogue",
     ja: "ヒルチャールレンジャー・水",
     zhCN: "丘丘水行游侠",
     zhTW: "丘丘水行遊俠",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
 
   // Automatons
@@ -506,7 +506,7 @@ export default [
     zhCN: "遗迹守卫",
     zhTW: "遺蹟守衛",
     pronunciationJa: "いせきしゅえい",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Field Tiller",
@@ -521,7 +521,7 @@ export default [
     zhCN: "遗迹猎者",
     zhTW: "遺蹟獵者",
     pronunciationJa: "いせきハンター",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Ruin Grader",
@@ -529,7 +529,7 @@ export default [
     zhCN: "遗迹重机",
     zhTW: "遺蹟重機",
     pronunciationJa: "いせきじゅうき",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Ruin Sentinel",
@@ -537,7 +537,7 @@ export default [
     zhCN: "遗迹机兵",
     zhTW: "遺蹟機兵",
     pronunciationJa: "いせききへい",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
     notes: "遺跡巡視者・遺跡偵察者・遺跡防衛者・遺跡殲滅者の総称",
   },
   {
@@ -546,7 +546,7 @@ export default [
     zhCN: "遗迹巡弋者",
     zhTW: "遺蹟巡弋者",
     pronunciationJa: "いせきじゅんししゃ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
     pinyins: [{ char: "弋", pron: "yi4" }],
     zhuyins: [{ char: "弋", pron: "ㄧˋ" }],
   },
@@ -556,7 +556,7 @@ export default [
     zhCN: "遗迹侦察者",
     zhTW: "遺蹟偵察者",
     pronunciationJa: "いせきていさつしゃ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Ruin Defender",
@@ -564,7 +564,7 @@ export default [
     zhCN: "遗迹防卫者",
     zhTW: "遺蹟防衛者",
     pronunciationJa: "いせきぼうえいしゃ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Ruin Destroyer",
@@ -572,7 +572,7 @@ export default [
     zhCN: "遗迹歼击者",
     zhTW: "遺蹟殲擊者",
     pronunciationJa: "いせきせんめつしゃ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Ruin Serpent",
@@ -580,14 +580,14 @@ export default [
     zhCN: "遗迹巨蛇",
     zhTW: "遺蹟巨蛇",
     pronunciationJa: "いせきサーペント",
-    tags: [ "enemy-boss", "liyue" ],
+    tags: ["enemy-boss", "liyue"],
   },
   {
     en: "Haftvad the Worm",
     ja: "七嗣の虫",
     zhCN: "七嗣之虫",
     zhTW: "七嗣之蟲",
-    tags: [ "enemy-boss", "liyue" ],
+    tags: ["enemy-boss", "liyue"],
     notes: "世界任務「層岩巨淵深遊記」で、層岩巨淵最深部で戦う遺跡サーペントの名前",
   },
   {
@@ -596,21 +596,21 @@ export default [
     zhCN: "遗迹龙兽",
     zhTW: "遺蹟龍獸",
     pronunciationJa: "いせきドレイク",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Ruin Drake: Earthguard",
     ja: "遺跡ドレイク・陸行",
     zhCN: "遗迹龙兽·地巡",
     zhTW: "遺蹟龍獸·地巡",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Ruin Drake: Skywatch",
     ja: "遺跡ドレイク・飛空",
     zhCN: "遗迹龙兽·空巡",
     zhTW: "遺蹟龍獸·空巡",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Aeonblight Drake",
@@ -618,7 +618,7 @@ export default [
     zhCN: "兆载永劫龙兽",
     zhTW: "兆載永劫龍獸",
     pronunciationJa: "ちょうさいようごうドレイク",
-    tags: [ "enemy-boss", "sumeru" ],
+    tags: ["enemy-boss", "sumeru"],
   },
 
   {
@@ -627,7 +627,7 @@ export default [
     zhCN: "元能构装体",
     zhTW: "元能構裝體",
     pronunciationJa: "プライマルこうぞうたい",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
   },
   {
     en: "Primal Construct: Prospector",
@@ -635,7 +635,7 @@ export default [
     zhCN: "元能构装体·勘探机",
     zhTW: "元能構裝體·勘探機",
     pronunciationJa: "プライマルこうぞうたい・たんさき",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
   },
   {
     en: "Primal Construct: Reshaper",
@@ -643,7 +643,7 @@ export default [
     zhCN: "元能构装体·重塑仪",
     zhTW: "元能構裝體·重塑儀",
     pronunciationJa: "プライマルこうぞうたい・さいこうちく",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
   },
   {
     en: "Primal Construct: Repulsor",
@@ -651,7 +651,7 @@ export default [
     zhCN: "元能构装体·力场发生器",
     zhTW: "元能構裝體·力場發生器",
     pronunciationJa: "プライマルこうぞうたい・じゅうりょくばはっせいき",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
   },
   {
     en: "Algorithm of Semi-Intransient Matrix of Overseer Network",
@@ -659,7 +659,7 @@ export default [
     zhCN: "半永恒统辖矩阵",
     zhTW: "半永恆統轄矩陣",
     pronunciationJa: "はんえいきゅうとうせいマトリックス",
-    tags: [ "enemy-boss", "sumeru" ],
+    tags: ["enemy-boss", "sumeru"],
   },
 
   // Abyss Order
@@ -669,7 +669,7 @@ export default [
     zhCN: "深渊教团",
     zhTW: "深淵教團",
     pronunciationJa: "アビスきょうだん",
-    tags: [ "enemy", "organization" ],
+    tags: ["enemy", "organization"],
   },
   {
     en: "Abyss Mage",
@@ -677,7 +677,7 @@ export default [
     zhCN: "深渊法师",
     zhTW: "深淵法師",
     pronunciationJa: "アビスのまじゅつし",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Pyro Abyss Mage",
@@ -685,7 +685,7 @@ export default [
     zhCN: "火深渊法师",
     zhTW: "火深淵法師",
     pronunciationJa: "アビスのまじゅつし・ほのお",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hydro Abyss Mage",
@@ -693,7 +693,7 @@ export default [
     zhCN: "水深渊法师",
     zhTW: "水深淵法師",
     pronunciationJa: "アビスのまじゅつし・みず",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Electro Abyss Mage",
@@ -701,7 +701,7 @@ export default [
     zhCN: "雷深渊法师",
     zhTW: "雷深淵法師",
     pronunciationJa: "アビスのまじゅつし・かみなり",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Cryo Abyss Mage",
@@ -709,7 +709,7 @@ export default [
     zhCN: "冰深渊法师",
     zhTW: "冰深淵法師",
     pronunciationJa: "アビスのまじゅつし・こおり",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Abyss Herald: Wicked Torrents",
@@ -717,7 +717,7 @@ export default [
     zhCN: "深渊使徒·激流",
     zhTW: "深淵使徒·激流",
     pronunciationJa: "アビスのしと・げきりゅう",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Abyss Herald: Frost Fall",
@@ -725,7 +725,7 @@ export default [
     zhCN: "深渊使徒·霜落",
     zhTW: "深淵使徒·霜落",
     pronunciationJa: "あびすのしと・らくそう", // TODO Need Check
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Abyss Lector: Violet Lightning",
@@ -733,7 +733,7 @@ export default [
     zhCN: "深渊咏者·紫电",
     zhTW: "深淵詠者·紫電",
     pronunciationJa: "アビスのえいしょうしゃ・しでん",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Abyss Lector: Fathomless Flames",
@@ -741,7 +741,7 @@ export default [
     zhCN: "深渊咏者·渊火",
     zhTW: "深淵詠者·淵火",
     pronunciationJa: "アビスのえいしょうしゃ・えんえん", // TODO Need check
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Iniquitous Baptist",
@@ -749,7 +749,7 @@ export default [
     zhCN: "深罪浸礼者",
     zhTW: "深罪浸禮者",
     pronunciationJa: "しんざいのしんれいしゃ", // Source: https://www.youtube.com/live/5jrz_Z3kmSk?t=1567
-    tags: [ "enemy-boss", "sumeru" ],
+    tags: ["enemy-boss", "sumeru"],
   },
 
   // Treasure Hoarders
@@ -759,7 +759,7 @@ export default [
     zhCN: "盗宝团",
     zhTW: "盜寶團",
     pronunciationJa: "ほうとうだん",
-    tags: [ "enemy", "organization" ],
+    tags: ["enemy", "organization"],
   },
   {
     en: "Treasure Hoarders - Scout",
@@ -767,7 +767,7 @@ export default [
     zhCN: "盗宝团·斥候",
     zhTW: "盜寶團·斥候",
     pronunciationJa: "ほうとうだん・せっこう",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders: Pyro Potioneer",
@@ -775,7 +775,7 @@ export default [
     zhCN: "盗宝团·火之药剂师",
     zhTW: "盜寶團·火之藥劑師",
     pronunciationJa: "ほうとうだん・ほのおのやくざいし",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders: Hydro Potioneer",
@@ -783,7 +783,7 @@ export default [
     zhCN: "盗宝团·水之药剂师",
     zhTW: "盜寶團·水之藥劑師",
     pronunciationJa: "ほうとうだん・みずのやくざいし",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders: Electro Potioneer",
@@ -791,7 +791,7 @@ export default [
     zhCN: "盗宝团·雷之药剂师",
     zhTW: "盜寶團·雷之藥劑師",
     pronunciationJa: "ほうとうだん・かみなりのやくざいし",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders: Cryo Potioneer",
@@ -799,7 +799,7 @@ export default [
     zhCN: "盗宝团·冰之药剂师",
     zhTW: "盜寶團·冰之藥劑師",
     pronunciationJa: "ほうとうだん・こおりのやくざいし",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders: Handyman",
@@ -807,7 +807,7 @@ export default [
     zhCN: "盗宝团·杂工",
     zhTW: "盜寶團·雜工",
     pronunciationJa: "ほうとうだん・ざっぷ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders - Marksman",
@@ -815,7 +815,7 @@ export default [
     zhCN: "盗宝团·神射手",
     zhTW: "盜寶團·神射手",
     pronunciationJa: "ほうとうだん・ゆみつかい",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders: Gravedigger",
@@ -824,7 +824,7 @@ export default [
     zhTW: "盜寶團·掘墓者",
     pronunciationJa: "ほうとうだん・とうくつしゃ",
     notes: "英語では Gravedigger (墓掘り) となっている。墓荒らしのようなイメージ?",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders - Seaman",
@@ -832,7 +832,7 @@ export default [
     zhCN: "盗宝团·海上男儿",
     zhTW: "盜寶團·海上男兒",
     pronunciationJa: "ほうとうだん・うみのだんじ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders - Crusher",
@@ -840,7 +840,7 @@ export default [
     zhCN: "盗宝团·粉碎者",
     zhTW: "盜寶團·粉碎者",
     pronunciationJa: "ほうとうだん・ふんさいしゃ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Treasure Hoarders - Pugilist",
@@ -848,7 +848,7 @@ export default [
     zhCN: "盗宝团·拳术家",
     zhTW: "盜寶團·拳術家",
     pronunciationJa: "ほうとうだん・けんじゅつか",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
 
   // Fatui
@@ -859,7 +859,7 @@ export default [
     zhTW: "螢術士",
     pronunciationJa: "けいじゅつし",
     notes: "雷蛍術師・氷蛍術士の総称",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
   },
   {
     en: "Electro Cicin Mage",
@@ -867,7 +867,7 @@ export default [
     zhCN: "雷萤术士",
     zhTW: "雷螢術士",
     pronunciationJa: "らいけいじゅつし",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
   },
   {
     en: "Cryo Cicin Mage",
@@ -875,7 +875,7 @@ export default [
     zhCN: "冰萤术士",
     zhTW: "冰螢術士",
     pronunciationJa: "ひょうけいじゅつし",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
   },
   {
     en: "Cicin",
@@ -883,7 +883,7 @@ export default [
     zhCN: "飞萤",
     zhTW: "飛螢",
     notes: "雷蛍・氷蛍・水蛍の総称",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Hydro Cicin",
@@ -891,7 +891,7 @@ export default [
     zhCN: "水萤",
     zhTW: "水螢",
     pronunciationJa: "すいけい",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Electro Cicin",
@@ -899,7 +899,7 @@ export default [
     zhCN: "雷萤",
     zhTW: "雷螢",
     pronunciationJa: "らいけい",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Cryo Cicin",
@@ -907,16 +907,16 @@ export default [
     zhCN: "冰萤",
     zhTW: "冰螢",
     pronunciationJa: "ひょうけい",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Fatui Pyro Agent",
     ja: "ファデュイ・デットエージェント・炎",
     zhCN: "愚人众·火之债务处理人",
     zhTW: "愚人眾·火之債務處理人",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
     variants: {
-      ja: [ "デッドエージェント" ],
+      ja: ["デッドエージェント"],
     },
     notes: "日本語は「デッド」(dead = 死) ではなく「デット」(debt = 債務) であることに注意",
   },
@@ -926,9 +926,9 @@ export default [
     zhCN: "愚人众先遣队",
     zhTW: "愚人眾先遣隊",
     pronunciationJa: "ファデュイせんけんたい",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
     variants: {
-      ja: [ "先遣隊" ],
+      ja: ["先遣隊"],
     },
   },
   {
@@ -937,11 +937,11 @@ export default [
     zhCN: "愚人众先遣队·火铳游击兵",
     zhTW: "愚人眾先遣隊·火銃遊擊兵",
     pronunciationJa: "ファデュイせんけんたい・ゆうげきへい・えんじゅう",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
     variants: {
-      ja: [ "炎銃" ],
-      zhCN: [ "火枪" ],
-      zhTW: [ "火槍" ],
+      ja: ["炎銃"],
+      zhCN: ["火枪"],
+      zhTW: ["火槍"],
     },
     pinyins: [{ char: "铳", pron: "chong4" }],
     zhuyins: [{ char: "銃", pron: "ㄔㄨㄥˋ" }],
@@ -952,11 +952,11 @@ export default [
     zhCN: "愚人众先遣队·岩使游击兵",
     zhTW: "愚人眾先遣隊·巖使遊擊兵",
     pronunciationJa: "ファデュイせんけんたい・ゆうげきへい・いわつかい",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
     variants: {
-      ja: [ "岩使い" ],
-      zhCN: [ "岩枪" ],
-      zhTW: [ "巖槍" ],
+      ja: ["岩使い"],
+      zhCN: ["岩枪"],
+      zhTW: ["巖槍"],
     },
   },
   {
@@ -965,11 +965,11 @@ export default [
     zhCN: "愚人众先遣队·冰铳重卫士",
     zhTW: "愚人眾先遣隊·冰銃重衛士",
     pronunciationJa: "ファデュイせんけんたい・じゅうえいし・ひょうじゅう",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
     variants: {
-      ja: [ "氷銃" ],
-      zhCN: [ "冰枪" ],
-      zhTW: [ "冰槍" ],
+      ja: ["氷銃"],
+      zhCN: ["冰枪"],
+      zhTW: ["冰槍"],
     },
     pinyins: [{ char: "铳", pron: "chong4" }],
     zhuyins: [{ char: "銃", pron: "ㄔㄨㄥˋ" }],
@@ -980,11 +980,11 @@ export default [
     zhCN: "愚人众先遣队·水铳重卫士",
     zhTW: "愚人眾先遣隊·水銃重衛士",
     pronunciationJa: "ファデュイせんけんたい・じゅうえいし・すいじゅう",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
     variants: {
-      ja: [ "水銃" ],
-      zhCN: [ "水胖" ],
-      zhTW: [ "水胖" ],
+      ja: ["水銃"],
+      zhCN: ["水胖"],
+      zhTW: ["水胖"],
     },
     pinyins: [{ char: "铳", pron: "chong4" }],
     zhuyins: [{ char: "銃", pron: "ㄔㄨㄥˋ" }],
@@ -995,11 +995,11 @@ export default [
     zhCN: "愚人众先遣队·风拳前锋军",
     zhTW: "愚人眾先遣隊·風拳前鋒軍",
     pronunciationJa: "ファデュイせんけんたい・ぜんぽうぐん・ふうけん",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
     variants: {
-      ja: [ "風拳" ],
-      zhCN: [ "风拳" ],
-      zhTW: [ "風拳" ],
+      ja: ["風拳"],
+      zhCN: ["风拳"],
+      zhTW: ["風拳"],
     },
   },
   {
@@ -1008,11 +1008,11 @@ export default [
     zhCN: "愚人众先遣队·雷锤前锋军",
     zhTW: "愚人眾先遣隊·雷錘前鋒軍",
     pronunciationJa: "ファデュイせんけんたい・ぜんぽうぐん・かみなりハンマー",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
     variants: {
-      ja: [ "雷ハンマー" ],
-      zhCN: [ "雷锤" ],
-      zhTW: [ "雷錘" ],
+      ja: ["雷ハンマー"],
+      zhCN: ["雷锤"],
+      zhTW: ["雷錘"],
     },
   },
   {
@@ -1020,7 +1020,7 @@ export default [
     ja: "冬国の仕女",
     zhCN: "冬国仕女",
     zhTW: "冬國仕女",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
     notes: "ミラーメイデン (Mirror Maiden) の一般名",
   },
   {
@@ -1028,7 +1028,7 @@ export default [
     ja: "ミラーメイデン",
     zhCN: "愚人众·藏镜仕女",
     zhTW: "愚人眾·藏鏡仕女",
-    tags: [ "fatui", "enemy" ],
+    tags: ["fatui", "enemy"],
   },
   {
     en: "Frost Operative",
@@ -1036,7 +1036,7 @@ export default [
     zhCN: "霜役人",
     zhTW: "霜役人",
     pronunciationJa: "ひょうせつのじゅうしゃ",
-    tags: [ "fatui", "fontaine", "enemy" ],
+    tags: ["fatui", "fontaine", "enemy"],
   },
   {
     en: "Wind Operative",
@@ -1044,7 +1044,7 @@ export default [
     zhCN: "风役人",
     zhTW: "風役人",
     pronunciationJa: "れっぷうのじゅうしゃ",
-    tags: [ "fatui", "fontaine", "enemy" ],
+    tags: ["fatui", "fontaine", "enemy"],
   },
 
   {
@@ -1053,7 +1053,7 @@ export default [
     zhCN: "狂风之核",
     zhTW: "狂風之核",
     pronunciationJa: "きょうふうのコア",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Domain Keeper",
@@ -1061,14 +1061,14 @@ export default [
     zhCN: "领域守护者",
     zhTW: "領域守護者",
     pronunciationJa: "りょういきのばんにん",
-    tags: [ "enemy", "mondstadt" ],
+    tags: ["enemy", "mondstadt"],
   },
   {
     en: "Churldric",
     ja: "チャルデリック",
     zhCN: "丘尔德里克",
     zhTW: "丘爾德里克",
-    tags: [ "enemy-legend", "mondstadt" ],
+    tags: ["enemy-legend", "mondstadt"],
   },
   {
     en: "Maha Vasudevayaputra",
@@ -1076,7 +1076,7 @@ export default [
     zhCN: "摩诃婆苏提婆耶弗太子",
     zhTW: "摩訶婆蘇提婆耶弗太子",
     pronunciationJa: "マハーヴァスデーヴァヤプトラたいし",
-    tags: [ "enemy-legend", "mondstadt" ],
+    tags: ["enemy-legend", "mondstadt"],
   },
 
   // Fake flowers
@@ -1086,9 +1086,9 @@ export default [
     zhCN: "骗骗花",
     zhTW: "騙騙花",
     variants: {
-      en: [ "trickflower", "trick flower" ],
+      en: ["trickflower", "trick flower"],
     },
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Pyro Whopperflower",
@@ -1097,9 +1097,9 @@ export default [
     zhTW: "熾熱騙騙花",
     pronunciationJa: "トリックフラワー・ほのお",
     variants: {
-      en: [ "Pyro Trickflower", "Pyro Trick Flower" ],
+      en: ["Pyro Trickflower", "Pyro Trick Flower"],
     },
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Cryo Whopperflower",
@@ -1108,9 +1108,9 @@ export default [
     zhTW: "冰霜騙騙花",
     pronunciationJa: "トリックフラワー・こおり",
     variants: {
-      en: [ "Cryo Trickflower", "Cryo Trick Flower" ],
+      en: ["Cryo Trickflower", "Cryo Trick Flower"],
     },
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Electro Whopperflower",
@@ -1119,11 +1119,11 @@ export default [
     zhTW: "電氣騙騙花",
     pronunciationJa: "トリックフラワー・かみなり",
     variants: {
-      en: [ "Electro Trickflower", "Electro Trick Flower" ],
-      zhCN: [ "雷骗骗花" ],
-      zhTW: [ "雷騙騙花" ],
+      en: ["Electro Trickflower", "Electro Trick Flower"],
+      zhCN: ["雷骗骗花"],
+      zhTW: ["雷騙騙花"],
     },
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Pyro Regisvine",
@@ -1132,10 +1132,10 @@ export default [
     zhTW: "爆炎樹",
     pronunciationJa: "ばくえんじゅ",
     variants: {
-      zhCN: [ "火树" ],
-      zhTW: [ "火樹" ],
+      zhCN: ["火树"],
+      zhTW: ["火樹"],
     },
-    tags: [ "enemy-boss", "liyue" ],
+    tags: ["enemy-boss", "liyue"],
   },
   {
     en: "Cryo Regisvine",
@@ -1144,10 +1144,10 @@ export default [
     zhTW: "急凍樹",
     pronunciationJa: "きゅうとうじゅ",
     variants: {
-      zhCN: [ "冰树" ],
-      zhTW: [ "冰樹" ],
+      zhCN: ["冰树"],
+      zhTW: ["冰樹"],
     },
-    tags: [ "enemy-boss", "mondstadt" ],
+    tags: ["enemy-boss", "mondstadt"],
   },
   {
     en: "Electro Regisvine",
@@ -1155,7 +1155,7 @@ export default [
     zhCN: "掣电树",
     zhTW: "掣電樹",
     pronunciationJa: "じんでんじゅ",
-    tags: [ "enemy-boss", "sumeru" ],
+    tags: ["enemy-boss", "sumeru"],
   },
 
   // Hypostasises
@@ -1165,9 +1165,9 @@ export default [
     zhCN: "无相之风",
     zhTW: "無相之風",
     pronunciationJa: "むそうのかぜ",
-    tags: [ "enemy-boss", "mondstadt" ],
+    tags: ["enemy-boss", "mondstadt"],
     variants: {
-      ja: [ "無双の風", "無想の風" ],
+      ja: ["無双の風", "無想の風"],
     },
   },
   {
@@ -1175,7 +1175,7 @@ export default [
     ja: "ベト",
     zhCN: "贝特",
     zhTW: "貝特",
-    tags: [ "enemy-boss", "mondstadt" ],
+    tags: ["enemy-boss", "mondstadt"],
     notes: "無相の風のコードネーム",
   },
   {
@@ -1184,9 +1184,9 @@ export default [
     zhCN: "无相之雷",
     zhTW: "無相之雷",
     pronunciationJa: "むそうのかみなり",
-    tags: [ "enemy-boss", "mondstadt" ],
+    tags: ["enemy-boss", "mondstadt"],
     variants: {
-      ja: [ "無双の雷", "無想の雷" ],
+      ja: ["無双の雷", "無想の雷"],
     },
   },
   {
@@ -1194,7 +1194,7 @@ export default [
     ja: "アレフ",
     zhCN: "阿莱夫",
     zhTW: "阿萊夫",
-    tags: [ "enemy-boss", "mondstadt" ],
+    tags: ["enemy-boss", "mondstadt"],
     notes: "無相の雷のコードネーム",
   },
   {
@@ -1203,7 +1203,7 @@ export default [
     zhCN: "升扬之王",
     zhTW: "昇揚之王",
     pronunciationJa: "しょうようのキング",
-    tags: [ "enemy-boss", "mondstadt" ],
+    tags: ["enemy-boss", "mondstadt"],
   },
   {
     en: "Sublimated Queen",
@@ -1211,7 +1211,7 @@ export default [
     zhCN: "升华之后",
     zhTW: "昇華之后",
     pronunciationJa: "しょうかのクイーン",
-    tags: [ "enemy-boss", "mondstadt" ],
+    tags: ["enemy-boss", "mondstadt"],
   },
   {
     en: "The Game Before the Gate",
@@ -1220,7 +1220,7 @@ export default [
     zhTW: "門扉前的弈局",
     pronunciationJa: "とびらにつうずるたいきょく",
     notes: "昇揚のキングと昇華のクイーンによる巨大なチェス盤の対局",
-    tags: [ "enemy-boss", "mondstadt" ],
+    tags: ["enemy-boss", "mondstadt"],
   },
   {
     en: "Watcher: Fallen Vigil",
@@ -1228,7 +1228,7 @@ export default [
     zhCN: "守望者·堕天",
     zhTW: "守望者·堕天",
     pronunciationJa: "しゅごしゃ・だてん",
-    tags: [ "enemy-boss", "mondstadt" ],
+    tags: ["enemy-boss", "mondstadt"],
   },
   {
     en: "Geo Hypostasis",
@@ -1236,9 +1236,9 @@ export default [
     zhCN: "无相之岩",
     zhTW: "無相之岩",
     pronunciationJa: "むそうのいわ",
-    tags: [ "enemy-boss", "liyue" ],
+    tags: ["enemy-boss", "liyue"],
     variants: {
-      ja: [ "無双の岩", "無想の岩" ],
+      ja: ["無双の岩", "無想の岩"],
     },
   },
   {
@@ -1246,7 +1246,7 @@ export default [
     ja: "ギメル",
     zhCN: "基末尔",
     zhTW: "基末爾",
-    tags: [ "enemy-boss", "liyue" ],
+    tags: ["enemy-boss", "liyue"],
     notes: "無相の岩のコードネーム",
   },
   {
@@ -1255,9 +1255,9 @@ export default [
     zhCN: "无相之冰",
     zhTW: "無相之冰",
     pronunciationJa: "むそうのこおり",
-    tags: [ "enemy-boss", "dragonspine" ],
+    tags: ["enemy-boss", "dragonspine"],
     variants: {
-      ja: [ "無双の氷", "無想の氷" ],
+      ja: ["無双の氷", "無想の氷"],
     },
   },
   {
@@ -1265,7 +1265,7 @@ export default [
     ja: "ダレット",
     zhCN: "塔勒特",
     zhTW: "塔勒特",
-    tags: [ "enemy-boss", "dragonspine" ],
+    tags: ["enemy-boss", "dragonspine"],
     notes: "無相の氷のコードネーム",
   },
   {
@@ -1274,9 +1274,9 @@ export default [
     zhCN: "无相之火",
     zhTW: "無相之火",
     pronunciationJa: "むそうのほのお",
-    tags: [ "enemy-boss", "inazuma" ],
+    tags: ["enemy-boss", "inazuma"],
     variants: {
-      ja: [ "無双の炎", "無想の炎" ],
+      ja: ["無双の炎", "無想の炎"],
     },
   },
   {
@@ -1284,7 +1284,7 @@ export default [
     ja: "アイン",
     zhCN: "亚因",
     zhTW: "亞因",
-    tags: [ "enemy-boss", "inazuma" ],
+    tags: ["enemy-boss", "inazuma"],
     notes: "無相の炎のコードネーム",
   },
   {
@@ -1293,9 +1293,9 @@ export default [
     zhCN: "无相之水",
     zhTW: "無相之水",
     pronunciationJa: "むそうのみず",
-    tags: [ "enemy-boss", "inazuma" ],
+    tags: ["enemy-boss", "inazuma"],
     variants: {
-      ja: [ "無双の水", "無想の水" ],
+      ja: ["無双の水", "無想の水"],
     },
   },
   {
@@ -1303,7 +1303,7 @@ export default [
     ja: "ヒイ",
     zhCN: "希伊",
     zhTW: "希伊",
-    tags: [ "enemy-boss", "inazuma" ],
+    tags: ["enemy-boss", "inazuma"],
     notes: "無相の水のコードネーム",
   },
   {
@@ -1312,9 +1312,9 @@ export default [
     zhCN: "无相之草",
     zhTW: "無相之草",
     pronunciationJa: "むそうのくさ",
-    tags: [ "enemy-boss", "sumeru" ],
+    tags: ["enemy-boss", "sumeru"],
     variants: {
-      ja: [ "無双の草", "無想の草" ],
+      ja: ["無双の草", "無想の草"],
     },
   },
   {
@@ -1322,7 +1322,7 @@ export default [
     ja: "ザイン",
     zhCN: "扎因",
     zhTW: "扎因",
-    tags: [ "enemy-boss", "sumeru" ],
+    tags: ["enemy-boss", "sumeru"],
     notes: "無相の草のコードネーム",
   },
 
@@ -1332,9 +1332,9 @@ export default [
     ja: "ベビーヴィシャップ・岩",
     zhCN: "幼岩龙蜥",
     zhTW: "幼巖龍蜥",
-    tags: [ "enemy", "liyue" ],
+    tags: ["enemy", "liyue"],
     variants: {
-      ja: [ "ベビーヴィシャップ" ],
+      ja: ["ベビーヴィシャップ"],
     },
   },
   {
@@ -1343,7 +1343,7 @@ export default [
     zhCN: "岩龙蜥",
     zhTW: "巖龍蜥",
     pronunciationJa: "ヴィシャップ・いわ",
-    tags: [ "enemy", "liyue" ],
+    tags: ["enemy", "liyue"],
   },
   {
     en: "Primo Geovishap",
@@ -1351,9 +1351,9 @@ export default [
     zhCN: "古岩龙蜥",
     zhTW: "古巖龍蜥",
     pronunciationJa: "エンシェントヴィシャップ・いわ",
-    tags: [ "enemy-boss", "liyue" ],
+    tags: ["enemy-boss", "liyue"],
     variants: {
-      ja: [ "エンシェントヴィシャップ" ],
+      ja: ["エンシェントヴィシャップ"],
     },
   },
   {
@@ -1361,35 +1361,35 @@ export default [
     ja: "アビサルヴィシャップ",
     zhCN: "深海龙蜥",
     zhTW: "深海龍蜥",
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
   },
   {
     en: "Primordial Bathysmal Vishap",
     ja: "アビサルヴィシャップ・原種",
     zhCN: "深海龙蜥·原种",
     zhTW: "深海龍蜥·原種",
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
   },
   {
     en: "Rimebiter Bathysmal Vishap",
     ja: "アビサルヴィシャップ・噛氷",
     zhCN: "深海龙蜥·啮冰",
     zhTW: "深海龍蜥·齧冰",
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
   },
   {
     en: "Bolteater Bathysmal Vishap",
     ja: "アビサルヴィシャップ・呑雷",
     zhCN: "深海龙蜥·吞雷",
     zhTW: "深海龍蜥·吞雷",
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
   },
   {
     en: "Bathysmal Vishap Herd",
     ja: "アビサルヴィシャップの群れ",
     zhCN: "深海龙蜥之群",
     zhTW: "深海龍蜥之群",
-    tags: [ "enemy-boss", "inazuma" ],
+    tags: ["enemy-boss", "inazuma"],
   },
 
   {
@@ -1397,14 +1397,14 @@ export default [
     ja: "ローデシア",
     zhCN: "洛蒂娅",
     zhTW: "洛蒂婭",
-    tags: [ "enemy-boss", "liyue" ],
+    tags: ["enemy-boss", "liyue"],
   },
   {
     en: "Hydro Mimic Boar",
     ja: "幻形イノシシ・水",
     zhCN: "幻形豕兽·水",
     zhTW: "幻形豕獸·水",
-    tags: [ "enemy", "liyue" ],
+    tags: ["enemy", "liyue"],
     notes: "純水精霊ローデシアの召喚する、水でできたイノシシ",
   },
   {
@@ -1412,7 +1412,7 @@ export default [
     ja: "幻形カニ・水",
     zhCN: "幻形蟹·水",
     zhTW: "幻形蟹·水",
-    tags: [ "enemy", "liyue" ],
+    tags: ["enemy", "liyue"],
     notes: "純水精霊ローデシアの召喚する、水でできたカニ",
   },
   {
@@ -1420,7 +1420,7 @@ export default [
     ja: "幻形アヒル・水",
     zhCN: "幻形游禽·水",
     zhTW: "幻形遊禽·水",
-    tags: [ "enemy", "liyue" ],
+    tags: ["enemy", "liyue"],
     notes: "純水精霊ローデシアの召喚する、水でできたアヒル",
   },
   {
@@ -1428,7 +1428,7 @@ export default [
     ja: "幻形リス・水",
     zhCN: "幻形花鼠·水",
     zhTW: "幻形花鼠·水",
-    tags: [ "enemy", "liyue" ],
+    tags: ["enemy", "liyue"],
     notes: "純水精霊ローデシアの召喚する、水でできたリス",
   },
 
@@ -1438,7 +1438,7 @@ export default [
     zhCN: "雷音权现",
     zhTW: "雷音權現",
     pronunciationJa: "らいおんごんげん",
-    tags: [ "enemy-boss", "inazuma" ],
+    tags: ["enemy-boss", "inazuma"],
   },
 
   {
@@ -1447,7 +1447,7 @@ export default [
     zhCN: "奥赛尔",
     zhTW: "奧賽爾",
     notes: "発音は「オサイアル」",
-    tags: [ "enemy-boss", "liyue" ],
+    tags: ["enemy-boss", "liyue"],
   },
   {
     en: "Overlord of the Vortex",
@@ -1455,7 +1455,7 @@ export default [
     zhCN: "漩涡之魔神",
     zhTW: "漩渦之魔神",
     pronunciationJa: "うずのまじん",
-    tags: [ "title", "liyue" ],
+    tags: ["title", "liyue"],
   },
   {
     en: "Beisht",
@@ -1463,7 +1463,7 @@ export default [
     zhCN: "跋掣",
     zhTW: "跋掣",
     pronunciationJa: "ばっせい",
-    tags: [ "enemy-boss", "liyue" ],
+    tags: ["enemy-boss", "liyue"],
     pinyins: [{ char: "跋", pron: "ba2" }, { char: "掣", pron: "che4" }],
     zhuyins: [{ char: "跋", pron: "ㄅㄚˊ" }, { char: "掣", pron: "ㄔㄜˋ" }],
   },
@@ -1473,7 +1473,7 @@ export default [
     zhCN: "漩涡的余威",
     zhTW: "漩渦的餘威",
     pronunciationJa: "うずのよい",
-    tags: [ "title", "liyue" ],
+    tags: ["title", "liyue"],
   },
 
   {
@@ -1482,9 +1482,9 @@ export default [
     zhCN: "野伏·火附番",
     zhTW: "野伏·火附番",
     pronunciationJa: "のぶし・ひつけばん",
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
     variants: {
-      ja: [ "野武士・火付番" ],
+      ja: ["野武士・火付番"],
     },
   },
   {
@@ -1493,9 +1493,9 @@ export default [
     zhCN: "野伏·阵刀番",
     zhTW: "野伏·陣刀番",
     pronunciationJa: "のぶし・じんとうばん",
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
     variants: {
-      ja: [ "野武士・陣刀番" ],
+      ja: ["野武士・陣刀番"],
     },
   },
   {
@@ -1504,9 +1504,9 @@ export default [
     zhCN: "野伏·机巧番",
     zhTW: "野伏·機巧番",
     pronunciationJa: "のぶし・きこうばん",
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
     variants: {
-      ja: [ "野武士・機巧番" ],
+      ja: ["野武士・機巧番"],
     },
   },
   {
@@ -1515,7 +1515,7 @@ export default [
     zhCN: "海乱鬼·炎威",
     zhTW: "海亂鬼·炎威",
     pronunciationJa: "かいらぎ・えんい", // TODO Need Check for 炎威's pronunciation
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
   },
   {
     en: "Kairagi: Dancing Thunder",
@@ -1523,7 +1523,7 @@ export default [
     zhCN: "海乱鬼·雷腾",
     zhTW: "海亂鬼·雷騰",
     pronunciationJa: "かいらぎ・らいとう", // TODO Need Check for 雷騰's pronunciation
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
   },
   {
     en: "Nobushi",
@@ -1532,9 +1532,9 @@ export default [
     zhTW: "野伏眾",
     pronunciationJa: "のぶししゅう",
     notes: "海乱鬼・野伏の総称。",
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
     variants: {
-      ja: [ "野武士" ],
+      ja: ["野武士"],
     },
   },
   {
@@ -1543,7 +1543,7 @@ export default [
     zhCN: "寄骑武士",
     zhTW: "寄騎武士",
     pronunciationJa: "よりきぶし",
-    tags: [ "enemy", "inazuma" ],
+    tags: ["enemy", "inazuma"],
     notes: "幕府軍の武士のこと。",
   },
 
@@ -1553,7 +1553,7 @@ export default [
     zhCN: "魔偶剑鬼",
     zhTW: "魔偶劍鬼",
     pronunciationJa: "まぐうけんき",
-    tags: [ "enemy-boss", "inazuma" ],
+    tags: ["enemy-boss", "inazuma"],
   },
   {
     en: "Perpetual Mechanical Array",
@@ -1562,10 +1562,10 @@ export default [
     zhTW: "恆常機關陣列",
     pronunciationJa: "こうじょうからくりじんけい",
     variants: {
-      zhCN: [ "无相之铁", "无相铁" ],
-      zhTW: [ "無相之鐵", "無相鐵" ],
+      zhCN: ["无相之铁", "无相铁"],
+      zhTW: ["無相之鐵", "無相鐵"],
     },
-    tags: [ "enemy-boss", "inazuma" ],
+    tags: ["enemy-boss", "inazuma"],
     notes: "perpetual とは「永久の」「永遠に続く」の意。\"perpetual motion machine\" で「永久機関」",
   },
 
@@ -1576,11 +1576,11 @@ export default [
     zhTW: "獸境幼獸",
     pronunciationJa: "じゅういきウェルプ",
     variants: {
-      zhCN: [ "小流血狗" ],
-      zhTW: [ "小流血狗" ],
+      zhCN: ["小流血狗"],
+      zhTW: ["小流血狗"],
     },
     notes: "whelp はイヌ科の動物の子供を指す語。",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Rockfond Rifthound Whelp",
@@ -1589,7 +1589,7 @@ export default [
     zhTW: "嗜巖·獸境幼獸",
     pronunciationJa: "じゅういきウェルプ・いわ",
     notes: "whelp はイヌ科の動物の子供を指す語。",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Thundercraven Rifthound Whelp",
@@ -1598,7 +1598,7 @@ export default [
     zhTW: "嗜雷·獸境幼獸",
     pronunciationJa: "じゅういきウェルプ・かみなり",
     notes: "whelp は若いイヌ科の動物を指す語。",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Rifthound",
@@ -1607,10 +1607,10 @@ export default [
     zhTW: "獸境獵犬",
     pronunciationJa: "じゅういきハウンド",
     variants: {
-      zhCN: [ "流血狗", "大流血狗" ],
-      zhTW: [ "流血狗", "大流血狗" ],
+      zhCN: ["流血狗", "大流血狗"],
+      zhTW: ["流血狗", "大流血狗"],
     },
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Rockfond Rifthound",
@@ -1618,7 +1618,7 @@ export default [
     zhCN: "嗜岩·兽境猎犬",
     zhTW: "嗜巖·獸境獵犬",
     pronunciationJa: "じゅういきハウンド・いわ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Thundercraven Rifthound",
@@ -1626,7 +1626,7 @@ export default [
     zhCN: "嗜雷·兽境猎犬",
     zhTW: "嗜雷·獸境獵犬",
     pronunciationJa: "じゅういきハウンド・かみなり",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Golden Wolflord",
@@ -1634,7 +1634,7 @@ export default [
     zhCN: "黄金王兽",
     zhTW: "黃金王獸",
     pronunciationJa: "おうごんおうじゅう",
-    tags: [ "enemy-boss", "inazuma" ],
+    tags: ["enemy-boss", "inazuma"],
   },
   {
     en: "Wolves of the Rift",
@@ -1643,10 +1643,10 @@ export default [
     zhTW: "獸境之狼",
     pronunciationJa: "じゅういきウルブズ",
     variants: {
-      zhCN: [ "流血狗" ],
-      zhTW: [ "流血狗" ],
+      zhCN: ["流血狗"],
+      zhTW: ["流血狗"],
     },
-    tags: [ "enemy" ],
+    tags: ["enemy"],
     notes: "獣域ウェルプ・獣域ハウンドの総称。rift は岩などにできた裂け目の意。以前は英語版では Riftwolves という名称だった。",
   },
 
@@ -1656,28 +1656,28 @@ export default [
     ja: "シャドウハスク",
     zhCN: "黯色空壳",
     zhTW: "黯色空殼",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Shadowy Husk: Standard Bearer",
     ja: "シャドウハスク・旗令",
     zhCN: "黯色空壳·旗令",
     zhTW: "黯色空殼·旗令",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Shadowy Husk: Line Breaker",
     ja: "シャドウハスク・破陣",
     zhCN: "黯色空壳·破阵",
     zhTW: "黯色空殼·破陣",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Shadowy Husk: Defender",
     ja: "シャドウハスク・守衛",
     zhCN: "黯色空壳·近卫",
     zhTW: "黯色空殼·近衛",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Black Serpent Knight",
@@ -1685,7 +1685,7 @@ export default [
     zhCN: "黑蛇骑士",
     zhTW: "黑蛇騎士",
     pronunciationJa: "こくじゃきし",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Black Serpent Knight: Windcutter",
@@ -1693,7 +1693,7 @@ export default [
     zhCN: "黑蛇骑士·斩风之剑",
     zhTW: "黑蛇騎士·斬風之劍",
     pronunciationJa: "こくじゃきし・ざんぷうのけん",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Black Serpent Knight: Rockbreaker Ax",
@@ -1701,7 +1701,7 @@ export default [
     zhCN: "黑蛇骑士·摧岩之钺",
     zhTW: "黑蛇騎士·摧巖之鉞",
     pronunciationJa: "こくじゃきし・さいがんのおの", // TODO Need Check
-    tags: [ "enemy" ],
+    tags: ["enemy"],
     pinyins: [{ char: "钺", pron: "yue4" }],
     zhuyins: [{ char: "鉞", pron: "ㄩㄝˋ" }],
   },
@@ -1711,7 +1711,7 @@ export default [
     zhCN: "黑蛇众",
     zhTW: "黑蛇眾",
     pronunciationJa: "こくじゃしゅう",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
     notes: "シャドウハスクと黒蛇騎士の総称",
   },
 
@@ -1720,7 +1720,7 @@ export default [
     ja: "キノコン",
     zhCN: "蕈兽",
     zhTW: "蕈獸",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     notes: "英語の複数形は Fungi で、原義は「菌類」。",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -1730,7 +1730,7 @@ export default [
     ja: "プカプカ水キノコン",
     zhCN: "浮游水蕈兽",
     zhTW: "浮游水蕈獸",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     notes: "英語の複数形は Floating Hydro Fungi。",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -1740,7 +1740,7 @@ export default [
     ja: "プカプカ草キノコン",
     zhCN: "浮游草蕈兽",
     zhTW: "浮游草蕈獸",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     notes: "英語の複数形は Floating Dendro Fungi。",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -1750,7 +1750,7 @@ export default [
     ja: "ボヨヨン風キノコン",
     zhCN: "伸缩风蕈兽",
     zhTW: "伸縮風蕈獸",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     notes: "英語の複数形は Stretchy Anemo Fungi と思われる。",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -1760,7 +1760,7 @@ export default [
     ja: "ボヨヨン岩キノコン",
     zhCN: "伸缩岩蕈兽",
     zhTW: "伸縮巖蕈獸",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     notes: "英語の複数形は Stretchy Geo Fungi と思われる。",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -1770,7 +1770,7 @@ export default [
     ja: "ボヨヨン炎キノコン",
     zhCN: "伸缩火蕈兽",
     zhTW: "伸縮火蕈獸",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     notes: "英語の複数形は Stretchy Pyro Fungi と思われる。",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -1780,7 +1780,7 @@ export default [
     ja: "グルグル雷キノコン",
     zhCN: "旋转雷蕈兽",
     zhTW: "旋轉雷蕈獸",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     notes: "英語の複数形は Whirling Electro Fungi と思われる。",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -1790,7 +1790,7 @@ export default [
     ja: "グルグル氷キノコン",
     zhCN: "旋转冰蕈兽",
     zhTW: "旋轉冰蕈獸",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     notes: "英語の複数形は Whirling Cryo Fungi と思われる。",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -1800,7 +1800,7 @@ export default [
     ja: "グルグル炎キノコン",
     zhCN: "旋转火蕈兽",
     zhTW: "旋轉火蕈獸",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     notes: "英語の複数形は Whirling Pyro Fungi と思われる",
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
@@ -1810,7 +1810,7 @@ export default [
     ja: "トコトコ水マッシュロン",
     zhCN: "陆行水本真蕈",
     zhTW: "陸行水本真蕈",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -1819,7 +1819,7 @@ export default [
     ja: "トコトコ岩マッシュロン",
     zhCN: "陆行岩本真蕈",
     zhTW: "陸行巖本真蕈",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -1828,7 +1828,7 @@ export default [
     ja: "パタパタ草マッシュロン",
     zhCN: "有翼草本真蕈",
     zhTW: "有翼草本真蕈",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -1837,7 +1837,7 @@ export default [
     ja: "パタパタ氷マッシュロン",
     zhCN: "有翼冰本真蕈",
     zhTW: "有翼冰本真蕈",
-    tags: [ "enemy", "sumeru" ],
+    tags: ["enemy", "sumeru"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -1846,7 +1846,7 @@ export default [
     ja: "マッシュラプトル",
     zhCN: "翠翎恐蕈",
     zhTW: "翠翎恐蕈",
-    tags: [ "enemy-boss", "sumeru" ],
+    tags: ["enemy-boss", "sumeru"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -1857,7 +1857,7 @@ export default [
     zhCN: "镀金旅团",
     zhTW: "鍍金旅團",
     pronunciationJa: "エルマイトりょだん",
-    tags: [ "sumeru", "organization", "enemy" ],
+    tags: ["sumeru", "organization", "enemy"],
   },
   {
     en: "Eremite Axe Vanguard",
@@ -1865,7 +1865,7 @@ export default [
     zhCN: "镀金旅团·阵前斧手",
     zhTW: "鍍金旅團·陣前斧手",
     pronunciationJa: "エルマイトりょだん・アックス",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Crossbow",
@@ -1873,7 +1873,7 @@ export default [
     zhCN: "镀金旅团·机弩兵",
     zhTW: "鍍金旅團·機弩兵",
     pronunciationJa: "エルマイトりょだん・クロスボウ",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Ravenbeak Halberdier",
@@ -1881,7 +1881,7 @@ export default [
     zhCN: "镀金旅团·鸦喙戟手",
     zhTW: "鍍金旅團·鴉喙戟手",
     pronunciationJa: "エルマイトりょだん・ベクドコルバン",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Desert Clearwater",
@@ -1889,7 +1889,7 @@ export default [
     zhCN: "镀金旅团·沙中净水",
     zhTW: "鍍金旅團·沙中淨水",
     pronunciationJa: "エルマイトりょだん・サンドウォーター",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Sunfrost",
@@ -1897,7 +1897,7 @@ export default [
     zhCN: "镀金旅团·炽阳凝冰",
     zhTW: "鍍金旅團·熾陽凝冰",
     pronunciationJa: "エルマイトりょだん・サンフロスト",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Daythunder",
@@ -1905,7 +1905,7 @@ export default [
     zhCN: "镀金旅团·白日鸣雷",
     zhTW: "鍍金旅團·白日鳴雷",
     pronunciationJa: "エルマイトりょだん・デイサンダー",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Sword-Dancer",
@@ -1913,7 +1913,7 @@ export default [
     zhCN: "镀金旅团·刀舞者",
     zhTW: "鍍金旅團·刀舞者",
     pronunciationJa: "エルマイトりょだん・ソードダンサー",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Linebreaker",
@@ -1921,7 +1921,7 @@ export default [
     zhCN: "镀金旅团·破阵者",
     zhTW: "鍍金旅團·破陣者",
     pronunciationJa: "エルマイトりょだん・ラインブレイカー",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Stone Enchanter",
@@ -1929,7 +1929,7 @@ export default [
     zhCN: "镀金旅团·魔岩役使",
     zhTW: "鍍金旅團·魔巖役使",
     pronunciationJa: "エルマイトりょだん・ストーンエンチャンター",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Galehunter",
@@ -1937,7 +1937,7 @@ export default [
     zhCN: "镀金旅团·灵风猎手",
     zhTW: "鍍金旅團·靈風獵手",
     pronunciationJa: "エルマイトりょだん・ゲイルハンター",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Scorching Loremaster",
@@ -1945,7 +1945,7 @@ export default [
     zhCN: "镀金旅团·炽沙叙事人",
     zhTW: "鍍金旅團·熾沙敘事人",
     pronunciationJa: "エルマイトりょだん・サンドロアマスター",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Eremite Floral Ring-Dancer",
@@ -1953,7 +1953,7 @@ export default [
     zhCN: "镀金旅团·叶轮舞者",
     zhTW: "鍍金旅團·葉輪舞者",
     pronunciationJa: "エルマイトりょだん・フローラルリングダンサー",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
 
   {
@@ -1962,7 +1962,7 @@ export default [
     zhCN: "圣骸兽",
     zhTW: "聖骸獸",
     pronunciationJa: "せいがいじゅう",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Consecrated Flying Serpent",
@@ -1970,7 +1970,7 @@ export default [
     zhCN: "圣骸飞蛇",
     zhTW: "聖骸飛蛇",
     pronunciationJa: "せいがいトビヘビ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Consecrated Scorpion",
@@ -1978,7 +1978,7 @@ export default [
     zhCN: "圣骸毒蝎",
     zhTW: "聖骸毒蠍",
     pronunciationJa: "せいがいサソリ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Consecrated Red Vulture",
@@ -1986,7 +1986,7 @@ export default [
     zhCN: "圣骸赤鹫",
     zhTW: "聖骸赤鷲",
     pronunciationJa: "せいがいあかわし",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Consecrated Fanged Beast",
@@ -1994,7 +1994,7 @@ export default [
     zhCN: "圣骸牙兽",
     zhTW: "聖骸牙獸",
     pronunciationJa: "せいがいがじゅう", // TODO Need confirmation
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
   {
     en: "Consecrated Horned Crocodile",
@@ -2002,7 +2002,7 @@ export default [
     zhCN: "圣骸角鳄",
     zhTW: "聖骸角鱷",
     pronunciationJa: "せいがいツノワニ",
-    tags: [ "enemy" ],
+    tags: ["enemy"],
   },
 
   {
@@ -2010,14 +2010,14 @@ export default [
     ja: "ウェネト",
     zhCN: "沙虫",
     zhTW: "沙蟲",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Setekh Wenut",
     ja: "風蝕ウェネト",
     zhCN: "风蚀沙虫",
     zhTW: "風蝕沙蟲",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
 
   {
@@ -2026,7 +2026,7 @@ export default [
     zhCN: "无留陀的化身",
     zhTW: "無留陀的化身",
     pronunciationJa: "マラーナのけしん",
-    tags: [ "sumeru", "enemy" ],
+    tags: ["sumeru", "enemy"],
   },
   {
     en: "Guardian of Apep's Oasis",
@@ -2034,10 +2034,10 @@ export default [
     zhCN: "阿佩普的绿洲守望者",
     zhTW: "阿佩普的綠洲守望者",
     pronunciationJa: "アペプのオアシスしゅごしゃ",
-    tags: [ "sumeru", "enemy-boss" ],
+    tags: ["sumeru", "enemy-boss"],
     variants: {
-      zhCN: [ "草龙", "酸菜龙" ],
-      zhTW: [ "草龍", "酸菜龍" ],
+      zhCN: ["草龙", "酸菜龙"],
+      zhTW: ["草龍", "酸菜龍"],
     },
   },
   {
@@ -2046,11 +2046,11 @@ export default [
     zhCN: "终末绿洲的守望者",
     zhTW: "終末綠洲的守望者",
     pronunciationJa: "しゅうまつオアシスのしゅごしゃ",
-    tags: [ "sumeru", "enemy-boss" ],
+    tags: ["sumeru", "enemy-boss"],
     notes: "アペプのオアシス守護者の第1段階",
     variants: {
-      zhCN: [ "草龙", "酸菜龙" ],
-      zhTW: [ "草龍", "酸菜龍" ],
+      zhCN: ["草龙", "酸菜龙"],
+      zhTW: ["草龍", "酸菜龍"],
     },
   },
   {
@@ -2059,7 +2059,7 @@ export default [
     zhCN: "绿洲之心",
     zhTW: "綠洲之心",
     pronunciationJa: "オアシスのこころ",
-    tags: [ "sumeru", "object" ],
+    tags: ["sumeru", "object"],
     notes: "アペプのオアシス守護者戦の第2段階 (蘇生段階) で守る対象",
   },
   {
@@ -2068,7 +2068,7 @@ export default [
     zhCN: "复苏阶段",
     zhTW: "復甦階段",
     pronunciationJa: "そせいだんかい",
-    tags: [ "sumeru" ],
+    tags: ["sumeru"],
     notes: "アペプのオアシス守護者戦の第2段階 (オアシスの心を魔物から守る段階)",
   },
   {
@@ -2077,7 +2077,7 @@ export default [
     zhCN: "基础增殖生命体",
     zhTW: "基礎增殖生命體",
     pronunciationJa: "きほんぞうしょくせいめいたい",
-    tags: [ "sumeru", "enemy-boss" ],
+    tags: ["sumeru", "enemy-boss"],
     notes: "アペプのオアシス守護者の第2段階 (蘇生段階) でオアシスの心を攻撃する、小さな袋状の魔物",
   },
   {
@@ -2086,7 +2086,7 @@ export default [
     zhCN: "掠食性增殖生命体",
     zhTW: "掠食性增殖生命體",
     pronunciationJa: "ほしょくぞうしょくせいめいたい",
-    tags: [ "sumeru", "enemy-boss" ],
+    tags: ["sumeru", "enemy-boss"],
     notes: "アペプのオアシス守護者の第2段階 (蘇生段階) でオアシスの心を攻撃する、噛み付いてくる魚のような魔物",
   },
   {
@@ -2095,7 +2095,7 @@ export default [
     zhCN: "守护的增殖生命体",
     zhTW: "守護的增殖生命體",
     pronunciationJa: "ぼうえいぞうしょくせいめいたい",
-    tags: [ "sumeru", "enemy-boss" ],
+    tags: ["sumeru", "enemy-boss"],
     notes: "アペプのオアシス守護者の第2段階 (蘇生段階) でオアシスの心を攻撃する、小さな塔のような魔物",
   },
   {
@@ -2104,7 +2104,7 @@ export default [
     zhCN: "筑巢的增殖生命体",
     zhTW: "築巢的增殖生命體",
     pronunciationJa: "すづくりぞうしょくせいめいたい",
-    tags: [ "sumeru", "enemy-boss" ],
+    tags: ["sumeru", "enemy-boss"],
     notes: "アペプのオアシス守護者の第2段階 (蘇生段階) でオアシスの心を攻撃する、浮遊している魔物",
   },
   {
@@ -2113,7 +2113,7 @@ export default [
     zhCN: "养育的增殖生命体",
     zhTW: "養育的增殖生命體",
     pronunciationJa: "しいくぞうしょくせいめいたい",
-    tags: [ "sumeru", "enemy-boss" ],
+    tags: ["sumeru", "enemy-boss"],
     notes: "アペプのオアシス守護者の第2段階 (蘇生段階) でオアシスの心を攻撃する、花のような形の魔物",
   },
   {
@@ -2122,7 +2122,7 @@ export default [
     zhCN: "破坏的增殖生命体",
     zhTW: "破壞的增殖生命體",
     pronunciationJa: "はかいぞうしょくせいめいたい",
-    tags: [ "sumeru", "enemy-boss" ],
+    tags: ["sumeru", "enemy-boss"],
     notes: "アペプのオアシス守護者の第2段階 (蘇生段階) でオアシスの心を攻撃する、タイヤ状の魔物",
   },
   {
@@ -2131,11 +2131,11 @@ export default [
     zhCN: "起源绿洲的守望者",
     zhTW: "起源綠洲的守望者",
     pronunciationJa: "きげんオアシスのしゅごしゃ",
-    tags: [ "sumeru", "enemy-boss" ],
+    tags: ["sumeru", "enemy-boss"],
     notes: "アペプのオアシス守護者の第3段階",
     variants: {
-      zhCN: [ "草龙", "酸菜龙" ],
-      zhTW: [ "草龍", "酸菜龍" ],
+      zhCN: ["草龙", "酸菜龙"],
+      zhTW: ["草龍", "酸菜龍"],
     },
   },
 
@@ -2144,7 +2144,7 @@ export default [
     ja: "クロックワーク・マシナリー",
     zhCN: "发条机关",
     zhTW: "發條機關",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Recon Log Mek",
@@ -2152,7 +2152,7 @@ export default [
     zhCN: "机关·侦察记录型",
     zhTW: "機關·偵察記錄型",
     pronunciationJa: "マシナリー・ていさつきろくがた",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Underwater Patrol Mek",
@@ -2160,7 +2160,7 @@ export default [
     zhCN: "机关·水下巡游型",
     zhTW: "機關·水下巡遊型",
     pronunciationJa: "マシナリー・すいちゅうじゅんゆうがた",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Underwater Survey Mek",
@@ -2168,7 +2168,7 @@ export default [
     zhCN: "机关·水下勘测型",
     zhTW: "機關·水下勘測型",
     pronunciationJa: "マシナリー・すいちゅうかんそくがた",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Geological Survey Mek",
@@ -2176,7 +2176,7 @@ export default [
     zhCN: "机关·地质勘探型",
     zhTW: "機關·地質勘探型",
     pronunciationJa: "マシナリー・ちしつたんちがた",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Nimble Harvester Mek",
@@ -2184,7 +2184,7 @@ export default [
     zhCN: "机关·灵活采集型",
     zhTW: "機關·靈活採集型",
     pronunciationJa: "マシナリー・きびんさいしゅうがた",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Area Alert Mek",
@@ -2192,7 +2192,7 @@ export default [
     zhCN: "机关·区域警戒型",
     zhTW: "機關·區域警戒型",
     pronunciationJa: "マシナリー・くいきけいかいがた",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Arithmetic Enhancer Mek",
@@ -2200,7 +2200,7 @@ export default [
     zhCN: "机关·算力增幅器",
     zhTW: "機關·算力增幅器",
     pronunciationJa: "マシナリー・えんざんりょくぞうふくき",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Construction Specialist Mek",
@@ -2208,7 +2208,7 @@ export default [
     zhCN: "建造特化型机关",
     zhTW: "建造特化型機關",
     pronunciationJa: "けんぞうとっかがたマシナリー",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Suppression Specialist Mek",
@@ -2216,7 +2216,7 @@ export default [
     zhCN: "压制特化型机关",
     zhTW: "壓制特化型機關",
     pronunciationJa: "せいあつとっかがたマシナリー",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Annihilation Specialist Mek",
@@ -2224,7 +2224,7 @@ export default [
     zhCN: "歼灭特化型机关",
     zhTW: "殲滅特化型機關",
     pronunciationJa: "せんめつとっかがたマシナリー",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Assault Specialist Mek",
@@ -2232,7 +2232,7 @@ export default [
     zhCN: "攻坚特化型机关",
     zhTW: "攻堅特化型機關",
     pronunciationJa: "こうけんとっかがたマシナリー", // TODO Need Check
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Icewind Suite",
@@ -2240,14 +2240,14 @@ export default [
     zhCN: "冰风组曲",
     zhTW: "冰風組曲",
     pronunciationJa: "ひょうふうくみきょく", // TODO Need Check
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
   },
   {
     en: "Coppelia",
     ja: "コッペリア",
     zhCN: "歌裴莉娅",
     zhTW: "歌裴莉婭",
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
     notes: "氷風組曲の、女性型でウーシアのエネルギー特徴を持つ方",
   },
   {
@@ -2255,7 +2255,7 @@ export default [
     ja: "コペリウス",
     zhCN: "科培琉司",
     zhTW: "科培琉司",
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
     notes: "氷風組曲の、男性型でプネウマのエネルギー特徴を持つ方",
   },
   {
@@ -2264,7 +2264,7 @@ export default [
     zhCN: "歌裴莉娅的葬送",
     zhTW: "歌裴莉婭的葬送",
     pronunciationJa: "コッペリアのそうそう",
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
     notes: "コッペリアが主演の \"公演\"",
   },
   {
@@ -2273,7 +2273,7 @@ export default [
     zhCN: "科培琉司的劫罚",
     zhTW: "科培琉司的劫罰",
     pronunciationJa: "コペリウスのごうばつ",
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
     notes: "コペリウスが主演の \"公演\"",
   },
   {
@@ -2282,7 +2282,7 @@ export default [
     zhCN: "实验性场力发生装置",
     zhTW: "實驗性場力發生裝置",
     pronunciationJa: "じっけんようフィールドせいせいそうち",
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
   },
 
   {
@@ -2291,7 +2291,7 @@ export default [
     zhCN: "浊水幻灵",
     zhTW: "濁水幻靈",
     pronunciationJa: "だくすいげんれい", // TODO Need Check
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Water-Splitting Phantasm",
@@ -2299,7 +2299,7 @@ export default [
     zhCN: "浊水粉碎幻灵",
     zhTW: "濁水粉碎幻靈",
     pronunciationJa: "だくすいふんさいのげんれい", // TODO Need Check
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Water-Spouting Phantasm",
@@ -2307,7 +2307,7 @@ export default [
     zhCN: "浊水喷吐幻灵",
     zhTW: "濁水噴吐幻靈",
     pronunciationJa: "だくすいふんしゅつのげんれい", // TODO Need Check
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
 
   {
@@ -2315,7 +2315,7 @@ export default [
     ja: "ブリーチャープリムス",
     zhCN: "隙境原体",
     zhTW: "隙境原體",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Shatterstone Breacher Primus",
@@ -2323,7 +2323,7 @@ export default [
     zhCN: "碎石隙境原体",
     zhTW: "碎石隙境原體",
     pronunciationJa: "がれきブリーチャープリムス",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Large Shatterstone Breacher Primus",
@@ -2331,7 +2331,7 @@ export default [
     zhCN: "大型碎石隙境原体",
     zhTW: "大型碎石隙境原體",
     pronunciationJa: "おおがたがれきブリーチャープリムス",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Overgrown Breacher Primus",
@@ -2339,7 +2339,7 @@ export default [
     zhCN: "狂蔓隙境原体",
     zhTW: "狂蔓隙境原體",
     pronunciationJa: "きょうまんブリーチャープリムス", // Need Check
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Large Overgrown Breacher Primus",
@@ -2347,7 +2347,7 @@ export default [
     zhCN: "大型狂蔓隙境原体",
     zhTW: "大型狂蔓隙境原體",
     pronunciationJa: "おおがたきょうまんブリーチャープリムス", // Need Check
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
 
   {
@@ -2356,7 +2356,7 @@ export default [
     zhCN: "原海异种",
     zhTW: "原海異種",
     pronunciationJa: "げんかいアベラント", // Need Check
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Armored Crab",
@@ -2364,7 +2364,7 @@ export default [
     zhCN: "重甲蟹",
     zhTW: "重甲蟹",
     pronunciationJa: "じゅうこうヤドカニ",
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Sternshield Crab",
@@ -2372,7 +2372,7 @@ export default [
     zhCN: "坚盾重甲蟹",
     zhTW: "堅盾重甲蟹",
     pronunciationJa: "けんじゅんじゅうこうヤドカニ",
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Armored Crab Shield",
@@ -2380,7 +2380,7 @@ export default [
     zhCN: "重甲护盾",
     zhTW: "重甲護盾",
     pronunciationJa: "じゅうこうシールド", // TODO Need Check
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     notesEn: "Ability obtained from the Sternshield Crab variant",
     notes: "重甲ヤドカニ亜種から獲得できる能力",
     notesZh: "从异色重甲蟹获得的能力",
@@ -2391,7 +2391,7 @@ export default [
     zhCN: "猎刀鳐",
     zhTW: "獵刀鰩",
     pronunciationJa: "しゅりょうとうエイ", // TODO Need Check
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Fontemer Water Blade",
@@ -2399,7 +2399,7 @@ export default [
     zhCN: "原海水刃",
     zhTW: "原海水刃",
     pronunciationJa: "げんかいすいじん", // TODO Need Check
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     notesEn: "Ability obtained from the Hunter's Ray variant",
     notes: "狩猟刀エイ亜種から獲得できる能力",
     notesZh: "从异色猎刀鳐获得的能力",
@@ -2410,49 +2410,49 @@ export default [
     zhCN: "膨膨兽",
     zhTW: "膨膨獸",
     pronunciationJa: "プクプクじゅう",
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Ball Octopus",
     ja: "マンマルタコ",
     zhCN: "球球章鱼",
     zhTW: "球球章魚",
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Hat Jellyfish",
     ja: "ボウシクラゲ",
     zhCN: "帽子水母",
     zhTW: "帽子水母",
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Bubbler Seahorse",
     zhCN: "泡泡雄海马",
     zhTW: "泡泡雄海馬",
     ja: "アワアワタツノコ・オス",
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Angelic Sea Hare",
     ja: "アンジェリックアプリシア",
     zhCN: "天使海兔",
     zhTW: "天使海兔",
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Cherubic Sea Hare",
     ja: "チェルビックアプリシア",
     zhCN: "大天使海兔",
     zhTW: "大天使海兔",
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
   },
   {
     en: "Leisurely Otter",
     ja: "ノンビリラッコ",
     zhCN: "悠悠海獭",
     zhTW: "悠悠海獺",
-    tags: [ "fontaine", "living-being" ],
+    tags: ["fontaine", "living-being"],
   },
   {
     en: "Xenochromatic Creature",
@@ -2460,7 +2460,7 @@ export default [
     zhCN: "异色生物",
     zhTW: "異色生物",
     pronunciationJa: "あしゅせいぶつ",
-    tags: [ "fontaine", "enemy", "living-being" ],
+    tags: ["fontaine", "enemy", "living-being"],
     notes: "原海アベラントの亜種。「○○亜種」は \"Xenochromatic ○○\" と表現できる。例: 重甲ヤドカニ亜種 = Xenochromatic Armored Crab",
   },
   {
@@ -2469,10 +2469,10 @@ export default [
     zhCN: "铁甲熔火帝皇",
     zhTW: "鐵甲熔火帝皇",
     pronunciationJa: "てっこうようえんていおう",
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
     variants: {
-      zhCN: [ "红烧蟹" ],
-      zhTW: [ "紅燒蟹" ],
+      zhCN: ["红烧蟹"],
+      zhTW: ["紅燒蟹"],
     },
   },
   {
@@ -2481,7 +2481,7 @@ export default [
     zhCN: "千年珍珠骏麟",
     zhTW: "千年珍珠駿麟",
     pronunciationJa: "せんねんしんじゅのかいしゅん",
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
   },
   {
     en: "Vivianne of the Lake",
@@ -2489,7 +2489,7 @@ export default [
     zhCN: "湖畔的维维安涅",
     zhTW: "湖畔的維維安涅",
     pronunciationJa: "こへんのヴィヴィアン",
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、濁水幻霊の変異体",
   },
   {
@@ -2498,7 +2498,7 @@ export default [
     zhCN: "湖畔的尼尼安涅",
     zhTW: "湖畔的尼尼安涅",
     pronunciationJa: "こへんのニニアン",
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、濁水幻霊の変異体",
   },
   {
@@ -2507,7 +2507,7 @@ export default [
     zhCN: "海原巡回法官",
     zhTW: "海原巡迴法官",
     pronunciationJa: "オーシャンじゅんかいほうかん",
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、重甲ヤドカニの変異体",
   },
   {
@@ -2516,7 +2516,7 @@ export default [
     zhCN: "铁皮子爵",
     zhTW: "鐵皮子爵",
     pronunciationJa: "てっぴのししゃく", // TODO Need Check
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、重甲ヤドカニの変異体",
   },
   {
@@ -2525,7 +2525,7 @@ export default [
     zhCN: "双生妖精骑士·安洁莉卡",
     zhTW: "雙生妖精騎士·安潔莉卡",
     pronunciationJa: "そうせいようせいのきし・アンジェリカ",
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、狩猟刀エイの変異体",
   },
   {
@@ -2534,7 +2534,7 @@ export default [
     zhCN: "双生妖精骑士·弥多洛",
     zhTW: "雙生妖精騎士·彌多洛",
     pronunciationJa: "そうせいようせいのきし・ミドロ",
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、狩猟刀エイの変異体",
   },
   {
@@ -2542,7 +2542,7 @@ export default [
     ja: "深谷の剣・コルタナ",
     zhCN: "深谷之剑·柯塔娜",
     zhTW: "深谷之劍·柯塔娜",
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、狩猟刀エイの変異体",
   },
   {
@@ -2550,7 +2550,7 @@ export default [
     ja: "深谷の剣・モーグレイ",
     zhCN: "深谷之剑·缪格雷",
     zhTW: "深谷之劍·繆格雷",
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、狩猟刀エイの変異体",
   },
   {
@@ -2559,7 +2559,7 @@ export default [
     zhCN: "「渐渐隐去的老兵」",
     zhTW: "「漸漸隱去的老兵」",
     pronunciationJa: "きえゆくろうへい",
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、プクプク獣の変異体",
   },
   {
@@ -2568,7 +2568,7 @@ export default [
     zhCN: "隐者王·多尔库",
     zhTW: "隱者王·多爾庫",
     pronunciationJa: "いんじゃのおう・ドアーチュ",
-    tags: [ "fontaine", "enemy", "enemy-legend" ],
+    tags: ["fontaine", "enemy", "enemy-legend"],
     notes: "フォンテーヌの地方伝説の1体で、プクプク獣の変異体",
   },
   {
@@ -2576,7 +2576,7 @@ export default [
     ja: "水形タルパ",
     zhCN: "水形幻人",
     zhTW: "水形幻人",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Maintenance Mek: Gold Leader",
@@ -2584,7 +2584,7 @@ export default [
     zhCN: "维护机关·澄金领队型",
     zhTW: "維護機關·澄金領隊型",
     pronunciationJa: "メンテマシナリーおうごんとうそつがた",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "All-Devouring Narwhal",
@@ -2592,7 +2592,7 @@ export default [
     zhCN: "吞星之鲸",
     zhTW: "吞星之鯨",
     pronunciationJa: "どんせいのくじら",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
   {
     en: "Xuanwen Beast",
@@ -2600,7 +2600,7 @@ export default [
     zhCN: "玄文兽",
     zhTW: "玄文獸",
     pronunciationJa: "げんもんじゅう",
-    tags: [ "liyue", "enemy" ],
+    tags: ["liyue", "enemy"],
   },
   {
     en: "Solitary Suanni",
@@ -2608,7 +2608,7 @@ export default [
     zhCN: "隐山猊兽",
     zhTW: "隱山猊獸",
     pronunciationJa: "やまがくれのげいじゅう",
-    tags: [ "liyue", "enemy-boss" ],
+    tags: ["liyue", "enemy-boss"],
   },
   {
     en: "Statue of Marble and Brass",
@@ -2616,7 +2616,7 @@ export default [
     zhCN: "白石与黄铜的造像",
     zhTW: "白石與黃銅的造像",
     pronunciationJa: "はくせきとおうどうのちょうぞう",
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
     notes: "「魔像レガトゥス」の通称",
   },
   {
@@ -2625,7 +2625,7 @@ export default [
     zhCN: "魔像督军",
     zhTW: "魔像督軍",
     pronunciationJa: "まぞうレガトゥス",
-    tags: [ "fontaine", "enemy-boss" ],
+    tags: ["fontaine", "enemy-boss"],
   },
   {
     en: "Praetorian Golem",
@@ -2633,7 +2633,7 @@ export default [
     zhCN: "魔像禁卫",
     zhTW: "魔像禁衛",
     pronunciationJa: "まぞうプラエトリアニ",
-    tags: [ "fontaine", "enemy" ],
+    tags: ["fontaine", "enemy"],
   },
 
   // Natlan
@@ -2643,7 +2643,7 @@ export default [
     zhCN: "秘源机兵·寻捕械",
     zhTW: "秘源機兵·尋捕械",
     pronunciationJa: "ひげんきへいハンターシーカー",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Forged Sand Interrogator",
@@ -2651,7 +2651,7 @@ export default [
     zhCN: "铸砂勇士·叩问人",
     zhTW: "鑄砂勇士·叩問人",
     pronunciationJa: "いずなのゆうしインタロゲイター",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Forged Sand Shieldbreaker",
@@ -2659,7 +2659,7 @@ export default [
     zhCN: "铸砂勇士·碎盾者",
     zhTW: "鑄砂勇士·碎盾者",
     pronunciationJa: "いずなのゆうしシールドブレイカー",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Forged Sand Javelineer",
@@ -2667,7 +2667,7 @@ export default [
     zhCN: "铸砂勇士·投矛手",
     zhTW: "鑄砂勇士·投矛手",
     pronunciationJa: "いずなのゆうしジャベリニア",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Swiftstep Seeker",
@@ -2675,7 +2675,7 @@ export default [
     zhCN: "疾迅勇士·引索客",
     zhTW: "疾迅勇士·引索客",
     pronunciationJa: "じんしつのゆうしシーカー",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Swiftstep Storm Scout",
@@ -2683,7 +2683,7 @@ export default [
     zhCN: "疾迅勇士·荡风斥候",
     zhTW: "疾迅勇士·盪風斥候",
     pronunciationJa: "じんしつのゆうしストームスカウト",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Swiftstep Armed Courrier",
@@ -2691,7 +2691,7 @@ export default [
     zhCN: "疾迅勇士·重刃讯使",
     zhTW: "疾迅勇士·重刃訊使",
     pronunciationJa: "じんしつのゆうしじゅうじんのでんたつし", // TODO need check
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Flowing Blade Skirmisher",
@@ -2699,7 +2699,7 @@ export default [
     zhCN: "流刃勇士·游击人",
     zhTW: "流刃勇士·遊擊人",
     pronunciationJa: "りゅうじんのゆうしゆうげきしゅ",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Flowing Blade Grease-Saw",
@@ -2707,7 +2707,7 @@ export default [
     zhCN: "流刃勇士·锯脂者",
     zhTW: "流刃勇士·鋸脂者",
     pronunciationJa: "りゅうじんのゆうしグリースソウ",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Flowing Blade Harpoon-Thrower",
@@ -2715,7 +2715,7 @@ export default [
     zhCN: "流刃勇士·掷叉猎手",
     zhTW: "流刃勇士·擲叉獵手",
     pronunciationJa: "りゅうじんのゆうしジャベリックスロワー",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Winged Warrior: Skysoarer",
@@ -2723,7 +2723,7 @@ export default [
     pronunciationJa: "ゆうはのゆうし・そらをまうもの", // TODO need check
     zhCN: "结羽勇士·腾空士",
     zhTW: "結羽勇士·騰空士",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Winged Warrior: Feathershedder",
@@ -2731,7 +2731,7 @@ export default [
     pronunciationJa: "ゆうはのゆうし・はねをそぐもの", // TODO need check
     zhCN: "结羽勇士·削羽人",
     zhTW: "結羽勇士·削羽人",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Winged Warrior: Skymaster",
@@ -2739,7 +2739,7 @@ export default [
     zhCN: "结羽勇士·驭空客",
     zhTW: "結羽勇士·馭空客",
     pronunciationJa: "ゆうはのゆうし・そらをすべるもの", // TODO need check
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Spiritspeaker Warrior: Determinator",
@@ -2747,7 +2747,7 @@ export default [
     zhCN: "灵觉勇士·执意师",
     zhTW: "靈覺勇士·執意師",
     pronunciationJa: "れいかくのゆうし・しょういし", // TODO need check
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Spiritspeaker Warrior: Psychokinetic",
@@ -2755,7 +2755,7 @@ export default [
     zhCN: "灵觉勇士·控念师",
     zhTW: "靈覺勇士·控念師",
     pronunciationJa: "れいかくのゆうし・ねんりきし", // TODO need check
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Spiritspeaker Warrior: Contemplator",
@@ -2763,7 +2763,7 @@ export default [
     zhCN: "灵觉勇士·冥思者",
     zhTW: "靈覺勇士·冥思者",
     pronunciationJa: "れいかくのゆうし・めいしし", // TODO need check
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Ferocious Warrior: Wrestler",
@@ -2771,7 +2771,7 @@ export default [
     zhCN: "横蛮勇士·摔跤客",
     zhTW: "橫蠻勇士·摔跤客",
     pronunciationJa: "もうしんのゆうし・マイティガイ",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Ferocious Warrior: Human Ram",
@@ -2779,7 +2779,7 @@ export default [
     zhCN: "横蛮勇士·冲撞手",
     zhTW: "橫蠻勇士·衝撞手",
     pronunciationJa: "もうしんのゆうし・スマッシャー",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Ferocious Warrior: Grappler",
@@ -2787,7 +2787,7 @@ export default [
     zhCN: "横蛮勇士·抓扑人",
     zhTW: "橫蠻勇士·抓撲人",
     pronunciationJa: "もうしんのゆうし・グラップラー",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Tepetlisaurus Warrior: Shard Striker",
@@ -2795,7 +2795,7 @@ export default [
     zhCN: "嵴锋龙武士·碎晶打者",
     zhTW: "嵴鋒龍武士·碎晶打者",
     pronunciationJa: "テペトルりゅうせんしさいしょうのハンマー", // TODO need check
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Tepetlisaurus Warrior: Rockbreaker Blade",
@@ -2803,7 +2803,7 @@ export default [
     zhCN: "嵴锋龙武士·破岩锐刃",
     zhTW: "嵴鋒龍武士·破巖銳刃",
     pronunciationJa: "テペトルりゅうせんしさいがんのブレード", // TODO need check
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Yumkasaurus Warrior: Whirling Leaves",
@@ -2811,7 +2811,7 @@ export default [
     zhCN: "匿叶龙武士·旋锯飞叶",
     zhTW: "匿葉龍武士·旋鋸飛葉",
     pronunciationJa: "ユムカりゅうせんしひばのまるのこ",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Yumkasaurus Warrior: Flowing Skyfire",
@@ -2819,7 +2819,7 @@ export default [
     zhCN: "匿叶龙武士·流火鸣空",
     zhTW: "匿葉龍武士·流火鳴空",
     pronunciationJa: "ユムカりゅうせんしめいくうのたいほう", // TODO need check
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Koholasaurus Warrior: Waveshuttler",
@@ -2827,7 +2827,7 @@ export default [
     zhCN: "鳍游龙武士·穿浪之梭",
     zhTW: "鰭游龍武士·穿浪之梭",
     pronunciationJa: "コホラりゅうせんしれっぱのたいほう",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Koholasaurus Warrior: Reafsplitter",
@@ -2835,7 +2835,7 @@ export default [
     zhCN: "鳍游龙武士·裂礁之涛",
     zhTW: "鰭游龍武士·裂礁之濤",
     pronunciationJa: "コホラりゅうせんしれっしょうのガトリング",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Qucusaurus Warrior: Heartstar Hammer",
@@ -2843,7 +2843,7 @@ export default [
     zhCN: "绒翼龙武士·膛星之锤",
     zhTW: "絨翼龍武士·膛星之錘",
     pronunciationJa: "ククりゅうせんし・かじのつち",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Qucusaurus Warrior: Blazing Sky",
@@ -2851,7 +2851,7 @@ export default [
     zhCN: "绒翼龙武士·长空明焰",
     zhTW: "絨翼龍武士·長空明焰",
     pronunciationJa: "ククりゅうせんし・そうてんのほのお",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Iktomisaurus Warrior: Icy Tidebearer",
@@ -2859,7 +2859,7 @@ export default [
     zhCN: "暝视龙武士·寒涌持者",
     zhTW: "暝視龍武士·寒湧持者",
     pronunciationJa: "イクトミりゅうせんし・かんりゅうをはこぶもの",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Iktomisaurus Warrior: Cryocrystal Cannon",
@@ -2867,7 +2867,7 @@ export default [
     zhCN: "暝视龙武士·冰晶炮手",
     zhTW: "暝視龍武士·冰晶炮手",
     pronunciationJa: "イクトミりゅうせんし・ひょうしょうのほうしゅ",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Tatankasaurus Warrior: Skybreaker",
@@ -2875,7 +2875,7 @@ export default [
     zhCN: "突角龙武士·破空轰动",
     zhTW: "突角龍武士·破空轟動",
     pronunciationJa: "ライノりゅうせんし・はくうのきょうどう",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Tatankasaurus Warrior: Spiritlight Chaser",
@@ -2883,7 +2883,7 @@ export default [
     zhCN: "突角龙武士·追缉灵光",
     zhTW: "突角龍武士·追緝靈光",
     pronunciationJa: "ライノりゅうせんし・れいめいのついばく",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Tepetlisaur Whelp",
@@ -2891,7 +2891,7 @@ export default [
     zhCN: "幼嵴锋龙",
     zhTW: "幼嵴鋒龍",
     pronunciationJa: "テペトルこりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Tepetlisaurus",
@@ -2899,7 +2899,7 @@ export default [
     zhCN: "嵴锋龙",
     zhTW: "嵴鋒龍",
     pronunciationJa: "テペトルりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Koholasaur Whelp",
@@ -2907,7 +2907,7 @@ export default [
     zhCN: "幼鳍游龙",
     zhTW: "幼鰭游龍",
     pronunciationJa: "コホラこりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Koholasaurus",
@@ -2915,7 +2915,7 @@ export default [
     zhCN: "鳍游龙",
     zhTW: "鰭游龍",
     pronunciationJa: "コホラりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Yumkasaur Whelp",
@@ -2923,7 +2923,7 @@ export default [
     zhCN: "幼匿叶龙",
     zhTW: "幼匿葉龍",
     pronunciationJa: "ユムカこりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Yumkasaurus",
@@ -2931,7 +2931,7 @@ export default [
     zhCN: "匿叶龙",
     zhTW: "匿葉龍",
     pronunciationJa: "ユムカりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Qucusaurus Chick",
@@ -2939,7 +2939,7 @@ export default [
     zhCN: "幼绒翼龙",
     zhTW: "幼絨翼龍",
     pronunciationJa: "ククこりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Qucusaurus",
@@ -2947,7 +2947,7 @@ export default [
     zhCN: "绒翼龙",
     zhTW: "絨翼龍",
     pronunciationJa: "ククりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Iktomisaurus Chick",
@@ -2955,7 +2955,7 @@ export default [
     zhCN: "幼暝视龙",
     zhTW: "幼暝視龍",
     pronunciationJa: "イクトミこりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Iktomisaurus",
@@ -2963,7 +2963,7 @@ export default [
     zhCN: "暝视龙",
     zhTW: "暝視龍",
     pronunciationJa: "イクトミりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Tatankasaur Whelp",
@@ -2971,7 +2971,7 @@ export default [
     zhCN: "幼突角龙",
     zhTW: "幼突角龍",
     pronunciationJa: "ライノこりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Tatankasaurus",
@@ -2979,7 +2979,7 @@ export default [
     zhCN: "突角龙",
     zhTW: "突角龍",
     pronunciationJa: "ライノりゅう",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Eroding Avatar of Lava",
@@ -2987,7 +2987,7 @@ export default [
     zhCN: "熔岩游像·蚀土者",
     zhTW: "熔岩遊像·蝕土者",
     pronunciationJa: "ようがんのぞうどしょくしゃ",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Rock-Cavernous Wayob Manifestation",
@@ -2995,7 +2995,7 @@ export default [
     zhCN: "窟岩·大灵显化身",
     zhTW: "窟巖·大靈顯化身",
     pronunciationJa: "がんくつたいれいのけしん",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Flow-Inverted Wayob Manifestation",
@@ -3003,28 +3003,28 @@ export default [
     zhCN: "溯流·大灵显化身",
     zhTW: "溯流·大靈顯化身",
     pronunciationJa: "ふんりゅうたいれいのけしん",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Foliar-Swift Wayob Manifestation",
     ja: "疾葉・大霊の化身",
     zhCN: "疾叶·大灵显化身",
     zhTW: "疾葉·大靈顯化身",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Biting-Cold Wayob Manifestation",
     ja: "凛烈・大霊の化身",
     zhCN: "凛冽·大灵显化身",
     zhTW: "凜冽·大靈顯化身",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Burning-Aflame Wayob Manifestation",
     ja: "焚焼・大霊の化身",
     zhCN: "焚燃·大灵显化身",
     zhTW: "焚燃·大靈顯化身",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Tenebrous Mimiflora",
@@ -3032,21 +3032,21 @@ export default [
     zhCN: "深邃拟覆叶",
     zhTW: "深邃擬覆葉",
     pronunciationJa: "しんえんなるミミックフローラ",
-    tags: [ "natlan", "enemy" ],
+    tags: ["natlan", "enemy"],
   },
   {
     en: "Furnace Shell Mountain Weasel",
     ja: "マグマイタチ",
     zhCN: "炉壳山鼬",
     zhTW: "爐殼山鼬",
-    tags: [ "natlan", "enemy", "living-being" ],
+    tags: ["natlan", "enemy", "living-being"],
   },
   {
     en: "Bakunawa",
     ja: "バクナワ",
     zhCN: "巴窟纳瓦",
     zhTW: "巴窟納瓦",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   {
     en: "Gluttonous Yumkasaur Mountain King",
@@ -3054,7 +3054,7 @@ export default [
     zhCN: "贪食匿叶龙山王",
     zhTW: "貪食匿葉龍山王",
     pronunciationJa: "やまのおうどんしょくのユムカりゅう",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   {
     en: "Goldflame Qucusaur Tyrant",
@@ -3062,7 +3062,7 @@ export default [
     zhCN: "金焰绒翼龙暴君",
     zhTW: "金焰絨翼龍暴君",
     pronunciationJa: "ぼうくんきんえんのククりゅう",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   {
     en: "Fluid Avatar of Lava",
@@ -3070,7 +3070,7 @@ export default [
     zhCN: "熔岩游像·流燃体",
     zhTW: "熔岩遊像·流燃體",
     pronunciationJa: "ようがんのぞうりゅうねんたい",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   {
     en: "Secret Source Automation: Configuration Device",
@@ -3078,7 +3078,7 @@ export default [
     zhCN: "秘源机兵·构型械",
     zhTW: "秘源機兵·構型械",
     pronunciationJa: "ひげんきへいせいこうデバイス",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   {
     en: "Tenebrous Papilla",
@@ -3086,14 +3086,14 @@ export default [
     zhCN: "深邃摹结株",
     zhTW: "深邃摹結株",
     pronunciationJa: "しんえんなるミミックパピラ",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   {
     en: "Gosoythoth",
     ja: "グーシィ・トース",
     zhCN: "古斯托特",
     zhTW: "古斯托特",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   {
     en: "Lord of Eroded Primal Fire",
@@ -3101,8 +3101,8 @@ export default [
     zhCN: "蚀灭的源焰之主",
     zhTW: "蝕滅的源焰之主",
     notes: "シウコアトルの肩書き",
-    pronunciationJa: "むしばまれしげんえんのあるじ",  // TOOO need check
-    tags: [ "natlan", "enemy-boss", "title", "how-to-call" ],
+    pronunciationJa: "むしばまれしげんえんのあるじ", // TOOO need check
+    tags: ["natlan", "enemy-boss", "title", "how-to-call"],
   },
   {
     en: "Wayward Hermetic Spiritspeaker",
@@ -3110,7 +3110,7 @@ export default [
     zhCN: "灵觉隐修的迷者",
     zhTW: "靈覺隱修的迷者",
     pronunciationJa: "まよえるれいかくのしゅげんじゃ",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   {
     en: "Lava Dragon Statue",
@@ -3118,7 +3118,7 @@ export default [
     zhCN: "熔岩辉龙像",
     zhTW: "熔岩輝龍像",
     pronunciationJa: "かがやけるようがんのりゅうぞう",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   {
     en: "Secret Source Automation: Overseer Device",
@@ -3126,7 +3126,7 @@ export default [
     zhCN: "秘源机兵·统御械",
     zhTW: "秘源機兵·統御械",
     pronunciationJa: "ひげんきへいとうぎょデバイス",
-    tags: [ "natlan", "enemy-boss" ],
+    tags: ["natlan", "enemy-boss"],
   },
   // Natlan's Local legend
   {
@@ -3136,7 +3136,7 @@ export default [
     zhTW: "「異色三連星」",
     pronunciationJa: "いしょくさんれんせい",
     notes: "ナタの地方伝説の3人のファデュイ",
-    tags: [ "natlan", "fatui", "enemy", "enemy-legend" ],
+    tags: ["natlan", "fatui", "enemy", "enemy-legend"],
   },
   {
     en: "Cocijo",
@@ -3144,7 +3144,7 @@ export default [
     zhCN: "「科西霍」",
     zhTW: "「科西霍」",
     notes: "ナタの地方伝説の1体で、琉彩ガメの変異体",
-    tags: [ "natlan", "living-being", "enemy", "enemy-legend" ],
+    tags: ["natlan", "living-being", "enemy", "enemy-legend"],
   },
   {
     en: "Sappho Amidst the Waves",
@@ -3153,7 +3153,7 @@ export default [
     zhTW: "「海浪中的莎芙」",
     pronunciationJa: "なみのジャプー",
     notes: "ナタの地方伝説の1人の人物",
-    tags: [ "natlan", "character-sub", "enemy", "enemy-legend" ],
+    tags: ["natlan", "character-sub", "enemy", "enemy-legend"],
   },
   {
     en: "Balachko",
@@ -3161,16 +3161,16 @@ export default [
     zhCN: "「巴拉奇科」",
     zhTW: "「巴拉奇科」",
     notes: "ナタの地方伝説の1人のファデュイ",
-    tags: [ "natlan", "fatui", "character-sub", "enemy", "enemy-legend"],
+    tags: ["natlan", "fatui", "character-sub", "enemy", "enemy-legend"],
   },
   {
     en: "Cihuacoatl of Chimeric Bone",
     ja: "「神骨の蛇姫」",
     zhCN: "「嵌合神骨的蛇姬」",
     zhTW: "「嵌合神骨的蛇姬」",
-    pronunciationJa: "しんこつのじゃき",  // TODO need check
+    pronunciationJa: "しんこつのじゃき", // TODO need check
     notes: "ナタの地方伝説の1人で、人物の霊体",
-    tags: [ "natlan", "character-sub", "enemy", "enemy-legend"],
+    tags: ["natlan", "character-sub", "enemy", "enemy-legend"],
   },
   {
     en: "He Never Dies",
@@ -3178,7 +3178,7 @@ export default [
     zhCN: "「不死」",
     zhTW: "「不死」",
     notes: "ナタの地方伝説の1体で、カピバラの霊体",
-    tags: [ "natlan", "enemy", "enemy-legend"],
+    tags: ["natlan", "enemy", "enemy-legend"],
   },
   {
     en: "Chimalli's Shade",
@@ -3187,7 +3187,7 @@ export default [
     zhTW: "「切瑪利的遮蔭」",
     pronunciationJa: "シェマリのかげ",
     notes: "ナタの地方伝説の1体で、大霊の化身の変異体",
-    tags: [ "natlan", "enemy", "enemy-legend"],
+    tags: ["natlan", "enemy", "enemy-legend"],
   },
   {
     en: "Atlatl's Blessing",
@@ -3196,7 +3196,7 @@ export default [
     zhTW: "「阿特拉托的佑助」",
     pronunciationJa: "シェマリのかげ",
     notes: "ナタの地方伝説の1体で、大霊の化身の変異体",
-    tags: [ "natlan", "enemy", "enemy-legend"],
+    tags: ["natlan", "enemy", "enemy-legend"],
   },
   {
     en: "Rilai",
@@ -3204,7 +3204,7 @@ export default [
     zhCN: "莉莱",
     zhTW: "莉萊",
     notes: "ナタの地方伝説1人の人物",
-    tags: [ "natlan", "character-sub", "enemy", "enemy-legend"],
+    tags: ["natlan", "character-sub", "enemy", "enemy-legend"],
   },
   {
     en: "\"Spirit of the Fallen Dawnstar\"",
@@ -3213,7 +3213,7 @@ export default [
     zhTW: "「隕落的晨星之靈」",
     pronunciationJa: "ついらくせししんせいのれい",
     notes: "ナタの地方伝説の1体で、大霊の化身の変異体",
-    tags: [ "natlan", "enemy", "enemy-legend"],
+    tags: ["natlan", "enemy", "enemy-legend"],
   },
   {
     en: "\"Bronzelock\"",
@@ -3222,7 +3222,7 @@ export default [
     zhTW: "「銅鎖」",
     pronunciationJa: "どうのじょう",
     notes: "ナタの地方伝説の1体で、遺跡ドレイク・陸行の変異体",
-    tags: [ "natlan", "enemy", "enemy-legend"],
+    tags: ["natlan", "enemy", "enemy-legend"],
   },
   {
     en: "\"Potapo's Solidarity\"",
@@ -3231,7 +3231,7 @@ export default [
     zhTW: "「波塔波的聲援」",
     pronunciationJa: "ポタポのおうえん",
     notes: "ナタの地方伝説の1体で、大霊の化身の変異体",
-    tags: [ "natlan", "enemy", "enemy-legend"],
+    tags: ["natlan", "enemy", "enemy-legend"],
   },
   {
     en: "Ironbeard",
@@ -3240,7 +3240,7 @@ export default [
     zhTW: "鐵鬚",
     pronunciationJa: "てつひげ",
     notes: "ナタの地方伝説1人の人物",
-    tags: [ "natlan", "character-sub", "enemy", "enemy-legend"],
+    tags: ["natlan", "character-sub", "enemy", "enemy-legend"],
   },
   {
     en: "\"Tupu's Lushness\"",
@@ -3249,7 +3249,7 @@ export default [
     zhTW: "「圖普的繁茂」",
     pronunciationJa: "トゥプのはんえい",
     notes: "ナタの地方伝説の1体で、大霊の化身の変異体",
-    tags: [ "natlan", "enemy", "enemy-legend"],
+    tags: ["natlan", "enemy", "enemy-legend"],
   },
   {
     en: "\"Reji\"",
@@ -3257,7 +3257,7 @@ export default [
     zhCN: "「雷吉」",
     zhTW: "「雷吉」",
     notes: "ナタの地方伝説1人の人物",
-    tags: [ "natlan", "character-sub", "enemy", "enemy-legend"],
+    tags: ["natlan", "character-sub", "enemy", "enemy-legend"],
   },
   {
     en: "\"Infinitesimal\"",
@@ -3266,7 +3266,7 @@ export default [
     zhTW: "「微末」",
     pronunciationJa: "びまつ",
     notes: "ナタの地方伝説の1体で、溶岩の像の変異体",
-    tags: [ "natlan", "enemy", "enemy-legend"],
+    tags: ["natlan", "enemy", "enemy-legend"],
   },
   {
     en: "The Peak",
@@ -3274,7 +3274,7 @@ export default [
     zhCN: "尖峰",
     zhTW: "尖峰",
     notes: "ナタの地方伝説の1体で、ライノ竜の変異体",
-    tags: [ "natlan", "living-being", "enemy", "enemy-legend"],
+    tags: ["natlan", "living-being", "enemy", "enemy-legend"],
   },
   {
     en: "\"Battlegoat\"",
@@ -3283,7 +3283,7 @@ export default [
     zhTW: "「戰羊」",
     pronunciationJa: "せんよう",
     notes: "ナタの地方伝説の1体で、ショコアトルヤギの変異体",
-    tags: [ "natlan", "living-being", "enemy", "enemy-legend"],
+    tags: ["natlan", "living-being", "enemy", "enemy-legend"],
   },
   {
     en: "\"conclaw\"",
@@ -3292,7 +3292,7 @@ export default [
     zhTW: "「鐵爪」",
     pronunciationJa: "てつづめ",
     notes: "ナタの地方伝説の1体で、浮燃ペンギンの変異体",
-    tags: [ "natlan", "living-being", "enemy", "enemy-legend"],
+    tags: ["natlan", "living-being", "enemy", "enemy-legend"],
   },
   {
     en: "Capybara Great Majesty!",
@@ -3300,7 +3300,7 @@ export default [
     zhCN: "豚兽 大王!",
     zhTW: "豚獸 大王!",
     notes: "ナタの地方伝説の1体で、カピバラの変異体",
-    tags: [ "natlan", "living-being", "enemy", "enemy-legend" ],
+    tags: ["natlan", "living-being", "enemy", "enemy-legend"],
   },
 
   // Nod-Krai
@@ -3309,7 +3309,7 @@ export default [
     ja: "ボコボコダック",
     zhCN: "重拳出击鸭",
     zhTW: "重拳出撃鴨",
-    tags: [ "nodkrai", "enemy", "enemy-boss" ],
+    tags: ["nodkrai", "enemy", "enemy-boss"],
   },
   {
     en: "Radiant Moonfly",
@@ -3317,7 +3317,7 @@ export default [
     zhCN: "蕴光月幻蝶",
     zhTW: "蘊光月幻蝶",
     pronunciationJa: "しゅうこうのげんげつちょう",
-    tags: [ "nodkrai", "enemy", "enemy-boss" ],
+    tags: ["nodkrai", "enemy", "enemy-boss"],
   },
   {
     en: "Frostnight Herra",
@@ -3325,7 +3325,7 @@ export default [
     zhCN: "霜夜巡天灵主",
     zhTW: "霜夜巡天靈主",
     pronunciationJa: "そうやのそらをめぐるれいしゅ",
-    tags: [ "nodkrai", "enemy", "enemy-boss" ],
+    tags: ["nodkrai", "enemy", "enemy-boss"],
   },
   {
     en: "Super-Heavy Landrover: Mechanized Fortress",
@@ -3333,7 +3333,7 @@ export default [
     zhCN: "超重型陆巡舰·机动战垒",
     zhTW: "超重型陸巡艦·機動戰壘",
     pronunciationJa: "じゅうりょうきゅうりくじゅんかんバトルシップ",
-    tags: [ "nodkrai", "enemy", "enemy-boss" ],
+    tags: ["nodkrai", "enemy", "enemy-boss"],
   },
   {
     en: "Blazing Brilliance: Frostnight Scion",
@@ -3341,7 +3341,7 @@ export default [
     zhCN: "灼烜·霜夜灵嗣",
     zhTW: "灼烜·霜夜靈嗣",
     pronunciationJa: "しゃくねつ・そうやのけいれいしゃ",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Gleaming Charge: Frostnight Scion",
@@ -3349,7 +3349,7 @@ export default [
     zhCN: "辉电·霜夜灵嗣",
     zhTW: "輝電·霜夜靈嗣",
     pronunciationJa: "きでん・そうやのけいれいしゃ",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Tangled Vines: Frostnight Scion",
@@ -3357,7 +3357,7 @@ export default [
     zhCN: "蔓结·霜夜灵嗣",
     zhTW: "蔓結·霜夜靈嗣",
     pronunciationJa: "まんそう・そうやのけいれいしゃ / つるくさ・そうやのけいれいしゃ",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Icy Crystal: Frostnight Scion",
@@ -3365,7 +3365,7 @@ export default [
     zhCN: "凌晶·霜夜灵嗣",
     zhTW: "凌晶·霜夜靈嗣",
     pronunciationJa: "ひょうしょう・そうやのけいれいしゃ",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Surging Currents: Frostnight Scion",
@@ -3373,7 +3373,7 @@ export default [
     zhCN: "涌流·霜夜灵嗣",
     zhTW: "湧流·霜夜靈嗣",
     pronunciationJa: "げきりゅう・そうやのけいれいしゃ",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Gilded Sunshard: Frostnight Scion",
@@ -3381,7 +3381,7 @@ export default [
     zhCN: "金礞·霜夜灵嗣",
     zhTW: "金礞·霜夜靈嗣",
     pronunciationJa: "きんえい・そうやのけいれいしゃ",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Veiled Cloudchaser: Frostnight Scion",
@@ -3389,21 +3389,21 @@ export default [
     zhCN: "驰岚·霜夜灵嗣",
     zhTW: "馳嵐·霜夜靈嗣",
     pronunciationJa: "しっぷう・そうやのけいれいしゃ",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Wilderness Exile",
     ja: "ワイルド・ワンダラー",
     zhCN: "荒野幽徒",
     zhTW: "荒野幽徒",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Wilderness Hunter",
     ja: "ワイルド・マッドウォーリアー",
     zhCN: "荒野狂狩士",
     zhTW: "荒野狂狩士",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Oprichniki Line Trooper",
@@ -3411,7 +3411,7 @@ export default [
     zhCN: "愚人众特辖队·线列军",
     zhTW: "愚人眾特轄隊·線列軍",
     pronunciationJa: "ファデュイとくむたい・せんれつへい",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Oprichniki Support Trooper",
@@ -3419,7 +3419,7 @@ export default [
     zhCN: "愚人众特辖队·支援兵",
     zhTW: "愚人眾特轄隊·支援兵",
     pronunciationJa: "ファデュイとくむたい・じゅうげきへい",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Oprichniki Grenadier",
@@ -3427,7 +3427,7 @@ export default [
     zhCN: "愚人众特辖队·榴铳手",
     zhTW: "愚人眾特轄隊·榴銃手",
     pronunciationJa: "ファデュイとくむたい・じゅうし",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Oprichniki Vanguard",
@@ -3435,7 +3435,7 @@ export default [
     zhCN: "愚人众特辖队·先锋士",
     zhTW: "愚人眾特轄隊·先鋒士",
     pronunciationJa: "ファデュイとくむたい・ぜんえい",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Oprichniki Medic",
@@ -3443,7 +3443,7 @@ export default [
     zhCN: "愚人众特辖队·疗愈师",
     zhTW: "愚人眾特轄隊·療癒師",
     pronunciationJa: "ファデュイとくむたい・えいせいへい",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Oprichniki Bombardier",
@@ -3451,7 +3451,7 @@ export default [
     zhCN: "愚人众特辖队·掷弹兵",
     zhTW: "愚人眾特轄隊·擲彈兵",
     pronunciationJa: "ファデュイとくむたい・てきだんへい",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Oprichniki Fireblade Shock Trooper",
@@ -3459,7 +3459,7 @@ export default [
     zhCN: "愚人众特辖队·火刃突击队",
     zhTW: "愚人眾特轄隊·火刃突擊隊",
     pronunciationJa: "ファデュイとくむたい・とくげきへい・ファイアーブレイド",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Oprichniki Hailstorm Cannoneer",
@@ -3467,7 +3467,7 @@ export default [
     zhCN: "愚人众特辖队·冰雹重炮手",
     zhTW: "愚人眾特轄隊·冰雹重炮手",
     pronunciationJa: "ファデュイとくむたい・じゅうほうへい・ヘイルストーム",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Oprichniki Thunderblitz Gvardiya",
@@ -3475,7 +3475,7 @@ export default [
     zhCN: "愚人众特辖队·雷霰近卫军",
     zhTW: "愚人眾特轄隊·雷霰近衛軍",
     pronunciationJa: "ファデュイとくむたい・このえへい・サンダーブリッツ",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Close Combat Storm Landcruiser",
@@ -3483,7 +3483,7 @@ export default [
     zhCN: "巡陆艇·近战攻坚型",
     zhTW: "巡陸艇·近戰攻堅型",
     pronunciationJa: "りくじゅんてい・きんせつこうげきがた",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Close Combat Scout Landcruiser",
@@ -3491,7 +3491,7 @@ export default [
     zhCN: "巡陆艇·近战斥候型",
     zhTW: "巡陸艇·近戰斥候型",
     pronunciationJa: "りくじゅんてい・きんせつせっこうがた",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Force Recon Storm Landcruiser",
@@ -3499,7 +3499,7 @@ export default [
     zhCN: "巡陆艇·强侦攻坚型",
     zhTW: "巡陸艇·強偵攻堅型",
     pronunciationJa: "りくじゅんてい・ていさつこうげきがた",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Force Recon Scout Landcruiser",
@@ -3507,15 +3507,15 @@ export default [
     zhCN: "巡陆艇·强侦斥候型",
     zhTW: "巡陸艇·強偵斥候型",
     pronunciationJa: "りくじゅんてい・ていさつせっこうがた",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Force Recon Ground Effect Landcruiser",
-    ja: "陸巡艇・偵察ホバー型",   // TODO check
+    ja: "陸巡艇・偵察ホバー型", // TODO check
     zhCN: "巡陆艇·强侦地效型",
     zhTW: "巡陸艇·強偵地效型",
     pronunciationJa: "りくじゅんてい・ていさつホバーがた",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Cutting Edge All-Purpose Storm Landcruiser",
@@ -3523,7 +3523,7 @@ export default [
     zhCN: "巡陆艇·尖端全能攻坚型",
     zhTW: "巡陸艇·尖端全能攻堅型",
     pronunciationJa: "りくじゅんてい・さいしんばんのうこうげきがた",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Cutting Edge All-Purpose Scout Landcruiser",
@@ -3531,7 +3531,7 @@ export default [
     zhCN: "巡陆艇·尖端全能斥候型",
     zhTW: "巡陸艇·尖端全能斥候型",
     pronunciationJa: "りくじゅんてい・ばんのうせっこうがた",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Cutting Edge Fire Support Ground Effect Landcruiser",
@@ -3539,7 +3539,7 @@ export default [
     zhCN: "巡陆艇·尖端火力地效型",
     zhTW: "巡陸艇·尖端火力地效型",
     pronunciationJa: "りくじゅんてい・さいしんかりょくホバーがた",
-    tags: [ "nodkrai", "fatui", "enemy" ],
+    tags: ["nodkrai", "fatui", "enemy"],
   },
   {
     en: "Radiant Antelope",
@@ -3547,7 +3547,7 @@ export default [
     zhCN: "蕴光奇羊",
     zhTW: "蕴光奇羊",
     pronunciationJa: "しゅうこうのげんよう",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Radiant Bladehorn",
@@ -3555,15 +3555,15 @@ export default [
     zhCN: "蕴光刃犀",
     zhTW: "蘊光刃犀",
     pronunciationJa: "しゅうこうのブレイドライノ",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Radiant Lunapod",
     ja: "集光の螺施蛸",
     zhCN: "蕴光璇蛸",
     zhTW: "蘊光璇蛸",
-    pronunciationJa: "しゅうこうのらせだこ",  // TODO need check
-    tags: [ "nodkrai", "enemy" ],
+    pronunciationJa: "しゅうこうのらせだこ", // TODO need check
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Fisher of Hidden Depths",
@@ -3571,7 +3571,7 @@ export default [
     zhCN: "深黯钓客",
     zhTW: "深黯釣客",
     pronunciationJa: "やみのりょうし",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Precursor's Secret Source Matrix of Overseer Network",
@@ -3579,7 +3579,7 @@ export default [
     zhCN: "先驱秘源统辖阵列",
     zhTW: "先驅秘源統轄陣列",
     pronunciationJa: "せんくひげんコマンダーじんけい",
-    tags: [ "nodkrai", "enemy" ],
+    tags: ["nodkrai", "enemy"],
   },
   {
     en: "Lord of the Hidden Depths: Whisperer of Nightmares",
@@ -3587,7 +3587,7 @@ export default [
     zhCN: "深黯魇语之主",
     zhTW: "深黯魘語之主",
     pronunciationJa: "くらきえんむのあるじ",
-    tags: [ "nodkrai", "enemy-boss" ],
+    tags: ["nodkrai", "enemy-boss"],
   },
   {
     en: "Radiant Moongecko",
@@ -3595,7 +3595,7 @@ export default [
     zhCN: "蕴光月守宫",
     zhTW: "蘊光月守宮",
     pronunciationJa: "しゅうこうのつきヤモリ",
-    tags: [ "nodkrai", "enemy-boss" ],
+    tags: ["nodkrai", "enemy-boss"],
   },
   // Nod-Krai's Local legend
   {
@@ -3605,7 +3605,7 @@ export default [
     zhTW: "「蟹沙皇」",
     pronunciationJa: "カニこうてい",
     notes: "月下見聞「鏡と迷宮と国王」に登場するキャラクター。ナド・クライの地方伝説の1体で、重甲ヤドカニの変異体",
-    tags: [ "nodkrai", "enemy-legend" ],
+    tags: ["nodkrai", "enemy-legend"],
   },
   {
     en: "Hexadecatonic Mandragora",
@@ -3614,7 +3614,7 @@ export default [
     zhTW: "十六倍曼陀草",
     pronunciationJa: "じゅうろくばいマンドラゴラ",
     notes: "ナド・クライの地方伝説の1体で、マンドラゴラの変異体",
-    tags: [ "nodkrai", "enemy-legend" ],
+    tags: ["nodkrai", "enemy-legend"],
   },
   {
     en: "\"The Homesick Lone Wolf\"",
@@ -3623,7 +3623,7 @@ export default [
     zhTW: "「望鄉的孤狼」",
     pronunciationJa: "こきょうをしのぶこどくのおおかみ",
     notes: "ナド・クライの地方伝説の1体で、オオカミの変異体",
-    tags: [ "nodkrai", "enemy-legend" ],
+    tags: ["nodkrai", "enemy-legend"],
   },
   {
     en: "\"Mushteshir\"",
@@ -3631,7 +3631,7 @@ export default [
     zhCN: "「穆什特希尔」",
     zhTW: "「穆什特希爾」",
     notes: "ナド・クライの地方伝説の1体で、先駆秘源コマンダー陣形の変異体",
-    tags: [ "nodkrai", "enemy-legend" ],
+    tags: ["nodkrai", "enemy-legend"],
   },
   {
     en: "Prism Slime",
@@ -3639,7 +3639,7 @@ export default [
     zhCN: "虹彩史莱姆",
     zhTW: "虹彩史萊姆",
     notes: "ナド・クライの地方伝説の1体で、スライムの変異体",
-    tags: [ "nodkrai", "enemy-legend" ],
+    tags: ["nodkrai", "enemy-legend"],
   },
   // Snezhnaya
   {
@@ -3648,7 +3648,7 @@ export default [
     zhCN: "兽怪捷掠者",
     zhTW: "獸怪捷掠者",
     pronunciationJa: "ヴァルコドラクのりゃくだつしゃ",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Volkodlak Sharpshooter",
@@ -3656,7 +3656,7 @@ export default [
     zhCN: "兽怪瞄击者",
     zhTW: "獸怪瞄擊者",
     pronunciationJa: "ヴァルコドラクのそげきしゅ",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Volkodlak Lobber",
@@ -3664,7 +3664,7 @@ export default [
     zhCN: "兽怪投掷者",
     zhTW: "獸怪投擲者",
     pronunciationJa: "ヴァルコドラクのとうてきしゅ",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Volkodlak Basher",
@@ -3672,14 +3672,14 @@ export default [
     zhCN: "兽怪敲打者",
     zhTW: "獸怪敲打者",
     pronunciationJa: "ヴァルコドラクのだげきしゅ",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Leomastiff Guard",
     ja: "レオマスティフ・ガード",
     zhCN: "狮獒护卫",
     zhTW: "獅獒護衛",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Long-Eared Striker",
@@ -3687,14 +3687,14 @@ export default [
     zhCN: "长耳强袭者",
     zhTW: "長耳強襲者",
     pronunciationJa: "ながみみのストライカー",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Channel Contact",
     ja: "ルートコネクター",
     zhCN: "渠道联络人",
     zhTW: "管道聯絡人",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Fanged Zealot",
@@ -3702,7 +3702,7 @@ export default [
     zhCN: "牙兽狂徒",
     zhTW: "牙獸狂徒",
     pronunciationJa: "がじゅうのきょうしんしゃ",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Voywolf Hunter",
@@ -3710,7 +3710,7 @@ export default [
     zhCN: "嗥狼追猎者",
     zhTW: "嗥狼追獵者",
     pronunciationJa: "そうろうのついせきしゃ",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Glaciomancer",
@@ -3718,7 +3718,7 @@ export default [
     zhCN: "凝冰秘法师",
     zhTW: "凝冰祕法師",
     pronunciationJa: "こおりのひほうし",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Glacial Warden",
@@ -3726,7 +3726,7 @@ export default [
     zhCN: "凝冰戍卫",
     zhTW: "凝冰戍衛",
     pronunciationJa: "こおりのばんにん",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Winged Halberd-Knight",
@@ -3734,7 +3734,7 @@ export default [
     zhCN: "持戟羽骑士",
     zhTW: "持戟羽騎士",
     pronunciationJa: "ハルバードのはねきし",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Winged Soarer Knight",
@@ -3742,7 +3742,7 @@ export default [
     zhCN: "舞空羽骑士",
     zhTW: "舞空羽騎士",
     pronunciationJa: "おおぞらのはねきし",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Juvenile Tree Segment",
@@ -3750,7 +3750,7 @@ export default [
     zhCN: "幼嫩的分节树",
     zhTW: "幼嫩的分節樹",
     pronunciationJa: "わかえだのこだま",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Rugged Elder Leshy",
@@ -3758,7 +3758,7 @@ export default [
     zhCN: "苍遒的木灵长",
     zhTW: "蒼遒的木靈長",
     pronunciationJa: "しゅくろうのこだま",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Immortal Construct",
@@ -3766,7 +3766,7 @@ export default [
     zhCN: "不灭衍生造物",
     zhTW: "不滅衍生造物",
     pronunciationJa: "ふめつのふくさんぶつ",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Chimeric Armored Beast",
@@ -3774,7 +3774,7 @@ export default [
     zhCN: "嵌合鍪甲兽",
     zhTW: "嵌合鍪甲獸",
     pronunciationJa: "ごうせいじゅうアーマービースト",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Chimeric Burrowbeast",
@@ -3782,7 +3782,7 @@ export default [
     zhCN: "嵌合梭地兽",
     zhTW: "嵌合梭地獸",
     pronunciationJa: "ごうせいじゅうバロウビースト",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Chimeric Winged Elephant",
@@ -3790,7 +3790,7 @@ export default [
     zhCN: "嵌合翼象兽",
     zhTW: "嵌合翼象獸",
     pronunciationJa: "ごうせいじゅうウィングエレファント",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Chimeric Horned Bear",
@@ -3798,7 +3798,7 @@ export default [
     zhCN: "嵌合角熊",
     zhTW: "嵌合角熊",
     pronunciationJa: "ごうせいじゅうホーンベア",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Chimeric Crocohoof",
@@ -3806,7 +3806,7 @@ export default [
     zhCN: "嵌合鳄蹄兽",
     zhTW: "嵌合鱷蹄獸",
     pronunciationJa: "ごうせいじゅうクロコダイルビースト",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Chimeric Skorp",
@@ -3814,7 +3814,7 @@ export default [
     zhCN: "嵌合蝎尾怪",
     zhTW: "嵌合蠍尾怪",
     pronunciationJa: "ごうせいじゅうスコーピオンテイル",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Chimeric Winged Lion",
@@ -3822,7 +3822,7 @@ export default [
     zhCN: "嵌合翼骏狮",
     zhTW: "嵌合翼駿獅",
     pronunciationJa: "ごうせいじゅうフリューゲルレーヴェ",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Chimeric Shellspinner",
@@ -3830,7 +3830,7 @@ export default [
     zhCN: "嵌合海盘兽",
     zhTW: "嵌合海盤獸",
     pronunciationJa: "ごうせいじゅうシェルスピナー",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Guardian Blade of Drifting Snow",
@@ -3838,28 +3838,28 @@ export default [
     zhCN: "游雪的护刃",
     zhTW: "遊雪的護刃",
     pronunciationJa: "ゆうせつのブレードガーディアン",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Icebound Reflection",
     ja: "氷結鏡映体",
     zhCN: "冰结镜映体",
     zhTW: "冰結鏡映體",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Wavebinder",
     ja: "波濤の投錨者",
     zhCN: "浪涛锚定者",
     zhTW: "浪濤錨定者",
-    tags: [ "snezhnaya", "enemy" ],
+    tags: ["snezhnaya", "enemy"],
   },
   {
     en: "Matrix of Eternally Transcendent Algorithms",
     ja: "永久超越統制マトリックス",
     zhCN: "永恒超验统辖矩阵",
     zhTW: "永恆超驗統轄矩陣",
-    tags: [ "snezhnaya", "celestia", "enemy-boss" ],
+    tags: ["snezhnaya", "celestia", "enemy-boss"],
   },
   // Snezhnaya's Local legend
   {
@@ -3867,7 +3867,7 @@ export default [
     ja: "チュリン",
     zhCN: "丘林",
     zhTW: "丘林",
-    tags: [ "snezhnaya", "enemy", "enemy-legend" ],
+    tags: ["snezhnaya", "enemy", "enemy-legend"],
   },
   {
     en: "Bandersnatch",
@@ -3875,7 +3875,7 @@ export default [
     zhCN: "斑劫",
     zhTW: "斑劫",
     notes: "合成獣・バロウビーストの変異体",
-    tags: [ "snezhnaya", "enemy", "enemy-legend" ],
+    tags: ["snezhnaya", "enemy", "enemy-legend"],
   },
   {
     en: "Furiosa",
@@ -3883,7 +3883,7 @@ export default [
     zhCN: "弗瑞奥萨",
     zhTW: "弗瑞奧薩",
     notes: "世界任務「命の在る場所で」に登場するヴァルコドラグの変異体",
-    tags: [ "snezhnaya", "enemy", "enemy-legend" ],
+    tags: ["snezhnaya", "enemy", "enemy-legend"],
   },
   {
     en: "Elder Blighttree",
@@ -3891,7 +3891,7 @@ export default [
     zhCN: "厄生古树種",
     zhTW: "厄生古樹種",
     pronunciationJa: "さいかこじゅ",
-    tags: [ "snezhnaya", "enemy", "enemy-legend" ],
+    tags: ["snezhnaya", "enemy", "enemy-legend"],
   },
   {
     en: "Rowdy Beast Host",
@@ -3899,7 +3899,7 @@ export default [
     zhCN: "喧闹兽众",
     zhTW: "喧鬧獸眾",
     pronunciationJa: "あらくれのいかいのけものしゅう",
-    tags: [ "snezhnaya", "enemy", "enemy-legend" ],
+    tags: ["snezhnaya", "enemy", "enemy-legend"],
   },
   {
     en: "Ancient Ironquill",
@@ -3907,7 +3907,7 @@ export default [
     zhCN: "太古硬猬兽",
     zhTW: "太古硬蝟獸",
     pronunciationJa: "こだいしゅ・カチカチネズミ",
-    tags: [ "snezhnaya", "enemy", "enemy-legend" ],
+    tags: ["snezhnaya", "enemy", "enemy-legend"],
   },
 
 ] as const satisfies SourceWord[];

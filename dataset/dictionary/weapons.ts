@@ -7,7 +7,7 @@ export default [
     zhCN: "单手剑",
     zhTW: "單手劍",
     pronunciationJa: "かたてけん",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
   },
   {
     en: "Claymore",
@@ -16,10 +16,10 @@ export default [
     zhTW: "雙手劍",
     pronunciationJa: "りょうてけん",
     variants: {
-      zhCN: [ "大剑" ],
-      zhTW: [ "大劍" ],
+      zhCN: ["大剑"],
+      zhTW: ["大劍"],
     },
-    tags: [ "weapon" ],
+    tags: ["weapon"],
   },
   {
     en: "Polearm",
@@ -27,7 +27,7 @@ export default [
     zhCN: "长柄武器",
     zhTW: "長柄武器",
     pronunciationJa: "ながえぶき",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
   },
   {
     en: "Bow",
@@ -35,7 +35,7 @@ export default [
     zhCN: "弓",
     zhTW: "弓",
     pronunciationJa: "ゆみ",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
   },
   {
     en: "Catalyst",
@@ -43,7 +43,7 @@ export default [
     zhCN: "法器",
     zhTW: "法器",
     pronunciationJa: "ほうき",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
   },
   {
     en: "Refinement Material",
@@ -51,7 +51,7 @@ export default [
     zhCN: "精炼材料",
     zhTW: "精煉材料",
     pronunciationJa: "せいれんそざい",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
     notes: "イベント報酬の武器などの精錬に用いる、専用の素材のこと",
     notesEn: "A specialized material to refine weapons acquired in the limited-time events.",
   },
@@ -65,7 +65,7 @@ export default [
     zhCN: "无锋剑",
     zhTW: "無鋒劍",
     pronunciationJa: "むほうのけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   // ★2
   {
@@ -74,7 +74,7 @@ export default [
     zhCN: "银剑",
     zhTW: "銀劍",
     pronunciationJa: "ぎんのけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   // ★3
   {
@@ -83,7 +83,7 @@ export default [
     zhCN: "冷刃",
     zhTW: "冷刃",
     pronunciationJa: "れいじん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Harbinger of Dawn",
@@ -91,7 +91,7 @@ export default [
     zhCN: "黎明神剑",
     zhTW: "黎明神劍",
     pronunciationJa: "れいめいのしんけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Traveler's Handy Sword",
@@ -99,7 +99,7 @@ export default [
     zhCN: "旅行剑",
     zhTW: "旅行劍",
     pronunciationJa: "りょどうのけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Fillet Blade",
@@ -107,7 +107,7 @@ export default [
     zhCN: "吃虎鱼刀",
     zhTW: "吃虎魚刀",
     pronunciationJa: "チこぎょのかたな",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Skyrider Sword",
@@ -115,7 +115,7 @@ export default [
     zhCN: "飞天御剑",
     zhTW: "飛天御劍",
     pronunciationJa: "ひてんみつるぎ",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   // ★4
   {
@@ -124,7 +124,7 @@ export default [
     zhCN: "西风剑",
     zhTW: "西風劍",
     pronunciationJa: "セピュロスソード",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "The Flute",
@@ -132,7 +132,7 @@ export default [
     zhCN: "笛剑",
     zhTW: "笛劍",
     pronunciationJa: "ふえのけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Sacrificial Sword",
@@ -140,7 +140,7 @@ export default [
     zhCN: "祭礼剑",
     zhTW: "祭禮劍",
     pronunciationJa: "さいれいのけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Royal Longsword",
@@ -148,14 +148,14 @@ export default [
     zhCN: "宗室长剑",
     zhTW: "宗室長劍",
     pronunciationJa: "きゅうきぞくちょうけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Lion's Roar",
     ja: "匣中龍吟",
     zhCN: "匣里龙吟",
     zhTW: "匣裡龍吟",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Prototype Rancour",
@@ -163,9 +163,9 @@ export default [
     zhCN: "试作斩岩",
     zhTW: "試作斬岩",
     pronunciationJa: "ざんがん・しさく",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     variants: {
-      ja: [ "斬岩" ],
+      ja: ["斬岩"],
     },
   },
   {
@@ -174,9 +174,9 @@ export default [
     zhCN: "铁蜂刺",
     zhTW: "鐵蜂刺",
     pronunciationJa: "てつほうのさし",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     variants: {
-      ja: [ "鉄蜂" ],
+      ja: ["鉄蜂"],
     },
   },
   {
@@ -185,7 +185,7 @@ export default [
     zhCN: "黑岩长剑",
     zhTW: "黑巖長劍",
     pronunciationJa: "こくがんのちょうけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "The Black Sword",
@@ -193,7 +193,7 @@ export default [
     zhCN: "黑剑",
     zhTW: "黑劍",
     pronunciationJa: "こっけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Sword of Descension",
@@ -201,7 +201,7 @@ export default [
     zhCN: "降临之剑",
     zhTW: "降臨之劍",
     pronunciationJa: "こうりんのけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Festering Desire",
@@ -209,7 +209,7 @@ export default [
     zhCN: "腐殖之剑",
     zhTW: "腐殖之劍",
     pronunciationJa: "ふしょくのけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "The Alley Flash",
@@ -217,7 +217,7 @@ export default [
     zhCN: "暗巷闪光",
     zhTW: "暗巷閃光",
     pronunciationJa: "ダークアレイのせんこう",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Amenoma Kageuchi",
@@ -225,21 +225,21 @@ export default [
     zhCN: "天目影打刀",
     zhTW: "天目影打刀",
     pronunciationJa: "あめのまかげうち",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Cinnabar Spindle",
     ja: "シナバースピンドル",
     zhCN: "辰砂之纺锤",
     zhTW: "辰砂之紡錘",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Kagotsurube Isshin",
     ja: "籠釣瓶一心",
     zhCN: "笼钓瓶一心",
     zhTW: "籠釣瓶一心",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Sapwood Blade",
@@ -247,7 +247,7 @@ export default [
     zhCN: "原木刀",
     zhTW: "原木刀",
     pronunciationJa: "げんぼくとう",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Xiphos' Moonlight",
@@ -255,7 +255,7 @@ export default [
     zhCN: "西福斯的月光",
     zhTW: "西福斯的月光",
     pronunciationJa: "サイフォスのつきあかり",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Toukabou Shigure",
@@ -263,7 +263,7 @@ export default [
     zhCN: "东花坊时雨",
     zhTW: "東花坊時雨",
     pronunciationJa: "とうかぼうしぐれ",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Finale of the Deep",
@@ -271,7 +271,7 @@ export default [
     zhCN: "海渊终曲",
     zhTW: "海淵終曲",
     pronunciationJa: "かいえんのフィナーレ",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Wolf-Fang",
@@ -279,7 +279,7 @@ export default [
     zhCN: "狼牙",
     zhTW: "狼牙",
     pronunciationJa: "ろうが", // TODO Need Check
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Fleuve Cendre Ferryman",
@@ -287,7 +287,7 @@ export default [
     zhCN: "灰河渡手",
     zhTW: "灰河渡手",
     pronunciationJa: "サーンドルのわたしもり",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Martens' Omni-Fix",
@@ -295,7 +295,7 @@ export default [
     zhCN: "马腾斯万能护养剂",
     zhTW: "馬騰斯萬能護養劑",
     pronunciationJa: "マルテンスのばんのうほござい",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
     notes: "サーンドルの渡し守の精錬素材",
     notesEn: "Refinement material for Fleuve Cendre Ferryman",
   },
@@ -305,7 +305,7 @@ export default [
     zhCN: "船坞长剑",
     zhTW: "船塢長劍",
     pronunciationJa: "せんきょけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     pinyins: [{ char: "坞", pron: "wu4" }],
     zhuyins: [{ char: "塢", pron: "ㄨˋ" }],
   },
@@ -315,7 +315,7 @@ export default [
     zhCN: "水仙十字之剑",
     zhTW: "水仙十字之劍",
     pronunciationJa: "すいせんじゅうじのけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Flute of Ezpitzal",
@@ -323,14 +323,14 @@ export default [
     zhCN: "息燧之笛",
     zhTW: "息燧之笛",
     pronunciationJa: "エズピツァルのふえ",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Sturdy Bone",
     ja: "ストロング・ボーン",
     zhCN: "弥坚骨",
     zhTW: "彌堅骨",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Calamity of Eshu",
@@ -338,7 +338,7 @@ export default [
     zhCN: "厄水之祸",
     zhTW: "厄水之禍",
     pronunciationJa: "やくみずのわざわい",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     notesEn: "v5.2 Reward for the Limited Time Event \"Iktomi Spiritseeking Scrolls\"",
     notes: "v5.2 期間限定イベント「スピリットを求めしウォーベン」報酬",
     notesZh: "v5.2 限时活动「暝视寻灵织卷」奖励",
@@ -348,8 +348,8 @@ export default [
     ja: "月紡ぎの曙光",
     zhCN: "织月者的曙色",
     zhTW: "織月者的曙色",
-    pronunciationJa: "つきつむぎのしょこう",  // TODO Need Check
-    tags: [ "weapon", "sword" ],
+    pronunciationJa: "つきつむぎのしょこう", // TODO Need Check
+    tags: ["weapon", "sword"],
   },
   {
     en: "Serenity's Call",
@@ -357,7 +357,7 @@ export default [
     zhCN: "谧音吹哨",
     zhTW: "謐音吹哨",
     pronunciationJa: "せいひつのふえ",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Emberwell",
@@ -365,7 +365,7 @@ export default [
     zhCN: "引火之源",
     zhTW: "引火之源",
     pronunciationJa: "どうえんのみなもと",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Heretic's Molten Blade",
@@ -373,7 +373,7 @@ export default [
     zhCN: "熔猎异端之刃",
     zhTW: "熔獵異端之刃",
     pronunciationJa: "いたんをかるようじん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Silver Light",
@@ -381,7 +381,7 @@ export default [
     zhCN: "银釭",
     zhTW: "銀釭",
     pronunciationJa: "ぎんとう",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "New Bough",
@@ -389,7 +389,7 @@ export default [
     zhCN: "新枝",
     zhTW: "新枝",
     pronunciationJa: "あらたなるえだ",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   // ★5
   {
@@ -398,7 +398,7 @@ export default [
     zhCN: "风鹰剑",
     zhTW: "風鷹劍",
     pronunciationJa: "ふうようけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Skyward Blade",
@@ -406,7 +406,7 @@ export default [
     zhCN: "天空之刃",
     zhTW: "天空之刃",
     pronunciationJa: "てんくうのやいば",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Summit Shaper",
@@ -414,7 +414,7 @@ export default [
     zhCN: "斫锋之刃",
     zhTW: "斫鋒之刃",
     pronunciationJa: "ざんさんのやいば",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     pinyins: [{ char: "斫", pron: "zhuo2" }],
     zhuyins: [{ char: "斫", pron: "ㄓㄨㄛˊ" }],
   },
@@ -424,11 +424,11 @@ export default [
     zhCN: "磐岩结绿",
     zhTW: "磐巖結綠",
     pronunciationJa: "ばんがんけつりょく",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     variants: {
-      ja: [ "盤岩結緑" ],
-      zhCN: [ "绿剑" ],
-      zhTW: [ "綠劍" ],
+      ja: ["盤岩結緑"],
+      zhCN: ["绿剑"],
+      zhTW: ["綠劍"],
     },
   },
   {
@@ -437,11 +437,11 @@ export default [
     zhCN: "苍古自由之誓",
     zhTW: "蒼古自由之誓",
     pronunciationJa: "そうこなるじゆうへのちかい",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     variants: {
-      ja: [ "蒼古" ],
-      zhCN: [ "苍古" ],
-      zhTW: [ "蒼古" ],
+      ja: ["蒼古"],
+      zhCN: ["苍古"],
+      zhTW: ["蒼古"],
     },
   },
   {
@@ -449,11 +449,11 @@ export default [
     ja: "霧切の廻光",
     zhCN: "雾切之回光",
     zhTW: "霧切之回光",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     variants: {
-      ja: [ "霧切" ],
-      zhCN: [ "雾切" ],
-      zhTW: [ "霧切" ],
+      ja: ["霧切"],
+      zhCN: ["雾切"],
+      zhTW: ["霧切"],
     },
   },
   {
@@ -462,11 +462,11 @@ export default [
     zhCN: "波乱月白经津",
     zhTW: "波亂月白經津",
     pronunciationJa: "はらんげっぱくふつ",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     variants: {
-      ja: [ "波乱" ],
-      zhCN: [ "波波津", "波波刀" ],
-      zhTW: [ "波波津", "波波刀" ],
+      ja: ["波乱"],
+      zhCN: ["波波津", "波波刀"],
+      zhTW: ["波波津", "波波刀"],
     },
   },
   {
@@ -475,10 +475,10 @@ export default [
     zhCN: "圣显之钥",
     zhTW: "聖顯之鑰",
     pronunciationJa: "せいけんのかぎ",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
     variants: {
-      zhCN: [ "板砖" ],
-      zhTW: [ "板磚" ],
+      zhCN: ["板砖"],
+      zhTW: ["板磚"],
     },
   },
   {
@@ -486,7 +486,7 @@ export default [
     ja: "萃光の裁葉",
     zhCN: "裁叶萃光",
     zhTW: "裁葉萃光",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Splendor of Tranquil Waters",
@@ -494,7 +494,7 @@ export default [
     zhCN: "静水流涌之辉",
     zhTW: "靜水流湧之輝",
     pronunciationJa: "せいすいるてんのかがやき",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Absolution",
@@ -502,7 +502,7 @@ export default [
     zhCN: "赦罪",
     zhTW: "赦罪",
     pronunciationJa: "しゃざい",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Uraku Misugiri",
@@ -510,7 +510,7 @@ export default [
     zhCN: "有乐御簾切",
     zhTW: "有樂御簾切",
     pronunciationJa: "うらくみすぎり",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Peak Patrol Song",
@@ -518,7 +518,7 @@ export default [
     zhCN: "岩峰巡歌",
     zhTW: "巖峰巡歌",
     pronunciationJa: "がんほうをめぐるうた",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Azurelight",
@@ -526,7 +526,7 @@ export default [
     zhCN: "苍耀",
     zhTW: "蒼耀",
     pronunciationJa: "そうよう",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Athame Artis",
@@ -534,7 +534,7 @@ export default [
     zhCN: "黑蚀",
     zhTW: "黑蝕",
     pronunciationJa: "こくしょく",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Lightbearing Moonshard",
@@ -542,7 +542,7 @@ export default [
     zhCN: "朏魄含光",
     zhTW: "朏魄含光",
     pronunciationJa: "みかづきのがんこう",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Whitelake Frostfeather",
@@ -550,7 +550,7 @@ export default [
     zhCN: "白湖冬羽",
     zhTW: "白湖冬羽",
     pronunciationJa: "はくぎんのみずうみをまうつばさ",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Exaiphanes Blade",
@@ -558,7 +558,7 @@ export default [
     zhCN: "星锋剑",
     zhTW: "星鋒劍",
     pronunciationJa: "せいほうのけん",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
   {
     en: "Beyond the Chrysalis",
@@ -566,7 +566,7 @@ export default [
     zhCN: "蝶变",
     zhTW: "蝶變",
     pronunciationJa: "ちょうのうか",
-    tags: [ "weapon", "sword" ],
+    tags: ["weapon", "sword"],
   },
 
   //
@@ -580,7 +580,7 @@ export default [
     zhCN: "训练大剑",
     zhTW: "訓練大劍",
     pronunciationJa: "くんれんようたいけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   // ★2
   {
@@ -589,7 +589,7 @@ export default [
     zhCN: "佣兵重剑",
     zhTW: "傭兵重劍",
     pronunciationJa: "ようへいのじゅうけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   // ★3
   {
@@ -597,7 +597,7 @@ export default [
     ja: "鉄影段平",
     zhCN: "铁影阔剑",
     zhTW: "鐵影闊劍",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Bloodtainted Greatsword",
@@ -605,7 +605,7 @@ export default [
     zhCN: "沐浴龙血的剑",
     zhTW: "沐浴龍血的劍",
     pronunciationJa: "りゅうけつをあびたけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "White Iron Greatsword",
@@ -613,7 +613,7 @@ export default [
     zhCN: "白铁大剑",
     zhTW: "白鐵大劍",
     pronunciationJa: "はくてつのたいけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Debate Club",
@@ -621,7 +621,7 @@ export default [
     zhCN: "以理服人",
     zhTW: "以理服人",
     pronunciationJa: "りくつぜめ",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Skyrider Greatsword",
@@ -629,7 +629,7 @@ export default [
     zhCN: "飞天大御剑",
     zhTW: "飛天大御劍",
     pronunciationJa: "ひてんおおみつるぎ",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   // ★4
   {
@@ -638,7 +638,7 @@ export default [
     zhCN: "西风大剑",
     zhTW: "西風大劍",
     pronunciationJa: "セピュロスグレートソード",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "The Bell",
@@ -646,7 +646,7 @@ export default [
     zhCN: "钟剑",
     zhTW: "鍾劍",
     pronunciationJa: "かねのけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Sacrificial Greatsword",
@@ -654,7 +654,7 @@ export default [
     zhCN: "祭礼大剑",
     zhTW: "祭禮大劍",
     pronunciationJa: "さいれいのたいけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Royal Greatsword",
@@ -662,7 +662,7 @@ export default [
     zhCN: "宗室大剑",
     zhTW: "宗室大劍",
     pronunciationJa: "きゅうきぞくたいけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Rainslasher",
@@ -670,7 +670,7 @@ export default [
     zhCN: "雨裁",
     zhTW: "雨裁",
     pronunciationJa: "うさい",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Prototype Archaic",
@@ -678,7 +678,7 @@ export default [
     zhCN: "试作古华",
     zhTW: "試作古華",
     pronunciationJa: "こか・しさく",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Whiteblind",
@@ -686,7 +686,7 @@ export default [
     zhCN: "白影剑",
     zhTW: "白影劍",
     pronunciationJa: "はくえいのけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Blackcliff Slasher",
@@ -694,7 +694,7 @@ export default [
     zhCN: "黑岩斩刀",
     zhTW: "黑巖斬刀",
     pronunciationJa: "こくがんのざんとう",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Serpent Spine",
@@ -702,7 +702,7 @@ export default [
     zhCN: "螭骨剑",
     zhTW: "螭骨劍",
     pronunciationJa: "ちりゅうのけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Snow-Tombed Starsilver",
@@ -710,7 +710,7 @@ export default [
     zhCN: "雪葬的星银",
     zhTW: "雪葬的星銀",
     pronunciationJa: "せっそうのせいぎん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Lithic Blade",
@@ -718,7 +718,7 @@ export default [
     zhCN: "千岩古剑",
     zhTW: "千岩古劍",
     pronunciationJa: "せんがんこけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Katsuragikiri Nagamasa",
@@ -726,7 +726,7 @@ export default [
     zhCN: "桂木斩长正",
     zhTW: "桂木斬長正",
     pronunciationJa: "かつらぎきりながまさ",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Luxurious Sea-Lord",
@@ -734,17 +734,17 @@ export default [
     zhCN: "衔珠海皇",
     zhTW: "銜珠海皇",
     variants: {
-      zhCN: [ "咸鱼大剑" ],
-      zhTW: [ "鹹魚大劍" ],
+      zhCN: ["咸鱼大剑"],
+      zhTW: ["鹹魚大劍"],
     },
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Emperor's Balsam",
     ja: "海皇の脂",
     zhCN: "海皇香脂",
     zhTW: "海皇香脂",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Akuoumaru",
@@ -752,7 +752,7 @@ export default [
     pronunciationJa: "あくおうまる",
     zhCN: "恶王丸",
     zhTW: "惡王丸",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Forest Regalia",
@@ -760,7 +760,7 @@ export default [
     zhCN: "森林王器",
     zhTW: "森林王器",
     pronunciationJa: "しんりんのレガリア",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Makhaira Aquamarine",
@@ -768,7 +768,7 @@ export default [
     zhCN: "玛海菈的水色",
     zhTW: "瑪海菈的水色",
     pronunciationJa: "マカイラのみずいろ",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
     pinyins: [{ char: "菈", pron: "la1" }],
     zhuyins: [{ char: "菈", pron: "ㄌㄚ" }],
   },
@@ -777,7 +777,7 @@ export default [
     ja: "鉄彩の花",
     zhCN: "饰铁之花",
     zhTW: "飾鐵之花",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Unfading Silky Grace",
@@ -785,7 +785,7 @@ export default [
     zhCN: "不凋的绢华",
     zhTW: "不凋的絹華",
     pronunciationJa: "かれぬきぬのはな",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
     notes: "鉄彩の花の精錬素材",
   },
   {
@@ -793,7 +793,7 @@ export default [
     ja: "タイダル・シャドー",
     zhCN: "浪影阔剑",
     zhTW: "浪影闊劍",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Talking Stick",
@@ -801,7 +801,7 @@ export default [
     zhCN: "聊聊棒",
     zhTW: "聊聊棒",
     pronunciationJa: "はなしあいぼう",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Portable Power Saw",
@@ -809,7 +809,7 @@ export default [
     zhCN: "便携动力锯",
     zhTW: "便攜動力鋸",
     pronunciationJa: "けいたいがたチェーンソー",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Ultimate Overlord's Mega Magic Sword",
@@ -817,7 +817,7 @@ export default [
     zhCN: "究极霸王超级魔剑",
     zhTW: "究極霸王超級魔劍",
     pronunciationJa: "スーパーアルティメットはおうまけん",
-    tags: [ "weapon", "claymore", "event" ],
+    tags: ["weapon", "claymore", "event"],
     notes: "v4.3 期間限定イベント「薔薇と銃士」報酬",
     notesZh: "v4.3 活动「蔷薇与铳枪」奖励",
   },
@@ -826,7 +826,7 @@ export default [
     ja: "アースシェイカー",
     zhCN: "撼地者",
     zhTW: "撼地者",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Flame-Forged Insight",
@@ -834,7 +834,7 @@ export default [
     zhCN: "拾慧铸熔",
     zhTW: "拾慧鑄熔",
     pronunciationJa: "ちえのようえん",
-    tags: [ "weapon", "claymore", "event" ],
+    tags: ["weapon", "claymore", "event"],
     notes: "v5.8 期間限定イベント「染夏! 烈日? リゾート満喫!」報酬",
     notesZh: "v5.8 活动「绘夏! 烈日? 度假村」奖励",
   },
@@ -844,7 +844,7 @@ export default [
     zhCN: "万能钥匙",
     zhTW: "萬能鑰匙",
     pronunciationJa: "ばんのうのかぎ",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Super Awesome Magic Key",
@@ -854,7 +854,7 @@ export default [
     notesEn: "v6.6(LunaVII) Limited Time Event \"Phantasmal Pals\". An item that changes the appearance of claymore to resemble the \"Ultimate Overlord's Mega Magic Sword\".",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」報酬。両手剣武器を「スーパーアルティメット覇王魔剣」に似た見た目に変えるアイテム",
     notesZh: "v6.6(LunaVII) 限时活动「幻友绮旅」奖励",
-    tags: [ "weapon", "claymore", "event" ],
+    tags: ["weapon", "claymore", "event"],
   },
   {
     en: "Blade of Atonement",
@@ -862,14 +862,14 @@ export default [
     zhCN: "救赎之斩",
     zhTW: "救贖之斬",
     pronunciationJa: "きゅうさいのけん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Forged by the Golden Melody",
     ja: "シンフォニーの鋳影",
     zhCN: "金律铸影",
     zhTW: "金律鑄影",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   // ★5
   {
@@ -878,7 +878,7 @@ export default [
     zhCN: "天空之傲",
     zhTW: "天空之傲",
     pronunciationJa: "てんくうのおごり",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Wolf's Gravestone",
@@ -886,11 +886,11 @@ export default [
     zhCN: "狼的末路",
     zhTW: "狼的末路",
     pronunciationJa: "おおかみのまつろ",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
     variants: {
-      ja: [ "末路" ],
-      zhCN: [ "狼末" ],
-      zhTW: [ "狼末" ],
+      ja: ["末路"],
+      zhCN: ["狼末"],
+      zhTW: ["狼末"],
     },
   },
   {
@@ -898,11 +898,11 @@ export default [
     ja: "無工の剣",
     zhCN: "无工之剑",
     zhTW: "無工之劍",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
     variants: {
-      ja: [ "無工" ],
-      zhCN: [ "蜈蚣大剑" ],
-      zhTW: [ "蜈蚣大劍" ],
+      ja: ["無工"],
+      zhCN: ["蜈蚣大剑"],
+      zhTW: ["蜈蚣大劍"],
     },
   },
   {
@@ -911,11 +911,11 @@ export default [
     zhCN: "松籁响起之时",
     zhTW: "松籟響起之時",
     pronunciationJa: "しょういんのひびくころ",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
     variants: {
-      ja: [ "松韻" ],
-      zhCN: [ "松籁" ],
-      zhTW: [ "松籟" ],
+      ja: ["松韻"],
+      zhCN: ["松籁"],
+      zhTW: ["松籟"],
     },
   },
   {
@@ -925,11 +925,11 @@ export default [
     zhTW: "赤角石潰杵",
     // source: https://mobile.twitter.com/_GEN_K_/status/1460757357953052674
     variants: {
-      zhCN: [ "赤角" ],
-      zhTW: [ "赤角" ],
+      zhCN: ["赤角"],
+      zhTW: ["赤角"],
     },
     pronunciationJa: "せきかくせきじんめっさい",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Beacon of the Reed Sea",
@@ -937,7 +937,7 @@ export default [
     zhCN: "苇海信标",
     zhTW: "葦海信標",
     pronunciationJa: "いかいのしらべ",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Verdict",
@@ -945,7 +945,7 @@ export default [
     zhCN: "裁断",
     zhTW: "裁斷",
     pronunciationJa: "さいだん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Fang of the Mountain King",
@@ -953,7 +953,7 @@ export default [
     zhCN: "山王长牙",
     zhTW: "山王長牙",
     pronunciationJa: "やまのおうのちょうが",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "A Thousand Blazing Suns",
@@ -961,21 +961,21 @@ export default [
     zhCN: "焚曜千阳",
     zhTW: "焚曜千陽",
     pronunciationJa: "せんれつのにちりん",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Gest of the Mighty Wolf",
     ja: "狼の武勲詩",
     zhCN: "狼的武功歌",
     zhTW: "狼的武功歌",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "A Teaspoon of Transcendence",
     ja: "超越の鍵",
     zhCN: "超越之匙",
     zhTW: "超越之匙",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
   {
     en: "Torrents of Spring",
@@ -983,7 +983,7 @@ export default [
     zhCN: "春潮",
     zhTW: "春潮",
     pronunciationJa: "はるのみず",
-    tags: [ "weapon", "claymore" ],
+    tags: ["weapon", "claymore"],
   },
 
   //
@@ -996,7 +996,7 @@ export default [
     zhCN: "新手长枪",
     zhTW: "新手長槍",
     pronunciationJa: "しんまいのながやり",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   // ★2
   {
@@ -1004,7 +1004,7 @@ export default [
     ja: "鉄尖槍",
     zhCN: "铁尖枪",
     zhTW: "鐵尖槍",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   // ★3
   {
@@ -1013,7 +1013,7 @@ export default [
     zhCN: "白缨枪",
     zhTW: "白纓槍",
     pronunciationJa: "はくえいそう",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Halberd",
@@ -1021,7 +1021,7 @@ export default [
     zhCN: "钺矛",
     zhTW: "鉞矛",
     pronunciationJa: "ほこやり",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     pinyins: [{ char: "钺", pron: "yue4" }],
     zhuyins: [{ char: "鉞", pron: "ㄩㄝˋ" }],
   },
@@ -1031,7 +1031,7 @@ export default [
     zhCN: "黑缨枪",
     zhTW: "黑纓槍",
     pronunciationJa: "こくえいそう",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   // ★4
   {
@@ -1040,7 +1040,7 @@ export default [
     zhCN: "匣里灭辰",
     zhTW: "匣裡滅辰",
     pronunciationJa: "こうちゅうめつりゅう",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Prototype Starglitter",
@@ -1048,9 +1048,9 @@ export default [
     zhCN: "试作星镰",
     zhTW: "試作星鐮",
     pronunciationJa: "ほしがま・しさく",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     variants: {
-      ja: [ "星鎌" ],
+      ja: ["星鎌"],
     },
   },
   {
@@ -1059,9 +1059,9 @@ export default [
     zhCN: "流月针",
     zhTW: "流月針",
     pronunciationJa: "りゅうげつのはり",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     variants: {
-      ja: [ "流月" ],
+      ja: ["流月"],
     },
   },
   {
@@ -1070,7 +1070,7 @@ export default [
     zhCN: "黑岩刺枪",
     zhTW: "黑巖刺槍",
     pronunciationJa: "こくがんのとっそう",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Deathmatch",
@@ -1078,7 +1078,7 @@ export default [
     zhCN: "决斗之枪",
     zhTW: "決鬥之槍",
     pronunciationJa: "しとうのやり",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Favonius Lance",
@@ -1086,7 +1086,7 @@ export default [
     zhCN: "西风长枪",
     zhTW: "西風長槍",
     pronunciationJa: "セピュロスながやり",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Royal Spear",
@@ -1094,14 +1094,14 @@ export default [
     zhCN: "宗室猎枪",
     zhTW: "宗室獵槍",
     pronunciationJa: "きゅうきぞくりょうそう",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Dragonspine Spear",
     ja: "ドラゴンスピア",
     zhCN: "龙脊长枪",
     zhTW: "龍脊長槍",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Lithic Spear",
@@ -1109,7 +1109,7 @@ export default [
     zhCN: "千岩长枪",
     zhTW: "千岩長槍",
     pronunciationJa: "せんがんながやり",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Kitain Cross Spear",
@@ -1117,9 +1117,9 @@ export default [
     zhCN: "喜多院十文字",
     zhTW: "喜多院十文字",
     pronunciationJa: "きたいんじゅうもんじやり",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     variants: {
-      ja: [ "喜多院" ],
+      ja: ["喜多院"],
     },
   },
   {
@@ -1128,10 +1128,10 @@ export default [
     zhCN: "「渔获」",
     zhTW: "「漁獲」",
     pronunciationJa: "ぎょかく",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     variants: {
-      zhCN: [ "鱼叉" ],
-      zhTW: [ "魚叉" ],
+      zhCN: ["鱼叉"],
+      zhTW: ["魚叉"],
     },
   },
   {
@@ -1140,7 +1140,7 @@ export default [
     zhCN: "赤穗酒枡",
     zhTW: "赤穗酒枡",
     pronunciationJa: "あこうのます",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
     notes: "「漁獲」の精錬素材",
     pinyins: [{ char: "枡", pron: "sheng1" }],
     zhuyins: [{ char: "枡", pron: "ㄕㄥ" }],
@@ -1151,9 +1151,9 @@ export default [
     zhCN: "断浪长鳍",
     zhTW: "斷浪長鰭",
     pronunciationJa: "ざんぱのひれなが",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     variants: {
-      ja: [ "斬波" ],
+      ja: ["斬波"],
     },
   },
   {
@@ -1161,14 +1161,14 @@ export default [
     ja: "ムーンピアサー",
     zhCN: "贯月矢",
     zhTW: "貫月矢",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Missive Windspear",
     ja: "風信の矛",
     zhCN: "风信之锋",
     zhTW: "風信之鋒",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Rightful Reward",
@@ -1176,7 +1176,7 @@ export default [
     zhCN: "公义的酬报",
     zhTW: "公義的酬報",
     pronunciationJa: "せいぎのほうしゅう",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Ballad of the Fjords",
@@ -1184,14 +1184,14 @@ export default [
     zhCN: "峡湾长歌",
     zhTW: "峽灣長歌",
     pronunciationJa: "フィヨルドのうた",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Prospector's Drill",
     ja: "プロスペクタードリル",
     zhCN: "勘探钻机",
     zhTW: "勘探鑽機",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Dialogues of the Desert Sages",
@@ -1199,7 +1199,7 @@ export default [
     zhCN: "沙中伟贤的对答",
     zhTW: "沙中偉賢的對答",
     pronunciationJa: "さちゅうのけんじゃたちのもんどう",
-    tags: [ "weapon", "polearm", "event" ],
+    tags: ["weapon", "polearm", "event"],
     notes: "v4.5 期間限定イベント「巧みなる錬金経営」報酬",
     notesZh: "v4.5 活动「升炼研巧万策金」奖励",
   },
@@ -1209,7 +1209,7 @@ export default [
     zhCN: "虹的行迹",
     zhTW: "虹的行跡",
     pronunciationJa: "にじのゆくえ",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Mountain-Bracing Bolt",
@@ -1217,7 +1217,7 @@ export default [
     zhCN: "镇山之钉",
     zhTW: "鎮山之釘",
     pronunciationJa: "ちんざんのくぎ",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Tamayuratei no Ohanashi",
@@ -1225,7 +1225,7 @@ export default [
     zhCN: "且住亭御咄",
     zhTW: "且住亭御咄",
     pronunciationJa: "たまゆらていのおはなし",
-    tags: [ "weapon", "polearm", "event" ],
+    tags: ["weapon", "polearm", "event"],
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」報酬",
     notesZh: "v5.4 活动「三川游艺绮梦谭」奖励",
   },
@@ -1234,8 +1234,8 @@ export default [
     ja: "金堀のシャベル",
     zhCN: "掘金之锹",
     zhTW: "掘金之鍬",
-    pronunciationJa: "きんぼりのシャベル",  // TODO Need Check
-    tags: [ "weapon", "polearm" ],
+    pronunciationJa: "きんぼりのシャベル", // TODO Need Check
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Song of the Vigil",
@@ -1243,7 +1243,7 @@ export default [
     zhCN: "戍望谣歌",
     zhTW: "戍望謠歌",
     pronunciationJa: "えんぼうのうた",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Frostbreath",
@@ -1251,7 +1251,7 @@ export default [
     zhCN: "寒息",
     zhTW: "寒息",
     pronunciationJa: "こおりのといき",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   // ★5
   {
@@ -1261,10 +1261,10 @@ export default [
     zhTW: "和璞鳶",
     pronunciationJa: "わはくえん",
     variants: {
-      zhCN: [ "鸟枪" ],
-      zhTW: [ "鳥槍" ],
+      zhCN: ["鸟枪"],
+      zhTW: ["鳥槍"],
     },
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Skyward Spine",
@@ -1272,10 +1272,10 @@ export default [
     zhCN: "天空之脊",
     zhTW: "天空之脊",
     variants: {
-      zhCN: [ "薄荷", "天空薄荷", "雪山薄荷" ],
-      zhTW: [ "薄荷", "天空薄荷", "雪山薄荷" ],
+      zhCN: ["薄荷", "天空薄荷", "雪山薄荷"],
+      zhTW: ["薄荷", "天空薄荷", "雪山薄荷"],
     },
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Vortex Vanquisher",
@@ -1283,11 +1283,11 @@ export default [
     zhCN: "贯虹之槊",
     zhTW: "貫虹之槊",
     pronunciationJa: "はてんのやり",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     variants: {
-      ja: [ "破天" ],
-      zhCN: [ "贯虹" ],
-      zhTW: [ "貫虹" ],
+      ja: ["破天"],
+      zhCN: ["贯虹"],
+      zhTW: ["貫虹"],
     },
     pinyins: [{ char: "槊", pron: "shuo4" }],
     zhuyins: [{ char: "槊", pron: "ㄕㄨㄛˋ" }],
@@ -1298,11 +1298,11 @@ export default [
     zhCN: "护摩之杖",
     zhTW: "護摩之杖",
     pronunciationJa: "ごまのつえ",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     variants: {
-      ja: [ "護摩" ],
-      zhCN: [ "护摩", "护膜" ],
-      zhTW: [ "護摩", "護膜" ],
+      ja: ["護摩"],
+      zhCN: ["护摩", "护膜"],
+      zhTW: ["護摩", "護膜"],
     },
   },
   {
@@ -1311,11 +1311,11 @@ export default [
     zhCN: "薙草之稻光",
     zhTW: "薙草之稻光",
     pronunciationJa: "くさなぎのいなびかり",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     variants: {
-      ja: [ "草薙" ],
-      zhCN: [ "薙刀", "剃刀" ],
-      zhTW: [ "薙刀", "剃刀" ],
+      ja: ["草薙"],
+      zhCN: ["薙刀", "剃刀"],
+      zhTW: ["薙刀", "剃刀"],
     },
     pinyins: [{ char: "薙", pron: "ti4" }],
     zhuyins: [{ char: "薙", pron: "ㄊㄧˋ" }],
@@ -1326,17 +1326,17 @@ export default [
     zhCN: "息灾",
     zhTW: "息災",
     pronunciationJa: "そくさい",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Staff of the Scarlet Sands",
     ja: "赤砂の杖",
     zhCN: "赤沙之杖",
     zhTW: "赤沙之杖",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
     variants: {
-      zhCN: [ "赤沙", "船桨" ],
-      zhTW: [ "赤沙", "船槳" ],
+      zhCN: ["赤沙", "船桨"],
+      zhTW: ["赤沙", "船槳"],
     },
   },
   {
@@ -1345,7 +1345,7 @@ export default [
     zhCN: "赤月之形",
     zhTW: "赤月之形",
     pronunciationJa: "せきげつのシルエット", // Source: Voice over ― More About Arlecchino: V (アルレッキーノを知る・5)
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Lumidouce Elegy",
@@ -1353,7 +1353,7 @@ export default [
     zhCN: "柔灯挽歌",
     zhTW: "柔燈輓歌",
     pronunciationJa: "ルミドゥースのばんか",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Symphonist of Scents",
@@ -1361,7 +1361,7 @@ export default [
     zhCN: "香韵奏者",
     zhTW: "香韻奏者",
     pronunciationJa: "かおりのシンフォニスト",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Fractured Halo",
@@ -1369,7 +1369,7 @@ export default [
     zhCN: "支离轮光",
     zhTW: "支離輪光",
     pronunciationJa: "くだけちるこうりん",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Bloodsoaked Ruins",
@@ -1377,7 +1377,7 @@ export default [
     zhCN: "血染荒城",
     zhTW: "血染荒城",
     pronunciationJa: "ちぞめのあれち",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
   {
     en: "Disaster and Remorse",
@@ -1385,7 +1385,7 @@ export default [
     zhCN: "灾悔",
     zhTW: "災悔",
     pronunciationJa: "さいかん",
-    tags: [ "weapon", "polearm" ],
+    tags: ["weapon", "polearm"],
   },
 
   //
@@ -1399,7 +1399,7 @@ export default [
     zhCN: "猎弓",
     zhTW: "獵弓",
     pronunciationJa: "しゅりょうゆみ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   // ★2
   {
@@ -1408,7 +1408,7 @@ export default [
     zhCN: "历练的猎弓",
     zhTW: "歷練的獵弓",
     pronunciationJa: "れきせんのしゅりょうゆみ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   // ★3
   {
@@ -1417,7 +1417,7 @@ export default [
     zhCN: "鸦羽弓",
     zhTW: "鴉羽弓",
     pronunciationJa: "からすばのゆみ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Sharpshooter's Oath",
@@ -1425,14 +1425,14 @@ export default [
     zhCN: "神射手之誓",
     zhTW: "神射手之誓",
     pronunciationJa: "シャープシューターのちかい",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Recurve Bow",
     ja: "リカーブボウ",
     zhCN: "反曲弓",
     zhTW: "反曲弓",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Slingshot",
@@ -1440,7 +1440,7 @@ export default [
     zhCN: "弹弓",
     zhTW: "彈弓",
     pronunciationJa: "だんきゅう",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Messenger",
@@ -1448,7 +1448,7 @@ export default [
     zhCN: "信使",
     zhTW: "信使",
     pronunciationJa: "ふみつかい",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   // ★4
   {
@@ -1457,7 +1457,7 @@ export default [
     zhCN: "西风猎弓",
     zhTW: "西風獵弓",
     pronunciationJa: "セピュロスアロー",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "The Stringless",
@@ -1465,7 +1465,7 @@ export default [
     zhCN: "绝弦",
     zhTW: "絕弦",
     pronunciationJa: "ぜつげん",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Sacrificial Bow",
@@ -1473,7 +1473,7 @@ export default [
     zhCN: "祭礼弓",
     zhTW: "祭禮弓",
     pronunciationJa: "さいれいのゆみ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Royal Bow",
@@ -1481,7 +1481,7 @@ export default [
     zhCN: "宗室长弓",
     zhTW: "宗室長弓",
     pronunciationJa: "きゅうきぞくちょうきゅう",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Rust",
@@ -1489,7 +1489,7 @@ export default [
     zhCN: "弓藏",
     zhTW: "弓藏",
     pronunciationJa: "ゆみぞう",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     pinyins: [{ char: "藏", pron: "cang2" }],
     zhuyins: [{ char: "藏", pron: "ㄘㄤˊ" }],
   },
@@ -1499,9 +1499,9 @@ export default [
     zhCN: "试作澹月",
     zhTW: "試作澹月",
     pronunciationJa: "たんげつ・しさく",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     variants: {
-      ja: [ "澹月" ],
+      ja: ["澹月"],
     },
     pinyins: [{ char: "澹", pron: "dan4" }],
     zhuyins: [{ char: "澹", pron: "ㄉㄢˋ" }],
@@ -1511,7 +1511,7 @@ export default [
     ja: "リングボウ",
     zhCN: "钢轮弓",
     zhTW: "鋼輪弓",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Blackcliff Warbow",
@@ -1519,16 +1519,16 @@ export default [
     zhCN: "黑岩战弓",
     zhTW: "黑巖戰弓",
     pronunciationJa: "こくがんのせんきゅう",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "The Viridescent Hunt",
     ja: "蒼翠の狩猟弓",
     zhCN: "苍翠猎弓",
     zhTW: "蒼翠獵弓",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     variants: {
-      ja: [ "蒼翠" ],
+      ja: ["蒼翠"],
     },
   },
   {
@@ -1537,7 +1537,7 @@ export default [
     zhCN: "暗巷猎手",
     zhTW: "暗巷獵手",
     pronunciationJa: "ダークアレイのかりうど",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Mitternachts Waltz",
@@ -1545,9 +1545,9 @@ export default [
     zhCN: "幽夜华尔兹",
     zhTW: "幽夜華爾茲",
     pronunciationJa: "ゆうやのワルツ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     variants: {
-      ja: [ "幽夜" ],
+      ja: ["幽夜"],
     },
   },
   {
@@ -1556,7 +1556,7 @@ export default [
     zhCN: "破魔之弓",
     zhTW: "破魔之弓",
     pronunciationJa: "はまのゆみ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Mouun's Moon",
@@ -1564,9 +1564,9 @@ export default [
     zhCN: "曚云之月",
     zhTW: "曚雲之月",
     pronunciationJa: "もううんのつき",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     variants: {
-      ja: [ "曚雲" ],
+      ja: ["曚雲"],
     },
   },
   {
@@ -1575,7 +1575,7 @@ export default [
     zhCN: "落霞",
     zhTW: "落霞",
     pronunciationJa: "らっか",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Glowing Gem",
@@ -1583,7 +1583,7 @@ export default [
     zhCN: "霞色宝珠",
     zhTW: "霞色寶珠",
     pronunciationJa: "かすみいろのほうじゅ",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
     notes: "落霞の精錬素材",
     notesEn: "Refinement Material for Fading Twilight",
   },
@@ -1593,7 +1593,7 @@ export default [
     zhCN: "竭泽",
     zhTW: "竭澤",
     pronunciationJa: "けったく", // Source: https://twitter.com/genshin_kanji/status/1558431572407504896
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "King's Squire",
@@ -1601,7 +1601,7 @@ export default [
     zhCN: "王下近侍",
     zhTW: "王下近侍",
     pronunciationJa: "おうのきんじ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Ibis Piercer",
@@ -1609,7 +1609,7 @@ export default [
     zhCN: "鹮穿之喙",
     zhTW: "䴉穿之喙",
     pronunciationJa: "トキのくちばし",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     pinyins: [{ char: "鹮", pron: "huan2" }],
     zhuyins: [{ char: "䴉", pron: "ㄏㄨㄢˊ" }],
   },
@@ -1618,7 +1618,7 @@ export default [
     ja: "凝恒の脂蝋",
     zhCN: "凝恒的脂蜡",
     zhTW: "凝恆的脂蠟",
-    tags: [ "weapon" ],
+    tags: ["weapon"],
     notes: "トキの嘴の精錬素材",
     notesEn: "Refinement material for Ibis Piercer",
   },
@@ -1628,7 +1628,7 @@ export default [
     zhCN: "静谧之曲",
     zhTW: "靜謐之曲",
     pronunciationJa: "せいじゃくのうた",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Scion of the Blazing Sun",
@@ -1636,14 +1636,14 @@ export default [
     zhCN: "烈阳之嗣",
     zhTW: "烈陽之嗣",
     pronunciationJa: "れつじつのこうし", // TODO Need Check
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Range Gauge",
     ja: "レンジゲージ",
     zhCN: "测距规",
     zhTW: "測距規",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Cloudforged",
@@ -1651,7 +1651,7 @@ export default [
     zhCN: "筑云",
     zhTW: "築雲",
     pronunciationJa: "ちくうん",
-    tags: [ "weapon", "bow", "event" ],
+    tags: ["weapon", "bow", "event"],
     notes: "v4.7 期間限定イベント「堅守演習」報酬",
     notesZh: "v4.7 活动「安固诸方之述演」奖励",
   },
@@ -1660,7 +1660,7 @@ export default [
     ja: "チェーンブレイカー",
     zhCN: "碎链",
     zhTW: "碎鏈",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Flower-Wreathed Feathers",
@@ -1668,7 +1668,7 @@ export default [
     zhCN: "缀花之翎",
     zhTW: "綴花之翎",
     pronunciationJa: "かねかざりのはね",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Sequence of Solitude",
@@ -1679,7 +1679,7 @@ export default [
     notesEn: "v5.6 Limited Time Event \"Whirling Waltz\" Reward",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」報酬",
     notesZh: "v5.6 限时活动「和旋舞剧」奖励",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Snare Hook",
@@ -1687,7 +1687,7 @@ export default [
     zhCN: "罗网勾針",
     zhTW: "羅網勾針",
     pronunciationJa: "らもうのはり",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Rainbow Serpent's Rain Bow",
@@ -1698,7 +1698,7 @@ export default [
     notesEn: "v6.2(LunaIII) Limited Time Event \"Soulblazers' Snowbound Journey\" Reward",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」報酬",
     notesZh: "v6.2(LunaIII) 限时活动「炽魂斗士的雪界之旅」奖励",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Covenant of Frost and Snow",
@@ -1706,14 +1706,14 @@ export default [
     zhCN: "霜雪誓约",
     zhTW: "霜雪誓約",
     pronunciationJa: "そうせつのちぎり",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Jade Vista",
     ja: "千鈞懸黎",
     zhCN: "悬黎千钧",
     zhTW: "懸黎千鈞",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Breezeborne Refrain",
@@ -1721,7 +1721,7 @@ export default [
     zhCN: "柔风游弦",
     zhTW: "柔風遊弦",
     pronunciationJa: "かぜにあそぶげん",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   // ★5
   {
@@ -1731,10 +1731,10 @@ export default [
     zhTW: "天空之翼",
     pronunciationJa: "てんくうのつばさ",
     variants: {
-      zhCN: [ "天空弓" ],
-      zhTW: [ "天空弓" ],
+      zhCN: ["天空弓"],
+      zhTW: ["天空弓"],
     },
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Amos' Bow",
@@ -1742,11 +1742,11 @@ export default [
     zhCN: "阿莫斯之弓",
     zhTW: "阿莫斯之弓",
     pronunciationJa: "アモスのゆみ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     variants: {
-      ja: [ "アモス" ],
-      zhCN: [ "阿莫斯" ],
-      zhTW: [ "阿莫斯" ],
+      ja: ["アモス"],
+      zhCN: ["阿莫斯"],
+      zhTW: ["阿莫斯"],
     },
   },
   {
@@ -1755,11 +1755,11 @@ export default [
     zhCN: "终末嗟叹之诗",
     zhTW: "終末嗟嘆之詩",
     pronunciationJa: "しゅうえんをなげくうた",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     variants: {
-      ja: [ "終焉" ],
-      zhCN: [ "终末弓" ],
-      zhTW: [ "終末弓" ],
+      ja: ["終焉"],
+      zhCN: ["终末弓"],
+      zhTW: ["終末弓"],
     },
     pinyins: [{ char: "嗟", pron: "jie1" }],
     zhuyins: [{ char: "嗟", pron: "ㄐㄧㄝ" }],
@@ -1770,11 +1770,11 @@ export default [
     zhCN: "飞雷之弦振",
     zhTW: "飛雷之弦振",
     pronunciationJa: "ひらいのめいげん",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     variants: {
-      ja: [ "飛雷" ],
-      zhCN: [ "飞雷弓" ],
-      zhTW: [ "飛雷弓" ],
+      ja: ["飛雷"],
+      zhCN: ["飞雷弓"],
+      zhTW: ["飛雷弓"],
     },
   },
   {
@@ -1782,11 +1782,11 @@ export default [
     ja: "冬極の白星",
     zhCN: "冬极白星",
     zhTW: "冬極白星",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
     variants: {
-      ja: [ "冬極" ],
-      zhCN: [ "冬极" ],
-      zhTW: [ "冬極" ],
+      ja: ["冬極"],
+      zhCN: ["冬极"],
+      zhTW: ["冬極"],
     },
   },
   {
@@ -1794,7 +1794,7 @@ export default [
     ja: "若水",
     zhCN: "若水",
     zhTW: "若水",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Hunter's Path",
@@ -1802,7 +1802,7 @@ export default [
     zhCN: "猎人之径",
     zhTW: "獵人之徑",
     pronunciationJa: "かりゅうどのみち",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "The First Great Magic",
@@ -1810,14 +1810,14 @@ export default [
     zhCN: "最初的大魔术",
     zhTW: "最初的大魔術",
     pronunciationJa: "はじまりのだいまじゅつ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Silvershower Heartstrings",
     ja: "白雨心弦",
     zhCN: "白雨心弦",
     zhTW: "白雨心絃",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Astral Vulture's Crimson Plumage",
@@ -1825,7 +1825,7 @@ export default [
     zhCN: "星鹫赤羽",
     zhTW: "星鷲赤羽",
     pronunciationJa: "せいしゅうのあかきはね",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "The Daybreak Chronicles",
@@ -1833,14 +1833,14 @@ export default [
     zhCN: "黎明破晓之史",
     zhTW: "黎明破曉之史",
     pronunciationJa: "あかつきをつげるれきし",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Golden Frostbound Oath",
     ja: "霜契の金枝",
     zhCN: "霜结的誓金枝",
     zhTW: "霜結的誓金枝",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
   {
     en: "Silverdawn",
@@ -1848,7 +1848,7 @@ export default [
     zhCN: "银昼",
     zhTW: "銀晝",
     pronunciationJa: "はくぎんのよあけ",
-    tags: [ "weapon", "bow" ],
+    tags: ["weapon", "bow"],
   },
 
   //
@@ -1861,7 +1861,7 @@ export default [
     zhCN: "学徒笔记",
     zhTW: "學徒筆記",
     pronunciationJa: "せいとノート",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   // ★2
   {
@@ -1870,7 +1870,7 @@ export default [
     zhCN: "口袋魔导书",
     zhTW: "口袋魔導書",
     pronunciationJa: "ポケットまどうしょ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   // ★3
   {
@@ -1879,7 +1879,7 @@ export default [
     zhCN: "魔导绪论",
     zhTW: "魔導緒論",
     pronunciationJa: "まどうしょろん",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Thrilling Tales of Dragon Slayers",
@@ -1888,10 +1888,10 @@ export default [
     zhTW: "討龍英傑譚",
     pronunciationJa: "りゅうごろしのえいけつたん",
     variants: {
-      zhCN: [ "讨龙" ],
-      zhTW: [ "討龍" ],
+      zhCN: ["讨龙"],
+      zhTW: ["討龍"],
     },
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Otherworldly Story",
@@ -1899,7 +1899,7 @@ export default [
     zhCN: "异世界行记",
     zhTW: "異世界行記",
     pronunciationJa: "いせかいりょこうき",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Emerald Orb",
@@ -1907,7 +1907,7 @@ export default [
     zhCN: "翡玉法珠",
     zhTW: "翡玉法珠",
     pronunciationJa: "ひぎょくほうじゅ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Twin Nephrite",
@@ -1915,7 +1915,7 @@ export default [
     zhCN: "甲级宝珏",
     zhTW: "甲級寶珏",
     pronunciationJa: "とっきゅうのほうぎょく",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
     pinyins: [{ char: "珏", pron: "jue2" }],
     zhuyins: [{ char: "珏", pron: "ㄐㄩㄝˊ" }],
   },
@@ -1926,7 +1926,7 @@ export default [
     zhCN: "西风秘典",
     zhTW: "西風秘典",
     pronunciationJa: "セピュロスコデックス",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "The Widsith",
@@ -1934,7 +1934,7 @@ export default [
     zhCN: "流浪乐章",
     zhTW: "流浪樂章",
     pronunciationJa: "るろうがくしょう",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Sacrificial Fragments",
@@ -1942,7 +1942,7 @@ export default [
     zhCN: "祭礼残章",
     zhTW: "祭禮殘章",
     pronunciationJa: "さいれいのだんぺん",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Royal Grimoire",
@@ -1950,14 +1950,14 @@ export default [
     zhCN: "宗室秘法录",
     zhTW: "宗室秘法錄",
     pronunciationJa: "きゅうきぞくひほうろく",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Solar Pearl",
     ja: "匣中日月",
     zhCN: "匣里日月",
     zhTW: "匣裡日月",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Prototype Amber",
@@ -1965,9 +1965,9 @@ export default [
     zhCN: "试作金珀",
     zhTW: "試作金珀",
     pronunciationJa: "きんぱく・しさく",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
     variants: {
-      ja: [ "金珀" ],
+      ja: ["金珀"],
     },
     pinyins: [{ char: "珀", pron: "po4" }],
     zhuyins: [{ char: "珀", pron: "ㄆㄛˋ" }],
@@ -1978,9 +1978,9 @@ export default [
     zhCN: "万国诸海图谱",
     zhTW: "萬國諸海圖譜",
     pronunciationJa: "ばんこくしょかいのずふ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
     variants: {
-      ja: [ "万国", "万国諸海" ],
+      ja: ["万国", "万国諸海"],
     },
   },
   {
@@ -1989,7 +1989,7 @@ export default [
     zhCN: "黑岩绯玉",
     zhTW: "黑巖緋玉",
     pronunciationJa: "こくがんのひぎょく",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Eye of Perception",
@@ -1997,7 +1997,7 @@ export default [
     zhCN: "昭心",
     zhTW: "昭心",
     pronunciationJa: "しょうしん",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Frostbearer",
@@ -2005,7 +2005,7 @@ export default [
     zhCN: "忍冬之果",
     zhTW: "忍冬之果",
     pronunciationJa: "ふゆしのびのみ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Wine and Song",
@@ -2013,7 +2013,7 @@ export default [
     zhCN: "暗巷的酒与诗",
     zhTW: "暗巷的酒與詩",
     pronunciationJa: "ダークアレイのさけとうた",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Dodoco Tales",
@@ -2021,7 +2021,7 @@ export default [
     zhCN: "嘟嘟可故事集",
     zhTW: "嘟嘟可故事集",
     pronunciationJa: "ドドコのものがたり",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Hakushin Ring",
@@ -2029,21 +2029,21 @@ export default [
     zhCN: "白辰之环",
     zhTW: "白辰之環",
     pronunciationJa: "はくしんのわ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Oathsworn Eye",
     ja: "誓いの明瞳",
     zhCN: "证誓之明瞳",
     zhTW: "證誓之明瞳",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Ointment of Sight",
     ja: "明目の油剤",
     zhCN: "明目之油膏",
     zhTW: "明目之油膏",
-    tags: [ "item" ],
+    tags: ["item"],
   },
   {
     en: "Fruit of Fulfillment",
@@ -2051,7 +2051,7 @@ export default [
     zhCN: "盈满之实",
     zhTW: "盈滿之實",
     pronunciationJa: "まんえつのみ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Wandering Evenstar",
@@ -2059,7 +2059,7 @@ export default [
     zhCN: "流浪的晚星",
     zhTW: "流浪的晚星",
     pronunciationJa: "さまよえるほし",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Flowing Purity",
@@ -2067,7 +2067,7 @@ export default [
     zhCN: "纯水流华",
     zhTW: "純水流華",
     pronunciationJa: "じゅんすいるか", // TODO Need Confirmation
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Sacrificial Jade",
@@ -2075,7 +2075,7 @@ export default [
     zhCN: "遗祀玉珑",
     zhTW: "遺祀玉瓏",
     pronunciationJa: "こしのろう", // TODO Need Confirmation
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Ballad of the Boundless Blue",
@@ -2083,7 +2083,7 @@ export default [
     zhCN: "无垠蔚蓝之歌",
     zhTW: "無垠蔚藍之歌",
     pronunciationJa: "はてなきこんぺきのうた",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Ash-Graven Drinking Horn",
@@ -2093,7 +2093,7 @@ export default [
     pronunciationJa: "そうもんのかくはい",
     notes: "v5.0 期間限定イベント「巡れ！ワンダフルグラフィティ」報酬",
     notesZh: "v5.0 活动「绮绘的踪绪」奖励",
-    tags: [ "weapon", "catalyst", "event" ],
+    tags: ["weapon", "catalyst", "event"],
   },
   {
     en: "Ring of Yaxche",
@@ -2101,7 +2101,7 @@ export default [
     zhCN: "木棉之环",
     zhTW: "木棉之環",
     pronunciationJa: "ヤシュチェのかん",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Waveriding Whirl",
@@ -2109,7 +2109,7 @@ export default [
     zhCN: "乘浪的回旋",
     zhTW: "乘浪的迴旋",
     pronunciationJa: "なみのりのせんかい",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Etherlight Spindlelute",
@@ -2120,7 +2120,7 @@ export default [
     notesEn: "v6.0 Limited Time Event \"Clink Clank Clash\" Reward",
     notes: "v6.0 期間限定イベント「カチャカチャ大作戦」報酬",
     notesZh: "v6.0 活动「叮铃哐啷大作战」奖励",
-    tags: [ "weapon", "catalyst", "event" ],
+    tags: ["weapon", "catalyst", "event"],
   },
   {
     en: "Blackmarrow Lantern",
@@ -2128,7 +2128,7 @@ export default [
     zhCN: "鸟髄孑灯",
     zhTW: "鳥髄孑燈",
     pronunciationJa: "ちょうずいのことう",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Phantasmal Gift: Star Omen",
@@ -2138,7 +2138,7 @@ export default [
     notesEn: "v6.4(LunaV) Limited Time Event \"Homeward, He Who Caught the Wind\" Reward. An item to changes the appearance of the catalyst weapon to a witch's crystal ball.",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」報酬。法器武器の見た目を魔女の水晶玉に変えるアイテム",
     notesZh: "v6.4(LunaV) 限时活动「捕风的归客」奖励",
-    tags: [ "weapon", "catalyst", "event" ],
+    tags: ["weapon", "catalyst", "event"],
   },
   {
     en: "Echoes of the Heart",
@@ -2146,7 +2146,7 @@ export default [
     zhCN: "寸心余响",
     zhTW: "寸心餘響",
     pronunciationJa: "きょうちゅうのこだま",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Clash of Kings",
@@ -2154,7 +2154,7 @@ export default [
     zhCN: "群王局戏",
     zhTW: "群王局戲",
     pronunciationJa: "しょおうのたいきょく",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Winter's Heavy Heart",
@@ -2162,7 +2162,7 @@ export default [
     zhCN: "凝雪沉心",
     zhTW: "凝雪沉心",
     pronunciationJa: "ゆきにしずむこころ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   // ★5
   {
@@ -2172,10 +2172,10 @@ export default [
     zhTW: "天空之卷",
     pronunciationJa: "てんくうのまき",
     variants: {
-      zhCN: [ "天空书", "厕纸" ],
-      zhTW: [ "天空書", "廁紙" ],
+      zhCN: ["天空书", "厕纸"],
+      zhTW: ["天空書", "廁紙"],
     },
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Lost Prayer to the Sacred Winds",
@@ -2183,7 +2183,7 @@ export default [
     zhCN: "四风原典",
     zhTW: "四風原典",
     pronunciationJa: "しふうげんてん",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Memory of Dust",
@@ -2191,10 +2191,10 @@ export default [
     zhCN: "尘世之锁",
     zhTW: "塵世之鎖",
     pronunciationJa: "うきよのじょう", // TODO Need check
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
     variants: {
-      zhCN: [ "痛苦锁" ],
-      zhTW: [ "痛苦鎖" ],
+      zhCN: ["痛苦锁"],
+      zhTW: ["痛苦鎖"],
     },
   },
   {
@@ -2203,7 +2203,7 @@ export default [
     zhCN: "不灭月华",
     zhTW: "不滅月華",
     pronunciationJa: "ふめつのげっか",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Kagura's Verity",
@@ -2211,11 +2211,11 @@ export default [
     zhCN: "神乐之真意",
     zhTW: "神樂之真意",
     pronunciationJa: "かぐらのしんい",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
     variants: {
-      ja: [ "神楽" ],
-      zhCN: [ "神乐铃" ],
-      zhTW: [ "神樂鈴" ],
+      ja: ["神楽"],
+      zhCN: ["神乐铃"],
+      zhTW: ["神樂鈴"],
     },
   },
   {
@@ -2224,10 +2224,10 @@ export default [
     zhCN: "千夜浮梦",
     zhTW: "千夜浮夢",
     pronunciationJa: "せんやにうかぶゆめ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
     variants: {
-      zhCN: [ "尿壶" ],
-      zhTW: [ "尿壺" ],
+      zhCN: ["尿壶"],
+      zhTW: ["尿壺"],
     },
   },
   {
@@ -2236,7 +2236,7 @@ export default [
     zhCN: "图莱杜拉的回忆",
     zhTW: "圖萊杜拉的回憶",
     pronunciationJa: "トゥライトゥーラのきおく",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Jadefall's Splendor",
@@ -2244,7 +2244,7 @@ export default [
     zhCN: "碧落之珑",
     zhTW: "碧落之瓏",
     // pronunciationJa: "へきらくのろう", // TODO Need Check
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
     pinyins: [{ char: "珑", pron: "long2" }],
     zhuyins: [{ char: "瓏", pron: "ㄌㄨㄥˊ" }],
   },
@@ -2254,7 +2254,7 @@ export default [
     zhCN: "万世流涌大典",
     zhTW: "萬世流湧大典",
     pronunciationJa: "くおんるてんのだいてん", // TODO Need Check
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Cashflow Supervision",
@@ -2262,7 +2262,7 @@ export default [
     zhCN: "金流监督",
     zhTW: "金流監督",
     pronunciationJa: "りるのかんししゃ", // TODO Need Check
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Crane's Echoing Call",
@@ -2270,14 +2270,14 @@ export default [
     zhCN: "鹤鸣余音",
     zhTW: "鶴鳴餘音",
     pronunciationJa: "かくめいのよいん",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Surf's Up",
     ja: "サーフィンタイム",
     zhCN: "冲浪时光",
     zhTW: "衝浪時光",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Sunny Morning Sleep-In",
@@ -2285,14 +2285,14 @@ export default [
     zhCN: "寝正月初晴",
     zhTW: "寢正月初晴",
     pronunciationJa: "ねしょうがつのはつばれ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Vivid Notions",
     ja: "ヴィヴィッド・ハート",
     zhCN: "溢彩心念",
     zhTW: "溢彩心念",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Nightweaver's Looking Glass",
@@ -2300,7 +2300,7 @@ export default [
     zhCN: "纺夜天镜",
     zhTW: "紡夜天鏡",
     pronunciationJa: "よるをつむぐてんきょう",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Reliquary of Truth",
@@ -2308,7 +2308,7 @@ export default [
     zhCN: "真语秘匣",
     zhTW: "真語秘匣",
     pronunciationJa: "しんげんのはこ",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Nocturne's Curtain Call",
@@ -2316,7 +2316,7 @@ export default [
     zhCN: "帷间夜曲",
     zhTW: "帷間夜曲",
     pronunciationJa: "とばりのやきょく",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Angelos' Heptades",
@@ -2324,7 +2324,7 @@ export default [
     zhCN: "尘光七谕",
     zhTW: "塵光七諭",
     pronunciationJa: "ちりとひかりのななつのせいやく",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
   {
     en: "Hymn of the Maelstrom",
@@ -2332,6 +2332,6 @@ export default [
     zhCN: "漩流颂歌",
     zhTW: "漩流頌歌",
     pronunciationJa: "せんりゅうのさんびか",
-    tags: [ "weapon", "catalyst" ],
+    tags: ["weapon", "catalyst"],
   },
 ] as const satisfies SourceWord[];

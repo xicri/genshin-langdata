@@ -7,7 +7,7 @@ export default [
     zhCN: "圣遗物",
     zhTW: "聖遺物",
     pronunciationJa: "せいいぶつ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Flower of Life",
@@ -15,7 +15,7 @@ export default [
     zhCN: "生之花",
     zhTW: "生之花",
     pronunciationJa: "せいのはな",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Plume of Death",
@@ -23,7 +23,7 @@ export default [
     zhCN: "死之羽",
     zhTW: "死之羽",
     pronunciationJa: "しのはね",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Sands of Eon",
@@ -31,7 +31,7 @@ export default [
     zhCN: "时之沙",
     zhTW: "時之沙",
     pronunciationJa: "ときのすな",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Goblet of Eonothem",
@@ -39,7 +39,7 @@ export default [
     zhCN: "空之杯",
     zhTW: "空之杯",
     pronunciationJa: "そらのさかずき",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Circlet of Logos",
@@ -47,7 +47,7 @@ export default [
     zhCN: "理之冠",
     zhTW: "理之冠",
     pronunciationJa: "ことわりのかんむり",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
 
   {
@@ -55,18 +55,18 @@ export default [
     ja: "冒険者",
     zhCN: "冒险家",
     zhTW: "冒險家",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Archaic Petra",
     ja: "悠久の磐岩",
     zhCN: "悠久的磐岩",
     zhTW: "悠久的磐巖",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "悠久" ],
-      zhCN: [ "磐岩套" ],
-      zhTW: [ "磐巖套" ],
+      ja: ["悠久"],
+      zhCN: ["磐岩套"],
+      zhTW: ["磐巖套"],
     },
   },
   {
@@ -75,7 +75,7 @@ export default [
     zhCN: "战狂",
     zhTW: "戰狂",
     pronunciationJa: "きょうせんし",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Blizzard Strayer",
@@ -83,11 +83,11 @@ export default [
     zhCN: "冰风迷途的勇士",
     zhTW: "冰風迷途的勇士",
     pronunciationJa: "ひょうふうをさまようゆうし",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "氷風" ],
-      zhCN: [ "冰套" ],
-      zhTW: [ "冰套" ],
+      ja: ["氷風"],
+      zhCN: ["冰套"],
+      zhTW: ["冰套"],
     },
   },
   {
@@ -96,11 +96,11 @@ export default [
     zhCN: "染血的骑士道",
     zhTW: "染血的騎士道",
     pronunciationJa: "ちぞめのきしどう",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "血染め" ],
-      zhCN: [ "骑士道" ],
-      zhTW: [ "騎士道" ],
+      ja: ["血染め"],
+      zhCN: ["骑士道"],
+      zhTW: ["騎士道"],
     },
   },
   {
@@ -109,7 +109,7 @@ export default [
     zhCN: "勇士之心",
     zhTW: "勇士之心",
     pronunciationJa: "ゆうしのこころ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Crimson Witch of Flames",
@@ -121,12 +121,12 @@ export default [
     notes: "通称「火魔女」。CW と略されることも。",
     notesZh: "通称「炎之魔女」。英文版则简称为「CW」。",
     notesZhTW: "通稱「炎之魔女」。英文版則簡稱為「CW」。",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "火魔女" ],
-      en: [ "CW" ],
-      zhCN: [ "魔女套" ],
-      zhTW: [ "魔女套" ],
+      ja: ["火魔女"],
+      en: ["CW"],
+      zhCN: ["魔女套"],
+      zhTW: ["魔女套"],
     },
   },
   {
@@ -135,7 +135,7 @@ export default [
     zhCN: "深林的记忆",
     zhTW: "深林的記憶",
     pronunciationJa: "しんりんのきおく",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Defender's Will",
@@ -143,7 +143,7 @@ export default [
     zhCN: "守护之心",
     zhTW: "守護之心",
     pronunciationJa: "しゅごのこころ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Desert Pavilion Chronicle",
@@ -151,7 +151,7 @@ export default [
     zhCN: "沙上楼阁史话",
     zhTW: "沙上樓閣史話",
     pronunciationJa: "さじょうのろうかくのしわ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Emblem of Severed Fate",
@@ -159,11 +159,11 @@ export default [
     zhCN: "绝缘之旗印",
     zhTW: "絕緣之旗印",
     pronunciationJa: "ぜつえんのはたじるし",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "絶縁" ],
-      zhCN: [ "绝缘套" ],
-      zhTW: [ "絕緣套" ],
+      ja: ["絶縁"],
+      zhCN: ["绝缘套"],
+      zhTW: ["絕緣套"],
     },
   },
   {
@@ -172,9 +172,9 @@ export default [
     zhCN: "来歆余响",
     zhTW: "來歆餘響",
     pronunciationJa: "らいきんのよきょう", // Source: https://twitter.com/genshin_kanji/status/1504796434021101568
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "来歆" ],
+      ja: ["来歆"],
     },
     pinyins: [{ char: "歆", pron: "xin1" }],
     zhuyins: [{ char: "歆", pron: "ㄒㄧㄣ" }],
@@ -185,14 +185,14 @@ export default [
     zhCN: "流放者",
     zhTW: "流放者",
     pronunciationJa: "ぼうめいしゃ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Flower of Paradise Lost",
     ja: "楽園の絶花",
     zhCN: "乐园遗落之花",
     zhTW: "樂園遺落之花",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Gambler",
@@ -200,7 +200,7 @@ export default [
     zhCN: "赌徒",
     zhTW: "賭徒",
     pronunciationJa: "ばくと",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Gilded Dreams",
@@ -208,7 +208,7 @@ export default [
     zhCN: "饰金之梦",
     zhTW: "飾金之夢",
     pronunciationJa: "きんメッキのゆめ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Gladiator's Finale",
@@ -216,11 +216,11 @@ export default [
     zhCN: "角斗士的终幕礼",
     zhTW: "角鬥士的終幕禮",
     pronunciationJa: "けんとうしのフィナーレ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "剣闘士" ],
-      zhCN: [ "角斗士" ],
-      zhTW: [ "角鬥士" ],
+      ja: ["剣闘士"],
+      zhCN: ["角斗士"],
+      zhTW: ["角鬥士"],
     },
     // Misread word
     pinyins: [{ char: "角", pron: "jue2" }, { char: "斗", pron: "dou4" }, { char: "士", pron: "shi4" }],
@@ -232,10 +232,10 @@ export default [
     zhCN: "黄金剧团",
     zhTW: "黃金劇團",
     pronunciationJa: "おうごんのげきだん",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      zhCN: [ "剧团套" ],
-      zhTW: [ "劇團套" ],
+      zhCN: ["剧团套"],
+      zhTW: ["劇團套"],
     },
   },
   {
@@ -244,11 +244,11 @@ export default [
     zhCN: "沉沦之心",
     zhTW: "沉淪之心",
     pronunciationJa: "ちんりんのこころ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "沈淪" ],
-      zhCN: [ "水套" ],
-      zhTW: [ "水套" ],
+      ja: ["沈淪"],
+      zhCN: ["水套"],
+      zhTW: ["水套"],
     },
   },
   {
@@ -258,11 +258,11 @@ export default [
     zhTW: "華館夢醒形骸記",
     // source: https://mobile.twitter.com/_GEN_K_/status/1460757357953052674
     pronunciationJa: "かかんむせいけいがいき",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "華館" ],
-      zhCN: [ "华馆套" ],
-      zhTW: [ "華館套" ],
+      ja: ["華館"],
+      zhCN: ["华馆套"],
+      zhTW: ["華館套"],
     },
   },
   {
@@ -271,7 +271,7 @@ export default [
     zhCN: "教官",
     zhTW: "教官",
     pronunciationJa: "きょうかん",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Lavawalker",
@@ -279,7 +279,7 @@ export default [
     zhCN: "渡过烈火的贤人",
     zhTW: "渡過烈火的賢人",
     pronunciationJa: "れっかをわたるけんじゃ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Lucky Dog",
@@ -287,7 +287,7 @@ export default [
     zhCN: "幸运儿",
     zhTW: "幸運兒",
     pronunciationJa: "こううん",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Maiden Beloved",
@@ -295,11 +295,11 @@ export default [
     zhCN: "被怜爱的少女",
     zhTW: "被憐愛的少女",
     pronunciationJa: "あいされるしょうじょ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "愛され" ],
-      zhCN: [ "少女套" ],
-      zhTW: [ "少女套" ],
+      ja: ["愛され"],
+      zhCN: ["少女套"],
+      zhTW: ["少女套"],
     },
   },
   {
@@ -307,13 +307,13 @@ export default [
     ja: "ファントムハンター",
     zhCN: "逐影猎人",
     zhTW: "逐影獵人",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     notes: "英語版にある \"Marechaussee\" は「マレショーセ・ファントム」の「マレショーセ」に同じ",
     notesZh: "英文名中的「Marechaussee」与「逐影庭」（Marechaussee Phantom）中的「Marechaussee」相同。",
     notesZhTW: "英文名中的「Marechaussee」與「逐影庭」（Marechaussee Phantom）中的「Marechaussee」相同。",
     variants: {
-      zhCN: [ "逐影套", "猎人套" ],
-      zhTW: [ "逐影套", "獵人套" ],
+      zhCN: ["逐影套", "猎人套"],
+      zhTW: ["逐影套", "獵人套"],
     },
   },
   {
@@ -322,7 +322,7 @@ export default [
     zhCN: "武人",
     zhTW: "武人",
     pronunciationJa: "ぶじん",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Noblesse Oblige",
@@ -330,11 +330,11 @@ export default [
     zhCN: "昔日宗室之仪",
     zhTW: "昔日宗室之儀",
     pronunciationJa: "きゅうきぞくのしつけ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "旧貴族" ],
-      zhCN: [ "宗室套" ],
-      zhTW: [ "宗室套" ],
+      ja: ["旧貴族"],
+      zhCN: ["宗室套"],
+      zhTW: ["宗室套"],
     },
   },
   {
@@ -343,7 +343,7 @@ export default [
     zhCN: "水仙之梦",
     zhTW: "水仙之夢",
     pronunciationJa: "すいせんのゆめ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Ocean-Hued Clam",
@@ -352,11 +352,11 @@ export default [
     zhTW: "海染硨磲",
     // source: https://mobile.twitter.com/_GEN_K_/status/1460757357953052674
     pronunciationJa: "うみぞめしゃこ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "海染" ],
-      zhCN: [ "海染套" ],
-      zhTW: [ "海染套" ],
+      ja: ["海染"],
+      zhCN: ["海染套"],
+      zhTW: ["海染套"],
     },
     pinyins: [{ char: "砗", pron: "che1" }, { char: "磲", pron: "qu2" }],
     zhuyins: [{ char: "硨", pron: "ㄔㄜ" }, { char: "磲", pron: "ㄑㄩ" }],
@@ -367,11 +367,11 @@ export default [
     zhCN: "苍白之火",
     zhTW: "蒼白之火",
     pronunciationJa: "そうはくのほのお",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "蒼白" ],
-      zhCN: [ "苍白套" ],
-      zhTW: [ "蒼白套" ],
+      ja: ["蒼白"],
+      zhCN: ["苍白套"],
+      zhTW: ["蒼白套"],
     },
   },
 
@@ -381,7 +381,7 @@ export default [
     zhCN: "祭水之人",
     zhTW: "祭水之人",
     pronunciationJa: "みずまつりのひと",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Prayers for Illumination",
@@ -389,7 +389,7 @@ export default [
     zhCN: "祭火之人",
     zhTW: "祭火之人",
     pronunciationJa: "ひまつりのひと",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Tiara of Flame",
@@ -401,7 +401,7 @@ export default [
     notes: "聖遺物セット「火祭りの人」(Prayers for Illumination) の1つ",
     notesZh: "圣遗物套装「祭火之人」之一。",
     notesZhTW: "聖遺物套裝「祭火之人」之一。",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Prayers to Springtime",
@@ -409,7 +409,7 @@ export default [
     zhCN: "祭冰之人",
     zhTW: "祭冰之人",
     pronunciationJa: "こおりまつりのひと",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Tiara of Frost",
@@ -421,7 +421,7 @@ export default [
     notes: "聖遺物セット「氷祭りの人」(Prayers for Springtime) の1つ",
     notesZh: "圣遗物套装「祭冰之人」之一。",
     notesZhTW: "聖遺物套裝「祭冰之人」之一。",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Prayers for Wisdom",
@@ -429,7 +429,7 @@ export default [
     zhCN: "祭雷之人",
     zhTW: "祭雷之人",
     pronunciationJa: "かみなりまつりのひと",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Tiara of Thunder",
@@ -441,7 +441,7 @@ export default [
     notes: "聖遺物セット「雷祭りの人」(Prayers for Wisdom) の1つ",
     notesZh: "圣遗物套装「祭雷之人」之一。",
     notesZhTW: "聖遺物套裝「祭雷之人」之一。",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Resolution of Sojourner",
@@ -449,7 +449,7 @@ export default [
     zhCN: "行者之心",
     zhTW: "行者之心",
     pronunciationJa: "たびびとのこころ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Retracing Bolide",
@@ -457,9 +457,9 @@ export default [
     zhCN: "逆飞的流星",
     zhTW: "逆飛的流星",
     pronunciationJa: "さかとびのりゅうせい",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "逆飛び" ],
+      ja: ["逆飛び"],
     },
   },
   {
@@ -468,7 +468,7 @@ export default [
     zhCN: "学士",
     zhTW: "學士",
     pronunciationJa: "がくしゃ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Shimenawa's Reminiscence",
@@ -476,11 +476,11 @@ export default [
     zhCN: "追忆之注连",
     zhTW: "追憶之注連",
     pronunciationJa: "ついおくのしめなわ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "しめ縄" ],
-      zhCN: [ "追忆套" ],
-      zhTW: [ "追憶套" ],
+      ja: ["しめ縄"],
+      zhCN: ["追忆套"],
+      zhTW: ["追憶套"],
     },
   },
   {
@@ -489,11 +489,11 @@ export default [
     zhCN: "千岩牢固",
     zhTW: "千巖牢固",
     pronunciationJa: "せんがんろうこ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "千岩" ],
-      zhCN: [ "千岩套" ],
-      zhTW: [ "千岩套" ],
+      ja: ["千岩"],
+      zhCN: ["千岩套"],
+      zhTW: ["千岩套"],
     },
   },
   {
@@ -502,11 +502,11 @@ export default [
     zhCN: "如雷的盛怒",
     zhTW: "如雷的盛怒",
     pronunciationJa: "かみなりのようないかり",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "雷怒" ],
-      zhCN: [ "如雷套" ],
-      zhTW: [ "如雷套" ],
+      ja: ["雷怒"],
+      zhCN: ["如雷套"],
+      zhTW: ["如雷套"],
     },
   },
   {
@@ -515,10 +515,10 @@ export default [
     zhCN: "平息鸣雷的尊者",
     zhTW: "平息鳴雷的尊者",
     pronunciationJa: "かみなりをしずめるそんじゃ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      zhCN: [ "平雷套" ],
-      zhTW: [ "平雷套" ],
+      zhCN: ["平雷套"],
+      zhTW: ["平雷套"],
     },
   },
   {
@@ -527,7 +527,7 @@ export default [
     zhCN: "奇迹",
     zhTW: "奇蹟",
     pronunciationJa: "きせき",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Traveling Doctor",
@@ -535,7 +535,7 @@ export default [
     zhCN: "游医",
     zhTW: "遊醫",
     pronunciationJa: "いしゃ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Vermillion Hereafter",
@@ -543,11 +543,11 @@ export default [
     zhCN: "辰砂往生录",
     zhTW: "辰砂往生錄",
     pronunciationJa: "しんしゃおうじょうろく", // Source: https://twitter.com/genshin_kanji/status/1504796434021101568
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "辰砂" ],
-      zhCN: [ "辰砂套" ],
-      zhTW: [ "辰砂套" ],
+      ja: ["辰砂"],
+      zhCN: ["辰砂套"],
+      zhTW: ["辰砂套"],
     },
   },
   {
@@ -556,12 +556,12 @@ export default [
     zhCN: "翠绿之影",
     zhTW: "翠綠之影",
     pronunciationJa: "すいりょくのかげ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "翠緑" ],
-      en: [ "VV" ],
-      zhCN: [ "风套" ],
-      zhTW: [ "風套" ],
+      ja: ["翠緑"],
+      en: ["VV"],
+      zhCN: ["风套"],
+      zhTW: ["風套"],
     },
   },
   {
@@ -570,7 +570,7 @@ export default [
     zhCN: "花海甘露之光",
     zhTW: "花海甘露之光",
     // pronunciationJa: "かかいかんろのひかり", // TODO Need Check
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Wanderer's Troupe",
@@ -578,11 +578,11 @@ export default [
     zhCN: "流浪大地的乐团",
     zhTW: "流浪大地的樂團",
     pronunciationJa: "だいちをるろうするがくだん",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "楽団" ],
-      zhCN: [ "乐团套" ],
-      zhTW: [ "樂團套" ],
+      ja: ["楽団"],
+      zhCN: ["乐团套"],
+      zhTW: ["樂團套"],
     },
   },
   {
@@ -591,7 +591,7 @@ export default [
     zhCN: "昔时之歌",
     zhTW: "昔時之歌",
     pronunciationJa: "ありしひのうた",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Nighttime Whispers in the Echoing Woods",
@@ -599,9 +599,9 @@ export default [
     zhCN: "回声之林夜话",
     zhTW: "回聲之林夜話",
     pronunciationJa: "ざんきょうのもりでささやかれるよばなし",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "残響", "夜話" ],
+      ja: ["残響", "夜話"],
     },
   },
   {
@@ -613,7 +613,7 @@ export default [
     notes: "諧律は中国語で調和・ハーモニーを意味する言葉。日本では戦前に使われていた旧語",
     notesZh: "「谐律」在汉语中表示调和、和谐。",
     notesZhTW: "「諧律」在漢語中表示調和、和諧。",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Unfinished Reverie",
@@ -621,9 +621,9 @@ export default [
     zhCN: "未竟的遐思",
     zhTW: "未竟的遐思",
     pronunciationJa: "とげられなかったおもい",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "遂想" , "とげおも" ],
+      ja: ["遂想", "とげおも"],
     },
   },
   {
@@ -632,7 +632,7 @@ export default [
     zhCN: "黑曜秘典",
     zhTW: "黑曜秘典",
     pronunciationJa: "こくようのひてん",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Scroll of the Hero of Cinder City",
@@ -640,9 +640,9 @@ export default [
     zhCN: "烬城勇者绘卷",
     zhTW: "燼城勇者繪卷",
     pronunciationJa: "かいじんのみやこにたつえいゆうのえまき",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "灰燼", "絵巻" ],
+      ja: ["灰燼", "絵巻"],
     },
   },
   {
@@ -651,7 +651,7 @@ export default [
     zhCN: "长夜之誓",
     zhTW: "長夜之誓",
     pronunciationJa: "ながきよるのちかい",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Finale of the Deep Galleries",
@@ -659,9 +659,9 @@ export default [
     zhCN: "深廊终曲",
     zhTW: "深廊終曲",
     pronunciationJa: "しんろうのしゅうきょく",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "深廊" , "終曲" ],
+      ja: ["深廊", "終曲"],
     },
   },
   {
@@ -670,9 +670,9 @@ export default [
     zhCN: "纺月的夜歌",
     zhTW: "紡月的夜歌",
     pronunciationJa: "つきをつむぐよるのうた",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
     variants: {
-      ja: [ "月紡" , "つきつむぎ" ],
+      ja: ["月紡", "つきつむぎ"],
     },
   },
   {
@@ -681,7 +681,7 @@ export default [
     zhCN: "穹境示现之夜",
     zhTW: "穹境示現之夜",
     pronunciationJa: "てんきゅうのけんげんせしよる",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "A Day Carved From Rising Winds",
@@ -689,7 +689,7 @@ export default [
     zhCN: "风起之日",
     zhTW: "風起之日",
     pronunciationJa: "たびだちのひ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Aubade of Morningstar and Moon",
@@ -697,7 +697,7 @@ export default [
     zhCN: "晨星与月的晓歌",
     zhTW: "晨星與月的曉歌",
     pronunciationJa: "あかつきのほしとつきのうた",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Celestial Gift",
@@ -705,7 +705,7 @@ export default [
     zhCN: "天之美赐",
     zhTW: "天之美賜",
     pronunciationJa: "てんからのおくりもの",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Disenchantment in Deep Shadow",
@@ -713,7 +713,7 @@ export default [
     zhCN: "影中沉凝的幻灭",
     zhTW: "影中沉凝的幻滅",
     pronunciationJa: "かげにしずむまぼろし",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Scarlet Proof",
@@ -721,7 +721,7 @@ export default [
     zhCN: "血红之证",
     zhTW: "血紅之證",
     pronunciationJa: "こうけつのあかし",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
   {
     en: "Heart of the Furnace",
@@ -729,6 +729,6 @@ export default [
     zhCN: "炉火融炼之心",
     zhTW: "爐火融煉之心",
     pronunciationJa: "ろえんようれんのこころ",
-    tags: [ "artifact" ],
+    tags: ["artifact"],
   },
 ] as const satisfies SourceWord[];

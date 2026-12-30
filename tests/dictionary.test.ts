@@ -21,27 +21,27 @@ test("addUpdateAt() adds updatedAt properly", async () => {
     {
       en: "Amber",
       ja: "アンバー",
-      tags: [ "mondstadt", "character-main" ],
+      tags: ["mondstadt", "character-main"],
       id: "amber",
     },
     {
       en: "Outrider",
       ja: "偵察騎士",
       pronunciationJa: "ていさつきし",
-      tags: [ "mondstadt", "title" ],
+      tags: ["mondstadt", "title"],
       id: "outrider",
     },
     {
       en: "Baron Bunny",
       ja: "ウサギ伯爵",
       pronunciationJa: "ウサギはくしゃく",
-      tags: [ "mondstadt" ],
+      tags: ["mondstadt"],
       id: "baron-bunny",
     },
     {
       en: "Orobaxi",
       ja: "オロバシ",
-      tags: [ "inazuma", "character-sub" ],
+      tags: ["inazuma", "character-sub"],
       notes: "v2.0では Orobashi と表記されていたが、v2.1で Orobaxi に変更されたようである。しかし Orobashi のまま変更されていないままの箇所が多数ある。「オロバシノミコト」はそのまま \"Orobashi no Mikoto\" (※未変更) と表記される。",
       id: "orobaxi",
     },
@@ -56,7 +56,7 @@ test("addUpdateAt() adds updatedAt properly", async () => {
     {
       en: "Amber",
       ja: "アンバー",
-      tags: [ "mondstadt", "character-main" ],
+      tags: ["mondstadt", "character-main"],
       id: "amber",
       createdAt: "2022-01-01",
       updatedAt: "2022-01-01",
@@ -65,7 +65,7 @@ test("addUpdateAt() adds updatedAt properly", async () => {
       en: "Outrider",
       ja: "偵察騎士",
       pronunciationJa: "ていさつきし",
-      tags: [ "mondstadt", "title" ],
+      tags: ["mondstadt", "title"],
       notes: "アンバーの西風騎士団における役職", // UPDATED
       id: "outrider",
       createdAt: "2022-01-01",
@@ -75,7 +75,7 @@ test("addUpdateAt() adds updatedAt properly", async () => {
       en: "Baron Bunny",
       ja: "ウサギ伯爵",
       pronunciationJa: "ウサギはくしゃく",
-      tags: [ "mondstadt" ],
+      tags: ["mondstadt"],
       id: "baron-bunny",
       // no createdAt & updatedAt
     },
@@ -101,11 +101,11 @@ test("addUpdateAt() adds updatedAt properly", async () => {
   const jsonStr = await readFile(resolve(distDir, "words.json"), { encoding: "utf-8" });
   const wordsResults = JSON.parse(jsonStr) as Word[];
 
-  const amber = wordsResults.find(word => word.en === "Amber");
-  const outrider = wordsResults.find(word => word.en === "Outrider");
-  const baronBunny = wordsResults.find(word => word.en === "Baron Bunny");
-  const orobaxi = wordsResults.find(word => word.en === "Orobaxi");
-  const newWord = wordsResults.find(word => word.en === "New Word");
+  const amber = wordsResults.find((word) => word.en === "Amber");
+  const outrider = wordsResults.find((word) => word.en === "Outrider");
+  const baronBunny = wordsResults.find((word) => word.en === "Baron Bunny");
+  const orobaxi = wordsResults.find((word) => word.en === "Orobaxi");
+  const newWord = wordsResults.find((word) => word.en === "New Word");
 
   const today = DateTime.now().toISODate();
 
@@ -129,7 +129,7 @@ test("Pinyin's tone numbers are converted properly", async () => {
       zhCN: "天云峠",
       pronunciationJa: "あまくもとうげ",
       pinyins: [{ char: "峠", pron: "qia3" }],
-      tags: [ "inazuma", "location" ],
+      tags: ["inazuma", "location"],
     },
   ] as const;
   const wordsProd: Word[] = [
@@ -140,7 +140,7 @@ test("Pinyin's tone numbers are converted properly", async () => {
       zhCN: "天云峠",
       pronunciationJa: "あまくもとうげ",
       pinyins: [{ char: "峠", pron: "qiǎ" }],
-      tags: [ "inazuma", "location" ],
+      tags: ["inazuma", "location"],
       createdAt: "2022-01-01",
       updatedAt: "2023-04-19",
     },
@@ -152,7 +152,7 @@ test("Pinyin's tone numbers are converted properly", async () => {
   await dic.buildJSON(distDir);
 
   const jsonStr = await readFile(resolve(distDir, "words.json"), { encoding: "utf-8" });
-  const [ amakumoPeak ] = JSON.parse(jsonStr);
+  const [amakumoPeak] = JSON.parse(jsonStr);
 
   expect(amakumoPeak.pinyins[0].pron).toBe("qiǎ");
 });

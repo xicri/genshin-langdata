@@ -10,7 +10,7 @@ export default [
     zhCN: "磐陀裂生之花",
     zhTW: "磐陀裂生之花",
     notes: "聖遺物セット「悠久の磐岩」(Archaic Petra) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Feather of Jagged Peaks",
@@ -18,7 +18,7 @@ export default [
     zhCN: "嵯峨群峰之翼",
     zhTW: "嵯峨群峰之翼",
     notes: "聖遺物セット「悠久の磐岩」(Archaic Petra) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
     pinyins: [{ char: "嵯", pron: "cuo2" }, { char: "峨", pron: "e2" }],
     zhuyins: [{ char: "嵯", pron: "ㄘㄨㄛˊ" }, { char: "峨", pron: "ㄜˊ" }],
   },
@@ -28,7 +28,7 @@ export default [
     zhCN: "星罗圭璧之晷",
     zhTW: "星羅圭璧之晷",
     notes: "聖遺物セット「悠久の磐岩」(Archaic Petra) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
     pinyins: [{ char: "晷", pron: "gui3" }],
     zhuyins: [{ char: "晷", pron: "ㄍㄨㄟˇ" }],
   },
@@ -38,7 +38,7 @@ export default [
     zhCN: "巉岩琢塑之樽",
     zhTW: "巉巖琢塑之樽",
     notes: "聖遺物セット「悠久の磐岩」(Archaic Petra) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
     pinyins: [{ char: "巉", pron: "chan2" }],
     zhuyins: [{ char: "巉", pron: "ㄔㄢˊ" }],
   },
@@ -48,7 +48,7 @@ export default [
     zhCN: "不动玄石之相",
     zhTW: "不動玄石之相",
     notes: "聖遺物セット「悠久の磐岩」(Archaic Petra) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -58,7 +58,7 @@ export default [
     zhTW: "戰狂的薔薇",
     pronunciationJa: "きょうせんしのばら",
     notes: "聖遺物セット「狂戦士」(Berserker) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Berserker's Indigo Feather",
@@ -67,7 +67,7 @@ export default [
     zhTW: "戰狂的翎羽",
     pronunciationJa: "きょうせんしのはね",
     notes: "聖遺物セット「狂戦士」(Berserker) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Berserker's Bone Goblet",
@@ -76,7 +76,7 @@ export default [
     zhTW: "戰狂的骨杯",
     pronunciationJa: "きょうせんしのコップ",
     notes: "聖遺物セット「狂戦士」(Berserker) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Berserker's Battle Mask",
@@ -85,7 +85,7 @@ export default [
     zhTW: "戰狂的鬼面",
     pronunciationJa: "きょうせんしのかめん",
     notes: "聖遺物セット「狂戦士」(Berserker) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Berserker's Timepiece",
@@ -94,7 +94,7 @@ export default [
     zhTW: "戰狂的時計",
     pronunciationJa: "きょうせんしのとけい",
     notes: "聖遺物セット「狂戦士」(Berserker) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -104,7 +104,7 @@ export default [
     zhTW: "歷經風雪的思念",
     pronunciationJa: "ふぶきのなかのおもい",
     notes: "聖遺物セット「氷風を彷徨う勇士」(Blizzard Strayer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Icebreaker's Resolve",
@@ -113,7 +113,7 @@ export default [
     zhTW: "摧冰而行的執望",
     pronunciationJa: "こおりをくだくしゅうねん",
     notes: "聖遺物セット「氷風を彷徨う勇士」(Blizzard Strayer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Frozen Homeland's Demise",
@@ -122,7 +122,7 @@ export default [
     zhTW: "冰雪故園的終期",
     pronunciationJa: "ゆきおおうこきょうのさいご",
     notes: "聖遺物セット「氷風を彷徨う勇士」(Blizzard Strayer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Frost-Weaved Dignity",
@@ -131,7 +131,7 @@ export default [
     zhTW: "遍結寒霜的傲骨",
     pronunciationJa: "しもをまとったきこつ",
     notes: "聖遺物セット「氷風を彷徨う勇士」(Blizzard Strayer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Broken Rime's Echo",
@@ -140,7 +140,7 @@ export default [
     zhTW: "破冰踏雪的迴音",
     pronunciationJa: "ひょうせつをふむおと",
     notes: "聖遺物セット「氷風を彷徨う勇士」(Blizzard Strayer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -150,7 +150,7 @@ export default [
     zhTW: "染血的鐵之心",
     pronunciationJa: "ちぞめのてつのこころ",
     notes: "聖遺物セット「血染めの騎士道」(Bloodstained Flower of Iron) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Bloodstained Black Plume",
@@ -159,7 +159,7 @@ export default [
     zhTW: "染血的黑之羽",
     pronunciationJa: "ちぞめのくろはね",
     notes: "聖遺物セット「血染めの騎士道」(Bloodstained Flower of Iron) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Bloodstained Final Hour",
@@ -168,7 +168,7 @@ export default [
     zhTW: "騎士染血之時",
     pronunciationJa: "きしがちにそめたとき",
     notes: "聖遺物セット「血染めの騎士道」(Bloodstained Flower of Iron) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Bloodstained Chevalier's Goblet",
@@ -177,7 +177,7 @@ export default [
     zhTW: "染血的騎士之杯",
     pronunciationJa: "ちぞめのきしのコップ",
     notes: "聖遺物セット「血染めの騎士道」(Bloodstained Flower of Iron) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Bloodstained Iron Mask",
@@ -186,7 +186,7 @@ export default [
     zhTW: "染血的鐵假面",
     pronunciationJa: "ちぞめのてつかめん",
     notes: "聖遺物セット「血染めの騎士道」(Bloodstained Flower of Iron) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -196,7 +196,7 @@ export default [
     zhTW: "勇士的期許",
     pronunciationJa: "ゆうしのきたい",
     notes: "聖遺物セット「勇士の心」(Brave Heart) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Medal of the Brave",
@@ -205,7 +205,7 @@ export default [
     zhTW: "勇士的勳章",
     pronunciationJa: "ゆうしのくんしょう",
     notes: "聖遺物セット「勇士の心」(Brave Heart) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Crown of the Brave",
@@ -214,7 +214,7 @@ export default [
     zhTW: "勇士的冠冕",
     pronunciationJa: "ゆうしのかんむり",
     notes: "聖遺物セット「勇士の心」(Brave Heart) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Outset of the Brave",
@@ -223,7 +223,7 @@ export default [
     zhTW: "勇士的壯行",
     pronunciationJa: "ゆうしのそうこう",
     notes: "聖遺物セット「勇士の心」(Brave Heart) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -233,7 +233,7 @@ export default [
     zhTW: "魔女的炎之花",
     pronunciationJa: "まじょのほのおのはな",
     notes: "聖遺物セット「燃え盛る炎の魔女」(Crimson Witch of Flames、通称「火魔女」) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Witch's Ever-Burning Plume",
@@ -242,7 +242,7 @@ export default [
     zhTW: "魔女常燃之羽",
     pronunciationJa: "まじょのほのおのはね",
     notes: "聖遺物セット「燃え盛る炎の魔女」(Crimson Witch of Flames、通称「火魔女」) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Witch's End Time",
@@ -251,7 +251,7 @@ export default [
     zhTW: "魔女破滅之時",
     pronunciationJa: "まじょのはめつのとき",
     notes: "聖遺物セット「燃え盛る炎の魔女」(Crimson Witch of Flames、通称「火魔女」) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Witch's Heart Flames",
@@ -260,7 +260,7 @@ export default [
     zhTW: "魔女的心之火",
     pronunciationJa: "まじょのこころのほのお",
     notes: "聖遺物セット「燃え盛る炎の魔女」(Crimson Witch of Flames、通称「火魔女」) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Witch's Scorching Hat",
@@ -269,7 +269,7 @@ export default [
     zhTW: "焦灼的魔女帽子",
     pronunciationJa: "こげたまじょのぼうし",
     notes: "聖遺物セット「燃え盛る炎の魔女」(Crimson Witch of Flames、通称「火魔女」) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -278,7 +278,7 @@ export default [
     zhCN: "切落之羽",
     zhTW: "切落之羽",
     notes: "聖遺物セット「絶縁の旗印」(Emblem of Severed Fate) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Storm Cage",
@@ -287,7 +287,7 @@ export default [
     zhTW: "雷雲之籠",
     pronunciationJa: "らいうんのいんろう",
     notes: "聖遺物セット「絶縁の旗印」(Emblem of Severed Fate) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Scarlet Vessel",
@@ -295,7 +295,7 @@ export default [
     zhCN: "绯花之壶",
     zhTW: "緋花之壺",
     notes: "聖遺物セット「絶縁の旗印」(Emblem of Severed Fate) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -305,7 +305,7 @@ export default [
     zhTW: "流放者之花",
     pronunciationJa: "ぼうめいしゃのはな",
     notes: "聖遺物セット「亡命者」(The Exile) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Exile's Feather",
@@ -314,7 +314,7 @@ export default [
     zhTW: "流放者之羽",
     pronunciationJa: "ぼうめいしゃのはね",
     notes: "聖遺物セット「亡命者」(The Exile) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Exile's Goblet",
@@ -323,7 +323,7 @@ export default [
     zhTW: "流放者之杯",
     pronunciationJa: "ぼうめいしゃのコップ",
     notes: "聖遺物セット「亡命者」(The Exile) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Exile's Circlet",
@@ -332,7 +332,7 @@ export default [
     zhTW: "流放者頭冠",
     pronunciationJa: "ぼうめいしゃのかんむり",
     notes: "聖遺物セット「亡命者」(The Exile) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Exile's Pocket Watch",
@@ -341,7 +341,7 @@ export default [
     zhTW: "流放者懷錶",
     pronunciationJa: "ぼうめいしゃのかいちゅうどけい",
     notes: "聖遺物セット「亡命者」(The Exile) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -351,7 +351,7 @@ export default [
     zhTW: "角鬥士的留戀",
     pronunciationJa: "けんとうしのみれん",
     notes: "聖遺物セット「剣闘士のフィナーレ」(Gladiator's Finale) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Gladiator's Destiny",
@@ -360,7 +360,7 @@ export default [
     zhTW: "角鬥士的歸宿",
     pronunciationJa: "けんとうしのきちゃく",
     notes: "聖遺物セット「剣闘士のフィナーレ」(Gladiator's Finale) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Gladiator's Longing",
@@ -369,7 +369,7 @@ export default [
     zhTW: "角鬥士的希冀",
     pronunciationJa: "けんとうしのきぼう",
     notes: "聖遺物セット「剣闘士のフィナーレ」(Gladiator's Finale) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Gladiator's Intoxication",
@@ -378,7 +378,7 @@ export default [
     zhTW: "角鬥士的酣醉",
     pronunciationJa: "けんとうしのめいてい",
     notes: "聖遺物セット「剣闘士のフィナーレ」(Gladiator's Finale) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Gladiator's Triumphus",
@@ -387,7 +387,7 @@ export default [
     zhTW: "角鬥士的凱旋",
     pronunciationJa: "けんとうしのがいせん",
     notes: "聖遺物セット「剣闘士のフィナーレ」(Gladiator's Finale) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -397,7 +397,7 @@ export default [
     zhTW: "飾金胸花",
     pronunciationJa: "きんメッキのコサージュ",
     notes: "聖遺物セット「沈淪の心」(Heart of Depth) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Gust of Nostalgia",
@@ -406,7 +406,7 @@ export default [
     zhTW: "追憶之風",
     pronunciationJa: "ついおくのかぜ",
     notes: "聖遺物セット「沈淪の心」(Heart of Depth) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Copper Compass",
@@ -415,7 +415,7 @@ export default [
     zhTW: "堅銅羅盤",
     pronunciationJa: "かたいどうのコンパス",
     notes: "聖遺物セット「沈淪の心」(Heart of Depth) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Goblet of Thundering Deep",
@@ -424,7 +424,7 @@ export default [
     zhTW: "沉波之盞",
     pronunciationJa: "ふちんのさかずき",
     notes: "聖遺物セット「沈淪の心」(Heart of Depth) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Wine-Stained Tricorne",
@@ -433,7 +433,7 @@ export default [
     zhTW: "酒漬船帽",
     pronunciationJa: "さけにつけたぼうし",
     notes: "聖遺物セット「沈淪の心」(Heart of Depth) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -443,7 +443,7 @@ export default [
     zhTW: "教官的羽飾",
     pronunciationJa: "きょうかんのはねかざり",
     notes: "聖遺物セット「教官」(Instructor) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Instructor's Pocket Watch",
@@ -452,7 +452,7 @@ export default [
     zhTW: "教官的懷錶",
     pronunciationJa: "きょうかんのかいちゅうどけい",
     notes: "聖遺物セット「教官」(Instructor) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Instructor's Brooch",
@@ -461,7 +461,7 @@ export default [
     zhTW: "教官的胸花",
     pronunciationJa: "きょうかんのはなかざり",
     notes: "聖遺物セット「教官」(Instructor) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Instructor's Cap",
@@ -470,7 +470,7 @@ export default [
     zhTW: "教官的帽子",
     pronunciationJa: "きょうかんのぼうし",
     notes: "聖遺物セット「教官」(Instructor) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Instructor's Tea Cup",
@@ -479,7 +479,7 @@ export default [
     zhTW: "教官的茶杯",
     pronunciationJa: "きょうかんのティーカップ",
     notes: "聖遺物セット「教官」(Instructor) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -489,7 +489,7 @@ export default [
     zhTW: "渡火者的決絕",
     pronunciationJa: "ひわたりのけんじつ",
     notes: "聖遺物セット「烈火を渡る賢者」(Lavawalker) の1つ、および世界任務「最後のテノチズトク人」で淵上から貰った花",
-    tags: [ "artifact-piece", "item" ],
+    tags: ["artifact-piece", "item"],
   },
   {
     en: "Lavawalker's Salvation",
@@ -498,7 +498,7 @@ export default [
     zhTW: "渡火者的解脫",
     pronunciationJa: "ひわたりのかいほう",
     notes: "聖遺物セット「烈火を渡る賢者」(Lavawalker) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Lavawalker's Torment",
@@ -507,7 +507,7 @@ export default [
     zhTW: "渡火者的煎熬",
     pronunciationJa: "ひわたりのくるしみ",
     notes: "聖遺物セット「烈火を渡る賢者」(Lavawalker) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Lavawalker's Epiphany",
@@ -516,7 +516,7 @@ export default [
     zhTW: "渡火者的醒悟",
     pronunciationJa: "ひわたりのさとり",
     notes: "聖遺物セット「烈火を渡る賢者」(Lavawalker) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Lavawalker's Wisdom",
@@ -525,7 +525,7 @@ export default [
     zhTW: "渡火者的智慧",
     pronunciationJa: "ひわたりのちえ",
     notes: "聖遺物セット「烈火を渡る賢者」(Lavawalker) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -535,7 +535,7 @@ export default [
     zhTW: "遠方的少女之心",
     pronunciationJa: "かなたにあるしょうじょのこころ",
     notes: "聖遺物セット「愛される少女」(Maiden Beloved) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Maiden's Heart-stricken Infatuation",
@@ -544,7 +544,7 @@ export default [
     zhTW: "少女飄搖的思念",
     pronunciationJa: "しょうじょのゆらぐおもい",
     notes: "聖遺物セット「愛される少女」(Maiden Beloved) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Maiden's Passing Youth",
@@ -553,7 +553,7 @@ export default [
     zhTW: "少女苦短的良辰",
     pronunciationJa: "しょうじょのみじかいかねん",
     notes: "聖遺物セット「愛される少女」(Maiden Beloved) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Maiden's Fleeting Leisure",
@@ -562,7 +562,7 @@ export default [
     zhTW: "少女片刻的閒暇",
     pronunciationJa: "しょうじょのしばらくいきぬき",
     notes: "聖遺物セット「愛される少女」(Maiden Beloved) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Maiden's Fading Beauty",
@@ -571,7 +571,7 @@ export default [
     zhTW: "少女易逝的芳顏",
     pronunciationJa: "しょうじょのはかなきかお",
     notes: "聖遺物セット「愛される少女」(Maiden Beloved) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -581,7 +581,7 @@ export default [
     zhTW: "武人的羽飾",
     pronunciationJa: "ぶじんのはねかざり",
     notes: "聖遺物セット「武人」(Martial Artist) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Martial Artist's Wine Cup",
@@ -590,7 +590,7 @@ export default [
     zhTW: "武人的酒杯",
     pronunciationJa: "ぶじんのしゅき",
     notes: "聖遺物セット「武人」(Martial Artist) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -600,7 +600,7 @@ export default [
     zhTW: "宗室之花",
     pronunciationJa: "きゅうきぞくのはな",
     notes: "聖遺物セット「旧貴族のしつけ」(Noblesse Oblige) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Royal Plume",
@@ -609,7 +609,7 @@ export default [
     zhTW: "宗室之翎",
     pronunciationJa: "きゅうきぞくのはね",
     notes: "聖遺物セット「旧貴族のしつけ」(Noblesse Oblige) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Royal Pocket Watch",
@@ -618,7 +618,7 @@ export default [
     zhTW: "宗室時計",
     pronunciationJa: "きゅうきぞくのとけい",
     notes: "聖遺物セット「旧貴族のしつけ」(Noblesse Oblige) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Royal Silver Urn",
@@ -627,7 +627,7 @@ export default [
     zhTW: "宗室銀甕",
     pronunciationJa: "きゅうきぞくのぎんびん",
     notes: "聖遺物セット「旧貴族のしつけ」(Noblesse Oblige) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Royal Masque",
@@ -636,7 +636,7 @@ export default [
     zhTW: "宗室面具",
     pronunciationJa: "きゅうきぞくのかめん",
     notes: "聖遺物セット「旧貴族のしつけ」(Noblesse Oblige) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -646,7 +646,7 @@ export default [
     zhTW: "無垢之花",
     pronunciationJa: "むくのはな",
     notes: "聖遺物セット「蒼白の炎」(Pale Flame) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Wise Doctor's Pinion",
@@ -655,7 +655,7 @@ export default [
     zhTW: "賢醫之羽",
     pronunciationJa: "りょういのはね",
     notes: "聖遺物セット「蒼白の炎」(Pale Flame) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Moment of Cessation",
@@ -664,7 +664,7 @@ export default [
     zhTW: "停擺之刻",
     pronunciationJa: "ていとんのとき",
     notes: "聖遺物セット「蒼白の炎」(Pale Flame) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Surpassing Cup",
@@ -673,7 +673,7 @@ export default [
     zhTW: "超越之盞",
     pronunciationJa: "ちょうえつのさかずき",
     notes: "聖遺物セット「蒼白の炎」(Pale Flame) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Mocking Mask",
@@ -682,7 +682,7 @@ export default [
     zhTW: "嗤笑之面",
     pronunciationJa: "ししょうのめん",
     notes: "聖遺物セット「蒼白の炎」(Pale Flame) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -692,7 +692,7 @@ export default [
     zhTW: "夏祭之花",
     pronunciationJa: "なつまつりのはな",
     notes: "聖遺物セット「逆飛びの流星」(Retracing Bolide) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Summer Night's Finale",
@@ -701,7 +701,7 @@ export default [
     zhTW: "夏祭終末",
     pronunciationJa: "なつまつりのおわり",
     notes: "聖遺物セット「逆飛びの流星」(Retracing Bolide) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Summer Night's Moment",
@@ -710,7 +710,7 @@ export default [
     zhTW: "夏祭之刻",
     pronunciationJa: "なつまつりのとき",
     notes: "聖遺物セット「逆飛びの流星」(Retracing Bolide) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Summer Night's Waterballoon",
@@ -719,7 +719,7 @@ export default [
     zhTW: "夏祭水玉",
     pronunciationJa: "なつまつりのみずふうせん",
     notes: "聖遺物セット「逆飛びの流星」(Retracing Bolide) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Summer Night's Mask",
@@ -728,7 +728,7 @@ export default [
     zhTW: "夏祭之面",
     pronunciationJa: "なつまつりのかめん",
     notes: "聖遺物セット「逆飛びの流星」(Retracing Bolide) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -738,7 +738,7 @@ export default [
     zhTW: "學士的時鐘",
     pronunciationJa: "がくしゃのとけい",
     notes: "聖遺物セット「学者」(Scholar) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Scholar's Bookmark",
@@ -747,7 +747,7 @@ export default [
     zhTW: "學士的書籤",
     pronunciationJa: "がくしゃのしおり",
     notes: "聖遺物セット「学者」(Scholar) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Scholar's Quill Pen",
@@ -756,7 +756,7 @@ export default [
     zhTW: "學士的羽筆",
     pronunciationJa: "がくしゃのはねペン",
     notes: "聖遺物セット「学者」(Scholar) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Scholar's Ink Cup",
@@ -765,7 +765,7 @@ export default [
     zhTW: "學士的墨杯",
     pronunciationJa: "がくしゃのコップ",
     notes: "聖遺物セット「学者」(Scholar) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Scholar's Lens",
@@ -774,7 +774,7 @@ export default [
     zhTW: "學士的鏡片",
     pronunciationJa: "がくしゃのレンズ",
     notes: "聖遺物セット「学者」(Scholar) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -784,7 +784,7 @@ export default [
     zhTW: "朝露之時",
     pronunciationJa: "あさつゆのとき",
     notes: "聖遺物セット「追憶のしめ縄」(Shimenawa's Reminiscence) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Hopeful Heart",
@@ -793,7 +793,7 @@ export default [
     zhTW: "祈望之心",
     pronunciationJa: "きぼうのこころ",
     notes: "聖遺物セット「追憶のしめ縄」(Shimenawa's Reminiscence) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Capricious Visage",
@@ -802,7 +802,7 @@ export default [
     zhTW: "無常之面",
     pronunciationJa: "むじょうのめん",
     notes: "聖遺物セット「追憶のしめ縄」(Shimenawa's Reminiscence) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -812,7 +812,7 @@ export default [
     zhTW: "勳績之花",
     pronunciationJa: "いくんのはな",
     notes: "聖遺物セット「千岩牢固」(Tenacity of the Millelith) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Ceremonial War-Plume",
@@ -821,7 +821,7 @@ export default [
     zhTW: "昭武翎羽",
     pronunciationJa: "しょうぶのはね",
     notes: "聖遺物セット「千岩牢固」(Tenacity of the Millelith) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Orichalceous Time-Dial",
@@ -830,7 +830,7 @@ export default [
     zhTW: "金銅時晷",
     pronunciationJa: "きんどうのひどけい",
     notes: "聖遺物セット「千岩牢固」(Tenacity of the Millelith) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
     pinyins: [{ char: "晷", pron: "gui3" }],
     zhuyins: [{ char: "晷", pron: "ㄍㄨㄟˇ" }],
   },
@@ -841,7 +841,7 @@ export default [
     zhTW: "盟誓金爵",
     pronunciationJa: "ちかいのきんぱい",
     notes: "聖遺物セット「千岩牢固」(Tenacity of the Millelith) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "General's Ancient Helm",
@@ -850,7 +850,7 @@ export default [
     zhTW: "將帥兜鍪",
     pronunciationJa: "しょうすいのかぶと",
     notes: "聖遺物セット「千岩牢固」(Tenacity of the Millelith) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
     pinyins: [{ char: "鍪", pron: "mou2" }],
     zhuyins: [{ char: "鍪", pron: "ㄇㄡˊ" }],
   },
@@ -862,7 +862,7 @@ export default [
     zhTW: "雷鳥的憐憫",
     pronunciationJa: "らいちょうのあわれみ",
     notes: "聖遺物セット「雷のような怒り」(Thundering Fury) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Survivor of Catastrophe",
@@ -871,7 +871,7 @@ export default [
     zhTW: "雷災的孑遺",
     pronunciationJa: "らいさいのせいぞんしゃ",
     notes: "聖遺物セット「雷のような怒り」(Thundering Fury) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Hourglass of Thunder",
@@ -880,7 +880,7 @@ export default [
     zhTW: "雷霆的時計",
     pronunciationJa: "らいていのとけい",
     notes: "聖遺物セット「雷のような怒り」(Thundering Fury) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Omen of Thunderstorm",
@@ -889,7 +889,7 @@ export default [
     zhTW: "降雷的凶兆",
     pronunciationJa: "らくらいのぜんちょう",
     notes: "聖遺物セット「雷のような怒り」(Thundering Fury) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Thunder Summoner's Crown",
@@ -898,7 +898,7 @@ export default [
     zhTW: "喚雷者的頭冠",
     pronunciationJa: "かみなりをよぶかんむり",
     notes: "聖遺物セット「雷のような怒り」(Thundering Fury) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -908,7 +908,7 @@ export default [
     zhTW: "平雷之心",
     pronunciationJa: "かみなりうちのこころ",
     notes: "聖遺物セット「雷を鎮める尊者」(Thundersoother) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Thundersoother's Plume",
@@ -917,7 +917,7 @@ export default [
     zhTW: "平雷之羽",
     pronunciationJa: "かみなりうちのはね",
     notes: "聖遺物セット「雷を鎮める尊者」(Thundersoother) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Hour of Soothing Thunder",
@@ -926,7 +926,7 @@ export default [
     zhTW: "平雷之刻",
     pronunciationJa: "かみなりうちのとき",
     notes: "聖遺物セット「雷を鎮める尊者」(Thundersoother) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Thundersoother's Goblet",
@@ -935,7 +935,7 @@ export default [
     zhTW: "平雷之器",
     pronunciationJa: "かみなりうちのうつわ",
     notes: "聖遺物セット「雷を鎮める尊者」(Thundersoother) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Thundersoother's Diadem",
@@ -944,7 +944,7 @@ export default [
     zhTW: "平雷之冠",
     pronunciationJa: "かみなりうちのかんむり",
     notes: "聖遺物セット「雷を鎮める尊者」(Thundersoother) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -954,7 +954,7 @@ export default [
     zhTW: "野花記憶的綠野",
     pronunciationJa: "のばなのきおくのそうげん",
     notes: "聖遺物セット「翠緑の影」(Viridescent Venerer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Viridescent Arrow Feather",
@@ -963,7 +963,7 @@ export default [
     zhTW: "獵人青翠的箭羽",
     pronunciationJa: "かりうどのあおみどりいろのやばね",
     notes: "聖遺物セット「翠緑の影」(Viridescent Venerer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Viridescent Venerer's Determination",
@@ -972,7 +972,7 @@ export default [
     zhTW: "翠綠獵人的篤定",
     pronunciationJa: "みどりのかりうどのけっしん",
     notes: "聖遺物セット「翠緑の影」(Viridescent Venerer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Viridescent Venerer's Vessel",
@@ -981,7 +981,7 @@ export default [
     zhTW: "翠綠獵人的容器",
     pronunciationJa: "みどりのかりうどのようき",
     notes: "聖遺物セット「翠緑の影」(Viridescent Venerer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Viridescent Venerer's Diadem",
@@ -990,7 +990,7 @@ export default [
     zhTW: "翠綠的獵人之冠",
     pronunciationJa: "みどりのかりうどのかんむり",
     notes: "聖遺物セット「翠緑の影」(Viridescent Venerer) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   {
@@ -1000,7 +1000,7 @@ export default [
     zhTW: "終幕的時計",
     pronunciationJa: "フィナーレのとけい",
     notes: "聖遺物セット「大地を流浪する楽団」(Wanderer's Troupe) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Conductor's Top Hat",
@@ -1009,7 +1009,7 @@ export default [
     zhTW: "指揮的禮帽",
     pronunciationJa: "しきしゃのハット",
     notes: "聖遺物セット「大地を流浪する楽団」(Wanderer's Troupe) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Troupe's Dawnlight",
@@ -1018,7 +1018,7 @@ export default [
     zhTW: "樂團的晨光",
     pronunciationJa: "がくだんのあさのひかり",
     notes: "聖遺物セット「大地を流浪する楽団」(Wanderer's Troupe) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Bard's Arrow Feather",
@@ -1027,7 +1027,7 @@ export default [
     zhTW: "琴師的箭羽",
     pronunciationJa: "ことしのやばね",
     notes: "聖遺物セット「大地を流浪する楽団」(Wanderer's Troupe) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
   {
     en: "Wanderer's String-Kettle",
@@ -1036,7 +1036,7 @@ export default [
     zhTW: "吟遊者之壺",
     pronunciationJa: "ぎんゆうしゃのすいとう",
     notes: "聖遺物セット「大地を流浪する楽団」(Wanderer's Troupe) の1つ",
-    tags: [ "artifact-piece" ],
+    tags: ["artifact-piece"],
   },
 
   //
@@ -1051,7 +1051,7 @@ export default [
     zhTW: "渴水的廢都",
     pronunciationJa: "かっすいのはいと",
     notes: "セシリアの苗床の挑戦名",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Fires of Purification",
@@ -1060,7 +1060,7 @@ export default [
     zhTW: "淨化之炎",
     pronunciationJa: "じょうかのほのお",
     notes: "仲夏の庭園の挑戦名",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Windy Cliff",
@@ -1069,7 +1069,7 @@ export default [
     zhTW: "風湧的高崖",
     pronunciationJa: "かぜのがけ",
     notes: "西風の鷹の神殿の挑戦名",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Realm of Slumber",
@@ -1078,7 +1078,7 @@ export default [
     zhTW: "沉睡之國",
     pronunciationJa: "ねむりのくに",
     notes: "忘却の峡谷の挑戦名",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Dance of Steel",
@@ -1087,7 +1087,7 @@ export default [
     zhTW: "鋼鐵之舞",
     pronunciationJa: "こうてつのまい",
     notes: "銘記の谷の挑戦名",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Elegaic Rime",
@@ -1096,7 +1096,7 @@ export default [
     zhTW: "告死之霜",
     pronunciationJa: "しこくのしも",
     notes: "フィンドニールの頂上の挑戦名",
-    tags: [ "dragonspine" ],
+    tags: ["dragonspine"],
   },
   // Between Mondstadt & Liyue
   {
@@ -1106,7 +1106,7 @@ export default [
     zhTW: "不移",
     pronunciationJa: "ふどう",
     notes: "山脊の見守りの挑戦名",
-    tags: [ "mondstadt", "liyue" ],
+    tags: ["mondstadt", "liyue"],
   },
   // Liyue
   {
@@ -1116,7 +1116,7 @@ export default [
     zhTW: "驚蟄",
     pronunciationJa: "けいちつ",
     notes: "孤雲凌霄の処の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Tarry Among the Peach Blossoms",
@@ -1125,7 +1125,7 @@ export default [
     zhTW: "桃源逗留記",
     pronunciationJa: "とうげんたいざいき",
     notes: "曲径通幽の処の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Voyage to the Sanguine Sky",
@@ -1134,7 +1134,7 @@ export default [
     zhTW: "霞蔚徵濤記",
     pronunciationJa: "うんかせいろうき",
     notes: "華清帰蔵密宮の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Travels of the Moonlit Venturer",
@@ -1143,7 +1143,7 @@ export default [
     zhTW: "水月俠行記",
     pronunciationJa: "すいげつきょうこうき",
     notes: "華清帰蔵密宮の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Stone Chamber",
@@ -1152,7 +1152,7 @@ export default [
     zhTW: "巖牢",
     pronunciationJa: "いわろう",
     notes: "華池岩岫の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Frost",
@@ -1160,7 +1160,7 @@ export default [
     zhCN: "寒霜",
     zhTW: "寒霜",
     notes: "無妄引責密宮の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Lucky Encounter in the Clouds",
@@ -1169,7 +1169,7 @@ export default [
     zhTW: "雲蒸奇遇記",
     pronunciationJa: "くもだちぼうけんき",
     notes: "墟散人離の処の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Earthshaking Dragon",
@@ -1178,7 +1178,7 @@ export default [
     zhTW: "搖撼山嶽之龍",
     pronunciationJa: "さんがくをゆるがすりゅう",
     notes: "「伏龍の木」の底 (若陀龍王戦) の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Circle of Embers",
@@ -1187,7 +1187,7 @@ export default [
     zhTW: "焚盡之環",
     pronunciationJa: "ふんじんのわ",
     notes: "太山府の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   {
     en: "Trial Grounds of Thunder",
@@ -1196,7 +1196,7 @@ export default [
     zhTW: "古雷試煉場",
     pronunciationJa: "かみなりのしれんじょう",
     notes: "震雷連山密宮の挑戦名",
-    tags: [ "liyue" ],
+    tags: ["liyue"],
   },
   // Inazuma
   {
@@ -1205,7 +1205,7 @@ export default [
     zhCN: "堇染之国",
     zhTW: "堇染之國",
     notes: "菫色ノ庭の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Thundering Valley",
@@ -1213,7 +1213,7 @@ export default [
     zhCN: "初雷幽谷",
     zhTW: "初雷幽谷",
     notes: "菫色ノ庭の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Vine-Infested Ruins",
@@ -1221,7 +1221,7 @@ export default [
     zhCN: "真葛废都",
     zhTW: "真葛廢都",
     notes: "菫色ノ庭の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Sand Burial",
@@ -1229,7 +1229,7 @@ export default [
     zhCN: "流沙之葬",
     zhTW: "流沙之葬",
     notes: "砂流ノ庭の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Tutelage: A Thousand Scrolls",
@@ -1237,7 +1237,7 @@ export default [
     zhCN: "稽古·千扉绘卷",
     zhTW: "稽古·千扉繪卷",
     notes: "千門の虚舟の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Tutelage: Castle of Scrolls",
@@ -1246,7 +1246,7 @@ export default [
     zhTW: "稽古·御館繪卷",
     pronunciationJa: "けいこ・おやかたえまき",
     notes: "借景ノ館の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Tutelage: King of Thieves",
@@ -1254,7 +1254,7 @@ export default [
     zhCN: "稽古·恶王亭",
     zhTW: "稽古·惡王亭",
     notes: "陣代屋敷の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Tutelage: Umigozen's Mansion",
@@ -1262,7 +1262,7 @@ export default [
     zhCN: "稽古·御前府邸",
     zhTW: "稽古·御前府邸",
     notes: "池の中にある邸宅の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Tutelage: Nest-Bed of Ambition",
@@ -1270,7 +1270,7 @@ export default [
     zhCN: "稽古·砺伏之巢床",
     zhTW: "稽古·礪伏之巢床",
     notes: "モシリの殻の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
     pinyins: [{ char: "砺", pron: "li4" }],
     zhuyins: [{ char: "礪", pron: "ㄌㄧˋ" }],
   },
@@ -1280,7 +1280,7 @@ export default [
     zhCN: "骸馆",
     zhTW: "骸館",
     notes: "熟眠ノ庭の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Duel to the Fiery Death",
@@ -1288,7 +1288,7 @@ export default [
     zhCN: "红莲的真剑试合",
     zhTW: "紅蓮的真劍試合",
     notes: "鳴神島・天守 (シニョーラ戦) の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
   {
     en: "Memories: Guardian of Eternity",
@@ -1296,6 +1296,6 @@ export default [
     zhCN: "追忆：永恒的守护者",
     zhTW: "追憶：永恆的守護者",
     notes: "夢想楽土の結末 (禍津御建鳴神命戦) の挑戦名",
-    tags: [ "inazuma" ],
+    tags: ["inazuma"],
   },
 ] as const satisfies SourceWord[];

@@ -9,7 +9,7 @@ export default [
     ja: "ジン・グンヒルド",
     zhCN: "琴·古恩希尔德",
     zhTW: "琴·古恩希爾德",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Acting Grand Master",
@@ -17,14 +17,14 @@ export default [
     zhCN: "代理团长",
     zhTW: "代理團長",
     pronunciationJa: "だいりだんちょう",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
   },
   {
     en: "Amber",
     ja: "アンバー",
     zhCN: "安柏",
     zhTW: "安柏",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Outrider",
@@ -32,7 +32,7 @@ export default [
     zhCN: "侦察骑士",
     zhTW: "偵察騎士",
     pronunciationJa: "ていさつきし",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
   },
   {
     en: "Baron Bunny",
@@ -40,21 +40,21 @@ export default [
     zhCN: "兔兔伯爵",
     zhTW: "兔兔伯爵",
     pronunciationJa: "ウサギはくしゃく",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Kaeya Alberich",
     ja: "ガイア・アルベリヒ",
     zhCN: "凯亚·亚尔伯里奇",
     zhTW: "凱亞·亞爾伯裡奇",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Lisa Minci",
     ja: "リサ・ミンツ",
     zhCN: "丽莎·敏兹",
     zhTW: "麗莎·敏茲",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "little cutie",
@@ -62,7 +62,7 @@ export default [
     zhCN: "小可爱",
     zhTW: "小可愛",
     pronunciationJa: "かわいこちゃん",
-    tags: [ "mondstadt", "how-to-call" ],
+    tags: ["mondstadt", "how-to-call"],
     notes: "リサの旅人に対する呼び方",
     notesZh: "丽莎对旅行者的称呼。",
     notesZhTW: "麗莎對旅行者的稱呼。",
@@ -72,7 +72,7 @@ export default [
     ja: "ウェンティ",
     zhCN: "温迪",
     zhTW: "溫迪",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Tone-Deaf Bard",
@@ -80,7 +80,7 @@ export default [
     zhCN: "卖唱的",
     zhTW: "賣唱的",
     pronunciationJa: "ぎんゆうやろう",
-    tags: [ "mondstadt", "how-to-call" ],
+    tags: ["mondstadt", "how-to-call"],
     notes: "tone-deaf は「音痴の」の意",
     notesZh: "英文中「tone-deaf」是「五音不全」的意思，「bard」即「吟游诗人」。日文「野郎」略有贬义，但也可作为亲切的称呼。",
     notesZhTW: "英文中「tone-deaf」是「五音不全」的意思，「bard」即「吟遊詩人」。日文「野郎」略有貶義，但也可作為親切的稱呼。",
@@ -90,35 +90,35 @@ export default [
     ja: "レザー",
     zhCN: "雷泽",
     zhTW: "雷澤",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Lupical",
     ja: "ルピカ",
     zhCN: "卢皮卡",
     zhTW: "盧皮卡",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Bennett",
     ja: "ベネット",
     zhCN: "班尼特",
     zhTW: "班尼特",
-    tags: [ "mondstadt", "natlan", "character-main" ],
+    tags: ["mondstadt", "natlan", "character-main"],
   },
   {
     en: "Noelle",
     ja: "ノエル",
     zhCN: "诺艾尔",
     zhTW: "諾艾爾",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Fischl von Luftschloss Narfidort",
     ja: "フィッシュル・ヴォン・ルフシュロス・ナフィードット",
     zhCN: "菲谢尔·冯·露弗施洛斯·那菲多特",
     zhTW: "菲謝爾·馮·露弗施洛斯·那菲多特",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Prinzessin der Verurteilung",
@@ -128,7 +128,7 @@ export default [
     notes: "英語版では英語ではなくドイツ語が用いられている",
     notesZh: "「Prinzessin der Verurteilung」是德文。",
     notesZhTW: "「Prinzessin der Verurteilung」是德文。",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
   },
   {
     en: "Amy",
@@ -138,21 +138,21 @@ export default [
     notes: "フィッシュルの本名",
     notesZh: "菲谢尔的本名。",
     notesZhTW: "菲謝爾的本名。",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
   },
   {
     en: "Oz",
     ja: "オズ",
     zhCN: "奥兹",
     zhTW: "奧茲",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Ozvaldo Hrafnavins",
     ja: "オズヴァルド・ラフナヴィネス",
     zhCN: "奥兹华尔多·赫芙那梵茵斯",
     zhTW: "奧茲華爾多·赫芙那梵茵斯",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Immernachtreich",
@@ -162,16 +162,16 @@ export default [
     notes: "英語版はドイツ語で「常夜の王国」の意。",
     notesZh: "「Immernachtreich」在德文中是「常夜的王国」的意思。",
     notesZhTW: "「Immernachtreich」在德文中是「常夜的王國」的意思。",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Diluc Ragnvindr",
     ja: "ディルック・ラグヴィンド",
     zhCN: "迪卢克·莱艮芬德",
     zhTW: "迪盧克·萊艮芬德",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
     variants: {
-      ja: [ "ディルック・ラグウィンド" ],
+      ja: ["ディルック・ラグウィンド"],
     },
   },
   {
@@ -179,7 +179,7 @@ export default [
     ja: "闇夜の英雄",
     zhCN: "暗夜英雄",
     zhTW: "暗夜英雄",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
   },
   {
     en: "Klee",
@@ -187,7 +187,7 @@ export default [
     zhCN: "可莉",
     zhTW: "可莉",
     notes: "読み方は「クリー」",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Mr. Honorary Knight",
@@ -197,7 +197,7 @@ export default [
     notes: "クレーの空に対する呼び方",
     notesZh: "可莉对旅行者（空）的称呼。",
     notesZhTW: "可莉對旅行者（空）的稱呼。",
-    tags: [ "mondstadt", "how-to-call" ],
+    tags: ["mondstadt", "how-to-call"],
   },
   {
     en: "Miss Honorary Knight",
@@ -207,7 +207,7 @@ export default [
     notes: "クレーの蛍に対する呼び方",
     notesZh: "可莉对旅行者（荧）的称呼。",
     notesZhTW: "可莉對旅行者（熒）的稱呼。",
-    tags: [ "mondstadt", "how-to-call" ],
+    tags: ["mondstadt", "how-to-call"],
   },
   {
     en: "Jumpy Dumpty",
@@ -215,7 +215,7 @@ export default [
     zhCN: "蹦蹦炸弹",
     zhTW: "蹦蹦炸彈",
     pronunciationJa: "ボンボンばくだん",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Sparks 'n' Splash",
@@ -223,14 +223,14 @@ export default [
     zhCN: "轰轰火花",
     zhTW: "轟轟火花",
     pronunciationJa: "ドッカンはなび",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Dodoco",
     ja: "ドドコ",
     zhCN: "嘟嘟可",
     zhTW: "嘟嘟可",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "confinement room",
@@ -238,7 +238,7 @@ export default [
     zhCN: "禁闭室",
     zhTW: "禁閉室",
     pronunciationJa: "はんせいしつ",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
     notes: "「反省室に閉じ込められる」は \"be grounded\"。",
     notesZh: "「关禁闭室」的英文说法是「be grounded」。",
     notesZhTW: "「關禁閉室」的英文說法是「be grounded」。",
@@ -256,14 +256,14 @@ export default [
     zhCN: "迪奥娜·凯茨莱茵",
     zhTW: "迪奧娜·凱茨萊茵",
     notes: "英語版における読みは「ダイオナ」。「キャッツテール」バーテンダー",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Barbara Pegg",
     ja: "バーバラ・ペッチ / バーバラ・ペイジ",
     zhCN: "芭芭拉·佩奇",
     zhTW: "芭芭拉·佩奇",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
     notes: "姓については、日本語では表記揺れあり。英語版の発音は「バーバラ・ペッグ」",
     notesZh: "姓氏「Pegg」在日文中有两种写法。英文版姓氏曾作「Page」，但现在已改为「Pegg」。",
     notesZhTW: "姓氏「Pegg」在日文中有兩種寫法。英文版姓氏曾作「Page」，但現在已改為「Pegg」。",
@@ -273,14 +273,14 @@ export default [
     ja: "スクロース",
     zhCN: "砂糖",
     zhTW: "砂糖",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Albedo",
     ja: "アルベド",
     zhCN: "阿贝多",
     zhTW: "阿貝多",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Kreideprinz",
@@ -288,7 +288,7 @@ export default [
     zhCN: "白垩之子",
     zhTW: "白堊之子",
     pronunciationJa: "はくあのもうしご",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
     notesEn: "Albedo's title",
     notes: "アルベドの称号",
     notesZh: "阿贝多的称号。",
@@ -300,7 +300,7 @@ export default [
     zhCN: "首席炼金术士",
     zhTW: "首席鍊金術士",
     pronunciationJa: "しゅせきれんきんじゅつし",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
     notes: "アルベドの西風騎士団における職名",
     notesZh: "阿贝多在西风骑士团中的职位名。",
     notesZhTW: "阿貝多在西風騎士團中的職位名。",
@@ -311,7 +311,7 @@ export default [
     zhCN: "调查小队队长",
     zhTW: "調查小隊隊長",
     pronunciationJa: "ちょうさしょうたいたいちょう",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
     notes: "アルベドの西風騎士団における職名",
     notesZh: "阿贝多在西风骑士团中的职位名。",
     notesZhTW: "阿貝多在西風騎士團中的職位名。",
@@ -322,7 +322,7 @@ export default [
     zhCN: "白垩",
     zhTW: "白堊",
     pronunciationJa: "はくあ",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
     notes: "アルベドのペンネーム",
     notesZh: "阿贝多的笔名。",
     notesZhTW: "阿貝多的筆名。",
@@ -332,7 +332,7 @@ export default [
     ja: "アストローギスト・モナ・メギストス",
     zhCN: "阿斯托洛吉斯·莫娜·梅姬斯图斯",
     zhTW: "阿斯托洛吉斯·莫娜·梅姬斯圖斯",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Rosaria",
@@ -342,7 +342,7 @@ export default [
     notes: "英語では「ロザリア」と発音される。崩壊 3rd のロ**ザ**リア・アリーンは、英語では \"Rozaliya\"、簡体字中国語では「**萝**莎莉**娅**」、繁体字中国語では「**蘿**莎莉**婭**」と表記され、微妙に異なる。",
     notesZh: "与《崩坏 3》中的角色萝莎莉娅·阿琳的名字几乎完全一样。该角色的英文官方名字写作「Rozaliya」，中文写作「**萝**莎莉**娅**」，日文写作「ロ**ザ**リア」。",
     notesZhTW: "與《崩壞 3rd》中的角色蘿莎莉婭·阿琳的名字幾乎完全一樣。該角色的英文官方名字寫作「Rozaliya」，中文寫作「**蘿**莎莉**婭**」，日文寫作「ロ**ザ**リア」。",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Eula Lawrence",
@@ -350,7 +350,7 @@ export default [
     zhCN: "优菈·劳伦斯",
     zhTW: "優菈·勞倫斯",
     notes: "英語での発音は「ユーラ」",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
     pinyins: [{ char: "菈", pron: "la1" }],
     zhuyins: [{ char: "菈", pron: "ㄌㄚ" }],
   },
@@ -360,7 +360,7 @@ export default [
     zhCN: "浪花骑士",
     zhTW: "浪花騎士",
     pronunciationJa: "なみばなきし",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
     notesEn: "Eula's title",
     notes: "エウルアの称号",
     notesZh: "优菈的称号。",
@@ -372,7 +372,7 @@ export default [
     zhCN: "游击小队队长",
     zhTW: "遊擊小隊隊長",
     pronunciationJa: "ゆうげきしょうたいたいちょう",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
     notes: "エウルアの西風騎士団における職名",
     notesZh: "优菈在西风骑士团中的职位名。",
     notesZhTW: "優菈在西風騎士團中的職位名。",
@@ -386,17 +386,17 @@ export default [
     notes: "聖遺物ではなく、ローレンス家等を指す方の「旧貴族」。aristocrat は単に「貴族」の意で、「旧」の意味は省略されている。",
     notesZh: "「旧贵族」指蒙德的劳伦斯家族等。「aristocrat」意思是「贵族」，并不包含「旧」的含义。",
     notesZhTW: "「舊貴族」指蒙德的勞倫斯家族等。「aristocrat」意思是「貴族」，並不包含「舊」的含義。",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "Mika Schmidt",
     ja: "ミカ・シュミット",
     zhCN: "米卡·施密特",
     zhTW: "米卡·施密特",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
     variants: {
-      en: [ "Mika", "Schmidt" ],
-      ja: [ "ミカ", "シュミット" ],
+      en: ["Mika", "Schmidt"],
+      ja: ["ミカ", "シュミット"],
     },
   },
   {
@@ -405,7 +405,7 @@ export default [
     zhCN: "前进测绘员",
     zhTW: "前進測繪員",
     pronunciationJa: "ぜんしんそくりょうし",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
     notes: "ミカの西風騎士団における職名",
     notesZh: "米卡在西风骑士团中的职位名。",
     notesZhTW: "米卡在西風騎士團中的職位名。",
@@ -415,7 +415,7 @@ export default [
     ja: "バルバトス",
     zhCN: "巴巴托斯",
     zhTW: "巴巴託斯",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
     notesEn: "Venti's Goetic name.",
     notes: "ウェンティの魔神名",
     notesZh: "温迪的魔神名。",
@@ -426,13 +426,13 @@ export default [
     ja: "風神",
     zhCN: "风神",
     zhTW: "風神",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
     pronunciationJa: "ふうじん",
     notes: "Anemo God、God of Anemo などのように表記される場合もある。",
     notesZh: "英文也有写作「Anemo God」、「God of Anemo」等的情况。",
     notesZhTW: "英文也有寫作「Anemo God」、「God of Anemo」等的情況。",
     variants: {
-      en: [ "Anemo God", "God of Anemo" ],
+      en: ["Anemo God", "God of Anemo"],
     },
   },
   {
@@ -440,14 +440,14 @@ export default [
     ja: "ダリア",
     zhCN: "塔利雅",
     zhTW: "塔利雅",
-    tags: [ "mondstadt", "character-main" ],
+    tags: ["mondstadt", "character-main"],
   },
   {
     en: "Prune",
     ja: "プルーネ",
     zhCN: "布伦妮",
     zhTW: "布倫妮",
-    tags: [ "mondstadt", "nodkrai", "character-main" ],
+    tags: ["mondstadt", "nodkrai", "character-main"],
   },
 
   //
@@ -458,7 +458,7 @@ export default [
     ja: "トワリン",
     zhCN: "特瓦林",
     zhTW: "特瓦林",
-    tags: [ "mondstadt", "enemy-boss", "character-sub" ],
+    tags: ["mondstadt", "enemy-boss", "character-sub"],
   },
   {
     en: "Stormterror",
@@ -466,7 +466,7 @@ export default [
     zhCN: "风魔龙",
     zhTW: "風魔龍",
     pronunciationJa: "ふうまりゅう",
-    tags: [ "mondstadt", "enemy-boss", "title" ],
+    tags: ["mondstadt", "enemy-boss", "title"],
   },
   {
     en: "Caelestinum Finale Termini",
@@ -477,7 +477,7 @@ export default [
     notes: "トワリンの技、又はトワリン戦の曲名 (※曲名は日本語では「終焉のフィナーレ」となっている)",
     notesZh: "特瓦林的技能名, 也是与特瓦林战斗时的 BGM 曲名。",
     notesZhTW: "特瓦林的技能名, 也是與特瓦林戰鬥時的 BGM 曲名。",
-    tags: [ "mondstadt" ],
+    tags: ["mondstadt"],
   },
   {
     en: "the Four Winds",
@@ -485,19 +485,19 @@ export default [
     zhCN: "四风守护",
     zhTW: "四風守護",
     pronunciationJa: "しふうしゅご",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
   },
   {
     en: "Andrius",
     ja: "アンドリアス",
     zhCN: "安德留斯",
     zhTW: "安德留斯",
-    tags: [ "mondstadt", "enemy-boss", "character-sub" ],
+    tags: ["mondstadt", "enemy-boss", "character-sub"],
     notes: "日本語では単に「狼」と呼ばれることもあり、英語でも同様に \"wolf\" と呼ばれる",
     notesZh: "日文中常简称「狼」, 英文中同样也有称作「wolf」的情况。中文中则通称「北风之狼王」（简作「北风狼」）。",
     notesZhTW: "日文中常簡稱「狼」, 英文中同樣也有稱作「wolf」的情況。中文中則通稱「北風之狼王」（簡作「北風狼」）。",
     variants: {
-      ja: [ "アンドレアス" ],
+      ja: ["アンドレアス"],
     },
   },
   {
@@ -505,7 +505,7 @@ export default [
     ja: "ボレアス",
     zhCN: "玻瑞亚斯",
     zhTW: "玻瑞亞斯",
-    tags: [ "mondstadt", "enemy-boss", "character-sub" ],
+    tags: ["mondstadt", "enemy-boss", "character-sub"],
     notes: "日本語では単に「狼」と呼ばれることもあり、英語でも同様に \"wolf\" と呼ばれる",
     notesZh: "日文中常简称「狼」, 英文中同样也有称作「wolf」的情况。中文中则通称「北风之狼王」（简作「北风狼」）。",
     notesZhTW: "日文中常簡稱「狼」, 英文中同樣也有稱作「wolf」的情況。中文中則通稱「北風之狼王」（簡作「北風狼」）。",
@@ -516,14 +516,14 @@ export default [
     zhCN: "奔狼的领主",
     zhTW: "奔狼的領主",
     pronunciationJa: "ほうろうのりょうしゅ",
-    tags: [ "mondstadt", "enemy-boss", "title" ],
+    tags: ["mondstadt", "enemy-boss", "title"],
   },
   {
     en: "Alice",
     ja: "アリス",
     zhCN: "艾莉丝",
     zhTW: "艾莉絲",
-    tags: [ "nodkrai", "mondstadt", "character-main" ], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
+    tags: ["nodkrai", "mondstadt", "character-main"], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
     notes: "クレーの母。魔女会・コードA",
     notesZh: "可莉的母亲。魔女会代号 A。",
     notesZhTW: "可莉的母親。魔女會代號 A。",
@@ -533,7 +533,7 @@ export default [
     ja: "レインドット",
     zhCN: "莱茵多特",
     zhTW: "萊茵多特",
-    tags: [ "mondstadt", "khaenriah", "character-sub" ],
+    tags: ["mondstadt", "khaenriah", "character-sub"],
     notes: "アルベドの創造者。カーンルイアの五大罪人の一人で、「黄金」の通称を持つ。魔女会・コードR。英語における発音は「ラインドッタァ」",
     notesZh: "阿贝多的创造者，坎瑞亚五大罪人之一，通称「黄金」。魔女会代号 R。",
     notesZhTW: "阿貝多的創造者，坎瑞亞五大罪人之一，通稱「黃金」。魔女會代號 R。",
@@ -543,7 +543,7 @@ export default [
     ja: "バーべロス",
     zhCN: "芭比洛斯",
     zhTW: "芭比洛斯",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "魔女会・コードB。モナの師匠 (おばば)", // In a quest movie in the limited-time event of v4.8 in Simulanka, it is explicitly mentioned that Barbelos and Mona's old hag are identical person.
     notesZh: "魔女会代号 B。莫娜的师父，被莫娜称为「老太婆」。",
     notesZhTW: "魔女會代號 B。莫娜的師父，被莫娜稱為「老太婆」。",
@@ -553,7 +553,7 @@ export default [
     ja: "おばば",
     zhCN: "老太婆",
     zhTW: "老太婆",
-    tags: [ "mondstadt", "how-to-call" ],
+    tags: ["mondstadt", "how-to-call"],
     notes: "モナの自身の師匠に対する呼び方。old hag は、一般には意地悪な高齢女性を揶揄して呼ぶ言葉。",
     notesZh: "莫娜对她的师父的称呼。英文中「old hag」一般是对高龄女性的带有贬义的称呼。",
     notesZhTW: "莫娜對她的師父的稱呼。英文中「old hag」一般是對高齡女性的帶有貶義的稱呼。",
@@ -563,7 +563,7 @@ export default [
     ja: "I・イヴァノヴナ・N",
     zhCN: "I·伊万诺夫娜·N",
     zhTW: "I·伊萬諾夫娜·N",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "魔女会・コードJ",
     notesZh: "魔女会代号 J。",
     notesZhTW: "魔女會代號 J。",
@@ -573,7 +573,7 @@ export default [
     ja: "アンヤ・「マリ」・アンデシュドッテル",
     zhCN: "安雅·「玛丽」·安德斯多特",
     zhTW: "安雅·「瑪麗」·安德斯多特",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "魔女会・コードM。イノシシプリンセスの作者",
     notesZh: "魔女会代号 M。《野猪公主》的作者",
     notesZhTW: "魔女會代號 M。《野豬公主》的作者",
@@ -583,7 +583,7 @@ export default [
     ja: "ニコ・リヤン",
     zhCN: "尼可·莱恩",
     zhTW: "尼可·萊恩",
-    tags: [ "nodkrai", "mondstadt", "character-main" ], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
+    tags: ["nodkrai", "mondstadt", "character-main"], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
     notes: "魔女会・コードN。英語版におけるファーストネームの発音は「ニコル」",
     notesZh: "魔女会代号 N。",
     notesZhTW: "魔女會代號 N。",
@@ -593,14 +593,14 @@ export default [
     ja: "ティマイオス",
     zhCN: "蒂玛乌斯",
     zhTW: "蒂瑪烏斯",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Cyrus(Mondstadt)",
     ja: "サイリュス",
     zhCN: "塞琉斯",
     zhTW: "塞琉斯",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notesEn: "The original title does not have (Mondstadt). Added due to constraints of key generation.",
     notes: "モンド城下にいる人物。モンドの冒険者協会の支部長。英語の原題には (Mondstadt) はついていません。システム制約によりキーを重複させないための処置です。",
     notesZh: "蒙德冒险家协会的分会长。原英文标题不包括（Mondstadt）。这是为了防止由于系统限制而出现重复密钥的措施。",
@@ -611,7 +611,7 @@ export default [
     ja: "アデリン",
     zhCN: "爱德琳",
     zhTW: "愛德琳",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "ラグヴィンド家 (ディルックの家) のメイド長",
     notesZh: "莱艮芬德家族（迪卢克的家族）的女仆长。",
     notesZhTW: "萊艮芬德家族（迪盧克的家族）的女僕長。",
@@ -621,7 +621,7 @@ export default [
     ja: "ヘルター",
     zhCN: "赫塔",
     zhTW: "赫塔",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド評判任務の受付キャラクター",
     notesEn: "A representative character for the reputation quests in Mondstadt.",
     notesZh: "蒙德声望任务的交付角色。",
@@ -632,7 +632,7 @@ export default [
     ja: "マーガレット",
     zhCN: "玛格丽特",
     zhTW: "瑪格麗特",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城にいる人物。キャッツテールの店主",
     notesEn: "Boss at Cat's Tail.",
     notesZh: "猫尾酒馆的店主。",
@@ -643,7 +643,7 @@ export default [
     ja: "ドゥラフ・カッツェレイン",
     zhCN: "杜拉夫·凯茨莱茵",
     zhTW: "杜拉夫·凱茨萊茵",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "ディオナの父親で清泉町の狩人のリーダー",
     notesEn: "Diona's father and the head of the hunters in Springvale.",
     notesZh: "迪奥娜的父亲，清泉镇的猎人首领。",
@@ -654,7 +654,7 @@ export default [
     ja: "エリン",
     zhCN: "艾琳",
     zhTW: "艾琳",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城にいる人物。ヘルマンの娘",
   },
   {
@@ -662,7 +662,7 @@ export default [
     ja: "ティミー",
     zhCN: "提米",
     zhTW: "提米",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城に架かる橋にいる人物",
   },
   {
@@ -670,7 +670,7 @@ export default [
     ja: "エラ・マスク",
     zhCN: "艾拉·马斯克",
     zhTW: "艾拉·馬斯克",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城にいる人物。イーディス博士の姉",
   },
   {
@@ -678,7 +678,7 @@ export default [
     ja: "リヴィングストン博士",
     zhCN: "利文斯通博士",
     zhTW: "利文斯通博士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "ダダウパの谷にいる人物",
   },
   {
@@ -686,7 +686,7 @@ export default [
     ja: "イーディス博士",
     zhCN: "艾迪丝博士",
     zhTW: "艾迪絲博士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "風立ちの地にいる人物。エラ・マスクの妹",
   },
   {
@@ -694,13 +694,13 @@ export default [
     ja: "ホフマン・シュミット",
     zhCN: "霍夫曼·施密特",
     zhTW: "霍夫曼·施密特",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城にいる西風騎士。ミカの兄",
     notesZh: "米卡的哥哥。",
     notesZhTW: "米卡的哥哥。",
     variants: {
-      en: [ "Huffman", "Schmidt" ],
-      ja: [ "ホフマン", "シュミット" ],
+      en: ["Huffman", "Schmidt"],
+      ja: ["ホフマン", "シュミット"],
     },
   },
   {
@@ -708,7 +708,7 @@ export default [
     ja: "スタンレー",
     zhCN: "斯坦利",
     zhTW: "斯坦利",
-    tags: [ "mondstadt", "natlan", "character-sub" ],
+    tags: ["mondstadt", "natlan", "character-sub"],
   },
   {
     en: "Hans",
@@ -717,7 +717,7 @@ export default [
     zhTW: "漢斯",
     notesEn: "The real name of the person who calls himself \"Stanley\" in Mondast",
     notes: "モンドで「スタンレー」と名乗る人物の本名。ウェンティの伝説任務「無風の地に閉じ込められたら」で正体が判明する",
-    tags: [ "mondstadt", "natlan", "character-sub" ],
+    tags: ["mondstadt", "natlan", "character-sub"],
   },
   {
     en: "Hans Archibald",
@@ -726,7 +726,7 @@ export default [
     zhTW: "漢斯·亞齊博爾德",
     notesEn: "Hans'es full name",
     notes: "ハンスのフルネーム",
-    tags: [ "mondstadt", "natlan", "character-sub" ],
+    tags: ["mondstadt", "natlan", "character-sub"],
   },
   {
     en: "Reckless Pallad",
@@ -734,21 +734,21 @@ export default [
     zhCN: "冒失的帕拉德",
     zhTW: "冒失的帕拉德",
     notes: "ランダムクエスト「パラドの苦境」などに登場する人物。モンド城郊外にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Troubled Lianne",
     ja: "悩むリリアン",
     zhCN: "苦恼的莉安",
     zhTW: "苦惱的莉安",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Seamus Pegg",
     ja: "サイモン・ペッチ / サイモン・ペイジ",
     zhCN: "西蒙·佩奇",
     zhTW: "西蒙·佩奇",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "日本語版では姓について表記揺れがある。英語版の発音は「シーマス・ペッグ」",
     notesZh: "姓氏「Pegg」在日文中有两种写法。英文版姓氏曾作「Page」，但现在已改为「Pegg」。",
     notesZhTW: "姓氏「Pegg」在日文中有兩種寫法。英文版姓氏曾作「Page」，但現在已改為「Pegg」。",
@@ -758,7 +758,7 @@ export default [
     ja: "フレデリカ・グンヒルド",
     zhCN: "芙蕾德莉卡·古恩希尔德",
     zhTW: "芙蕾德莉卡·古恩希爾德",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "西風騎士団複合小隊隊長",
   },
   {
@@ -766,21 +766,21 @@ export default [
     ja: "ヴァネッサ",
     zhCN: "温妮莎",
     zhTW: "溫妮莎",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Eroch",
     ja: "イロック",
     zhCN: "伊洛克",
     zhTW: "伊洛克",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Wagner",
     ja: "ワーグナー",
     zhCN: "瓦格纳",
     zhTW: "瓦格納",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城にいる人物。鍛冶屋の店主",
   },
   {
@@ -788,7 +788,7 @@ export default [
     ja: "シュッツ",
     zhCN: "舒茨",
     zhTW: "舒茨",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城にいる人物。鍛冶屋の弟子",
   },
   {
@@ -796,35 +796,35 @@ export default [
     ja: "ゲーテ",
     zhCN: "歌德",
     zhTW: "歌德",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Jilliana",
     ja: "ジリアンナ",
     zhCN: "吉丽安娜",
     zhTW: "吉麗安娜",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Victoria",
     ja: "ヴィクトリア",
     zhCN: "维多利亚",
     zhTW: "維多利亞",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Viktor",
     ja: "ヴィクトル",
     zhCN: "维克多",
     zhTW: "維克多",
-    tags: [ "mondstadt", "fatui", "character-sub" ],
+    tags: ["mondstadt", "fatui", "character-sub"],
   },
   {
     en: "Glory",
     ja: "グローリー",
     zhCN: "葛罗丽",
     zhTW: "葛羅麗",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城にいる人物",
   },
   {
@@ -832,7 +832,7 @@ export default [
     ja: "グッドウィン",
     zhCN: "古德温",
     zhTW: "古德溫",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城郊外にいる、ファルカの遠征に置いていかれた西風騎士",
   },
   {
@@ -840,14 +840,14 @@ export default [
     ja: "ツァレーヴィチ",
     zhCN: "查耶维奇",
     zhTW: "查耶維奇",
-    tags: [ "mondstadt", "snezhnaya", "character-sub" ],
+    tags: ["mondstadt", "snezhnaya", "character-sub"],
   },
   {
     en: "Nantuck",
     ja: "ナンタック",
     zhCN: "楠塔克",
     zhTW: "楠塔克",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城下シードル湖沿いにいる人物。モンドの漁師",
     notesEn: "Mondstadt Angler.",
     notesZh: "蒙德的渔夫。",
@@ -858,7 +858,7 @@ export default [
     ja: "マージョリー",
     zhCN: "玛乔丽",
     zhTW: "瑪喬麗",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "モンド城にいる人物。「栄光の風」の店主",
     notesZh: "「荣光之风」的店主。",
     notesZhTW: "「榮光之風」的店主。",
@@ -868,7 +868,7 @@ export default [
     ja: "パットン",
     zhCN: "巴顿",
     zhTW: "巴頓",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "「エンジェルズシェア」の店員。v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」に登場するミニーの兄",
   },
   {
@@ -876,7 +876,7 @@ export default [
     ja: "カリロエー",
     zhCN: "卡莉露",
     zhTW: "卡莉露",
-    tags: [ "event", "mondstadt", "fontaine", "character-sub" ],
+    tags: ["event", "mondstadt", "fontaine", "character-sub"],
     notes: "v4.1 期間限定イベント「流れゆく水に詩を紡いで」に登場する純水精霊",
     notesZh: "v4.1 活动「游水酝诗籍」的纯水精灵。",
     notesZhTW: "v4.1 活動「遊水醞詩籍」的純水精靈。",
@@ -886,7 +886,7 @@ export default [
     ja: "ウルバン",
     zhCN: "乌尔班",
     zhTW: "烏爾班",
-    tags: [ "dragonspine", "character-sub" ],
+    tags: ["dragonspine", "character-sub"],
     notes: "ドラゴンスパイン入口の冒険者キャンプにいる鍛冶職人",
     notesEn: "A Weaponsmith at the adventurers' camp at the Dragonspine entrance.",
   },
@@ -896,7 +896,7 @@ export default [
     zhCN: "小狼",
     zhTW: "小狼",
     pronunciationJa: "こオオカミ",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notes: "幻想シアターの控え室に登場するキャラクター",
     notesZh: "幻想真境剧诗的休息室中的登场角色。",
     notesZhTW: "幻想真境劇詩的休息室中的登場角色。",
@@ -909,14 +909,14 @@ export default [
     notes: "世界任務「自由の風に向かって」に登場する人物。モンド城にいる",
     notesZh: "世界任务「致自由之风」中的登场角色。",
     notesZhTW: "世界任務「致自由之風」中的登場角色。",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Ulrike",
     ja: "ウルリーケ",
     zhCN: "乌尔丽克",
     zhTW: "烏爾麗克",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
     notesEn: "Thoma's mother",
     notes: "トーマの母親",
   },
@@ -925,7 +925,7 @@ export default [
     ja: "セバス",
     zhCN: "赛巴斯",
     zhTW: "賽巴斯",
-    tags: [ "mondstadt", "dragonspine", "character-sub" ],
+    tags: ["mondstadt", "dragonspine", "character-sub"],
     notes: "世界任務「古き見識と新たな知恵」、「現世の題」に登場するキャラクター。レインドットの執事",
   },
   {
@@ -934,7 +934,7 @@ export default [
     zhCN: "鲁斯坦",
     zhTW: "魯斯坦",
     notes: "「天狼の章」に登場する人物。500年前の北風騎士。ローランドの師匠",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Wolf Pup",
@@ -942,7 +942,7 @@ export default [
     zhCN: "幼狼",
     zhTW: "幼狼",
     notes: "ルースタンの称号",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
   },
   {
     en: "Arundolyn",
@@ -950,7 +950,7 @@ export default [
     zhCN: "艾伦德林",
     zhTW: "艾倫德林",
     notes: "伝説任務「天狼の章」に登場する人物。500年前の「西風騎士団」大団長",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Lion of Light",
@@ -958,7 +958,7 @@ export default [
     zhCN: "光之獅",
     zhTW: "光之獅",
     notes: "エレンドリンの称号",
-    tags: [ "mondstadt", "title" ],
+    tags: ["mondstadt", "title"],
   },
   {
     en: "Harry",
@@ -966,7 +966,7 @@ export default [
     zhCN: "哈里",
     zhTW: "哈利",
     notes: "望風海角にいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Vind",
@@ -974,7 +974,7 @@ export default [
     zhCN: "芬德",
     zhTW: "芬德",
     notes: "デイリー任務「まだ見ぬ新たな嵐」などに登場する人物。望風海角にいる西風教会のシスター",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Lorgar",
@@ -982,7 +982,7 @@ export default [
     zhCN: "洛伽",
     zhTW: "洛伽",
     notes: "星落としの湖にいる冒険者",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Marla",
@@ -990,7 +990,7 @@ export default [
     zhCN: "玛拉",
     zhTW: "瑪拉",
     notes: "清泉町もしくは星拾いの崖にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Marvin",
@@ -998,7 +998,7 @@ export default [
     zhCN: "玛文",
     zhTW: "瑪文",
     notes: "モンド城もしくは星拾いの崖にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Sharp",
@@ -1006,7 +1006,7 @@ export default [
     zhCN: "锋",
     zhTW: "鋒",
     notes: "モンド城もしくは星拾いの崖にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Doolan",
@@ -1014,7 +1014,7 @@ export default [
     zhCN: "杜兰",
     zhTW: "杜蘭",
     notes: "千風の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Patchi the Curious",
@@ -1022,7 +1022,7 @@ export default [
     zhCN: "好奇的帕琪",
     zhTW: "好奇的帕琪",
     notes: "千風の神殿にいる人物。学者",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Chloris",
@@ -1030,7 +1030,7 @@ export default [
     zhCN: "克罗丽丝",
     zhTW: "克羅麗絲",
     notes: "千風の神殿にいる人物。植物学者",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Lynn",
@@ -1038,7 +1038,7 @@ export default [
     zhCN: "琳",
     zhTW: "琳",
     notes: "ランダムクエスト「リンの悩み」に登場する人物。普段はモンド城郊外にいる。冒険者",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Ematol",
@@ -1046,7 +1046,7 @@ export default [
     zhCN: "艾玛托",
     zhTW: "艾瑪托",
     notes: "ファニーヤと共にいくつかのイベントに登場する西風騎士",
-    tags: [ "mondstadt", "character-sub", "event" ],
+    tags: ["mondstadt", "character-sub", "event"],
   },
   {
     en: "Phonia",
@@ -1054,7 +1054,7 @@ export default [
     zhCN: "方妮雅",
     zhTW: "方妮雅",
     notes: "エマートと共にいくつかのイベントに登場する、爆弾好きな西風騎士",
-    tags: [ "mondstadt", "character-sub", "event" ],
+    tags: ["mondstadt", "character-sub", "event"],
   },
   {
     en: "Sage(Mondstadt)",
@@ -1064,7 +1064,7 @@ export default [
     notesEn: "The original title does not have (Mondstadt). Added due to constraints of key generation.",
     notes: "モンド城下にいる人物。英語の原題には (Mondstadt) はついていません。システム制約によりキーを重複させないための処置です。",
     notesZh: "原英文标题不包括（Mondstadt）。这是为了防止由于系统限制而出现重复密钥的措施。",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Rosemary",
@@ -1072,7 +1072,7 @@ export default [
     zhCN: "罗斯玛丽",
     zhTW: "蘿絲瑪麗",
     notes: "モンド城下にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Parsley",
@@ -1080,7 +1080,7 @@ export default [
     zhCN: "帕斯里",
     zhTW: "帕斯里",
     notes: "モンド城下にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Swan",
@@ -1088,7 +1088,7 @@ export default [
     zhCN: "斯万",
     zhTW: "斯萬",
     notes: "モンド城にいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Lawrence",
@@ -1096,7 +1096,7 @@ export default [
     zhCN: "劳伦斯",
     zhTW: "勞倫斯",
     notes: "モンド城にいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Ulfr",
@@ -1104,7 +1104,7 @@ export default [
     zhCN: "乌尔法",
     zhTW: "烏爾法",
     notes: "モンド城下シードル湖沿いにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Mtwa",
@@ -1112,7 +1112,7 @@ export default [
     zhCN: "穆托瓦",
     zhTW: "穆托瓦",
     notes: "ナタ魔神任務の後、モンド城外シードル湖沿いに現れる人物。ナタ「龍の遺物研究会」メンバー",
-    tags: [ "mondstadt", "natlan", "character-sub" ],
+    tags: ["mondstadt", "natlan", "character-sub"],
   },
   {
     en: "Jones",
@@ -1120,7 +1120,7 @@ export default [
     zhCN: "琼斯",
     zhTW: "琼斯",
     notes: "モンド城下シードル湖沿いにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Arthur",
@@ -1128,7 +1128,7 @@ export default [
     zhCN: "阿瑟尔",
     zhTW: "亞瑟",
     notes: "モンド城下シードル湖沿いにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Guy",
@@ -1136,7 +1136,7 @@ export default [
     zhCN: "盖伊",
     zhTW: "蓋伊",
     notes: "モンド城にいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Flora",
@@ -1144,7 +1144,7 @@ export default [
     zhCN: "芙萝拉",
     zhTW: "芙蘿拉",
     notes: "モンド城にいる人物。「花言葉」の店主",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Donna",
@@ -1152,7 +1152,7 @@ export default [
     zhCN: "唐娜",
     zhTW: "唐娜",
     notes: "モンド城にいる人物。「花言葉」のアルバイト",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Prince",
@@ -1160,7 +1160,7 @@ export default [
     zhCN: "「小王子」",
     zhTW: "「小王子」",
     notes: "キャッツテールにいる「看板猫」",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Shuyun",
@@ -1168,7 +1168,7 @@ export default [
     zhCN: "恕筠",
     zhTW: "恕筠",
     notes: "キャッツテールの店員",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Makri",
@@ -1176,7 +1176,7 @@ export default [
     zhCN: "马克利",
     zhTW: "馬克利",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Nanaya Yuumi",
@@ -1185,7 +1185,7 @@ export default [
     zhCN: "七夜由美",
     zhTW: "七夜由美",
     notes: "キャッツテールにいる七聖召喚プレイヤー",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Gary",
@@ -1193,7 +1193,7 @@ export default [
     zhCN: "伽禄",
     zhTW: "伽祿",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Atra",
@@ -1201,7 +1201,7 @@ export default [
     zhCN: "阿特拉",
     zhTW: "阿特拉",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Belén",
@@ -1209,7 +1209,7 @@ export default [
     zhCN: "贝莲",
     zhTW: "貝蓮",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Sara",
@@ -1217,7 +1217,7 @@ export default [
     zhCN: "莎拉",
     zhTW: "莎拉",
     notes: "モンド城にいる人物。「鹿狩り」のスタッフ",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Eury",
@@ -1225,7 +1225,7 @@ export default [
     zhCN: "优律",
     zhTW: "優律",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Norma",
@@ -1233,7 +1233,7 @@ export default [
     zhCN: "诺玛",
     zhTW: "諾瑪",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Blanche(Mondstadt)",
@@ -1243,7 +1243,7 @@ export default [
     notesEn: "The original title does not have (Mondstadt). Added due to constraints of key generation.",
     notes: "モンド城にいる人物。「モンドショップ」の店員。英語の原題には (Mondstadt) はついていません。システム制約によりキーを重複させないための処置です。",
     notesZh: "原英文标题不包括（Mondstadt）。这是为了防止由于系统限制而出现重复密钥的措施。",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Alfry",
@@ -1251,7 +1251,7 @@ export default [
     zhCN: "艾尔菲",
     zhTW: "艾爾菲",
     notes: "モンド城にいる人物。冒険者",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Mikhail",
@@ -1259,7 +1259,7 @@ export default [
     zhCN: "米哈伊尔",
     zhTW: "米哈伊爾",
     notes: "モンド城にいる、噂話好きのファデュイ",
-    tags: [ "mondstadt", "fatui", "character-sub" ],
+    tags: ["mondstadt", "fatui", "character-sub"],
   },
   {
     en: "Lyudmila",
@@ -1267,7 +1267,7 @@ export default [
     zhCN: "柳德米拉",
     zhTW: "柳德米拉",
     notes: "モンド城にいる、噂話好きのファデュイ",
-    tags: [ "mondstadt", "fatui", "character-sub" ],
+    tags: ["mondstadt", "fatui", "character-sub"],
   },
   {
     en: "Anna",
@@ -1275,7 +1275,7 @@ export default [
     zhCN: "安娜",
     zhTW: "安娜",
     notes: "デイリー任務「病み上がり」「冒険者、アナ!」などに登場する人物。モンド城にいる。冒険者。アンソニーの妹",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Anthony",
@@ -1283,7 +1283,7 @@ export default [
     zhCN: "安东尼",
     zhTW: "安東尼",
     notes: "デイリー任務「病み上がり」「冒険者、アナ!」などに登場する人物。モンド城にいる。アナの兄",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Luke",
@@ -1291,7 +1291,7 @@ export default [
     zhCN: "卢克",
     zhTW: "路克",
     notes: "モンド城にいる人物。ファデュイ",
-    tags: [ "mondstadt", "fatui", "character-sub" ],
+    tags: ["mondstadt", "fatui", "character-sub"],
   },
   {
     en: "Herman",
@@ -1299,7 +1299,7 @@ export default [
     zhCN: "赫尔曼",
     zhTW: "赫爾曼",
     notes: "モンド城にいる人物。エリンの父親",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Athos(Mondstadt)",
@@ -1309,7 +1309,7 @@ export default [
     notesEn: "The original title does not have (Mondstadt). Added due to constraints of key generation.",
     notes: "モンド城にいる人物。西風騎士団。英語の原題には (Mondstadt) はついていません。システム制約によりキーを重複させないための処置です。",
     notesZh: "原英文标题不包括（Mondstadt）。这是为了防止由于系统限制而出现重复密钥的措施。",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Porthos",
@@ -1317,7 +1317,7 @@ export default [
     zhCN: "波尔托",
     zhTW: "波爾托",
     notes: "モンド城にいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Wyratt",
@@ -1325,7 +1325,7 @@ export default [
     zhCN: "威拉格",
     zhTW: "威拉格",
     notes: "モンド城にいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Wood",
@@ -1333,7 +1333,7 @@ export default [
     zhCN: "伍德",
     zhTW: "伍德",
     notes: "モンド城にいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Raymond",
@@ -1341,7 +1341,7 @@ export default [
     zhCN: "雷蒙德",
     zhTW: "雷蒙德",
     notes: "モンド城にいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Vile",
@@ -1349,7 +1349,7 @@ export default [
     zhCN: "薇尔",
     zhTW: "薇爾",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Grace",
@@ -1357,7 +1357,7 @@ export default [
     zhCN: "葛瑞丝",
     zhTW: "葛瑞絲",
     notes: "モンド城にいる西風教会のシスター",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Susie",
@@ -1365,7 +1365,7 @@ export default [
     zhCN: "苏西",
     zhTW: "蘇西",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Monroe",
@@ -1373,7 +1373,7 @@ export default [
     zhCN: "门罗",
     zhTW: "門羅",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Sayid",
@@ -1381,7 +1381,7 @@ export default [
     zhCN: "萨义德",
     zhTW: "薩伊德",
     notes: "モンド城にいるスメール教令院の学者",
-    tags: [ "mondstadt", "sumeru", "character-sub" ],
+    tags: ["mondstadt", "sumeru", "character-sub"],
   },
   {
     en: "Aramis",
@@ -1389,7 +1389,7 @@ export default [
     zhCN: "阿拉米",
     zhTW: "阿拉米",
     notes: "モンド城にいる人物。西風騎士団",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Otto",
@@ -1397,7 +1397,7 @@ export default [
     zhCN: "奥特",
     zhTW: "奧特",
     notes: "モンド城にいる人物。西風騎士団",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Albert",
@@ -1405,7 +1405,7 @@ export default [
     zhCN: "艾伯特",
     zhTW: "阿爾伯特",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Miles",
@@ -1413,7 +1413,7 @@ export default [
     zhCN: "麦尔斯",
     zhTW: "邁爾斯",
     notes: "モンド城にいる人物。西風騎士団",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Charles",
@@ -1421,7 +1421,7 @@ export default [
     zhCN: "查尔斯",
     zhTW: "查爾斯",
     notes: "モンド城にいる人物。「エンジェルズシェア」バーテンダー",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Six-Fingered José",
@@ -1429,7 +1429,7 @@ export default [
     zhCN: "六指乔瑟",
     zhTW: "六指喬瑟",
     notes: "モンド城にいる人物。吟遊詩人",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Quinn",
@@ -1437,7 +1437,7 @@ export default [
     zhCN: "昆恩",
     zhTW: "昆恩",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Helen",
@@ -1445,7 +1445,7 @@ export default [
     zhCN: "海伦",
     zhTW: "海倫",
     notes: "モンド城にいる人物。吟遊詩人",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Beatrice",
@@ -1453,7 +1453,7 @@ export default [
     zhCN: "贝雅特丽奇",
     zhTW: "貝雅特麗奇",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Nimrod",
@@ -1461,7 +1461,7 @@ export default [
     zhCN: "宁禄",
     zhTW: "寧錄",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Xi'er",
@@ -1469,7 +1469,7 @@ export default [
     zhCN: "喜儿",
     zhTW: "喜兒",
     notes: "モンド城にいる人物",
-    tags: [ "mondstadt", "liyue", "character-sub" ],
+    tags: ["mondstadt", "liyue", "character-sub"],
   },
   {
     en: "Shiliu",
@@ -1477,7 +1477,7 @@ export default [
     zhCN: "石榴",
     zhTW: "石榴",
     notes: "モンド城にいる人物。商人",
-    tags: [ "mondstadt", "liyue", "character-sub" ],
+    tags: ["mondstadt", "liyue", "character-sub"],
   },
   {
     en: "Jack",
@@ -1488,7 +1488,7 @@ export default [
     notesZh: "原标题不包括（蒙德）。这是为了防止由于系统限制而出现重复密钥的措施。",
     notesZhTW: "原标题不包括（蒙德）。這是為了防止由於系統限制而出現重複密鑰的措施。",
 
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Will",
@@ -1496,7 +1496,7 @@ export default [
     zhCN: "小威",
     zhTW: "小威",
     notes: "鷹飛びの浜にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Jill",
@@ -1504,7 +1504,7 @@ export default [
     zhCN: "小吉",
     zhTW: "小吉",
     notes: "鷹飛びの浜にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Mack",
@@ -1512,7 +1512,7 @@ export default [
     zhCN: "麦克",
     zhTW: "麥克",
     notes: "鷹飛びの浜にいる人物。西風騎士団",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Hopkins the Marvelous",
@@ -1520,7 +1520,7 @@ export default [
     zhCN: "神奇的霍普金斯",
     zhTW: "神奇的霍普金斯",
     notes: "清泉町にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Old Finch",
@@ -1528,7 +1528,7 @@ export default [
     zhCN: "老芬奇",
     zhTW: "老芬奇",
     notes: "v4.1 期間限定イベント「流れゆく水に詩を紡いで」に登場する人物。清泉町にいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Jotun",
@@ -1536,7 +1536,7 @@ export default [
     zhCN: "约顿",
     zhTW: "約頓",
     notes: "清泉町にいる人物。狩人",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Allan",
@@ -1544,7 +1544,7 @@ export default [
     zhCN: "艾伦",
     zhTW: "艾倫",
     notes: "清泉町にいる人物。狩人",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Olaf",
@@ -1552,7 +1552,7 @@ export default [
     zhCN: "奥拉夫",
     zhTW: "歐拉夫",
     notes: "伝説任務「長杓の章」で登場する人物。清泉町にいる。狩人",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Brook",
@@ -1560,7 +1560,7 @@ export default [
     zhCN: "布洛克",
     zhTW: "布洛克",
     notes: "清泉町にいる人物。料理人",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Pepe",
@@ -1568,7 +1568,7 @@ export default [
     zhCN: "佩佩",
     zhTW: "佩佩",
     notes: "清泉町にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Myweiss",
@@ -1576,7 +1576,7 @@ export default [
     zhCN: "梅薇丝",
     zhTW: "梅薇絲",
     notes: "清泉町にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Farrah",
@@ -1584,7 +1584,7 @@ export default [
     zhCN: "法拉",
     zhTW: "法拉",
     notes: "酔漢峡にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Wyatt",
@@ -1592,7 +1592,7 @@ export default [
     zhCN: "怀尔德",
     zhTW: "懷爾德",
     notes: "酔漢峡にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Ross the Quick",
@@ -1600,7 +1600,7 @@ export default [
     zhCN: "快腿罗斯",
     zhTW: "快腿羅斯",
     notes: "奔狼領のシードル湖沿いにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Ernest",
@@ -1608,7 +1608,7 @@ export default [
     zhCN: "恩内斯特",
     zhTW: "厄尼斯特",
     notes: "アカツキワイナリーにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Connor",
@@ -1616,7 +1616,7 @@ export default [
     zhCN: "康纳",
     zhTW: "康納",
     notes: "アカツキワイナリーにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Moco",
@@ -1624,7 +1624,7 @@ export default [
     zhCN: "摩可",
     zhTW: "摩可",
     notes: "アカツキワイナリーにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Hillie",
@@ -1632,7 +1632,7 @@ export default [
     zhCN: "海莉",
     zhTW: "海莉",
     notes: "アカツキワイナリーにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Tunner",
@@ -1640,7 +1640,7 @@ export default [
     zhCN: "特纳",
     zhTW: "特納",
     notes: "アカツキワイナリーにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Elzer",
@@ -1648,7 +1648,7 @@ export default [
     zhCN: "埃泽",
     zhTW: "埃澤",
     notes: "アカツキワイナリーにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Stevens",
@@ -1656,7 +1656,7 @@ export default [
     zhCN: "史蒂文斯",
     zhTW: "史蒂文斯",
     notes: "蒼風の高地にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Iris(Mondstadt)",
@@ -1666,7 +1666,7 @@ export default [
     notesEn: "The original title does not have (Mondstadt). Added due to constraints of key generation.",
     notes: "蒼風の高地にある、ドラゴンスパイン麓のキャンプにいる冒険者。サイリュスの姉。英語の原題には (Mondstadt) はついていません。システム制約によりキーを重複させないための処置です。",
     notesZh: "原英文标题不包括（Mondstadt）。这是为了防止由于系统限制而出现重复密钥的措施。",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Harris",
@@ -1674,7 +1674,7 @@ export default [
     zhCN: "哈里斯",
     zhTW: "哈里斯",
     notes: "蒼風の高地にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Joserf",
@@ -1682,7 +1682,7 @@ export default [
     zhCN: "乔瑟夫",
     zhTW: "喬瑟夫",
     notes: "世界任務「純白の謎影・再会」に登場する人物。蒼風の高地にいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Joel",
@@ -1690,7 +1690,7 @@ export default [
     zhCN: "乔尔",
     zhTW: "喬爾",
     notes: "世界任務「雪山迷走」「純白の謎影・希望」「純白の謎影・再会」などに登場する人物。蒼風の高地にいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Manly Jack",
@@ -1698,7 +1698,7 @@ export default [
     zhCN: "男子汉杰克",
     zhTW: "男子漢傑克",
     notes: "蒼風の高地にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Pavel",
@@ -1706,7 +1706,7 @@ export default [
     zhCN: "帕维尔",
     zhTW: "帕維爾",
     notes: "蒼風の高地にいる人物。ファデュイ",
-    tags: [ "mondstadt", "fatui", "character-sub" ],
+    tags: ["mondstadt", "fatui", "character-sub"],
   },
   {
     en: "Maukie",
@@ -1714,7 +1714,7 @@ export default [
     zhCN: "莫基",
     zhTW: "莫基",
     notes: "ミルハーヴェンの七天神像の前にいた人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Estragon",
@@ -1722,7 +1722,7 @@ export default [
     zhCN: "埃斯特拉冈",
     zhTW: "埃斯特拉岡",
     notes: "ミルハーヴェンにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Lilian",
@@ -1730,7 +1730,7 @@ export default [
     zhCN: "莉莲",
     zhTW: "莉蓮",
     notes: "ミルハーヴェンにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Tyutcheva",
@@ -1738,7 +1738,7 @@ export default [
     zhCN: "秋特切娃",
     zhTW: "秋特切娃",
     notes: "ミルハーヴェンにいる人物",
-    tags: [ "mondstadt", "snezhnaya", "character-sub" ],
+    tags: ["mondstadt", "snezhnaya", "character-sub"],
   },
   {
     en: "Annick",
@@ -1746,7 +1746,7 @@ export default [
     zhCN: "安妮克",
     zhTW: "安妮克",
     notes: "ミルハーヴェンにいる人物。「フレグランスノート」店主",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Benthem",
@@ -1754,7 +1754,7 @@ export default [
     zhCN: "本瑟姆",
     zhTW: "本瑟姆",
     notes: "ミルハーヴェンにいる人物。レストランシャタック店主",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Uchida Kotaro",
@@ -1762,7 +1762,7 @@ export default [
     zhCN: "内田幸太郎",
     zhTW: "內田幸太郎",
     notes: "ミルハーヴェンやドーンマンポートにいる小説家",
-    tags: [ "mondstadt", "inazuma", "character-sub" ],
+    tags: ["mondstadt", "inazuma", "character-sub"],
   },
   {
     en: "Genna",
@@ -1770,7 +1770,7 @@ export default [
     zhCN: "盖纳",
     zhTW: "蓋納",
     notes: "ミルハーヴェンにいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Leopoldine",
@@ -1778,7 +1778,7 @@ export default [
     zhCN: "莉奥波汀",
     zhTW: "莉奧波汀",
     notes: "ミルハーヴェンにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Herne",
@@ -1786,7 +1786,7 @@ export default [
     zhCN: "赫恩",
     zhTW: "赫恩",
     notes: "ミルハーヴェンにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Dmitriev",
@@ -1794,7 +1794,7 @@ export default [
     zhCN: "狄米特列夫",
     zhTW: "狄米特列夫",
     notes: "ミルハーヴェンにいる人物",
-    tags: [ "mondstadt", "snezhnaya", "character-sub" ],
+    tags: ["mondstadt", "snezhnaya", "character-sub"],
   },
   {
     en: "Aukai",
@@ -1802,7 +1802,7 @@ export default [
     zhCN: "加奥凯",
     zhTW: "加奧凱",
     notes: "ドーンマンポートにかかる橋にいる人物",
-    tags: [ "mondstadt", "natlan", "character-sub" ],
+    tags: ["mondstadt", "natlan", "character-sub"],
   },
   {
     en: "Eisenhardt",
@@ -1810,7 +1810,7 @@ export default [
     zhCN: "爱瑟海黛",
     zhTW: "愛瑟海黛",
     notes: "ドーンマンポートにかかる橋にいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Insigne",
@@ -1818,7 +1818,7 @@ export default [
     zhCN: "因薛尼",
     zhTW: "因薛尼",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Lietzberg",
@@ -1826,7 +1826,7 @@ export default [
     zhCN: "列兹伯格",
     zhTW: "列茲伯格",
     notes: "ドーンマンポートにいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Patricia",
@@ -1834,7 +1834,7 @@ export default [
     zhCN: "帕特里西亚",
     zhTW: "帕特里西亞",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Finn",
@@ -1842,7 +1842,7 @@ export default [
     zhCN: "芬恩",
     zhTW: "芬恩",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Koch",
@@ -1850,7 +1850,7 @@ export default [
     zhCN: "科赫",
     zhTW: "科赫",
     notes: "ドーンマンポートにいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Ursula",
@@ -1858,7 +1858,7 @@ export default [
     zhCN: "乌苏拉",
     zhTW: "烏蘇拉",
     notes: "ドーンマンポートにいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Herstal",
@@ -1866,7 +1866,7 @@ export default [
     zhCN: "赫斯塔尔",
     zhTW: "赫斯塔爾",
     notes: "ドーンマンポートにいる西風騎士",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Gunther",
@@ -1874,7 +1874,7 @@ export default [
     zhCN: "君特",
     zhTW: "君特",
     notes: "ドーンマンポートにいる西風騎士団",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Lindemann",
@@ -1882,7 +1882,7 @@ export default [
     zhCN: "林德曼",
     zhTW: "林德曼",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Matthaus",
@@ -1890,7 +1890,7 @@ export default [
     zhCN: "马萨欧斯",
     zhTW: "馬薩歐斯",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Andreas",
@@ -1898,7 +1898,7 @@ export default [
     zhCN: "安德烈亚斯",
     zhTW: "安德烈亞斯",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Groovy",
@@ -1906,7 +1906,7 @@ export default [
     zhCN: "古洛韦",
     zhTW: "古洛韋",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Roswitha",
@@ -1914,7 +1914,7 @@ export default [
     zhCN: "罗丝薇莎",
     zhTW: "羅絲薇莎",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Yangzhen",
@@ -1922,7 +1922,7 @@ export default [
     zhCN: "杨轸",
     zhTW: "楊軫",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "liyue", "character-sub" ],
+    tags: ["mondstadt", "liyue", "character-sub"],
   },
   {
     en: "Frith",
@@ -1930,7 +1930,7 @@ export default [
     zhCN: "菲乐丝",
     zhTW: "菲樂絲",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Hafner",
@@ -1938,7 +1938,7 @@ export default [
     zhCN: "哈夫纳",
     zhTW: "哈夫納",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Alodia",
@@ -1946,7 +1946,7 @@ export default [
     zhCN: "艾萝蒂",
     zhTW: "艾蘿蒂",
     notes: "ドーンマンポートにいる人物。「ブルーメ・ヴォルテ」店主",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Linus",
@@ -1954,7 +1954,7 @@ export default [
     zhCN: "莱纳斯",
     zhTW: "萊納斯",
     notes: "ドーンマンポートにいる吟遊詩人",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Rosenthal",
@@ -1962,7 +1962,7 @@ export default [
     zhCN: "洛森莎尔",
     zhTW: "洛森莎爾",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Irmgard",
@@ -1970,7 +1970,7 @@ export default [
     zhCN: "艾玫嘉",
     zhTW: "艾玫嘉",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Levi",
@@ -1978,7 +1978,7 @@ export default [
     zhCN: "莱维",
     zhTW: "萊維",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Moricztill",
@@ -1986,7 +1986,7 @@ export default [
     zhCN: "莫里兹提尔",
     zhTW: "莫里茲提爾",
     notes: "ドーンマンポートにいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Philomena",
@@ -1994,7 +1994,7 @@ export default [
     zhCN: "菲洛梅娜",
     zhTW: "菲洛梅娜",
     notes: "ドーンマンポートにいるシスター",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Hannelore",
@@ -2002,7 +2002,7 @@ export default [
     zhCN: "汉娜洛蕾",
     zhTW: "漢娜洛蕾",
     notes: "ドーンマンポートにいるシスター",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Odolf",
@@ -2010,7 +2010,7 @@ export default [
     zhCN: "奥多夫",
     zhTW: "奧多夫",
     notes: "世界任務「塔の足元に吹く風」に登場する人物。ドーンマンポートにいる",
-    tags: [ "mondstadt", "snezhnaya", "character-sub" ],
+    tags: ["mondstadt", "snezhnaya", "character-sub"],
   },
   {
     en: "Winslow",
@@ -2018,7 +2018,7 @@ export default [
     zhCN: "温斯洛",
     zhTW: "溫斯洛",
     notes: "世界任務「塔の足元に吹く風」に登場する人物。ドーンマンポートにいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Mann",
@@ -2026,7 +2026,7 @@ export default [
     zhCN: "曼恩",
     zhTW: "曼恩",
     notes: "世界任務「風が止む」に登場する人物。ドーンマンポートにいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Lipphart",
@@ -2034,7 +2034,7 @@ export default [
     zhCN: "莉普哈特",
     zhTW: "莉普哈特",
     notes: "世界任務「風が止む」に登場する人物。ドーンマンポートにいる冒険者",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Haupmann",
@@ -2042,7 +2042,7 @@ export default [
     zhCN: "霍普特曼",
     zhTW: "霍普特曼",
     notes: "世界任務「風が止む」に登場するマーオンが連れている犬。ドーンマンポートにいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Zeitlind",
@@ -2050,7 +2050,7 @@ export default [
     zhCN: "彩特琳德",
     zhTW: "彩特琳德",
     notes: "世界任務「風が止む」に登場する人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Raumhilda",
@@ -2058,7 +2058,7 @@ export default [
     zhCN: "劳姆希尔妲",
     zhTW: "勞姆希爾妲",
     notes: "世界任務「風が止む」に登場する人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Adorno",
@@ -2066,7 +2066,7 @@ export default [
     zhCN: "阿多诺",
     zhTW: "阿多諾",
     notes: "伝説任務「騎士兎の章」に登場する西風騎士。ドーンマンポートにいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Ursa",
@@ -2074,7 +2074,7 @@ export default [
     zhCN: "乌萨",
     zhTW: "烏薩",
     notes: "ドットーレが呼び覚まし、ディルックの父クリプスを襲った、モンドの魔龍",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Theodore",
@@ -2082,7 +2082,7 @@ export default [
     zhCN: "希奥多",
     zhTW: "希奧多",
     notes: "伝説任務「騎士兎の章」に登場する人物。ドーンマンポートにいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Nihilita",
@@ -2090,7 +2090,7 @@ export default [
     zhCN: "尼西里塔",
     zhTW: "尼西里塔",
     notes: "世界任務「風が止む」に登場するアスモダイの眷属",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Dex",
@@ -2098,7 +2098,7 @@ export default [
     zhCN: "小右",
     zhTW: "小右",
     notes: "アスモダイの眷属。空の神殿にいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Dexer",
@@ -2106,7 +2106,7 @@ export default [
     zhCN: "德克斯特",
     zhTW: "德克斯特",
     notes: "アスモダイの眷属。空の神殿にいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Melanta",
@@ -2114,7 +2114,7 @@ export default [
     zhCN: "梅兰塔",
     zhTW: "梅蘭塔",
     notes: "アスモダイの眷属。空の神殿にいる",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Istoria",
@@ -2122,7 +2122,7 @@ export default [
     zhCN: "伊斯托利亚",
     zhTW: "伊斯托利亞",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Josephus",
@@ -2130,7 +2130,7 @@ export default [
     zhCN: "乔瑟夫斯",
     zhTW: "喬瑟夫斯",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Soga Sumidaryu Sakon Shigehira",
@@ -2139,7 +2139,7 @@ export default [
     zhTW: "曾我隅田流左近重衡",
     pronunciationJa: "そがすみだいりゅうさこんしげひら",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Castiglione",
@@ -2147,7 +2147,7 @@ export default [
     zhCN: "卡斯蒂廖内",
     zhTW: "卡斯蒂廖內",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Amoxcihuatl",
@@ -2155,7 +2155,7 @@ export default [
     zhCN: "阿穆茜华莉",
     zhTW: "阿穆茜華莉",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Daozi",
@@ -2164,7 +2164,7 @@ export default [
     zhTW: "道子",
     pronunciationJa: "どうし",
     notes: "世界任務「一日千秋の神殿」「美しき命」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Kanou",
@@ -2173,7 +2173,7 @@ export default [
     zhTW: "狩野",
     pronunciationJa: "かのう",
     notes: "世界任務「美しき命」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Yoshitoshi",
@@ -2182,7 +2182,7 @@ export default [
     zhTW: "芳年",
     pronunciationJa: "よしとし",
     notes: "世界任務「美しき命」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Bosch",
@@ -2190,7 +2190,7 @@ export default [
     zhCN: "博斯",
     zhTW: "博斯",
     notes: "世界任務「美しき命」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Venipi",
@@ -2198,7 +2198,7 @@ export default [
     zhCN: "维尼皮",
     zhTW: "維尼皮",
     notes: "世界任務「『砂上の楼閣』雑記」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Vitruvius",
@@ -2206,7 +2206,7 @@ export default [
     zhCN: "维特鲁威",
     zhTW: "維特魯威",
     notes: "世界任務「『砂上の楼閣』雑記」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Kshama",
@@ -2214,7 +2214,7 @@ export default [
     zhCN: "柯莎玛",
     zhTW: "柯莎瑪",
     notes: "世界任務「『砂上の楼閣』雑記」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Calcerius",
@@ -2222,7 +2222,7 @@ export default [
     zhCN: "卡塞留斯",
     zhTW: "卡塞留斯",
     notes: "世界任務「天国」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Okikuni",
@@ -2231,7 +2231,7 @@ export default [
     zhTW: "興邦",
     pronunciationJa: "おきくに",
     notes: "世界任務「天国」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Yu Huangyi",
@@ -2239,7 +2239,7 @@ export default [
     zhCN: "虞黄衣",
     zhTW: "虞黃衣",
     notes: "世界任務「天国」に登場する人物。空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Quiauhquetzal",
@@ -2247,7 +2247,7 @@ export default [
     zhCN: "葵娅乌赫奎扎尔",
     zhTW: "葵婭烏赫奎扎爾",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Diotima",
@@ -2255,7 +2255,7 @@ export default [
     zhCN: "狄奥提玛",
     zhTW: "狄奧提瑪",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Tosalis",
@@ -2263,7 +2263,7 @@ export default [
     zhCN: "托萨利斯",
     zhTW: "托薩利斯",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Parmenides",
@@ -2271,7 +2271,7 @@ export default [
     zhCN: "巴曼尼德",
     zhTW: "巴曼尼德",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Vindia",
@@ -2279,7 +2279,7 @@ export default [
     zhCN: "薇恩狄娅",
     zhTW: "薇恩狄婭",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Mr. Gray Cat",
@@ -2288,7 +2288,7 @@ export default [
     zhTW: "「灰貓先生」",
     pronunciationJa: "はいいろねこさん",
     notes: "空の神殿にいるキャラクター",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Miss Tabby",
@@ -2297,7 +2297,7 @@ export default [
     zhTW: "橘貓子姐",
     pronunciationJa: "ちゃトラねこさん",
     notes: "空の神殿にいるキャラクター",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Miss Lady Poodle",
@@ -2305,7 +2305,7 @@ export default [
     zhCN: "「淑女犬小姐」",
     zhTW: "「淑女犬小姐」",
     notes: "空の神殿にいるキャラクター",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
   {
     en: "Congshen",
@@ -2313,6 +2313,6 @@ export default [
     zhCN: "丛沈",
     zhTW: "叢沈",
     notes: "空の神殿にいる人物",
-    tags: [ "mondstadt", "character-sub" ],
+    tags: ["mondstadt", "character-sub"],
   },
 ] as const satisfies SourceWord[];

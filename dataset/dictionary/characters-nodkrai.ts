@@ -10,7 +10,7 @@ export default [
     zhCN: "月神",
     zhTW: "月神",
     pronunciationJa: "げっしん",
-    tags: [ "nodkrai", "title" ],
+    tags: ["nodkrai", "title"],
   },
   {
     en: "Moonchanter",
@@ -19,7 +19,7 @@ export default [
     zhTW: "詠月使",
     pronunciationJa: "えいげつし",
     notes: "「霜月の子」の指導者。ラウマの職位",
-    tags: [ "nodkrai", "title" ],
+    tags: ["nodkrai", "title"],
   },
   {
     en: "Columbina Hyposelenia",
@@ -29,7 +29,7 @@ export default [
     notes: "「少女」、クータルの本名",
     notesZh: "「少女」、库塔尔的本名。",
     notesZhTW: "「少女」、庫塔爾的本名。",
-    tags: [ "fatui", "nodkrai", "character-main" ], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
+    tags: ["fatui", "nodkrai", "character-main"], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
   },
   {
     en: "Kuutar",
@@ -37,21 +37,21 @@ export default [
     zhCN: "库塔尔",
     zhTW: "庫塔爾",
     notes: "コロンビーナの「霜月の子」での呼ばれ方",
-    tags: [ "fatui", "nodkrai", "character-main", "how-to-call" ],
+    tags: ["fatui", "nodkrai", "character-main", "how-to-call"],
   },
   {
     en: "Ineffa",
     ja: "イネファ",
     zhCN: "伊涅芙",
     zhTW: "伊涅芙",
-    tags: [ "nodkrai", "character-main" ],
+    tags: ["nodkrai", "character-main"],
   },
   {
     en: "Aino",
     ja: "アイノ",
     zhCN: "爱诺",
     zhTW: "愛諾",
-    tags: [ "nodkrai", "character-main" ],
+    tags: ["nodkrai", "character-main"],
   },
   {
     en: "Lauma",
@@ -61,14 +61,14 @@ export default [
     notesEn: "Leader of \"Frostmoon Scions\" and Moonchanter",
     notes: "「霜月の子」の指導者。詠月使",
     notesZh: "「霜月之子」的领导者。咏月使",
-    tags: [ "nodkrai", "character-main" ],
+    tags: ["nodkrai", "character-main"],
   },
   {
     en: "Jahoda",
     ja: "ヤフォダ",
     zhCN: "雅珂达",
     zhTW: "雅珂達",
-    tags: [ "nodkrai", "character-main" ],
+    tags: ["nodkrai", "character-main"],
   },
   {
     en: "Nefer",
@@ -78,7 +78,7 @@ export default [
     notesEn: "Owner of \"Curatorium of Secrets\"",
     notes: "「秘聞の館」オーナー",
     notesZh: "「秘闻馆」的主人",
-    tags: [ "nodkrai", "sumeru", "character-main" ],
+    tags: ["nodkrai", "sumeru", "character-main"],
   },
   {
     en: "Flins",
@@ -89,7 +89,7 @@ export default [
     notes: "ランプのフェイ",
     notesZh: "灯之妖精",
     notesZhTW: "燈之妖精",
-    tags: [ "nodkrai", "snezhnaya", "character-main" ],
+    tags: ["nodkrai", "snezhnaya", "character-main"],
   },
   {
     en: "Kyryll Chudomirovich Flins",
@@ -98,7 +98,7 @@ export default [
     zhTW: "克里洛·楚德米洛維奇·菲林斯",
     notesEn: "Full name of Flins",
     notes: "フリンズのフルネーム",
-    tags: [ "nodkrai", "snezhnaya", "character-main" ],
+    tags: ["nodkrai", "snezhnaya", "character-main"],
   },
   {
     en: "Durin",
@@ -106,14 +106,14 @@ export default [
     zhCN: "杜林",
     zhTW: "杜林",
     notes: "レインドットに創造された龍、もしくは、アルベドによっての人の姿に錬成された「ちびドゥリン」",
-    tags: [ "mondstadt", "nodkrai", "dragonspine", "character-main" ],
+    tags: ["mondstadt", "nodkrai", "dragonspine", "character-main"],
   },
   {
     en: "Mini Durin",
     ja: "ちびドゥリン",
     zhCN: "小杜林",
     zhTW: "小杜林",
-    tags: [ "mondstadt", "nodkrai", "dragonspine", "character-main" ],
+    tags: ["mondstadt", "nodkrai", "dragonspine", "character-main"],
     notes: "v4.8 期間限定マップ・シムランカで生み出された方のドゥリンで、レインドットが創造したドゥリンとは元々別個体",
   },
   {
@@ -121,7 +121,7 @@ export default [
     ja: "ファルカ",
     zhCN: "法尔伽",
     zhTW: "法爾伽",
-    tags: [ "nodkrai", "mondstadt", "character-main" ], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
+    tags: ["nodkrai", "mondstadt", "character-main"], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
   },
   {
     en: "Grand Master",
@@ -129,7 +129,7 @@ export default [
     zhCN: "大团长",
     zhTW: "大團長",
     pronunciationJa: "だいだんちょう",
-    tags: [ "nodkrai", "mondstadt", "title" ],
+    tags: ["nodkrai", "mondstadt", "title"],
     notes: "ファルカの西風騎士団における職名。",
     notesZh: "法尔伽在西风骑士团的职位名。",
     notesZhTW: "法爾伽在西風騎士團的職位名。",
@@ -148,7 +148,7 @@ export default [
     ja: "イルーガ",
     zhCN: "叶洛亚",
     zhTW: "葉洛亞",
-    tags: [ "nodkrai", "character-main" ],
+    tags: ["nodkrai", "character-main"],
   },
   {
     en: "Linnea",
@@ -159,7 +159,7 @@ export default [
     notes: "フェイ(予見の鳥)",
     notesZh: "妖精(谶鸟)",
     notesZhTW: "妖精(諶鳥)",
-    tags: [ "nodkrai", "snezhnaya", "character-main" ],
+    tags: ["nodkrai", "snezhnaya", "character-main"],
   },
   {
     en: "Lohen",
@@ -167,7 +167,7 @@ export default [
     zhCN: "洛恩",
     zhTW: "洛恩",
     notes: "西風騎士団所属",
-    tags: [ "nodkrai", "mondstadt", "character-main" ], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
+    tags: ["nodkrai", "mondstadt", "character-main"], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
   },
 
   //
@@ -181,7 +181,7 @@ export default [
     notes: "魔神任務「帰途」に登場する人物",
     notesZh: "魔神任务 空月之歌 序奏「归途」中的登场角色。",
     notesZhTW: "魔神任務 空月之歌 序奏「歸途」中的登場角色。",
-    tags: [ "nodkrai", "natlan", "character-sub" ],
+    tags: ["nodkrai", "natlan", "character-sub"],
   },
   {
     en: "Aamu",
@@ -191,7 +191,7 @@ export default [
     notes: "魔神任務「帰途」に登場する人物",
     notesZh: "魔神任务 空月之歌 序奏「归途」中的登场角色。",
     notesZhTW: "魔神任務 空月之歌 序奏「歸途」中的登場角色。",
-    tags: [ "nodkrai", "natlan", "character-sub" ],
+    tags: ["nodkrai", "natlan", "character-sub"],
   },
   {
     en: "Zhuoxin",
@@ -200,7 +200,7 @@ export default [
     zhTW: "卓新",
     pronunciationJa: "たくしん",
     notes: "魔神任務「帰途」に登場する人物",
-    tags: [ "nodkrai", "natlan", "liyue", "character-sub" ],
+    tags: ["nodkrai", "natlan", "liyue", "character-sub"],
   },
   {
     en: "Edenyo",
@@ -208,7 +208,7 @@ export default [
     zhCN: "埃德恩",
     zhTW: "埃德恩",
     notes: "魔神任務「帰途」に登場する人物",
-    tags: [ "nodkrai", "natlan", "character-sub" ],
+    tags: ["nodkrai", "natlan", "character-sub"],
   },
   {
     en: "Asimu",
@@ -216,7 +216,7 @@ export default [
     zhCN: "阿西木",
     zhTW: "阿西木",
     notes: "魔神任務「帰途」に登場する人物",
-    tags: [ "nodkrai", "natlan", "character-sub" ],
+    tags: ["nodkrai", "natlan", "character-sub"],
   },
   {
     en: "Ratimir",
@@ -224,7 +224,7 @@ export default [
     zhCN: "拉蒂米尔",
     zhTW: "拉蒂米爾",
     notes: "ナシャタウンにいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Anfisa",
@@ -232,7 +232,7 @@ export default [
     zhCN: "安菲莎",
     zhTW: "安菲莎",
     notes: "ナシャタウンにいるファデュイ",
-    tags: [ "nodkrai", "fatui", "character-sub" ],
+    tags: ["nodkrai", "fatui", "character-sub"],
   },
   {
     en: "Onegov",
@@ -240,7 +240,7 @@ export default [
     zhCN: "奥涅戈夫",
     zhTW: "奥涅戈夫",
     notes: "ナシャタウンにいるファデュイ",
-    tags: [ "nodkrai", "fatui", "character-sub" ],
+    tags: ["nodkrai", "fatui", "character-sub"],
   },
   {
     en: "Jalo",
@@ -248,7 +248,7 @@ export default [
     zhCN: "雅洛",
     zhTW: "雅洛",
     notes: "ナシャタウンにいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Zinaida",
@@ -256,7 +256,7 @@ export default [
     zhCN: "齐娜伊达",
     zhTW: "齊娜伊達",
     notes: "ナシャタウンにいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Manez",
@@ -264,7 +264,7 @@ export default [
     zhCN: "马涅茨",
     zhTW: "馬涅茨",
     notes: "ナシャタウンにいる人物。港務管理人",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Yrjo",
@@ -272,7 +272,7 @@ export default [
     zhCN: "约霍",
     zhTW: "約霍",
     notes: "ナシャタウンにいる人物。港務官",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Reko",
@@ -280,7 +280,7 @@ export default [
     zhCN: "雷科",
     zhTW: "雷科",
     notes: "ナシャタウンにいる人物。ジュエリー職人",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Lyylikki",
@@ -288,7 +288,7 @@ export default [
     zhCN: "莉莉希",
     zhTW: "莉莉希",
     notes: "世界任務「食事は大事」に登場する人物。ナシャタウンにいる「霜月の子」信者",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kantor",
@@ -296,7 +296,7 @@ export default [
     zhCN: "坎托尔",
     zhTW: "坎托爾",
     notes: "ナシャタウンにいる人物。「霜月の子」信者",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Golitsyna",
@@ -304,7 +304,7 @@ export default [
     zhCN: "歌尔琴娜",
     zhTW: "歌爾琴娜",
     notes: "「ミードボーイ」店主",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Liouba",
@@ -312,7 +312,7 @@ export default [
     zhCN: "利鸟芭",
     zhTW: "利鳥芭",
     notes: "ナシャタウンにいる人物",
-    tags: [ "nodkrai", "fontaine", "character-sub" ],
+    tags: ["nodkrai", "fontaine", "character-sub"],
   },
   {
     en: "Iratxa",
@@ -320,7 +320,7 @@ export default [
     zhCN: "爱莱莎",
     zhTW: "愛萊莎",
     notes: "ナシャタウンにいるメリュジーヌ",
-    tags: [ "nodkrai", "fontaine", "character-sub" ],
+    tags: ["nodkrai", "fontaine", "character-sub"],
   },
   {
     en: "Hunajatta",
@@ -328,7 +328,7 @@ export default [
     zhCN: "乌娜亚塔",
     zhTW: "烏娜亞塔",
     notes: "ナシャタウンにいる人物。飴細工屋",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Jujian",
@@ -336,7 +336,7 @@ export default [
     zhCN: "居简",
     zhTW: "居簡",
     notes: "ナシャタウンにいる商人",
-    tags: [ "nodkrai", "liyue", "character-sub" ],
+    tags: ["nodkrai", "liyue", "character-sub"],
   },
   {
     en: "Tarno",
@@ -344,7 +344,7 @@ export default [
     zhCN: "塔尔诺",
     zhTW: "塔爾諾",
     notes: "「ヴォイニッチ商会」スタッフ",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Lushne",
@@ -352,7 +352,7 @@ export default [
     zhCN: "鲁什涅",
     zhTW: "魯什涅",
     notes: "ナシャタウンにいる人物。世界任務「哀しき鈴の音」に登場するライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Sukhovykh",
@@ -360,7 +360,7 @@ export default [
     zhCN: "苏霍维赫",
     zhTW: "蘇霍維赫",
     notes: "ナシャタウンにいる人物。世界任務「哀しき鈴の音」に登場するライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Cairuo",
@@ -368,7 +368,7 @@ export default [
     zhCN: "采若",
     zhTW: "采若",
     notes: "「ナッツ＆ナット」食料品商人",
-    tags: [ "nodkrai", "liyue", "character-sub" ],
+    tags: ["nodkrai", "liyue", "character-sub"],
   },
   {
     en: "Lestocq",
@@ -376,7 +376,7 @@ export default [
     zhCN: "莱斯托克",
     zhTW: "萊斯托克",
     notes: "「ナッツ＆ナット」エンジニア。ナドクライの合成台管理者",
-    tags: [ "nodkrai", "fontaine", "character-sub" ],
+    tags: ["nodkrai", "fontaine", "character-sub"],
   },
   {
     en: "Arkhyp",
@@ -384,7 +384,7 @@ export default [
     zhCN: "阿尔希普",
     zhTW: "阿爾希普",
     notes: "「ロッサム工房」鍛冶職人",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Lyulka",
@@ -392,7 +392,7 @@ export default [
     zhCN: "柳佳",
     zhTW: "柳佳",
     notes: "「ロッサム工房」研究員",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Limppu",
@@ -400,7 +400,7 @@ export default [
     zhCN: "林布",
     zhTW: "林布",
     notes: "ナシャタウンにいる商人",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Jarosznski",
@@ -408,15 +408,15 @@ export default [
     zhCN: "亚洛辛斯基",
     zhTW: "亞洛辛斯基",
     notes: "ナシャタウンにある北国銀行のマネージャー",
-    tags: [ "nodkrai", "snezhnaya", "character-sub" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub"],
   },
   {
     en: "Katya",
     ja: "カーチャ",
     notes: "「スペランザ」店主",
-    // zhCN: "卡嘉", // TODO: The Chinese name "卡嘉('Karya' in natlan)" duplicates, That's why I commented it 
+    // zhCN: "卡嘉", // TODO: The Chinese name "卡嘉('Karya' in natlan)" duplicates, That's why I commented it
     // zhTW: "卡嘉", // TODO: The Chinese name "卡嘉('Karya' in natlan)" duplicates, That's why I commented it
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Mikko",
@@ -424,7 +424,7 @@ export default [
     zhCN: "米科",
     zhTW: "米科",
     notes: "「スペランザ」受付",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Maisie",
@@ -432,7 +432,7 @@ export default [
     zhCN: "玫熙",
     zhTW: "玫熙",
     notes: "「スペランザ」受付",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Jurva",
@@ -440,7 +440,7 @@ export default [
     zhCN: "尤尔瓦",
     zhTW: "尤爾瓦",
     notes: "「スペランザ」特別料理人",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Pavlov",
@@ -448,7 +448,7 @@ export default [
     zhCN: "巴甫洛夫",
     zhTW: "巴甫洛夫",
     notes: "「スペランザ」の看板犬",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Dhabit",
@@ -456,7 +456,7 @@ export default [
     zhCN: "萨维特",
     zhTW: "薩維特",
     notes: "「ミミール書店」店主",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Richeza",
@@ -464,7 +464,7 @@ export default [
     zhCN: "丽切娅",
     zhTW: "麗切婭",
     notes: "「スプリング・ヴィレッジ」店員",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Paavo",
@@ -472,7 +472,7 @@ export default [
     zhCN: "帕霍",
     zhTW: "帕霍",
     notes: "「フラッグシップ」受付",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Demyan",
@@ -480,7 +480,7 @@ export default [
     zhCN: "德米安",
     zhTW: "德米安",
     notes: "「フラッグシップ」バーテンダー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Leszek",
@@ -488,7 +488,7 @@ export default [
     zhCN: "勒塞克",
     zhTW: "勒塞克",
     notes: "「フラッグシップ」スタッフ",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kruchek",
@@ -496,7 +496,7 @@ export default [
     zhCN: "克鲁切",
     zhTW: "克魯切",
     notes: "「フラッグシップ」でリクルート活動しているファデュイ",
-    tags: [ "nodkrai", "fatui", "character-sub" ],
+    tags: ["nodkrai", "fatui", "character-sub"],
   },
   {
     en: "Ashru",
@@ -504,7 +504,7 @@ export default [
     zhCN: "阿舎鲁",
     zhTW: "阿舎魯",
     notes: "「秘聞の館」の受付猫",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Hedvika",
@@ -512,7 +512,7 @@ export default [
     zhCN: "海德薇卡",
     zhTW: "海德薇卡",
     notes: "ナド・クライの漁師",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Ognjen",
@@ -520,7 +520,7 @@ export default [
     zhCN: "奥尼扬",
     zhTW: "奥尼揚",
     notes: "魔人任務「白銀の浪と蒼林の舞」に登場するファデュイ",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Oiva",
@@ -528,7 +528,7 @@ export default [
     zhCN: "奥伊瓦",
     zhTW: "奥伊瓦",
     notes: "魔人任務「白銀の浪と蒼林の舞」に登場するファデュイ",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Vilemina",
@@ -536,7 +536,7 @@ export default [
     zhCN: "薇尔米娜",
     zhTW: "薇爾米娜",
     notes: "魔人任務「白銀の浪と蒼林の舞」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Aarto",
@@ -544,7 +544,7 @@ export default [
     zhCN: "阿尔托",
     zhTW: "阿爾托",
     notes: "魔人任務「白銀の浪と蒼林の舞」に登場するファデュイ",
-    tags: [ "nodkrai", "fatui", "character-sub" ],
+    tags: ["nodkrai", "fatui", "character-sub"],
   },
   {
     en: "Kasha",
@@ -552,7 +552,7 @@ export default [
     zhCN: "卡夏",
     zhTW: "卡夏",
     notes: "月下見聞「戸口にある石」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Maite",
@@ -560,7 +560,7 @@ export default [
     zhCN: "梅蒂",
     zhTW: "梅蒂",
     notes: "月下見聞「鏡と迷宮と国王」に登場する人物。フルネームはマイテ・ヴェロー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Verna",
@@ -568,7 +568,7 @@ export default [
     zhCN: "维娜",
     zhTW: "維娜",
     notes: "月下見聞「 緑の島のために…」に登場する人物。フルネームはヴィーナ・チェンカ",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Aila",
@@ -576,7 +576,7 @@ export default [
     zhCN: "爱依菈",
     zhTW: "愛依菈",
     notes: "月下見聞「鏡と迷宮と国王」「 緑の島のために…」「これから始まる物語」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Rahetar",
@@ -584,7 +584,7 @@ export default [
     zhCN: "莱赫妲尔",
     zhTW: "萊赫妲爾",
     notes: "「霜月の子」の司祭",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Ehrnrooth",
@@ -592,7 +592,7 @@ export default [
     zhCN: "安洛丝",
     zhTW: "安洛絲",
     notes: "「霜月の子」の司祭",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Sarakka",
@@ -600,7 +600,7 @@ export default [
     zhCN: "莎莱卡",
     zhTW: "莎萊卡",
     notes: "「霜月の子」の司祭",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Reetta",
@@ -608,7 +608,7 @@ export default [
     zhCN: "莉伊妲",
     zhTW: "莉伊妲",
     notes: "「霜月の子」の信者",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Krodo",
@@ -616,42 +616,42 @@ export default [
     zhCN: "科罗德",
     zhTW: "科羅德",
     notes: "「霜月の子」の信者",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Rebane",
     ja: "レヴァーニ",
     zhCN: "蕾瓦妮",
     zhTW: "蕾瓦妮",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kapy",
     ja: "カプイ",
     zhCN: "加普依",
     zhTW: "加普依",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kaarina",
     ja: "カアリナ",
     zhCN: "加莉娜",
     zhTW: "加莉娜",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Eveliina",
     ja: "エベリナ",
     zhCN: "爱维琳",
     zhTW: "愛維琳",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kukkia",
     ja: "クッキア",
     zhCN: "库齐娅",
     zhTW: "庫齊婭",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Sousi",
@@ -659,7 +659,7 @@ export default [
     zhCN: "索西",
     zhTW: "索西",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Hintsa",
@@ -667,7 +667,7 @@ export default [
     zhCN: "辛查",
     zhTW: "辛查",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kauro",
@@ -675,7 +675,7 @@ export default [
     zhCN: "卡乌洛",
     zhTW: "卡烏洛",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Tuija",
@@ -683,7 +683,7 @@ export default [
     zhCN: "图伊佳",
     zhTW: "圖伊佳",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Dobrawa",
@@ -691,7 +691,7 @@ export default [
     zhCN: "多布菈娃",
     zhTW: "多布菈娃",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Mojca",
@@ -699,7 +699,7 @@ export default [
     zhCN: "莫季佳",
     zhTW: "莫季佳",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Satajalka",
@@ -707,7 +707,7 @@ export default [
     zhCN: "萨塔贾卡",
     zhTW: "薩塔賈卡",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Onni",
@@ -715,7 +715,7 @@ export default [
     zhCN: "奥尼",
     zhTW: "奥尼",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Rauha",
@@ -723,7 +723,7 @@ export default [
     zhCN: "拉沃夏",
     zhTW: "拉沃夏",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Korhonen",
@@ -731,7 +731,7 @@ export default [
     zhCN: "科尔霍寧",
     zhTW: "科爾霍寧",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Zvoni",
@@ -739,7 +739,7 @@ export default [
     zhCN: "兹沃妮",
     zhTW: "茲沃妮",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Sieciech",
@@ -747,7 +747,7 @@ export default [
     zhCN: "泽西切",
     zhTW: "澤西切",
     notes: "魔神任務「塵と灯のエレジー」に登場する人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Vaino",
@@ -755,7 +755,7 @@ export default [
     zhCN: "瓦伊诺",
     zhTW: "瓦伊諾",
     notes: "世界任務「転職はいつも不安になる」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Sisko",
@@ -763,7 +763,7 @@ export default [
     zhCN: "茜斯柯",
     zhTW: "茜斯柯",
     notes: "世界任務「転職はいつも不安になる」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Bozena",
@@ -771,7 +771,7 @@ export default [
     zhCN: "波泽娜",
     zhTW: "波澤娜",
     notes: "世界任務「転職はいつも不安になる」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Lalli",
@@ -779,7 +779,7 @@ export default [
     zhCN: "莱里",
     zhTW: "萊里",
     notes: "世界任務「転職はいつも不安になる」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Tolfin",
@@ -787,7 +787,7 @@ export default [
     zhCN: "托尔芬",
     zhTW: "托爾芬",
     notes: "月下見聞「密告の心」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Zhorik Shesternin",
@@ -795,7 +795,7 @@ export default [
     zhCN: "卓里克·谢斯特宁",
     zhTW: "卓里克·謝斯特寧",
     notes: "月下見聞「密告の心」に登場する人物",
-    tags: [ "nodkrai", "snezhnaya", "character-sub" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub"],
   },
   {
     en: "Danyusha Shesternin",
@@ -803,7 +803,7 @@ export default [
     zhCN: "丹尤莎·谢斯特宁",
     zhTW: "丹尤莎·謝斯特寧",
     notes: "月下見聞「密告の心」に登場する人物",
-    tags: [ "nodkrai", "snezhnaya", "character-sub" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub"],
   },
   {
     en: "Netochka",
@@ -811,7 +811,7 @@ export default [
     zhCN: "涅朵奇卡",
     zhTW: "涅朵奇卡",
     notes: "月下見聞「靴職人の子はいつも裸足！」に登場する人物",
-    tags: [ "nodkrai", "snezhnaya", "character-sub" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub"],
   },
   {
     en: "Raskolnikov",
@@ -819,7 +819,7 @@ export default [
     zhCN: "拉斯科尔尼科夫",
     zhTW: "拉斯科爾尼科夫",
     notes: "月下見聞「靴職人の子はいつも裸足！」に登場するファデュイ。ナド・クライの地方伝説の1人",
-    tags: [ "nodkrai", "snezhnaya", "character-sub", "fatui", "enemy", "enemy-legend" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub", "fatui", "enemy", "enemy-legend"],
   },
   {
     en: "Fanngel",
@@ -827,7 +827,7 @@ export default [
     zhCN: "方格尔",
     zhTW: "方格爾",
     notes: "月下見聞「研究の原動力」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Auni",
@@ -835,7 +835,7 @@ export default [
     zhCN: "奥妮",
     zhTW: "奥妮",
     notes: "月下見聞「モレー谷の仲間たち」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Macola",
@@ -843,7 +843,7 @@ export default [
     zhCN: "马科拉",
     zhTW: "馬科拉",
     notes: "月下見聞「慎重派？ それとも直感派？」に登場する人物",
-    tags: [ "nodkrai", "fontaine", "character-sub" ],
+    tags: ["nodkrai", "fontaine", "character-sub"],
   },
   {
     en: "Anezka",
@@ -851,7 +851,7 @@ export default [
     zhCN: "安妮兹卡",
     zhTW: "安妮茲卡",
     notes: "月下見聞「慎重派？ それとも直感派？」に登場する人物",
-    tags: [ "nodkrai", "fontaine", "character-sub" ],
+    tags: ["nodkrai", "fontaine", "character-sub"],
   },
   {
     en: "Bobik",
@@ -859,7 +859,7 @@ export default [
     zhCN: "博比克",
     zhTW: "博比克",
     notes: "月下見聞「慎重派？ それとも直感派？」に登場するキャラクター。民間輸送装置",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Allochika",
@@ -867,7 +867,7 @@ export default [
     zhCN: "阿洛契卡",
     zhTW: "阿洛契卡",
     notes: "月下見聞「慎重派？ それとも直感派？」に登場するファデュイ",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Sigurd",
@@ -875,7 +875,7 @@ export default [
     zhCN: "西格德",
     zhTW: "西格德",
     notes: "世界任務「哀しき鈴の音」に登場する人物。元ライトキーパー。ナド・クライの地方伝説の1人",
-    tags: [ "nodkrai", "character-sub", "enemy", "enemy-legend" ],
+    tags: ["nodkrai", "character-sub", "enemy", "enemy-legend"],
   },
   {
     en: "Chard Lombro",
@@ -883,7 +883,7 @@ export default [
     zhCN: "阿莎莎·郎勃罗",
     zhTW: "阿莎莎·郎勃羅",
     notes: "カチャカチャ・クルムカケ工房にいる集合ロボット",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Adina",
@@ -891,7 +891,7 @@ export default [
     zhCN: "阿德娜",
     zhTW: "阿德娜",
     notes: "世界任務「迷子の子どもの語り」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Rijeka",
@@ -899,14 +899,14 @@ export default [
     zhCN: "莉洁卡",
     zhTW: "莉潔卡",
     notes: "世界任務「回帰する微かな光」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Hidimbi",
     ja: "ヒディンバ",
     zhCN: "希丁芭",
     zhTW: "希丁芭",
-    tags: [ "nodkrai", "sumeru", "character-sub" ],
+    tags: ["nodkrai", "sumeru", "character-sub"],
   },
   {
     en: "Maalaus",
@@ -914,7 +914,7 @@ export default [
     zhCN: "梅拉",
     zhTW: "梅拉",
     notes: "伴月紀聞「月のそばの小さな画家・１」「月のそばの小さな画家・２」に登場する月霊",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Radimir",
@@ -922,7 +922,7 @@ export default [
     zhCN: "拉季米尔",
     zhTW: "拉季米爾",
     notes: "魔人任務「存在しない国」に登場する人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Fevroniya",
@@ -930,7 +930,7 @@ export default [
     zhCN: "费卢妮娅",
     zhTW: "費盧妮婭",
     notes: "魔人任務「存在しない国」に登場するファデュイ",
-    tags: [ "nodkrai", "fatui", "character-sub" ],
+    tags: ["nodkrai", "fatui", "character-sub"],
   },
   {
     en: "Ozerov",
@@ -938,7 +938,7 @@ export default [
     zhCN: "奥泽洛夫",
     zhTW: "奧澤洛夫",
     notes: "魔人任務「存在しない国」に登場するファデュイ",
-    tags: [ "nodkrai", "fatui", "character-sub" ],
+    tags: ["nodkrai", "fatui", "character-sub"],
   },
   {
     en: "Razmaspes",
@@ -946,7 +946,7 @@ export default [
     zhCN: "拉撒抹培",
     zhTW: "拉撒抹培",
     notes: "魔人任務「北の果ての夜想詩」に登場する人物。ヒュペルボレイア人の虚影",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Gaoramus",
@@ -954,7 +954,7 @@ export default [
     zhCN: "高拉默",
     zhTW: "高拉默",
     notes: "魔人任務「北の果ての夜想詩」に登場する人物。ヒュペルボレイア人の虚影",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Xsayazantus",
@@ -962,7 +962,7 @@ export default [
     zhCN: "撒亚赞铎",
     zhTW: "撒亞贊鐸",
     notes: "魔人任務「朝霧に散りゆく月光」に登場する人物。ヒュペルボレイア人の虚影",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Hiljetta",
@@ -970,7 +970,7 @@ export default [
     zhCN: "海捷德",
     zhTW: "海捷德",
     notes: "ナド・クライの地方伝説の1人",
-    tags: [ "nodkrai", "character-sub", "enemy", "enemy-legend" ],
+    tags: ["nodkrai", "character-sub", "enemy", "enemy-legend"],
   },
   {
     en: "Alida",
@@ -978,7 +978,7 @@ export default [
     zhCN: "阿莉妲",
     zhTW: "阿莉妲",
     notes: "ナシャタウンにいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Illki",
@@ -986,7 +986,7 @@ export default [
     zhCN: "伊尔基",
     zhTW: "伊爾基",
     notes: "魔人任務「冬の夜、ある旅人が」に登場するファデュイ",
-    tags: [ "nodkrai", "fatui", "character-sub" ],
+    tags: ["nodkrai", "fatui", "character-sub"],
   },
   {
     en: "Koski",
@@ -994,7 +994,7 @@ export default [
     zhCN: "考斯奇",
     zhTW: "考斯奇",
     notes: "ナシャタウンにいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Mahla",
@@ -1002,7 +1002,7 @@ export default [
     zhCN: "玛茜菈",
     zhTW: "玛茜菈",
     notes: "魔人任務「真実の月」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Maika",
@@ -1010,7 +1010,7 @@ export default [
     zhCN: "玛伊佳",
     zhTW: "瑪伊佳",
     notes: "魔人任務「真実の月」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Oskari",
@@ -1018,7 +1018,7 @@ export default [
     zhCN: "奥什卡里",
     zhTW: "奥什卡里",
     notes: "世界任務「罪を以って罪人を罰す」に登場する人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Janusz",
@@ -1026,7 +1026,7 @@ export default [
     zhCN: "雅努什",
     zhTW: "雅努什",
     notes: "世界任務「罪を以って罪人を罰す」に登場する人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Alena",
@@ -1034,7 +1034,7 @@ export default [
     zhCN: "阿莱娜",
     zhTW: "阿萊娜",
     notes: "海を望めぬ峰にいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kuzmich",
@@ -1042,7 +1042,7 @@ export default [
     zhCN: "库济米奇",
     zhTW: "庫濟米奇",
     notes: "海を望めぬ峰にいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Ulyana",
@@ -1050,7 +1050,7 @@ export default [
     zhCN: "乌利亚娜",
     zhTW: "烏利亞娜",
     notes: "海を望めぬ峰にいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Inga",
@@ -1058,7 +1058,7 @@ export default [
     zhCN: "因嘉",
     zhTW: "因嘉",
     notes: "海を望めぬ峰にいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Beryna",
@@ -1066,7 +1066,7 @@ export default [
     zhCN: "别蕾娜",
     zhTW: "別蕾娜",
     notes: "海を望めぬ峰にいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Levonty",
@@ -1074,7 +1074,7 @@ export default [
     zhCN: "莱沃蒂",
     zhTW: "莱沃蒂",
     notes: "海を望めぬ峰にいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Radoslaw",
@@ -1082,7 +1082,7 @@ export default [
     zhCN: "拉杜什劳",
     zhTW: "拉杜什勞",
     notes: "ピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Rollon",
@@ -1090,7 +1090,7 @@ export default [
     zhCN: "罗洛",
     zhTW: "羅洛",
     notes: "クリフサイド・キャンプにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Anleifr",
@@ -1098,7 +1098,7 @@ export default [
     zhCN: "安莱夫",
     zhTW: "安萊夫",
     notes: "クリフサイド・キャンプにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Bjorn",
@@ -1106,7 +1106,7 @@ export default [
     zhCN: "比约恩",
     zhTW: "比約恩",
     notes: "クリフサイド・キャンプにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Egle",
@@ -1114,7 +1114,7 @@ export default [
     zhCN: "伊捷莉",
     zhTW: "伊捷莉",
     notes: "クリフサイド・キャンプにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Olav",
@@ -1122,7 +1122,7 @@ export default [
     zhCN: "奥拉维",
     zhTW: "奧拉維",
     notes: "ピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Vacarao",
@@ -1130,7 +1130,7 @@ export default [
     zhCN: "瓦加劳",
     zhTW: "瓦加勞",
     notes: "波追いの峠にいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Lantainen",
@@ -1138,7 +1138,7 @@ export default [
     zhCN: "兰塔宁",
     zhTW: "蘭塔寧",
     notes: "海を望めぬ峰にいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Solovei",
@@ -1146,7 +1146,7 @@ export default [
     zhCN: "索洛维",
     zhTW: "索洛維",
     notes: "ライトキーパー創設者",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Alia",
@@ -1154,7 +1154,7 @@ export default [
     zhCN: "爱莉厄",
     zhTW: "愛莉厄",
     notes: "過去の詠月使。月下見聞「逆位置の塔」「夜明けはいつか訪れる」などに登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Lauri",
@@ -1162,7 +1162,7 @@ export default [
     zhCN: "劳乌里",
     zhTW: "劳乌里",
     notes: "ピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Ivar",
@@ -1170,7 +1170,7 @@ export default [
     zhCN: "伊瓦尔",
     zhTW: "伊瓦爾",
     notes: "ピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Dragana",
@@ -1178,7 +1178,7 @@ export default [
     zhCN: "卓佳娜",
     zhTW: "卓佳娜",
     notes: "ピラミダにいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Paivio",
@@ -1186,7 +1186,7 @@ export default [
     zhCN: "帕伊沃",
     zhTW: "帕伊沃",
     notes: "ピラミダにいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kofitse",
@@ -1194,7 +1194,7 @@ export default [
     zhCN: "科菲策",
     zhTW: "科菲策",
     notes: "ピラミダにいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Gabieta",
@@ -1202,7 +1202,7 @@ export default [
     zhCN: "格维妲",
     zhTW: "格維妲",
     notes: "ピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Dzenana",
@@ -1210,7 +1210,7 @@ export default [
     zhCN: "泽纳娜",
     zhTW: "澤納娜",
     notes: "ピラミダにいる人物",
-    tags: [ "nodkrai", "sumeru", "character-sub" ],
+    tags: ["nodkrai", "sumeru", "character-sub"],
   },
   {
     en: "Malusha",
@@ -1218,7 +1218,7 @@ export default [
     zhCN: "玛柳莎",
     zhTW: "瑪柳莎",
     notes: "ピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Lyubertsi",
@@ -1226,7 +1226,7 @@ export default [
     zhCN: "柳别尔齐",
     zhTW: "柳別爾齊",
     notes: "ピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Hertta",
@@ -1234,7 +1234,7 @@ export default [
     zhCN: "赫尔妲",
     zhTW: "赫爾妲",
     notes: "ピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Wszebor",
@@ -1242,7 +1242,7 @@ export default [
     zhCN: "沃瑟博尔",
     zhTW: "沃瑟博爾",
     notes: "ピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Patolichev",
@@ -1250,7 +1250,7 @@ export default [
     zhCN: "帕托利切夫",
     zhTW: "帕托利切夫",
     notes: "世界任務「英霊の残響」に登場するピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Nikita",
@@ -1258,7 +1258,7 @@ export default [
     zhCN: "尼基塔",
     zhTW: "尼基塔",
     notes: "世界任務「夜巡りのプレリュード」に登場するピラミダにいる人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Winfried",
@@ -1266,7 +1266,7 @@ export default [
     zhCN: "温弗里德",
     zhTW: "溫弗里德",
     notes: "西風の砦にいる人物。西風騎士団「遠征隊」の一員",
-    tags: [ "nodkrai", "mondstadt", "character-sub" ],
+    tags: ["nodkrai", "mondstadt", "character-sub"],
   },
   {
     en: "Erminie",
@@ -1274,7 +1274,7 @@ export default [
     zhCN: "欧蜜涅",
     zhTW: "歐蜜涅",
     notes: "西風の砦にいる人物。西風騎士団「遠征隊」の一員",
-    tags: [ "nodkrai", "mondstadt", "character-sub" ],
+    tags: ["nodkrai", "mondstadt", "character-sub"],
   },
   {
     en: "Anselm",
@@ -1282,7 +1282,7 @@ export default [
     zhCN: "安塞姆",
     zhTW: "安塞姆",
     notes: "西風の砦にいる人物。西風騎士団「遠征隊」の一員",
-    tags: [ "nodkrai", "mondstadt", "character-sub" ],
+    tags: ["nodkrai", "mondstadt", "character-sub"],
   },
   {
     en: "Laurent",
@@ -1290,7 +1290,7 @@ export default [
     zhCN: "洛朗",
     zhTW: "洛朗",
     notes: "西風の砦にいる人物。西風騎士団「遠征隊」の一員",
-    tags: [ "nodkrai", "mondstadt", "character-sub" ],
+    tags: ["nodkrai", "mondstadt", "character-sub"],
   },
   {
     en: "Nannina",
@@ -1298,7 +1298,7 @@ export default [
     zhCN: "纳尼娜",
     zhTW: "納尼娜",
     notes: "西風の砦にいる人物。西風騎士団「遠征隊」の一員",
-    tags: [ "nodkrai", "mondstadt", "character-sub" ],
+    tags: ["nodkrai", "mondstadt", "character-sub"],
   },
   {
     en: "Ekbert",
@@ -1306,7 +1306,7 @@ export default [
     zhCN: "艾克贝特",
     zhTW: "艾克貝特",
     notes: "西風の砦にいる人物。西風騎士団「遠征隊」の一員",
-    tags: [ "nodkrai", "mondstadt", "character-sub" ],
+    tags: ["nodkrai", "mondstadt", "character-sub"],
   },
   {
     en: "Leifhelm",
@@ -1314,7 +1314,7 @@ export default [
     zhCN: "莱夫赫姆",
     zhTW: "萊夫赫姆",
     notes: "西風の砦にいる人物。西風騎士団「遠征隊」の一員",
-    tags: [ "nodkrai", "mondstadt", "character-sub" ],
+    tags: ["nodkrai", "mondstadt", "character-sub"],
   },
   {
     en: "Donatas",
@@ -1322,7 +1322,7 @@ export default [
     zhCN: "杜纳塔斯",
     zhTW: "杜納塔斯",
     notes: "世界任務「みんなが酔った夜に」に登場する人物",
-    tags: [ "nodkrai", "mondstadt", "character-sub" ],
+    tags: ["nodkrai", "mondstadt", "character-sub"],
   },
   {
     en: "Read Miller",
@@ -1330,7 +1330,7 @@ export default [
     zhCN: "雷德·米勒",
     zhTW: "雷德·米勒",
     notes: "宝盗団の創設者",
-    tags: [ "nodkrai", "snezhnaya", "character-sub" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub"],
   },
   {
     en: "Avrelian",
@@ -1338,7 +1338,7 @@ export default [
     zhCN: "艾维雷勒安",
     zhTW: "艾維雷勒安",
     notes: "怪盗レッド・ミラーの本名",
-    tags: [ "nodkrai", "snezhnaya", "character-sub" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub"],
   },
   {
     en: "Aedon",
@@ -1346,7 +1346,7 @@ export default [
     zhCN: "阿咚",
     zhTW: "阿咚",
     notes: "イルーガが連れているキャラクター",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Roland",
@@ -1354,7 +1354,7 @@ export default [
     zhCN: "罗兰",
     zhTW: "羅蘭",
     notes: "伝説任務「天狼の章」に登場する人物。500年前の北風騎士。ルースタンの弟子",
-    tags: [ "nodkrai", "mondstadt", "character-sub" ],
+    tags: ["nodkrai", "mondstadt", "character-sub"],
   },
   {
     en: "White Knight",
@@ -1362,7 +1362,7 @@ export default [
     zhCN: "純白骑士",
     zhTW: "純白騎士",
     notes: "ローランドの称号",
-    tags: [ "nodkrai", "mondstadt", "title" ],
+    tags: ["nodkrai", "mondstadt", "title"],
   },
   {
     en: "Bloodstained Knight",
@@ -1370,7 +1370,7 @@ export default [
     zhCN: "血染黑的骑士",
     zhTW: "血染黑的騎士",
     notes: "ローランドの称号",
-    tags: [ "nodkrai", "mondstadt", "title" ],
+    tags: ["nodkrai", "mondstadt", "title"],
   },
   {
     en: "Virtanen",
@@ -1378,7 +1378,7 @@ export default [
     zhCN: "沃尔塔宁",
     zhTW: "沃爾塔寧",
     notes: "伝説任務「天狼の章」に登場する人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Vytautas",
@@ -1386,7 +1386,7 @@ export default [
     zhCN: "维道塔什",
     zhTW: "維道塔什",
     notes: "伝説任務「天狼の章」に登場する人物。ライトキーパー",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Lumi",
@@ -1394,7 +1394,7 @@ export default [
     zhCN: "露米",
     zhTW: "露米",
     notes: "リンネアが連れているフェイ(霜の精)",
-    tags: [ "nodkrai", "snezhnaya", "character-sub" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub"],
   },
   {
     en: "Alzbeta",
@@ -1402,7 +1402,7 @@ export default [
     zhCN: "爱兹别妲",
     zhTW: "愛茲別妲",
     notes: "伝説任務「予見鳥の章」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Voitto",
@@ -1410,7 +1410,7 @@ export default [
     zhCN: "沃伊图",
     zhTW: "沃伊圖",
     notes: "伝説任務「予見鳥の章」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Czeslawa",
@@ -1418,7 +1418,7 @@ export default [
     zhCN: "捷什菈娃",
     zhTW: "捷什菈娃",
     notes: "伝説任務「予見鳥の章」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Slawomir",
@@ -1426,7 +1426,7 @@ export default [
     zhCN: "泽拉沃米尔",
     zhTW: "澤拉沃米爾",
     notes: "伝説任務「予見鳥の章」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Ilze",
@@ -1434,7 +1434,7 @@ export default [
     zhCN: "伊尔洁",
     zhTW: "伊爾潔",
     notes: "伝説任務「予見鳥の章」に登場する人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Iku-Turso",
@@ -1442,7 +1442,7 @@ export default [
     zhCN: "伊库·图尔萨",
     zhTW: "伊庫·圖爾薩",
     notes: "伝説任務「予見鳥の章」でイルゼが仲間にしたキノコン",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Fluffy",
@@ -1450,7 +1450,7 @@ export default [
     zhCN: "绒绒大王花",
     zhTW: "絨絨大王花",
     notes: "伝説任務「予見鳥の章」でハニヤーが仲間にした駄獣",
-    tags: [ "nodkrai", "sumeru", "character-sub" ],
+    tags: ["nodkrai", "sumeru", "character-sub"],
   },
   {
     en: "Mamala",
@@ -1458,7 +1458,7 @@ export default [
     zhCN: "玛玛拉",
     zhTW: "瑪瑪拉",
     notes: "伝説任務「予見鳥の章」でムアラニが仲間にしたコホラ竜",
-    tags: [ "nodkrai", "natlan", "character-sub" ],
+    tags: ["nodkrai", "natlan", "character-sub"],
   },
   {
     en: "Reed Miller XIII",
@@ -1467,7 +1467,7 @@ export default [
     zhTW: "雷德·米勒十三世",
     pronunciationJa: "レッド・ミラーじゅうさんせい",
     notes: "伝説任務「予見鳥の章」でヤフォダが仲間にしたモサモサアナグマ",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Celaeno",
@@ -1475,7 +1475,7 @@ export default [
     zhCN: "刻莱诺",
     zhTW: "刻萊諾",
     notes: "伝説任務「予見鳥の章」に登場するフェイ(予見の鳥)",
-    tags: [ "nodkrai", "snezhnaya", "character-sub" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub"],
   },
   {
     en: "Haemus",
@@ -1483,7 +1483,7 @@ export default [
     zhCN: "赫姆斯",
     zhTW: "赫姆斯",
     notes: "伝説任務「予見鳥の章」でクライノが仲間にした集光のブレイドライノ",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Viliana",
@@ -1491,7 +1491,7 @@ export default [
     zhCN: "薇莉亚娜",
     zhTW: "薇莉亞娜",
     notes: "伝説任務「予見鳥の章」に登場するフェイ(雪の精)",
-    tags: [ "nodkrai", "snezhnaya", "character-sub" ],
+    tags: ["nodkrai", "snezhnaya", "character-sub"],
   },
   {
     en: "Gorynishche",
@@ -1499,7 +1499,7 @@ export default [
     zhCN: "戈里尼什青",
     zhTW: "戈里尼什青",
     notes: "伝説任務「予見鳥の章」でクライノが仲間にした雪狐",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Zompaynco",
@@ -1507,7 +1507,7 @@ export default [
     zhCN: "祖潘科",
     zhTW: "祖潘科",
     notes: "世界任務「偶然の依頼」に登場する人物。ナシャタウンにいる「龍の遺物研修会」調査員",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Ilmari",
@@ -1515,7 +1515,7 @@ export default [
     zhCN: "伊尔玛里",
     zhTW: "伊爾瑪里",
     notes: "世界任務「海賊船の幽霊騒ぎ」に登場する人物。ケラティの眼にいる釣り人",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Hark the Crackjaw",
@@ -1523,7 +1523,7 @@ export default [
     zhCN: "「裂颚」哈尔克",
     zhTW: "「裂顎」哈爾克",
     pronunciationJa: "さけアゴハルク",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Hiram",
@@ -1531,7 +1531,7 @@ export default [
     zhCN: "海勒姆",
     zhTW: "海勒姆",
     notes: "世界任務「貨物盗難事件」に登場する人物。ナシャタウンにいる文使い",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kurierka",
@@ -1539,7 +1539,7 @@ export default [
     zhCN: "库莉艾卡",
     zhTW: "庫莉艾卡",
     notes: "世界任務「貨物盗難事件」に登場する人物。ナシャタウンにいる文使い",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Derwent",
@@ -1548,7 +1548,7 @@ export default [
     zhTW: "德文特",
     pronunciationJa: "ドーヴェント",
     notes: "世界任務「様子のおかしい隠者」に登場する人物。レンポ島にいる隠者",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Kaleva",
@@ -1556,7 +1556,7 @@ export default [
     zhCN: "卡列瓦",
     zhTW: "卡列瓦",
     notes: "世界任務「かつて過去を捨てた者」に登場するレンポ島にいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Ihanti",
@@ -1564,7 +1564,7 @@ export default [
     zhCN: "伊赫安提",
     zhTW: "伊赫安提",
     notes: "世界任務「かつて過去を捨てた者」に登場するレンポ島にいる人物",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
 
   // Frostmoon
@@ -1573,35 +1573,35 @@ export default [
     ja: "ニンニン",
     zhCN: "宁宁",
     zhTW: "寧寧",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Nin-Kiggia",
     ja: "ニンシジア",
     zhCN: "宁希姬娅",
     zhTW: "寧希姬婭",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Eggie",
     ja: "クロタマゴ",
     zhCN: "黑蛋",
     zhTW: "黑蛋",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Maggie",
     ja: "マーゴ",
     zhCN: "玛歌",
     zhTW: "瑪歌",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
   {
     en: "Ibni-Belum",
     ja: "イビニベルン",
     zhCN: "伊比尼伯龙",
     zhTW: "伊比尼伯龍",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
 
   // Etcetera
@@ -1612,7 +1612,7 @@ export default [
     zhTW: "恆月女神",
     pronunciationJa: "ごうげつのめがみ",
     notes: "かつて存在した月の三女神の一人。アリアの敬称",
-    tags: [ "title", "character-sub" ],
+    tags: ["title", "character-sub"],
   },
   {
     en: "Aria",
@@ -1620,7 +1620,7 @@ export default [
     zhCN: "艾莉亚",
     zhTW: "艾莉亞",
     notes: "月の三女神の長女。恒月の女神の本名",
-    tags: [ "title", "character-sub" ],
+    tags: ["title", "character-sub"],
   },
   {
     en: "Canon",
@@ -1628,7 +1628,7 @@ export default [
     zhCN: "卡侬",
     zhTW: "卡儂",
     notes: "月の三女神の次女",
-    tags: [ "title", "character-sub" ],
+    tags: ["title", "character-sub"],
   },
   {
     en: "Sonnet",
@@ -1636,14 +1636,14 @@ export default [
     zhCN: "桑娜妲",
     zhTW: "桑娜妲",
     notes: "月の三女神の三女",
-    tags: [ "title", "character-sub" ],
+    tags: ["title", "character-sub"],
   },
   {
     en: "Nibelung",
     ja: "ニーベルンゲン",
     zhCN: "尼伯龙根",
     zhTW: "尼伯龍根",
-    tags: [ "nodkrai", "character-sub" ],
+    tags: ["nodkrai", "character-sub"],
   },
 
 ] as const satisfies SourceWord[];

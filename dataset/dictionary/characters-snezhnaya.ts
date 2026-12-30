@@ -13,16 +13,16 @@ export default [
     notes: "原義はロシアなどにおける女王や王妃に対する尊称。ツァーリ (Tsar) の女性形。",
     notesZh: "「Tsaritsa」为俄文中对女王或王妃的尊称，「Tsar」（沙皇）的阴性形式。",
     notesZhTW: "「Tsaritsa」為俄文中對女王或王妃的尊稱，「Tsar」（沙皇）的陰性形式。",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
-    en: "Anastasya Feodorovna Snezhnaya",   // Note: Columbina Hyposelenia's official introduction
+    en: "Anastasya Feodorovna Snezhnaya", // Note: Columbina Hyposelenia's official introduction
     ja: "アナスターシャ・フョードロヴナ・スネージナヤ",
     zhCN: "安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅",
     zhTW: "安娜絲塔夏·費奧多羅夫娜·雪奈茨娜婭",
     notesEn: "Real name of the Tsaritsa.",
     notes: "氷の女皇の本名。",
-    tags: [ "snezhnaya", "character-main" ],
+    tags: ["snezhnaya", "character-main"],
   },
   {
     en: "Vassaga",
@@ -30,7 +30,7 @@ export default [
     zhCN: "瓦沙嘉",
     zhTW: "瓦沙嘉",
     notes: "氷の女皇の魔神名。",
-    tags: [ "snezhnaya", "character-main" ],
+    tags: ["snezhnaya", "character-main"],
   },
   {
     en: "Vodyanitsa",
@@ -38,21 +38,21 @@ export default [
     zhCN: "沃雅妮莎",
     zhTW: "沃雅妮莎",
     notes: "コロレフスキー劇団のプリマドンナ。",
-    tags: [ "snezhnaya", "character-main" ],
+    tags: ["snezhnaya", "character-main"],
   },
   {
     en: "Alyosha",
     ja: "アリョーシャ",
     zhCN: "阿罗夏",
     zhTW: "阿羅夏",
-    tags: [ "snezhnaya", "character-main" ],
+    tags: ["snezhnaya", "character-main"],
   },
   {
     en: "Odette",
     ja: "オデット",
     zhCN: "奥黛塔",
     zhTW: "奧黛塔",
-    tags: [ "snezhnaya", "character-main", "fatui" ],
+    tags: ["snezhnaya", "character-main", "fatui"],
   },
   {
     en: "Lelek",
@@ -60,52 +60,52 @@ export default [
     zhCN: "莱莱可",
     zhTW: "萊萊可",
     notes: "ロコット所属の諜報員のコードネーム",
-    tags: [ "snezhnaya", "character-main", "title" ],
+    tags: ["snezhnaya", "character-main", "title"],
   },
   {
     en: "Valeriy",
     ja: "バレリー",
     zhCN: "瓦列里",
     zhTW: "瓦列里",
-    tags: [ "snezhnaya", "fatui", "character-main" ],
+    tags: ["snezhnaya", "fatui", "character-main"],
   },
   {
     en: "Vesna",
     ja: "ヴェスナ",
     zhCN: "薇斯纳",
     zhTW: "薇斯納",
-    tags: [ "snezhnaya", "character-main" ],
+    tags: ["snezhnaya", "character-main"],
   },
   {
     en: "Danica",
     ja: "ダニカ",
     zhCN: "达妮卡",
     zhTW: "達妮卡",
-    tags: [ "snezhnaya", "character-main" ],
+    tags: ["snezhnaya", "character-main"],
   },
   {
     en: "Noy",
     ja: "ノイ",
     zhCN: "诺伊",
     zhTW: "諾伊",
-    tags: [ "snezhnaya", "character-main" ],
+    tags: ["snezhnaya", "character-main"],
   },
   {
     en: "Mitya",
     ja: "ミティヤ",
     zhCN: "米提亚",
     zhTW: "米提亞",
-    tags: [ "snezhnaya", "character-main" ],
+    tags: ["snezhnaya", "character-main"],
   },
   {
     en: "Cryo Archon",
     ja: "氷神",
     zhCN: "冰神",
     zhTW: "冰神",
-    tags: [ "snezhnaya", "title" ],
+    tags: ["snezhnaya", "title"],
     pronunciationJa: "ひょうじん",
     variants: {
-      en: [ "Cryo God", "God of Cryo" ],
+      en: ["Cryo God", "God of Cryo"],
     },
   },
 
@@ -121,7 +121,7 @@ export default [
     notes: "初代氷神。期間限定Webイベント「空月の歌」の情報",
     notesZh: "初代冰神。限时网页活动「空月之歌」中的信息。",
     notesZhTW: "初代冰神。限時網頁活動「空月之歌」中的資訊。",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Teucer",
@@ -129,7 +129,7 @@ export default [
     zhCN: "托克",
     zhTW: "托克",
     notes: "モレペソクにいるタルタリヤの弟。タルタリヤの伝説任務「空鯨の章」に登場する人物",
-    tags: [ "snezhnaya", "liyue", "character-sub" ],
+    tags: ["snezhnaya", "liyue", "character-sub"],
   },
   {
     en: "Tonia",
@@ -138,7 +138,7 @@ export default [
     zhTW: "冬妮婭",
     notes: "モレペソクにいるタルタリヤの妹",
     notesEn: "Tartaglia's younger sister",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tugarin",
@@ -146,14 +146,14 @@ export default [
     zhCN: "图加林",
     zhTW: "圖加林",
     notes: "アリョーシャが連れている犬",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Eye of Graeae",
     ja: "「グライアイの眼」",
     zhCN: "「灰眸」",
     zhTW: "「灰眸」",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Aksinya",
@@ -161,7 +161,7 @@ export default [
     zhCN: "阿克西妮娅",
     zhTW: "阿克西妮婭",
     notes: "世界任務「吹雪に崩れゆく彼女の宮殿」「愛憎のヘスペリデス」「命の在る場所で」「宮殿と陵墓」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Koshchei",
@@ -169,7 +169,7 @@ export default [
     zhCN: "卡谢伊",
     zhTW: "卡謝伊",
     notes: "世界任務「愛憎のヘスペリデス」「命の在る場所で」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Doctor Moreau",
@@ -177,7 +177,7 @@ export default [
     zhCN: "莫罗医生",
     zhTW: "莫羅医生",
     notes: "コシチェイが世界任務「命の在る場所で」で村人から呼ばれていた愛称",
-    tags: [ "snezhnaya", "title" ],
+    tags: ["snezhnaya", "title"],
   },
   {
     en: "Azazel",
@@ -185,7 +185,7 @@ export default [
     zhCN: "阿扎泽勒",
     zhTW: "阿扎澤勒",
     notes: "世界任務「宮殿と陵墓」に登場するドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Nikolay \"Pakhan\" Izmaylov",
@@ -193,7 +193,7 @@ export default [
     zhCN: "尼古拉·帕克汗·伊兹梅洛",
     zhTW: "尼古拉·帕克汗·伊茲梅洛",
     notes: "世界任務「宮殿と陵墓」に登場するドモヴォーイ。ギャング組織「イズマイール」の創始者",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zver",
@@ -201,7 +201,7 @@ export default [
     zhCN: "兽",
     zhTW: "獸",
     notes: "世界任務「宮殿と陵墓」に登場する合成獣",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ikhor",
@@ -209,7 +209,7 @@ export default [
     zhCN: "伊科尔",
     zhTW: "伊科爾",
     notes: "世界任務「愛憎のヘスペリデス」などに登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Pavlina",
@@ -217,7 +217,7 @@ export default [
     zhCN: "帕芙琳娜",
     zhTW: "帕芙琳娜",
     notes: "世界任務「愛憎のヘスペリデス」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Donskoy",
@@ -225,7 +225,7 @@ export default [
     zhCN: "顿斯科",
     zhTW: "頓斯科",
     notes: "世界任務「鎖に縛られた偉大なる心」「奴隷を囚える迷宮のように」「彼女に捧げる柔らかな歌」に登場する超巨大スニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Polonsky",
@@ -233,7 +233,7 @@ export default [
     zhCN: "波隆斯基",
     zhTW: "波隆斯基",
     notes: "魔神任務「神に愛されぬ雪国」に登場するファデュイ",
-    tags: [ "snezhnaya", "fatui", "character-sub" ],
+    tags: ["snezhnaya", "fatui", "character-sub"],
   },
   {
     en: "Shishkin",
@@ -241,7 +241,7 @@ export default [
     zhCN: "希什金",
     zhTW: "希什金",
     notes: "魔神任務「神に愛されぬ雪国」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Burtsev",
@@ -249,7 +249,7 @@ export default [
     zhCN: "布尔采夫",
     zhTW: "布爾采夫",
     notes: "スレトモロスクにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zolotova",
@@ -257,7 +257,7 @@ export default [
     zhCN: "佐洛托娃",
     zhTW: "佐洛托娃",
     notes: "スレトモロスクにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Cherkasskaya",
@@ -265,7 +265,7 @@ export default [
     zhCN: "切夏斯卡娅",
     zhTW: "切夏斯卡婭",
     notes: "スレトモロスクにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ermolov",
@@ -273,7 +273,7 @@ export default [
     zhCN: "叶尔莫洛夫",
     zhTW: "葉爾莫洛夫",
     notes: "スレトモロスクにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Samirka",
@@ -281,7 +281,7 @@ export default [
     zhCN: "萨米尔卡",
     zhTW: "薩米爾卡",
     notes: "スレトモロスクにいる人物",
-    tags: [ "snezhnaya", "natlan", "character-sub" ],
+    tags: ["snezhnaya", "natlan", "character-sub"],
   },
   {
     en: "Guseva",
@@ -289,7 +289,7 @@ export default [
     zhCN: "古谢娃",
     zhTW: "古謝娃",
     notes: "スレトモロスクにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vyorskaya",
@@ -297,7 +297,7 @@ export default [
     zhCN: "弗约尔斯卡娅",
     zhTW: "弗約爾斯卡婭",
     notes: "スレトモロスクにいる運輸局員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shagova",
@@ -305,7 +305,7 @@ export default [
     zhCN: "莎戈娃",
     zhTW: "莎戈娃",
     notes: "スレトモロスクにいる運輸局員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Trapeznikov",
@@ -313,7 +313,7 @@ export default [
     zhCN: "塔佩兹尼科夫",
     zhTW: "塔佩茲尼科夫",
     notes: "世界任務「闇域の遺物」に登場する、狩人の小屋にいる人物。",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zhemchuzhina",
@@ -321,7 +321,7 @@ export default [
     zhCN: "捷丘娜",
     zhTW: "捷丘娜",
     notes: "狩人の小屋にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Chaplina",
@@ -329,7 +329,7 @@ export default [
     zhCN: "莎普林娜",
     zhTW: "莎普林娜",
     notes: "狩人の小屋にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Bystrov",
@@ -337,7 +337,7 @@ export default [
     zhCN: "别斯特洛夫",
     zhTW: "別斯特洛夫",
     notes: "狩人の小屋にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Serebrov",
@@ -345,7 +345,7 @@ export default [
     zhCN: "谢列布罗夫",
     zhTW: "謝列布羅夫",
     notes: "狩人の小屋にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Aksakov",
@@ -353,7 +353,7 @@ export default [
     zhCN: "阿克萨科夫",
     zhTW: "阿克薩科夫",
     notes: "狩人の小屋にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Belsky",
@@ -361,7 +361,7 @@ export default [
     zhCN: "别尔斯基",
     zhTW: "別爾斯基",
     notes: "狩人の小屋にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Bogdana",
@@ -369,7 +369,7 @@ export default [
     zhCN: "波格丹娜",
     zhTW: "波格丹娜",
     notes: "ヘスペリデスの館にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Liubov",
@@ -377,7 +377,7 @@ export default [
     zhCN: "柳博芙",
     zhTW: "柳博芙",
     notes: "ヘスペリデスの館にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Martos",
@@ -385,7 +385,7 @@ export default [
     zhCN: "马尔托斯",
     zhTW: "馬爾托斯",
     notes: "世界任務「氷鏡の欠片を求めて」に登場する人物。それ以降はヘスペリデスの館にいる",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Safonov",
@@ -393,7 +393,7 @@ export default [
     zhCN: "萨法诺夫",
     zhTW: "薩法諾夫",
     notes: "ヘスペリデスの館にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Saltykov",
@@ -401,7 +401,7 @@ export default [
     zhCN: "萨尔特科夫",
     zhTW: "薩爾特科夫",
     notes: "ヘスペリデスの館にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Nesterova",
@@ -409,7 +409,7 @@ export default [
     zhCN: "涅斯捷洛娃",
     zhTW: "涅斯捷洛娃",
     notes: "ヘスペリデスの館にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Oksana",
@@ -417,7 +417,7 @@ export default [
     zhCN: "奥克萨娜",
     zhTW: "奧克薩娜",
     notes: "ヘスペリデスの館にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Volgaskaya",
@@ -425,7 +425,7 @@ export default [
     zhCN: "沃尔格斯卡娅",
     zhTW: "沃爾格斯卡婭",
     notes: "ヘスペリデスの館にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Mironova",
@@ -433,7 +433,7 @@ export default [
     zhCN: "米洛诺娃",
     zhTW: "米洛諾娃",
     notes: "魔神任務「神に愛されぬ雪国」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Arapov",
@@ -441,7 +441,7 @@ export default [
     zhCN: "阿莱波夫",
     zhTW: "阿萊波夫",
     notes: "魔神任務「神に愛されぬ雪国」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sharova",
@@ -449,7 +449,7 @@ export default [
     zhCN: "莎洛娃",
     zhTW: "莎洛娃",
     notes: "魔神任務「神に愛されぬ雪国」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Jary",
@@ -457,7 +457,7 @@ export default [
     zhCN: "雅里",
     zhTW: "雅里",
     notes: "世界任務「庭師なき苗木」に登場する人物。それ以降はモレペソクにいる",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vinezka",
@@ -465,7 +465,7 @@ export default [
     zhCN: "薇涅兹卡",
     zhTW: "薇涅茲卡",
     notes: "世界任務「庭師なき苗木」に登場する人物。それ以降はモレペソクにいる",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Nastya",
@@ -473,7 +473,7 @@ export default [
     zhCN: "娜斯佳",
     zhTW: "娜斯佳",
     notes: "世界任務「命の在る場所で」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shar",
@@ -481,7 +481,7 @@ export default [
     zhCN: "球球",
     zhTW: "球球",
     notes: "世界任務「命の在る場所で」に登場するレイシー",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ove",
@@ -489,7 +489,7 @@ export default [
     zhCN: "欧维",
     zhTW: "歐維",
     notes: "世界任務「命の在る場所で」に登場するレイシー",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Aunt LePuy",
@@ -497,7 +497,7 @@ export default [
     zhCN: "勒庇依婶婶",
     zhTW: "勒庇依嬸嬸",
     notes: "世界任務「命の在る場所で」に登場するレイシー",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zhar",
@@ -505,7 +505,7 @@ export default [
     zhCN: "扎拉",
     zhTW: "扎拉",
     notes: "世界任務「命の在る場所で」に登場する合成獣",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Chulkaturin",
@@ -513,7 +513,7 @@ export default [
     zhCN: "丘尔卡图林",
     zhTW: "丘爾卡圖林",
     notes: "世界任務「水の中に」「鐘も鳴らさず沈みゆく船」「巡る静寂の中で」に登場するキャラクター",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Marfa",
@@ -521,7 +521,7 @@ export default [
     zhCN: "马尔法",
     zhTW: "馬爾法",
     notes: "世界任務「卑劣者の路地裏」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sofya",
@@ -529,7 +529,7 @@ export default [
     zhCN: "索菲亚",
     zhTW: "索菲亞",
     notes: "世界任務「卑劣者の路地裏」に登場するヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zmei",
@@ -537,7 +537,7 @@ export default [
     zhCN: "兹梅伊",
     zhTW: "茲梅伊",
     notes: "世界任務「卑劣者の路地裏」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Iryna",
@@ -545,7 +545,7 @@ export default [
     zhCN: "伊琳娜",
     zhTW: "伊琳娜",
     notes: "世界任務「卑劣者の路地裏」に登場するヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vseslav",
@@ -553,7 +553,7 @@ export default [
     zhCN: "西斯里",
     zhTW: "西斯里",
     notes: "世界任務「卑劣者の路地裏」に登場するヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sytin",
@@ -561,7 +561,7 @@ export default [
     zhCN: "西廷",
     zhTW: "西廷",
     notes: "コロレフスキー劇場のスタッフ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Arkady",
@@ -569,7 +569,7 @@ export default [
     zhCN: "阿尔卡季",
     zhTW: "阿爾卡季",
     notes: "コロレフスキー劇場のスタッフ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Taisia",
@@ -577,7 +577,7 @@ export default [
     zhCN: "塔西娅",
     zhTW: "塔西婭",
     notes: "コロレフスキー劇場のスタッフ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Torgov",
@@ -585,7 +585,7 @@ export default [
     zhCN: "托尔戈夫",
     zhTW: "托爾戈夫",
     notes: "魔神任務「死魂の夜想曲」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Soboleva",
@@ -593,7 +593,7 @@ export default [
     zhCN: "索布列娃",
     zhTW: "索布列娃",
     notes: "魔神任務「死魂の夜想曲」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kulish",
@@ -601,7 +601,7 @@ export default [
     zhCN: "库里什",
     zhTW: "庫里什",
     notes: "魔神任務「死魂の夜想曲」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rampana",
@@ -609,7 +609,7 @@ export default [
     zhCN: "莱帕娜",
     zhTW: "萊帕娜",
     notes: "魔神任務「死魂の夜想曲」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shram",
@@ -617,7 +617,7 @@ export default [
     zhCN: "施拉姆",
     zhTW: "施拉姆",
     notes: "魔神任務「死魂の夜想曲」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Chugunov",
@@ -625,7 +625,7 @@ export default [
     zhCN: "楚古诺夫",
     zhTW: "楚古諾夫",
     notes: "魔神任務「死魂の夜想曲」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ptashka",
@@ -633,7 +633,7 @@ export default [
     zhCN: "塔诗佳",
     zhTW: "塔詩佳",
     notes: "魔神任務「死魂の夜想曲」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Donya",
@@ -641,7 +641,7 @@ export default [
     zhCN: "多尼娅",
     zhTW: "多尼婭",
     notes: "世界任務「営林場の雪原」に登場するチェコタの刑事",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Galyobov",
@@ -649,7 +649,7 @@ export default [
     zhCN: "加廖波",
     zhTW: "加廖波",
     notes: "世界任務「営林場の雪原」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Dashkov",
@@ -657,7 +657,7 @@ export default [
     zhCN: "达什科夫",
     zhTW: "達什科夫",
     notes: "世界任務「営林場の雪原」に登場するヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Salvov",
@@ -665,7 +665,7 @@ export default [
     zhCN: "萨尔沃夫",
     zhTW: "薩爾沃夫",
     notes: "世界任務「営林場の雪原」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kiyeta",
@@ -673,7 +673,7 @@ export default [
     zhCN: "基耶塔",
     zhTW: "基耶塔",
     notes: "世界任務「営林場の雪原」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Gusarov",
@@ -681,7 +681,7 @@ export default [
     zhCN: "古萨罗夫",
     zhTW: "古薩羅夫",
     notes: "世界任務「営林場の雪原」に登場するヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lukyanov",
@@ -689,7 +689,7 @@ export default [
     zhCN: "列科塔诺夫",
     zhTW: "列科塔諾夫",
     notes: "世界任務「営林場の雪原」に登場するヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Gerik",
@@ -697,7 +697,7 @@ export default [
     zhCN: "格里克",
     zhTW: "格里克",
     notes: "世界任務「営林場の雪原」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Khrustalev",
@@ -705,7 +705,7 @@ export default [
     zhCN: "赫鲁塔廖夫",
     zhTW: "赫魯塔廖夫",
     notes: "ザーリャ駅にいる運輸局員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Dorokhov",
@@ -713,7 +713,7 @@ export default [
     zhCN: "多洛霍夫",
     zhTW: "多洛霍夫",
     notes: "ザーリャ駅にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rytova",
@@ -721,7 +721,7 @@ export default [
     zhCN: "蕾托娃",
     zhTW: "蕾托娃",
     notes: "集いの場・紀事「浮雪の上」に登場する、ザーリャ駅でドモヴォーイにクラシックバレエを教える人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zarubina",
@@ -729,7 +729,7 @@ export default [
     zhCN: "扎洛宾娜",
     zhTW: "扎洛賓娜",
     notes: "ザーリャ駅にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tomilina",
@@ -737,7 +737,7 @@ export default [
     zhCN: "托明娜",
     zhTW: "托明娜",
     notes: "ザーリャ駅にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tolstaya",
@@ -745,7 +745,7 @@ export default [
     zhCN: "杜斯塔娅",
     zhTW: "杜斯塔婭",
     notes: "ザーリャ・レストラン店主",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ignatov",
@@ -753,7 +753,7 @@ export default [
     zhCN: "伊格纳托夫",
     zhTW: "伊格納托夫",
     notes: "ザーリャ・レストラン店員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vakhrushina",
@@ -761,7 +761,7 @@ export default [
     zhCN: "瓦柳希娜",
     zhTW: "瓦柳希娜",
     notes: "ザーリャ駅にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Nezhdanov",
@@ -769,7 +769,7 @@ export default [
     zhCN: "涅日达诺夫",
     zhTW: "涅日達諾夫",
     notes: "ザーリャ駅にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shishkina",
@@ -777,7 +777,7 @@ export default [
     zhCN: "希什金娜",
     zhTW: "希什金娜",
     notes: "ザーリャ駅にいるクルースニクの炉技師",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yarkova",
@@ -785,7 +785,7 @@ export default [
     zhCN: "雅尔科娃",
     zhTW: "雅爾科娃",
     notes: "ザーリャ駅にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Golovin",
@@ -793,7 +793,7 @@ export default [
     zhCN: "戈洛温",
     zhTW: "戈洛溫",
     notes: "ザーリャ駅にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zheleznov",
@@ -801,7 +801,7 @@ export default [
     zhCN: "哲列兹诺夫",
     zhTW: "哲列茲諾夫",
     notes: "ザーリャ駅にいる商人",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Mayskaya",
@@ -809,7 +809,7 @@ export default [
     zhCN: "迈斯卡娅",
     zhTW: "邁斯卡婭",
     notes: "ザーリャ駅にいる「カラコロ! チュンボール」商人",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Knyazev",
@@ -817,7 +817,7 @@ export default [
     zhCN: "克尼亚泽夫",
     zhTW: "克尼亞澤夫",
     notes: "ザーリャ駅にいる装飾商人",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shatskaya",
@@ -825,7 +825,7 @@ export default [
     zhCN: "莎茨卡娅",
     zhTW: "莎茨卡婭",
     notes: "ザーリャ駅にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Theluji",
@@ -833,7 +833,7 @@ export default [
     zhCN: "赛路吉",
     zhTW: "賽路吉",
     notes: "ザーリャ駅の外れで耐寒バトルに挑戦する人物",
-    tags: [ "snezhnaya", "natlan", "character-sub" ],
+    tags: ["snezhnaya", "natlan", "character-sub"],
   },
   {
     en: "Zherebtsov",
@@ -841,7 +841,7 @@ export default [
     zhCN: "捷列布佐夫",
     zhTW: "捷列布佐夫",
     notes: "モレペソクにいるスネージナヤの漁師。ヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Znamemsky",
@@ -849,7 +849,7 @@ export default [
     zhCN: "兹纳缅斯基",
     zhTW: "茲納緬斯基",
     notes: "モレペソクにいる運輸局乗務員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Gorshkov",
@@ -857,7 +857,7 @@ export default [
     zhCN: "戈尔什科夫",
     zhTW: "戈爾什科夫",
     notes: "モレペソクにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Razumovsky",
@@ -865,7 +865,7 @@ export default [
     zhCN: "拉祖莫夫斯基",
     zhTW: "拉祖莫夫斯基",
     notes: "モレペソクにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rakitina",
@@ -873,7 +873,7 @@ export default [
     zhCN: "莱茜汀娜",
     zhTW: "萊茜汀娜",
     notes: "モレペソクにいるクルースニクの炉技師",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Dozorov",
@@ -881,7 +881,7 @@ export default [
     zhCN: "杜佐洛夫",
     zhTW: "杜佐洛夫",
     notes: "モレペソクにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Smirnova",
@@ -889,7 +889,7 @@ export default [
     zhCN: "斯米尔诺娃",
     zhTW: "斯米爾諾娃",
     notes: "モレペソクにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vyazemskaya",
@@ -897,7 +897,7 @@ export default [
     zhCN: "瓦洁丝卡娅",
     zhTW: "瓦潔絲卡婭",
     notes: "モレペソクにいる「ツァーリ・モーリェ号」船長",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yazykov",
@@ -905,7 +905,7 @@ export default [
     zhCN: "亚济科夫",
     zhTW: "亞濟科夫",
     notes: "モレペソクにいる「ツァーリ・モーリェ号」船員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Korsakov",
@@ -913,7 +913,7 @@ export default [
     zhCN: "柯尔萨科夫",
     zhTW: "柯爾薩科夫",
     notes: "モレペソクにいる記者",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Pwaza",
@@ -921,7 +921,7 @@ export default [
     zhCN: "普威则",
     zhTW: "普威則",
     notes: "モレペソクにいる人物。ナタの観光客",
-    tags: [ "snezhnaya", "natlan", "character-sub" ],
+    tags: ["snezhnaya", "natlan", "character-sub"],
   },
   {
     en: "Lyubava",
@@ -929,7 +929,7 @@ export default [
     zhCN: "柳芭娃",
     zhTW: "柳芭娃",
     notes: "スヴェトロレドフカにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Nekrasov",
@@ -937,7 +937,7 @@ export default [
     zhCN: "涅克拉索夫",
     zhTW: "涅克拉索夫",
     notes: "スヴェトロレドフカにいる運輸局員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Malevich",
@@ -945,7 +945,7 @@ export default [
     zhCN: "马列维奇",
     zhTW: "馬列維奇",
     notes: "スヴェトロレドフカにいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zvezdina",
@@ -953,7 +953,7 @@ export default [
     zhCN: "韦兹季娜",
     zhTW: "韋茲季娜",
     notes: "スヴェトロレドフカにいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Mesherskaya",
@@ -961,7 +961,7 @@ export default [
     zhCN: "梅谢斯卡娅",
     zhTW: "梅謝斯卡婭",
     notes: "スヴェトロレドフカにいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zaleskaya",
@@ -969,7 +969,7 @@ export default [
     zhCN: "扎列斯卡娅",
     zhTW: "扎列斯卡婭",
     notes: "スヴェトロレドフカにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Klim",
@@ -977,7 +977,7 @@ export default [
     zhCN: "克利姆",
     zhTW: "克利姆",
     notes: "スヴェトロレドフカにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zharkaya",
@@ -985,7 +985,7 @@ export default [
     zhCN: "扎尔卡娅",
     zhTW: "扎爾卡婭",
     notes: "スヴェトロレドフカにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Demidov",
@@ -993,7 +993,7 @@ export default [
     zhCN: "德米多夫",
     zhTW: "德米多夫",
     notes: "スヴェトロレドフカにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Veselov",
@@ -1001,7 +1001,7 @@ export default [
     zhCN: "韦谢洛夫",
     zhTW: "韋謝洛夫",
     notes: "スヴェトロレドフカにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yarina",
@@ -1009,7 +1009,7 @@ export default [
     zhCN: "亚日娜",
     zhTW: "亞日娜",
     notes: "スヴェトロレドフカにいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ignat",
@@ -1017,7 +1017,7 @@ export default [
     zhCN: "伊格纳特",
     zhTW: "伊格納特",
     notes: "スヴェトロレドフカにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zhuravlev",
@@ -1025,7 +1025,7 @@ export default [
     zhCN: "茹拉廖夫",
     zhTW: "茹拉廖夫",
     notes: "スヴェトロレドフカにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sobolev",
@@ -1033,7 +1033,7 @@ export default [
     zhCN: "索博列夫",
     zhTW: "索博列夫",
     notes: "スヴェトロレドフカにいるプロジェクト管理人",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yarovaya",
@@ -1041,7 +1041,7 @@ export default [
     zhCN: "雅洛维娅",
     zhTW: "雅洛維婭",
     notes: "「冬契軍」本部にいる「冬契軍」少尉。風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shakhovskaya",
@@ -1049,7 +1049,7 @@ export default [
     zhCN: "莎赫斯卡娅",
     zhTW: "莎赫斯卡婭",
     notes: "「冬契軍」本部にいる「冬契軍」軍人。風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Malinina",
@@ -1057,7 +1057,7 @@ export default [
     zhCN: "玛琳妮娜",
     zhTW: "瑪琳妮娜",
     notes: "「冬契軍」本部にいる「冬契軍」軍人。風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rozhdestvensky",
@@ -1065,7 +1065,7 @@ export default [
     zhCN: "罗捷丹斯基",
     zhTW: "羅捷丹斯基",
     notes: "「冬契軍」本部にいる「冬契軍」軍人。風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Musina",
@@ -1073,7 +1073,7 @@ export default [
     zhCN: "穆欣娜",
     zhTW: "穆欣娜",
     notes: "「冬契軍」本部にいる「冬契軍」軍人。風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yaguzhinsky",
@@ -1081,7 +1081,7 @@ export default [
     zhCN: "雅古任斯基",
     zhTW: "雅古任斯基",
     notes: "「冬契軍」本部にいる「冬契軍」軍人。風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vilora",
@@ -1089,7 +1089,7 @@ export default [
     zhCN: "维洛拉",
     zhTW: "維洛拉",
     notes: "「冬契軍」本部前にいる風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tikhon",
@@ -1097,7 +1097,7 @@ export default [
     zhCN: "吉洪",
     zhTW: "吉洪",
     notes: "グルポフにいるファデュイ",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Zinoviy",
@@ -1105,7 +1105,7 @@ export default [
     zhCN: "齐诺维奇",
     zhTW: "齊諾維奇",
     notes: "グルポフにいるファデュイ教官",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Uspensky",
@@ -1113,7 +1113,7 @@ export default [
     zhCN: "沃潘斯基",
     zhTW: "沃潘斯基",
     notes: "グルポフにいるファデュイ訓練生",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Uvarov",
@@ -1121,7 +1121,7 @@ export default [
     zhCN: "乌瓦罗夫",
     zhTW: "烏瓦羅夫",
     notes: "グルポフにいるファデュイ訓練生",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Oktyabrskaya",
@@ -1129,7 +1129,7 @@ export default [
     zhCN: "奥克佳布里斯卡娅",
     zhTW: "奥克佳布里斯卡婭",
     notes: "グルポフにいるファデュイ軍医",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Sereda",
@@ -1137,7 +1137,7 @@ export default [
     zhCN: "塞雷达",
     zhTW: "塞雷達",
     notes: "グルポフにいるファデュイ炊事責任者",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Zimenko",
@@ -1145,7 +1145,7 @@ export default [
     zhCN: "津年科",
     zhTW: "津年科",
     notes: "グルポフにいるファデュイ",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Stepanyan",
@@ -1156,7 +1156,7 @@ export default [
     notes: "グルポフにいるファデュイ。コードネームは「オニキス」",
     notesZh: "他的代号是「缟玛瑙」",
     notesZhTW: "他的代號是「縞瑪瑙」",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Onyx Agate",
@@ -1164,7 +1164,7 @@ export default [
     zhCN: "缟玛瑙",
     zhTW: "縞瑪瑙",
     notes: "v6.6(LunaVII) 期間限定イベント「勇猛なる戦士の試練」に登場するファデュイ特務隊員。本名はステパニアン",
-    tags: [ "event", "character-sub", "fatui", "nodkrai", "snezhnaya", "title" ],
+    tags: ["event", "character-sub", "fatui", "nodkrai", "snezhnaya", "title"],
   },
   {
     en: "Kholmogorov",
@@ -1172,7 +1172,7 @@ export default [
     zhCN: "霍尔莫戈罗夫",
     zhTW: "霍爾莫戈羅夫",
     notes: "セントラルステーションにいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Chagina",
@@ -1180,7 +1180,7 @@ export default [
     zhCN: "恰金娜",
     zhTW: "恰金娜",
     notes: "セントラルステーションにいる運輸局職員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Iliana",
@@ -1188,7 +1188,7 @@ export default [
     zhCN: "伊莉雅娜",
     zhTW: "伊莉雅娜",
     notes: "セントラルステーションにいる運輸局職員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Laktionov",
@@ -1196,7 +1196,7 @@ export default [
     zhCN: "拉克季奥诺夫",
     zhTW: "拉克季奧諾夫",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kholodnaya",
@@ -1204,7 +1204,7 @@ export default [
     zhCN: "科洛德纳娅",
     zhTW: "科洛德納婭",
     notes: "セントラルステーションにいる運輸局職員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Urusov",
@@ -1212,7 +1212,7 @@ export default [
     zhCN: "乌鲁索夫",
     zhTW: "烏魯索夫",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vedomek",
@@ -1220,7 +1220,7 @@ export default [
     zhCN: "维多梅克",
     zhTW: "維多梅克",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Leonie",
@@ -1228,7 +1228,7 @@ export default [
     zhCN: "莱奥妮",
     zhTW: "萊奧妮",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Emma",
@@ -1236,7 +1236,7 @@ export default [
     zhCN: "爱玛",
     zhTW: "愛瑪",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Gurevikov",
@@ -1244,7 +1244,7 @@ export default [
     zhCN: "古列维科夫",
     zhTW: "古列維科夫",
     notes: "セントラルステーションにいる運輸局職員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tsvetkov",
@@ -1252,7 +1252,7 @@ export default [
     zhCN: "茨韦特科夫",
     zhTW: "茨韋特科夫",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Andrevich",
@@ -1260,7 +1260,7 @@ export default [
     zhCN: "安德烈维奇",
     zhTW: "安德烈維奇",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Uliana",
@@ -1268,7 +1268,7 @@ export default [
     zhCN: "柳廖娜",
     zhTW: "柳廖娜",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rudov",
@@ -1276,7 +1276,7 @@ export default [
     zhCN: "鲁多夫",
     zhTW: "魯多夫",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Pecherskaya",
@@ -1284,7 +1284,7 @@ export default [
     zhCN: "佩切尔斯卡娅",
     zhTW: "佩切爾斯卡婭",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Katia",
@@ -1292,7 +1292,7 @@ export default [
     zhCN: "卡缇娅",
     zhTW: "卡緹婭",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Daniil",
@@ -1300,7 +1300,7 @@ export default [
     zhCN: "达伊尼尔",
     zhTW: "達伊尼爾",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Arseny",
@@ -1308,7 +1308,7 @@ export default [
     zhCN: "阿尔谢尼",
     zhTW: "阿爾謝尼",
     notes: "セントラルステーションにいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Veronika",
@@ -1316,7 +1316,7 @@ export default [
     zhCN: "薇罗妮卡",
     zhTW: "薇羅妮卡",
     notes: "セントラルステーションにいる風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Bazhenov",
@@ -1324,7 +1324,7 @@ export default [
     zhCN: "巴热诺夫",
     zhTW: "巴熱諾夫",
     notes: "セントラルステーションにいる運輸局職員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vikhrov",
@@ -1332,7 +1332,7 @@ export default [
     zhCN: "维赫洛夫",
     zhTW: "維赫洛夫",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Voskresensky",
@@ -1340,7 +1340,7 @@ export default [
     zhCN: "沃克列先斯基",
     zhTW: "沃克列先斯基",
     notes: "セントラルステーションにいる運輸局職員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shemyakin",
@@ -1348,7 +1348,7 @@ export default [
     zhCN: "谢米亚金",
     zhTW: "謝米亞金",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Mamontov",
@@ -1356,7 +1356,7 @@ export default [
     zhCN: "马蒙托夫",
     zhTW: "馬蒙托夫",
     notes: "セントラルステーションにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Chayka",
@@ -1364,7 +1364,7 @@ export default [
     zhCN: "恰伊卡",
     zhTW: "恰伊卡",
     notes: "スネージナヤパレスにいる宮廷秘書官のドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Nevedomskaya",
@@ -1372,7 +1372,7 @@ export default [
     zhCN: "涅韦多姆斯卡娅",
     zhTW: "涅韋多姆斯卡婭",
     notes: "スネージナヤパレスにいる守衛の風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lozkaya",
@@ -1380,7 +1380,7 @@ export default [
     zhCN: "洛兹卡娅",
     zhTW: "洛茲卡婭",
     notes: "スネージナヤパレスにいる守衛の風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Gorkin",
@@ -1388,7 +1388,7 @@ export default [
     zhCN: "戈尔金",
     zhTW: "戈爾金",
     notes: "スネージナヤパレスにいる守衛の風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Mezhnaya",
@@ -1396,7 +1396,7 @@ export default [
     zhCN: "梅日娜娅",
     zhTW: "梅日娜婭",
     notes: "スネージナヤパレスにいる守衛の風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Chistyakov",
@@ -1404,7 +1404,7 @@ export default [
     zhCN: "奇斯佳科夫",
     zhTW: "奇斯佳科夫",
     notes: "スネージナヤパレスにいるファデュイ伝令官",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Shmeleva",
@@ -1412,7 +1412,7 @@ export default [
     zhCN: "什梅利娃",
     zhTW: "什梅利娃",
     notes: "スネージナヤパレスにいるファデュイ伝令官",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Khitrov",
@@ -1420,7 +1420,7 @@ export default [
     zhCN: "希特罗夫",
     zhTW: "希特羅夫",
     notes: "「冒険者協会本部」冒険者",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lesnova",
@@ -1428,7 +1428,7 @@ export default [
     zhCN: "列斯诺娃",
     zhTW: "列斯諾娃",
     notes: "「冒険者協会本部」冒険者",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kuzmichev",
@@ -1436,7 +1436,7 @@ export default [
     zhCN: "库兹米切夫",
     zhTW: "庫茲米切夫",
     notes: "「クズネツ」鍛冶職人のドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Qiaoqiao",
@@ -1444,7 +1444,7 @@ export default [
     zhCN: "桥桥",
     zhTW: "橋橋",
     notes: "「クズネツ」前にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Pasha",
@@ -1452,7 +1452,7 @@ export default [
     zhCN: "帕沙",
     zhTW: "帕沙",
     notes: "「クズネツ」前にいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vadim",
@@ -1460,7 +1460,7 @@ export default [
     zhCN: "瓦蒂姆",
     zhTW: "瓦蒂姆",
     notes: "「クズネツ」前にいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Antioch",
@@ -1468,7 +1468,7 @@ export default [
     zhCN: "安条克",
     zhTW: "安條克",
     notes: "スネージナヤパレスにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Clement",
@@ -1476,7 +1476,7 @@ export default [
     zhCN: "克莱门特",
     zhTW: "克萊門特",
     notes: "スネージナヤパレスにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sylvan",
@@ -1484,7 +1484,7 @@ export default [
     zhCN: "希尔万",
     zhTW: "希爾萬",
     notes: "スネージナヤパレスにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rada",
@@ -1492,7 +1492,7 @@ export default [
     zhCN: "拉达",
     zhTW: "拉達",
     notes: "スネージナヤパレスにいる風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ippolit",
@@ -1500,7 +1500,7 @@ export default [
     zhCN: "伊波利特",
     zhTW: "伊波利特",
     notes: "スネージナヤパレスにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Innokenty",
@@ -1508,7 +1508,7 @@ export default [
     zhCN: "因诺肯季",
     zhTW: "因諾肯季",
     notes: "スネージナヤパレスにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Galina",
@@ -1516,7 +1516,7 @@ export default [
     zhCN: "加林娜",
     zhTW: "加林娜",
     notes: "スネージナヤパレスにいる冬契軍の風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Pelageya",
@@ -1524,7 +1524,7 @@ export default [
     zhCN: "佩拉格娅",
     zhTW: "佩拉格婭",
     notes: "スネージナヤ・グラードにいるマトリョーシカ売りの人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rodion",
@@ -1532,7 +1532,7 @@ export default [
     zhCN: "罗迪翁",
     zhTW: "羅迪翁",
     notes: "スネージナヤ・グラードにいる商人",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ovsyannikov",
@@ -1540,7 +1540,7 @@ export default [
     zhCN: "奥维先尼科夫",
     zhTW: "奧維先尼科夫",
     notes: "セラーガーデン・レストランの前にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Hussaina",
@@ -1548,7 +1548,7 @@ export default [
     zhCN: "海珊那",
     zhTW: "海珊那",
     notes: "セラーガーデン・レストランのテラス席にいる人物",
-    tags: [ "snezhnaya", "sumeru", "character-sub" ],
+    tags: ["snezhnaya", "sumeru", "character-sub"],
   },
   {
     en: "Samir",
@@ -1556,7 +1556,7 @@ export default [
     zhCN: "萨米尔",
     zhTW: "薩米爾",
     notes: "セラーガーデン・レストランのテラス席にいる人物",
-    tags: [ "snezhnaya", "sumeru", "character-sub" ],
+    tags: ["snezhnaya", "sumeru", "character-sub"],
   },
   {
     en: "Surikov",
@@ -1564,7 +1564,7 @@ export default [
     zhCN: "苏里科夫",
     zhTW: "蘇里科夫",
     notes: "セラーガーデン・レストランにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Menshikov",
@@ -1572,7 +1572,7 @@ export default [
     zhCN: "曼尼科夫",
     zhTW: "曼尼科夫",
     notes: "セラーガーデン・レストランにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Eliseev",
@@ -1580,7 +1580,7 @@ export default [
     zhCN: "叶里谢耶夫",
     zhTW: "葉里謝耶夫",
     notes: "「セラーガーデン・レストラン」給仕のヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Buturlina",
@@ -1588,7 +1588,7 @@ export default [
     zhCN: "布图琳娜",
     zhTW: "布圖琳娜",
     notes: "「セラーガーデン・レストラン」給仕のヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Smirnov",
@@ -1596,7 +1596,7 @@ export default [
     zhCN: "斯米尔诺夫",
     zhTW: "斯米爾諾夫",
     notes: "「セラーガーデン・レストラン」バーテンダーのヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Gromov",
@@ -1604,7 +1604,7 @@ export default [
     zhCN: "格罗莫夫",
     zhTW: "格羅莫夫",
     notes: "「セラーガーデン・レストラン」シェフのヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Nefedov",
@@ -1612,7 +1612,7 @@ export default [
     zhCN: "纳费多夫",
     zhTW: "納費多夫",
     notes: "「セラーガーデン・レストラン」店主のヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Savva",
@@ -1620,7 +1620,7 @@ export default [
     zhCN: "萨瓦",
     zhTW: "薩瓦",
     notes: "スネージナヤ・グラード外周にいるショップ店員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Medyntsev",
@@ -1628,7 +1628,7 @@ export default [
     zhCN: "梅金采夫",
     zhTW: "梅金采夫",
     notes: "スネージナヤ・グラード外周にいるショップ店員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yevlena",
@@ -1636,7 +1636,7 @@ export default [
     zhCN: "叶芙琳娜",
     zhTW: "葉芙琳娜",
     notes: "「サドフ・アルバート」店員の風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Blyushko",
@@ -1644,7 +1644,7 @@ export default [
     zhCN: "布柳什科",
     zhTW: "布柳什科",
     notes: "「サドフ・アルバート」店主",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tsoslina",
@@ -1652,7 +1652,7 @@ export default [
     zhCN: "齐索斯琳娜",
     zhTW: "齊索斯琳娜",
     notes: "「サドフ・アルバート」近くにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lopushina",
@@ -1660,7 +1660,7 @@ export default [
     zhCN: "洛浦希娜",
     zhTW: "洛浦希娜",
     notes: "「サドフ・アルバート」近くにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lyubimova",
@@ -1668,7 +1668,7 @@ export default [
     zhCN: "柳比莫娃",
     zhTW: "柳比莫娃",
     notes: "スネージナヤ・グラード外周にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kurakina",
@@ -1676,7 +1676,7 @@ export default [
     zhCN: "库莱金娜",
     zhTW: "庫萊金娜",
     notes: "スネージナヤ・グラード外周にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lopukhin",
@@ -1684,7 +1684,7 @@ export default [
     zhCN: "卢普欣",
     zhTW: "盧普欣",
     notes: "スネージナヤ・グラード外周にいる画廊店員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Dariya",
@@ -1692,7 +1692,7 @@ export default [
     zhCN: "塔里娅",
     zhTW: "塔里婭",
     notes: "スネージナヤ・グラード外周にある記念品ショップ店員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Moes",
@@ -1700,7 +1700,7 @@ export default [
     zhCN: "莫",
     zhTW: "莫",
     notes: "「灯のビブリオチェーカ」店主",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Brovinov",
@@ -1708,7 +1708,7 @@ export default [
     zhCN: "布洛维诺夫",
     zhTW: "布洛維諾夫",
     notes: "スネージナヤ・グラード外周にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shchukina",
@@ -1716,7 +1716,7 @@ export default [
     zhCN: "舒金娜",
     zhTW: "舒金娜",
     notes: "スネージナヤ・グラード外周にいる占い師",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yaroslav",
@@ -1724,7 +1724,7 @@ export default [
     zhCN: "雅罗斯拉夫",
     zhTW: "雅羅斯拉夫",
     notes: "スネージナヤ・グラード外周にいる商人",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shcherbatov",
@@ -1732,7 +1732,7 @@ export default [
     zhCN: "谢尔巴托夫",
     zhTW: "謝爾巴托夫",
     notes: "スネージナヤ・グラード外周にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Latkin",
@@ -1740,7 +1740,7 @@ export default [
     zhCN: "拉特金",
     zhTW: "拉特金",
     notes: "スネージナヤ・グラード外周にいるリンネアの育ての親",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zinovia",
@@ -1748,7 +1748,7 @@ export default [
     zhCN: "季诺维娅",
     zhTW: "季諾維婭",
     notes: "スネージナヤ・グラード外周にいるリンネアの育ての親",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yashina",
@@ -1756,7 +1756,7 @@ export default [
     zhCN: "叶什娜",
     zhTW: "葉什娜",
     notes: "スネージナヤ・グラード外周にいるリンネアの義理の妹",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Charnikova",
@@ -1764,7 +1764,7 @@ export default [
     zhCN: "莎尼科娃",
     zhTW: "莎尼科娃",
     notes: "スネージナヤ・グラード外周にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Akeem",
@@ -1772,7 +1772,7 @@ export default [
     zhCN: "阿基姆",
     zhTW: "阿基姆",
     notes: "スネージナヤ・グラード外周にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lukyana",
@@ -1780,7 +1780,7 @@ export default [
     zhCN: "卢季扬娜",
     zhTW: "盧季揚娜",
     notes: "スネージナヤ・グラード外周にいる軍人",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Izmailov",
@@ -1788,7 +1788,7 @@ export default [
     zhCN: "伊兹麦洛夫",
     zhTW: "伊茲麥洛夫",
     notes: "北国銀行の前にいる北国銀行職員の人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Karelin",
@@ -1796,7 +1796,7 @@ export default [
     zhCN: "卡列林",
     zhTW: "卡列林",
     notes: "北国銀行の前にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yurova",
@@ -1804,7 +1804,7 @@ export default [
     zhCN: "尤洛娃",
     zhTW: "尤洛娃",
     notes: "北国銀行の前にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yanov",
@@ -1812,7 +1812,7 @@ export default [
     zhCN: "雅诺夫",
     zhTW: "雅諾夫",
     notes: "北国銀行にいる北国銀行警備のファデュイ",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Xernov",
@@ -1820,7 +1820,7 @@ export default [
     zhCN: "赫诺夫",
     zhTW: "赫諾夫",
     notes: "北国銀行にいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kamenov",
@@ -1828,7 +1828,7 @@ export default [
     zhCN: "卡梅诺夫",
     zhTW: "卡梅諾夫",
     notes: "北国銀行にいる北国銀行職員のドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Chertova",
@@ -1836,7 +1836,7 @@ export default [
     zhCN: "切尔托娃",
     zhTW: "切爾托娃",
     notes: "北国銀行にいる北国銀行職員のドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Strinov",
@@ -1844,7 +1844,7 @@ export default [
     zhCN: "斯特里诺夫",
     zhTW: "斯特里諾夫",
     notes: "北国銀行にいる北国銀行マネージャー",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vragov",
@@ -1852,7 +1852,7 @@ export default [
     zhCN: "弗拉戈夫",
     zhTW: "弗拉戈夫",
     notes: "北国銀行にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Savrov",
@@ -1860,7 +1860,7 @@ export default [
     zhCN: "萨夫罗夫",
     zhTW: "薩夫羅夫",
     notes: "北国銀行にいる北国銀行職員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Drozdova",
@@ -1868,7 +1868,7 @@ export default [
     zhCN: "德罗兹多娃",
     zhTW: "德羅茲多娃",
     notes: "北国銀行にいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Akvilina",
@@ -1876,7 +1876,7 @@ export default [
     zhCN: "阿克维莉娜",
     zhTW: "阿克維莉娜",
     notes: "「皇都評議会」の前にいる「冬契軍」軍人。風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yelizarov",
@@ -1884,7 +1884,7 @@ export default [
     zhCN: "叶利扎罗夫",
     zhTW: "葉利扎羅夫",
     notes: "「皇都評議会」の前にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Samarina",
@@ -1892,7 +1892,7 @@ export default [
     zhCN: "萨玛琳娜",
     zhTW: "薩瑪琳娜",
     notes: "「皇都評議会」の前にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Stepan",
@@ -1900,7 +1900,7 @@ export default [
     zhCN: "斯捷潘",
     zhTW: "斯捷潘",
     notes: "「皇都評議会」守衛のファデュイ",
-    tags: [ "snezhnaya", "character-sub", "fatui" ],
+    tags: ["snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Anfissa",
@@ -1908,7 +1908,7 @@ export default [
     zhCN: "安菲萨",
     zhTW: "安菲薩",
     notes: "世界任務「雪玉のように」に登場するスネージナヤ・グラードにいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Krylov",
@@ -1916,7 +1916,7 @@ export default [
     zhCN: "克雷廖夫",
     zhTW: "克雷廖夫",
     notes: "世界任務「雪玉のように」に登場するスネージナヤ・グラードにいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Miroslava",
@@ -1924,7 +1924,7 @@ export default [
     zhCN: "米罗斯拉娃",
     zhTW: "米羅斯拉娃",
     notes: "世界任務「雪玉のように」に登場するスネージナヤ・グラードにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ragin",
@@ -1932,7 +1932,7 @@ export default [
     zhCN: "拉金",
     zhTW: "拉金",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場するスネージナヤ・グラードにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Skornaya",
@@ -1940,7 +1940,7 @@ export default [
     zhCN: "斯科尔娜娅",
     zhTW: "斯科爾娜婭",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場するスネージナヤ・グラードにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tarov",
@@ -1948,7 +1948,7 @@ export default [
     zhCN: "塔罗夫",
     zhTW: "塔羅夫",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場するスネージナヤ・グラードにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Struzhina",
@@ -1956,7 +1956,7 @@ export default [
     zhCN: "斯特鲁日娜",
     zhTW: "斯特魯日娜",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場するスネージナヤ・グラードにいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Belozersky",
@@ -1964,7 +1964,7 @@ export default [
     zhCN: "贝洛泽塞",
     zhTW: "貝洛澤塞",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場するスネージナヤ議員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Trunin",
@@ -1972,7 +1972,7 @@ export default [
     zhCN: "特鲁宁",
     zhTW: "特魯寧",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場するスネージナヤ・グラードにいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vedrin",
@@ -1980,7 +1980,7 @@ export default [
     zhCN: "韦德林",
     zhTW: "韋德林",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場するスネージナヤ・グラードにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zmeina",
@@ -1988,7 +1988,7 @@ export default [
     zhCN: "兹梅伊娜",
     zhTW: "茲梅伊娜",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場する北国銀行職員のドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Pevtsova",
@@ -1996,7 +1996,7 @@ export default [
     zhCN: "佩夫佐娃",
     zhTW: "佩夫佐娃",
     notes: "魔神任務「神に愛されぬ雪国」「白夜の夢の覚めるが如く」に登場するスヴェトロレドフカにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Avaz",
@@ -2004,7 +2004,7 @@ export default [
     zhCN: "阿瓦扎",
     zhTW: "阿瓦扎",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場する北国銀行職員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Glukhov",
@@ -2012,7 +2012,7 @@ export default [
     zhCN: "古卢霍夫",
     zhTW: "古盧霍夫",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場する北国銀行職員のドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Karpov",
@@ -2020,7 +2020,7 @@ export default [
     zhCN: "卡尔波夫",
     zhTW: "卡爾波夫",
     notes: "魔神任務「白夜の夢の覚めるが如く」に登場する北国銀行保管庫職員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tropina",
@@ -2028,7 +2028,7 @@ export default [
     zhCN: "特罗皮娜",
     zhTW: "特羅皮娜",
     notes: "魔神任務「冥府へのレクイエム」に登場する宮廷メイドの風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Artyem",
@@ -2036,7 +2036,7 @@ export default [
     zhCN: "阿尔秋姆",
     zhTW: "阿爾秋姆",
     notes: "ゾルヌィ区にいるダーツ屋台店員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zyryanov",
@@ -2044,7 +2044,7 @@ export default [
     zhCN: "齐良诺夫",
     zhTW: "齊良諾夫",
     notes: "「クワスニク」店主のヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Grigory",
@@ -2052,7 +2052,7 @@ export default [
     zhCN: "格里戈里",
     zhTW: "格里戈里",
     notes: "「ブラツカヤ」店主の人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Scheffield",
@@ -2060,7 +2060,7 @@ export default [
     zhCN: "希菲尔德",
     zhTW: "希菲爾德",
     notes: "ゾルヌィ区にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Raissa",
@@ -2068,7 +2068,7 @@ export default [
     zhCN: "蕾莎",
     zhTW: "蕾莎",
     notes: "ゾルヌィ区にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Agrafena",
@@ -2076,7 +2076,7 @@ export default [
     zhCN: "阿格拉芬娜",
     zhTW: "阿格拉芬娜",
     notes: "ゾルヌィ区にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rostislav",
@@ -2084,7 +2084,7 @@ export default [
     zhCN: "罗斯季斯拉夫",
     zhTW: "羅斯季斯拉夫",
     notes: "スネージナヤ・グラードからゾルヌィ区に向かう道にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Matvey",
@@ -2092,7 +2092,7 @@ export default [
     zhCN: "马特维",
     zhTW: "馬特維",
     notes: "スネージナヤ・グラードからゾルヌィ区に向かう道にいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Inna",
@@ -2100,7 +2100,7 @@ export default [
     zhCN: "伊娜",
     zhTW: "伊娜",
     notes: "スネージナヤ・グラードの塀の外にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lodygina",
@@ -2108,7 +2108,7 @@ export default [
     zhCN: "卢季洁娜",
     zhTW: "盧季潔娜",
     notes: "スネージナヤ・グラードの塀の外にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kuzmichi",
@@ -2116,7 +2116,7 @@ export default [
     zhCN: "库兹米奇",
     zhTW: "庫茲米奇",
     notes: "スネージナヤ・グラードの塀の外にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Apraksina",
@@ -2124,7 +2124,7 @@ export default [
     zhCN: "阿莱欣娜",
     zhTW: "阿萊欣娜",
     notes: "スネージナヤ・グラードの七天神像近くにいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Bogatov",
@@ -2132,7 +2132,7 @@ export default [
     zhCN: "博加托夫",
     zhTW: "博加托夫",
     notes: "スネージナヤ・グラードの七天神像近くにいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Dorofeya",
@@ -2140,7 +2140,7 @@ export default [
     zhCN: "德洛菲娅",
     zhTW: "德洛菲婭",
     notes: "コロレフスキー劇場にかかる橋にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vanya",
@@ -2148,7 +2148,7 @@ export default [
     zhCN: "万尼亚",
     zhTW: "萬尼亞",
     notes: "コロレフスキー劇場にかかる橋にいるヴァルコドラグ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Roshchina",
@@ -2156,7 +2156,7 @@ export default [
     zhCN: "萝茜金娜",
     zhTW: "蘿茜金娜",
     notes: "コロレフスキー劇場にかかる橋にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Polovikova",
@@ -2164,7 +2164,7 @@ export default [
     zhCN: "波洛维科娃",
     zhTW: "波洛維科娃",
     notes: "コロレフスキー劇場の外にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Pisemsky",
@@ -2172,7 +2172,7 @@ export default [
     zhCN: "彼塞姆斯基",
     zhTW: "彼塞姆斯基",
     notes: "コロレフスキー劇場の外にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Taisiya",
@@ -2180,7 +2180,7 @@ export default [
     zhCN: "塔伊希娅",
     zhTW: "塔伊希婭",
     notes: "コロレフスキー劇場の外にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zamorov",
@@ -2188,7 +2188,7 @@ export default [
     zhCN: "扎莫罗夫",
     zhTW: "扎莫羅夫",
     notes: "コロレフスキー劇場の外にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Osipova",
@@ -2196,7 +2196,7 @@ export default [
     zhCN: "奥茜珀娃",
     zhTW: "奧茜珀娃",
     notes: "コロレフスキー劇場の外にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yadova",
@@ -2204,7 +2204,7 @@ export default [
     zhCN: "雅朵娃",
     zhTW: "雅朵娃",
     notes: "コロレフスキー劇場の外にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vzdykhalov",
@@ -2212,7 +2212,7 @@ export default [
     zhCN: "弗兹达洛",
     zhTW: "弗茲達洛",
     notes: "コロレフスキー劇場の外にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Balkonov",
@@ -2220,7 +2220,7 @@ export default [
     zhCN: "巴尔科诺",
     zhTW: "巴爾科諾",
     notes: "コロレフスキー劇場の外にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ksenia",
@@ -2228,7 +2228,7 @@ export default [
     zhCN: "克谢尼娅",
     zhTW: "克謝尼婭",
     notes: "コロレフスキー劇場受付の人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Istomina",
@@ -2236,7 +2236,7 @@ export default [
     zhCN: "伊德明娜",
     zhTW: "伊德明娜",
     notes: "コロレフスキー劇場にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lev",
@@ -2244,7 +2244,7 @@ export default [
     zhCN: "列夫",
     zhTW: "列夫",
     notes: "コロレフスキー劇場にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Olenina",
@@ -2252,7 +2252,7 @@ export default [
     zhCN: "奥列宁娜",
     zhTW: "奧列寧娜",
     notes: "コロレフスキー劇場にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Leanid",
@@ -2260,7 +2260,7 @@ export default [
     zhCN: "列昂尼德",
     zhTW: "列昂尼德",
     notes: "コロレフスキー劇場にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Marat",
@@ -2268,7 +2268,7 @@ export default [
     zhCN: "马拉特",
     zhTW: "馬拉特",
     notes: "コロレフスキー劇場にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Thrud",
@@ -2276,7 +2276,7 @@ export default [
     zhCN: "斯露德",
     zhTW: "斯露德",
     notes: "世界任務「深き渓谷の晶石都市」「仇敵を映す鏡影」などに登場するノヴォキッチェヴ領主のドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Alvis",
@@ -2284,7 +2284,7 @@ export default [
     zhCN: "阿尔维斯",
     zhTW: "阿爾維斯",
     notes: "「仇敵を映す鏡影」に登場する先代ノヴォキッチェヴ領主のドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Koshkin",
@@ -2292,7 +2292,7 @@ export default [
     zhCN: "科什金",
     zhTW: "科什金",
     notes: "世界任務「深き渓谷の晶石都市」などに登場するドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Glinin",
@@ -2300,7 +2300,7 @@ export default [
     zhCN: "格林",
     zhTW: "格林",
     notes: "世界任務「深き渓谷の晶石都市」などに登場するヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sadunova",
@@ -2308,7 +2308,7 @@ export default [
     zhCN: "萨杜诺娃",
     zhTW: "薩杜諾娃",
     notes: "世界任務「大地に裂け目を」「悲嘆にくれる旧き街」などに登場する風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Urkin",
@@ -2316,7 +2316,7 @@ export default [
     zhCN: "乌尔金",
     zhTW: "烏爾金",
     notes: "世界任務「オアシスのほとりの美しき休日」に登場するテプロオアシスにいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sezhna",
@@ -2324,7 +2324,7 @@ export default [
     zhCN: "塞泽娜",
     zhTW: "塞澤娜",
     notes: "世界任務「オアシスのほとりの美しき休日」に登場するテプロオアシスにいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Staranov",
@@ -2332,7 +2332,7 @@ export default [
     zhCN: "斯塔拉诺夫",
     zhTW: "斯塔拉諾夫",
     notes: "世界任務「酒瓶に広がる暗雲」「囚われし獣の足搔き」に登場する人物。元運輸局刑事。世界任務以降はテプロオアシスにいる。",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Granov",
@@ -2340,7 +2340,7 @@ export default [
     zhCN: "格拉诺夫",
     zhTW: "格拉諾夫",
     notes: "集いの場・紀事「塵と雪に覆われて」以降に後任の運輸局局長として皇立軌道運輸局にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Charnaya",
@@ -2348,7 +2348,7 @@ export default [
     zhCN: "恰尔娜娅",
     zhTW: "恰爾娜婭",
     notes: "集いの場・紀事「塵と雪に覆われて」に登場する宮廷メイド。世界任務以降は皇立軌道運輸局にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Drogin",
@@ -2356,7 +2356,7 @@ export default [
     zhCN: "德罗金",
     zhTW: "德羅金",
     notes: "集いの場・紀事「塵と雪に覆われて」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sokov",
@@ -2364,7 +2364,7 @@ export default [
     zhCN: "索科夫",
     zhTW: "索科夫",
     notes: "集いの場・紀事「塵と雪に覆われて」に名前だけ登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sukhanov",
@@ -2372,7 +2372,7 @@ export default [
     zhCN: "苏古亚诺",
     zhTW: "蘇古亞諾",
     notes: "集いの場・紀事「塵と雪に覆われて」に名前だけ登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kolov",
@@ -2380,7 +2380,7 @@ export default [
     zhCN: "科洛夫",
     zhTW: "科洛夫",
     notes: "世界任務「酒瓶に広がる暗雲」に登場するヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Cerny",
@@ -2388,7 +2388,7 @@ export default [
     zhCN: "斯尔尼",
     zhTW: "斯爾尼",
     notes: "世界任務「酒瓶に広がる暗雲」に登場するヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Khrenov",
@@ -2396,7 +2396,7 @@ export default [
     zhCN: "赫雷诺夫",
     zhTW: "赫雷諾夫",
     notes: "世界任務「肖像画に借りた金貨」「囚われし獣の足搔き」に登場する運輸局刑事",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Nemka",
@@ -2404,7 +2404,7 @@ export default [
     zhCN: "涅姆卡",
     zhTW: "涅姆卡",
     notes: "世界任務「肖像画に借りた金貨」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Smolin",
@@ -2412,7 +2412,7 @@ export default [
     zhCN: "斯莫林",
     zhTW: "斯莫林",
     notes: "世界任務「肖像画に借りた金貨」に登場するヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Obrenov",
@@ -2420,7 +2420,7 @@ export default [
     zhCN: "奥布勒诺",
     zhTW: "奧布勒諾",
     notes: "世界任務「パンをくれる親切な人」に登場する皇立軌道運輸局にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ortwin",
@@ -2428,7 +2428,7 @@ export default [
     zhCN: "奥特温",
     zhTW: "奧特溫",
     notes: "世界任務「パンをくれる親切な人」に登場するノヴォキッチェヴ市街地にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Prusten",
@@ -2436,7 +2436,7 @@ export default [
     zhCN: "普鲁斯坚",
     zhTW: "普魯斯堅",
     notes: "世界任務「パンをくれる親切な人」に登場するノヴォキッチェヴ市街地にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   // Snezhnaya Palace
   {
@@ -2445,7 +2445,7 @@ export default [
     zhCN: "莲娜",
     zhTW: "蓮娜",
     notes: "魔神任務「彼女が愛する世界」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Avreliya",
@@ -2453,7 +2453,7 @@ export default [
     zhCN: "阿芙蕾莉亚",
     zhTW: "阿芙蕾莉亞",
     notes: "魔神任務「彼女が愛する世界」に登場するスネージナヤパレスにいる守衛の風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Morozova",
@@ -2461,7 +2461,7 @@ export default [
     zhCN: "莫罗佐娃",
     zhTW: "莫羅佐娃",
     notes: "世界任務「宮廷メイドの心得」に登場する人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   // Snowbirch Station
   {
@@ -2470,7 +2470,7 @@ export default [
     zhCN: "利什科娃",
     zhTW: "利什科娃",
     notes: "スノウバーチ駅にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Meto",
@@ -2478,7 +2478,7 @@ export default [
     zhCN: "梅托",
     zhTW: "梅托",
     notes: "スノウバーチ駅にいる皇立軌道運輸局員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rogvold",
@@ -2486,7 +2486,7 @@ export default [
     zhCN: "罗格沃德",
     zhTW: "羅格沃德",
     notes: "スノウバーチ駅にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sykor",
@@ -2494,7 +2494,7 @@ export default [
     zhCN: "西科拉",
     zhTW: "西科拉",
     notes: "スノウバーチ駅にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   // The Central
   {
@@ -2503,7 +2503,7 @@ export default [
     zhCN: "莉布莎",
     zhTW: "莉布莎",
     notes: "「セントラル」にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Merzova",
@@ -2511,7 +2511,7 @@ export default [
     zhCN: "梅尔佐娃",
     zhTW: "梅爾佐娃",
     notes: "「セントラル」にいる皇立軌道運輸局員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sibrid",
@@ -2519,7 +2519,7 @@ export default [
     zhCN: "西布里德",
     zhTW: "西布里德",
     notes: "「セントラル」にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Theophile",
@@ -2527,7 +2527,7 @@ export default [
     zhCN: "特奥非尔",
     zhTW: "特奧非爾",
     notes: "「セントラル」にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   // Teplooasis
   {
@@ -2536,7 +2536,7 @@ export default [
     zhCN: "埃森叶娃",
     zhTW: "埃森葉娃",
     notes: "テプロオアシスにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Bojna",
@@ -2544,7 +2544,7 @@ export default [
     zhCN: "波赫娜",
     zhTW: "波赫娜",
     notes: "テプロオアシスにいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Brynjolf",
@@ -2552,7 +2552,7 @@ export default [
     zhCN: "布林乔夫",
     zhTW: "布林喬夫",
     notes: "テプロオアシスにいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Choteborka",
@@ -2560,7 +2560,7 @@ export default [
     zhCN: "赫洁沃卡",
     zhTW: "赫潔沃卡",
     notes: "テプロオアシスにいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Galov",
@@ -2568,7 +2568,7 @@ export default [
     zhCN: "加洛夫",
     zhTW: "加洛夫",
     notes: "テプロオアシスにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Hermi",
@@ -2576,7 +2576,7 @@ export default [
     zhCN: "赫尔米",
     zhTW: "赫爾米",
     notes: "テプロオアシスにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kottrov",
@@ -2584,7 +2584,7 @@ export default [
     zhCN: "科洛托夫",
     zhTW: "科洛托夫",
     notes: "テプロオアシスにいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Radim",
@@ -2592,7 +2592,7 @@ export default [
     zhCN: "拉蒂穆",
     zhTW: "拉蒂穆",
     notes: "テプロオアシスにいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Throndov",
@@ -2600,7 +2600,7 @@ export default [
     zhCN: "特伦多夫",
     zhTW: "特倫多夫",
     notes: "テプロオアシスにいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Toivo",
@@ -2608,7 +2608,7 @@ export default [
     zhCN: "托伊沃",
     zhTW: "托伊沃",
     notes: "テプロオアシスにいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vuzlev",
@@ -2616,7 +2616,7 @@ export default [
     zhCN: "弗兹列夫",
     zhTW: "弗茲列夫",
     notes: "テプロオアシスにいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Yatviag",
@@ -2624,7 +2624,7 @@ export default [
     zhCN: "雅特维亚格",
     zhTW: "雅特維亞格",
     notes: "テプロオアシスにいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   // Belovodye Port
   {
@@ -2633,7 +2633,7 @@ export default [
     zhCN: "祖罗夫",
     zhTW: "祖羅夫",
     notes: "ベロヴォディ港にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Perchta",
@@ -2641,7 +2641,7 @@ export default [
     zhCN: "佩希塔",
     zhTW: "佩希塔",
     notes: "ベロヴォディ港にいるメリュジーヌ",
-    tags: [ "snezhnaya", "fontaine", "character-sub" ],
+    tags: ["snezhnaya", "fontaine", "character-sub"],
   },
   {
     en: "Faisal",
@@ -2649,7 +2649,7 @@ export default [
     zhCN: "费萨尔",
     zhTW: "費薩爾",
     notes: "ベロヴォディ港にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Panambi",
@@ -2657,7 +2657,7 @@ export default [
     zhCN: "帕南比",
     zhTW: "帕南比",
     notes: "ベロヴォディ港にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Stefan",
@@ -2665,7 +2665,7 @@ export default [
     zhCN: "斯特凡",
     zhTW: "斯特凡",
     notes: "ベロヴォディ港にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Jincui",
@@ -2673,7 +2673,7 @@ export default [
     zhCN: "金翠",
     zhTW: "金翠",
     notes: "ベロヴォディ港にいる璃月の観光客。青枰の母親",
-    tags: [ "snezhnaya", "liyue", "character-sub" ],
+    tags: ["snezhnaya", "liyue", "character-sub"],
   },
   {
     en: "Vermud",
@@ -2681,7 +2681,7 @@ export default [
     zhCN: "维尔穆德",
     zhTW: "維爾穆德",
     notes: "ベロヴォディ港にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vand",
@@ -2689,7 +2689,7 @@ export default [
     zhCN: "文德",
     zhTW: "文德",
     notes: "ベロヴォディ港にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Melkin",
@@ -2697,7 +2697,7 @@ export default [
     zhCN: "梅尔金",
     zhTW: "梅爾金",
     notes: "ベロヴォディ港にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Sventold",
@@ -2705,7 +2705,7 @@ export default [
     zhCN: "斯温图尔",
     zhTW: "斯溫圖爾",
     notes: "ベロヴォディ港にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lemy",
@@ -2713,7 +2713,7 @@ export default [
     zhCN: "勒蜜",
     zhTW: "勒蜜",
     notes: "ベロヴォディ港にいるスニェガヴィーク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zarnov",
@@ -2721,7 +2721,7 @@ export default [
     zhCN: "扎尔诺夫",
     zhTW: "扎爾諾夫",
     notes: "ベロヴォディ港にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kuty",
@@ -2729,7 +2729,7 @@ export default [
     zhCN: "古提",
     zhTW: "古提",
     notes: "ベロヴォディ港にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Neklan",
@@ -2737,7 +2737,7 @@ export default [
     zhCN: "纳克兰",
     zhTW: "納克蘭",
     notes: "ベロヴォディ港にいるレストラン店主のドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   // Royal Rail Transport Train
   {
@@ -2746,7 +2746,7 @@ export default [
     zhCN: "巴亚廷斯基",
     zhTW: "巴亞廷斯基",
     notes: "皇立軌道列車内にいる運輸局乗務員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vedenev",
@@ -2754,7 +2754,7 @@ export default [
     zhCN: "韦杰涅耶夫",
     zhTW: "韋傑涅耶夫",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Berezova",
@@ -2762,7 +2762,7 @@ export default [
     zhCN: "别廖佐娃",
     zhTW: "別廖佐娃",
     notes: "皇立軌道列車内にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Chelnova",
@@ -2770,7 +2770,7 @@ export default [
     zhCN: "切尔诺娃",
     zhTW: "切爾諾娃",
     notes: "皇立軌道列車内にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Akhmatova",
@@ -2778,7 +2778,7 @@ export default [
     zhCN: "阿赫玛托娃",
     zhTW: "阿赫瑪托娃",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kvashnina",
@@ -2786,7 +2786,7 @@ export default [
     zhCN: "克瓦什宁娜",
     zhTW: "克瓦什寧娜",
     notes: "皇立軌道列車内にいる風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kandinsky",
@@ -2794,7 +2794,7 @@ export default [
     zhCN: "康定斯基",
     zhTW: "康定斯基",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Bely",
@@ -2802,7 +2802,7 @@ export default [
     zhCN: "别雷",
     zhTW: "別雷",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Arsenyev",
@@ -2810,7 +2810,7 @@ export default [
     zhCN: "阿尔谢尼耶夫",
     zhTW: "阿爾謝尼耶夫",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Rodaya",
@@ -2818,7 +2818,7 @@ export default [
     zhCN: "罗德亚",
     zhTW: "羅德亞",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Felik",
@@ -2826,7 +2826,7 @@ export default [
     zhCN: "菲里刻",
     zhTW: "菲里刻",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Cailü",
@@ -2834,7 +2834,7 @@ export default [
     zhCN: "采绿",
     zhTW: "采綠",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tosya",
@@ -2842,7 +2842,7 @@ export default [
     zhCN: "托霞",
     zhTW: "托霞",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Zimangova",
@@ -2850,7 +2850,7 @@ export default [
     zhCN: "齐曼格娃",
     zhTW: "齊曼格娃",
     notes: "皇立軌道列車内にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kostka",
@@ -2858,7 +2858,7 @@ export default [
     zhCN: "科斯特卡",
     zhTW: "科斯特卡",
     notes: "皇立軌道列車内にいるドモヴォーイ",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Totol",
@@ -2866,7 +2866,7 @@ export default [
     zhCN: "托托尔",
     zhTW: "托托爾",
     notes: "皇立軌道列車内にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "\"White Snow\"",
@@ -2874,7 +2874,7 @@ export default [
     zhCN: "「白雪」",
     zhTW: "「白雪」",
     notes: "皇立軌道列車内にいる雪の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Ansgar",
@@ -2882,7 +2882,7 @@ export default [
     zhCN: "安辛格",
     zhTW: "安辛格",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Usa",
@@ -2891,7 +2891,7 @@ export default [
     zhTW: "宇佐",
     pronunciationJa: "うさ",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Leucade",
@@ -2899,7 +2899,7 @@ export default [
     zhCN: "洛柯蒂",
     zhTW: "洛柯蒂",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Schmidtin",
@@ -2907,7 +2907,7 @@ export default [
     zhCN: "施密丁",
     zhTW: "施密丁",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Lukova",
@@ -2915,7 +2915,7 @@ export default [
     zhCN: "鲁佐娃",
     zhTW: "魯佐娃",
     notes: "皇立軌道列車内にいる運輸局乗務員",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Vyazemsky",
@@ -2923,7 +2923,7 @@ export default [
     zhCN: "维亚泽姆斯基",
     zhTW: "維亞澤姆斯基",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Shcheglov",
@@ -2931,7 +2931,7 @@ export default [
     zhCN: "谢格洛夫",
     zhTW: "謝格洛夫",
     notes: "皇立軌道列車内にいるヴァルコドラク",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Plevnitsa",
@@ -2939,7 +2939,7 @@ export default [
     zhCN: "普列妮策",
     zhTW: "普列妮策",
     notes: "皇立軌道列車内にいる風の精",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Kovanskaya",
@@ -2947,7 +2947,7 @@ export default [
     zhCN: "柯凡斯卡娅",
     zhTW: "柯凡斯卡婭",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Krushina",
@@ -2955,7 +2955,7 @@ export default [
     zhCN: "克柳什娜",
     zhTW: "克柳什娜",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Bulgakov",
@@ -2963,7 +2963,7 @@ export default [
     zhCN: "布尔加科夫",
     zhTW: "布爾加科夫",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Woland",
@@ -2971,7 +2971,7 @@ export default [
     zhCN: "沃兰德",
     zhTW: "沃蘭德",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Gustave",
@@ -2979,7 +2979,7 @@ export default [
     zhCN: "居斯塔夫",
     zhTW: "居斯塔夫",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Pavlova",
@@ -2987,7 +2987,7 @@ export default [
     zhCN: "帕芙洛娃",
     zhTW: "帕芙洛娃",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Basement Dweller",
@@ -2996,7 +2996,7 @@ export default [
     zhTW: "「地下室人」",
     pronunciationJa: "ちかしつのじゅうにん",
     notes: "皇立軌道列車内にいるキャラクター(ハリネズミ)",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Pauper",
@@ -3005,7 +3005,7 @@ export default [
     zhTW: "「窮鬼」",
     pronunciationJa: "びんぼうにん",
     notes: "皇立軌道列車内にいるキャラクター(猫)",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
   {
     en: "Tsvetaeva",
@@ -3013,6 +3013,6 @@ export default [
     zhCN: "茨维塔耶娃",
     zhTW: "茨維塔耶娃",
     notes: "皇立軌道列車内にいる人物",
-    tags: [ "snezhnaya", "character-sub" ],
+    tags: ["snezhnaya", "character-sub"],
   },
 ] as const satisfies SourceWord[];

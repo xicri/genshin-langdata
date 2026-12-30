@@ -7,7 +7,7 @@ export default [
     zhCN: "地域特产",
     zhTW: "地域特產",
     pronunciationJa: "ちいきのとくさん",
-    tags: [ "specialty" ],
+    tags: ["specialty"],
     notes: "単に「特産品」と呼ばれる場合もある。単に \"Specialty\" だと、「オリジナル料理」のことを指す場合もあるため注意",
   },
   // Mondstadt
@@ -16,7 +16,7 @@ export default [
     ja: "ドドリアン",
     zhCN: "嘟嘟莲",
     zhTW: "嘟嘟蓮",
-    tags: [ "specialty", "mondstadt" ],
+    tags: ["specialty", "mondstadt"],
   },
   {
     en: "Cecilia",
@@ -24,7 +24,7 @@ export default [
     zhCN: "塞西莉亚花",
     zhTW: "塞西莉亞花",
     pronunciationJa: "セシリアのはな",
-    tags: [ "specialty", "mondstadt" ],
+    tags: ["specialty", "mondstadt"],
   },
   {
     en: "Dandelion Seed",
@@ -32,7 +32,7 @@ export default [
     zhCN: "蒲公英籽",
     zhTW: "蒲公英籽",
     pronunciationJa: "たんぽぽのたね",
-    tags: [ "specialty", "mondstadt" ],
+    tags: ["specialty", "mondstadt"],
   },
   {
     en: "Philanemo Mushroom",
@@ -40,21 +40,21 @@ export default [
     zhCN: "慕风蘑菇",
     zhTW: "慕風蘑菇",
     pronunciationJa: "ぼふうのマッシュルーム",
-    tags: [ "specialty", "mondstadt" ],
+    tags: ["specialty", "mondstadt"],
   },
   {
     en: "Small Lamp Grass",
     ja: "イグサ",
     zhCN: "小灯草",
     zhTW: "小燈草",
-    tags: [ "specialty", "mondstadt" ],
+    tags: ["specialty", "mondstadt"],
   },
   {
     en: "Valberry",
     ja: "ヴァルベリー",
     zhCN: "落落莓",
     zhTW: "落落莓",
-    tags: [ "specialty", "mondstadt" ],
+    tags: ["specialty", "mondstadt"],
   },
   {
     en: "Windwheel Aster",
@@ -62,21 +62,21 @@ export default [
     zhCN: "风车菊",
     zhTW: "風車菊",
     pronunciationJa: "ふうしゃアスター",
-    tags: [ "specialty", "mondstadt" ],
+    tags: ["specialty", "mondstadt"],
   },
   {
     en: "Wolfhook",
     ja: "ググプラム",
     zhCN: "钩钩果",
     zhTW: "鉤鉤果",
-    tags: [ "specialty", "mondstadt" ],
+    tags: ["specialty", "mondstadt"],
   },
   {
     en: "Etherwing Moth",
     ja: "フェザーモス",
     zhCN: "空羽蛾",
     zhTW: "空羽蛾",
-    tags: [ "specialty", "mondstadt" ],
+    tags: ["specialty", "mondstadt"],
   },
   // Liyue
   {
@@ -85,7 +85,7 @@ export default [
     zhCN: "琉璃百合",
     zhTW: "琉璃百合",
     pronunciationJa: "るりゆり",
-    tags: [ "specialty", "liyue" ],
+    tags: ["specialty", "liyue"],
   },
   {
     en: "Qingxin",
@@ -93,7 +93,7 @@ export default [
     zhCN: "清心",
     zhTW: "清心",
     pronunciationJa: "せいしん",
-    tags: [ "specialty", "liyue" ],
+    tags: ["specialty", "liyue"],
   },
   {
     en: "Silk Flower",
@@ -101,7 +101,7 @@ export default [
     zhCN: "霓裳花",
     zhTW: "霓裳花",
     pronunciationJa: "げいしょうばな",
-    tags: [ "specialty", "liyue" ],
+    tags: ["specialty", "liyue"],
     pinyins: [{ char: "霓", pron: "ni2" }, { char: "裳", pron: "chang2" }],
     zhuyins: [{ char: "霓", pron: "ㄋㄧˊ" }, { char: "裳", pron: "ㄔㄤˊ" }],
   },
@@ -111,7 +111,7 @@ export default [
     zhCN: "琉璃袋",
     zhTW: "琉璃袋",
     pronunciationJa: "るりぶくろ",
-    tags: [ "specialty", "liyue" ],
+    tags: ["specialty", "liyue"],
   },
   {
     en: "Jueyun Chili",
@@ -119,7 +119,7 @@ export default [
     zhCN: "绝云椒椒",
     zhTW: "絕雲椒椒",
     pronunciationJa: "ぜつうんのとうがらし",
-    tags: [ "specialty", "liyue" ],
+    tags: ["specialty", "liyue"],
   },
   {
     en: "Cor Lapis",
@@ -127,7 +127,7 @@ export default [
     zhCN: "石珀",
     zhTW: "石珀",
     pronunciationJa: "せきはく",
-    tags: [ "specialty", "liyue" ],
+    tags: ["specialty", "liyue"],
     pinyins: [{ char: "珀", pron: "po4" }],
     zhuyins: [{ char: "珀", pron: "ㄆㄛˋ" }],
   },
@@ -137,7 +137,7 @@ export default [
     zhCN: "夜泊石",
     zhTW: "夜泊石",
     pronunciationJa: "よどまりいし",
-    tags: [ "specialty", "liyue" ],
+    tags: ["specialty", "liyue"],
   },
   {
     en: "Starconch",
@@ -145,7 +145,7 @@ export default [
     zhCN: "星螺",
     zhTW: "星螺",
     pronunciationJa: "せいら",
-    tags: [ "specialty", "liyue" ],
+    tags: ["specialty", "liyue"],
   },
   // Inazuma
   {
@@ -153,7 +153,7 @@ export default [
     ja: "ウミレイシ",
     zhCN: "海灵芝",
     zhTW: "海靈芝",
-    tags: [ "specialty", "inazuma" ],
+    tags: ["specialty", "inazuma"],
   },
   {
     en: "Sakura Bloom",
@@ -161,9 +161,9 @@ export default [
     zhCN: "绯樱绣球",
     zhTW: "緋櫻繡球",
     pronunciationJa: "ひおうきゅう",
-    tags: [ "specialty", "inazuma" ],
+    tags: ["specialty", "inazuma"],
     variants: {
-      ja: [ "ひまり" ],
+      ja: ["ひまり"],
     },
   },
   {
@@ -172,9 +172,9 @@ export default [
     zhCN: "鸣草",
     zhTW: "鳴草",
     pronunciationJa: "なぐさ",
-    tags: [ "specialty", "inazuma" ],
+    tags: ["specialty", "inazuma"],
     variants: {
-      ja: [ "なくさ" ],
+      ja: ["なくさ"],
     },
   },
   {
@@ -182,7 +182,7 @@ export default [
     ja: "血石華",
     zhCN: "血斛",
     zhTW: "血斛",
-    tags: [ "specialty", "inazuma" ],
+    tags: ["specialty", "inazuma"],
     pinyins: [{ char: "斛", pron: "hu2" }],
     zhuyins: [{ char: "斛", pron: "ㄏㄨˊ" }],
   },
@@ -191,7 +191,7 @@ export default [
     ja: "赤蕊",
     zhCN: "赤蕊",
     zhTW: "赤蕊",
-    tags: [ "specialty", "inazuma" ],
+    tags: ["specialty", "inazuma"],
     notes: "血石華の別名。",
   },
   {
@@ -199,7 +199,7 @@ export default [
     ja: "オニカブトムシ",
     zhCN: "鬼兜虫",
     zhTW: "鬼兜蟲",
-    tags: [ "specialty", "living-being", "inazuma" ],
+    tags: ["specialty", "living-being", "inazuma"],
   },
   {
     en: "Crystal Marrow",
@@ -207,7 +207,7 @@ export default [
     zhCN: "晶化骨髓",
     zhTW: "晶化骨髓",
     pronunciationJa: "しょうかこつずい",
-    tags: [ "specialty", "inazuma" ],
+    tags: ["specialty", "inazuma"],
   },
   {
     en: "Amakumo Fruit",
@@ -215,7 +215,7 @@ export default [
     zhCN: "天云草实",
     zhTW: "天雲草實",
     pronunciationJa: "あまくもくさのみ",
-    tags: [ "specialty", "inazuma" ],
+    tags: ["specialty", "inazuma"],
   },
   {
     en: "Sango Pearl",
@@ -223,14 +223,14 @@ export default [
     zhCN: "珊瑚真珠",
     zhTW: "珊瑚真珠",
     pronunciationJa: "さんごしんじゅ",
-    tags: [ "specialty", "inazuma" ],
+    tags: ["specialty", "inazuma"],
   },
   {
     en: "Fluorescent Fungus",
     ja: "ユウトウタケ",
     zhCN: "幽灯蕈",
     zhTW: "幽燈蕈",
-    tags: [ "specialty", "inazuma" ],
+    tags: ["specialty", "inazuma"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -241,7 +241,7 @@ export default [
     zhCN: "劫波莲",
     zhTW: "劫波蓮",
     pronunciationJa: "カルパラタはす",
-    tags: [ "specialty", "sumeru" ],
+    tags: ["specialty", "sumeru"],
   },
   {
     en: "Nilotpala Lotus",
@@ -249,16 +249,16 @@ export default [
     zhCN: "月莲",
     zhTW: "月蓮",
     pronunciationJa: "サウマラタはす",
-    tags: [ "specialty", "sumeru" ],
+    tags: ["specialty", "sumeru"],
   },
   {
     en: "Rukkhashava Mushrooms",
     ja: "ルッカデヴァータダケ",
     zhCN: "树王圣体菇",
     zhTW: "樹王聖體菇",
-    tags: [ "specialty", "sumeru" ],
+    tags: ["specialty", "sumeru"],
     variants: {
-      ja: [ "ルッカデヴァタダケ" ],
+      ja: ["ルッカデヴァタダケ"],
     },
   },
   {
@@ -266,7 +266,7 @@ export default [
     ja: "パティサラ",
     zhCN: "帕蒂沙兰",
     zhTW: "帕蒂沙蘭",
-    tags: [ "specialty", "sumeru", "event", "character-sub" ],
+    tags: ["specialty", "sumeru", "event", "character-sub"],
     notes: "スメールの特産品の花、もしくはv4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場するキャラクター。英語版では Pa\"d\"isarah と D の音になっていることに注意。",
   },
   {
@@ -274,35 +274,35 @@ export default [
     ja: "聖金虫",
     zhCN: "圣金虫",
     zhTW: "聖金蟲",
-    tags: [ "specialty", "living-being", "sumeru" ],
+    tags: ["specialty", "living-being", "sumeru"],
   },
   {
     en: "Redcrest",
     ja: "赤念の実",
     zhCN: "赤念果",
     zhTW: "赤念果",
-    tags: [ "specialty", "sumeru" ],
+    tags: ["specialty", "sumeru"],
   },
   {
     en: "Sand Grease Pupa",
     ja: "砂脂蛹",
     zhCN: "沙脂蛹",
     zhTW: "沙脂蛹",
-    tags: [ "specialty", "sumeru" ],
+    tags: ["specialty", "sumeru"],
   },
   {
     en: "Mourning Flower",
     ja: "悼霊花",
     zhCN: "悼灵花",
     zhTW: "悼靈花",
-    tags: [ "specialty", "sumeru" ],
+    tags: ["specialty", "sumeru"],
   },
   {
     en: "Trishiraite",
     ja: "サングイト",
     zhCN: "万相石",
     zhTW: "萬相石",
-    tags: [ "specialty", "sumeru" ],
+    tags: ["specialty", "sumeru"],
   },
   // Fontaine
   {
@@ -310,28 +310,28 @@ export default [
     ja: "レインボーローズ",
     zhCN: "虹彩蔷薇",
     zhTW: "虹彩薔薇",
-    tags: [ "specialty", "fontaine" ],
+    tags: ["specialty", "fontaine"],
   },
   {
     en: "Lumidouce Bell",
     ja: "ルミドゥースベル",
     zhCN: "柔灯铃",
     zhTW: "柔燈鈴",
-    tags: [ "specialty", "fontaine" ],
+    tags: ["specialty", "fontaine"],
   },
   {
     en: "Romaritime Flower",
     ja: "ロマリタイムフラワー",
     zhCN: "海露花",
     zhTW: "海露花",
-    tags: [ "specialty", "fontaine" ],
+    tags: ["specialty", "fontaine"],
   },
   {
     en: "Beryl Conch",
     ja: "蒼晶螺",
     zhCN: "苍晶螺",
     zhTW: "蒼晶螺",
-    tags: [ "specialty", "fontaine" ],
+    tags: ["specialty", "fontaine"],
   },
   {
     en: "Subdetection Unit",
@@ -339,14 +339,14 @@ export default [
     zhCN: "子探测单元",
     zhTW: "子探測單元",
     pronunciationJa: "たんそくユニット・こき",
-    tags: [ "specialty", "fontaine" ],
+    tags: ["specialty", "fontaine"],
   },
   {
     en: "Lumitoile",
     ja: "ルエトワール",
     zhCN: "幽光星星",
     zhTW: "幽光星星",
-    tags: [ "specialty", "fontaine" ],
+    tags: ["specialty", "fontaine"],
   },
   {
     en: "Lakelight Lily",
@@ -354,7 +354,7 @@ export default [
     zhCN: "湖光铃兰",
     zhTW: "湖光鈴蘭",
     pronunciationJa: "ここうのすずらん",
-    tags: [ "fontaine", "specialty" ],
+    tags: ["fontaine", "specialty"],
   },
   {
     en: "Spring of the First Dewdrop",
@@ -362,7 +362,7 @@ export default [
     zhCN: "初露之源",
     zhTW: "初露之源",
     pronunciationJa: "はつつゆのみなもと",
-    tags: [ "fontaine", "specialty" ],
+    tags: ["fontaine", "specialty"],
   },
 
   // Natlan
@@ -372,35 +372,35 @@ export default [
     zhCN: "浪沫羽鳃",
     zhTW: "浪沫羽鰓",
     pronunciationJa: "なみしぶきのエラ",
-    tags: [ "specialty", "natlan" ],
+    tags: ["specialty", "natlan"],
   },
   {
     en: "Quenepa Berry",
     ja: "ケネパベリー",
     zhCN: "青蜜莓",
     zhTW: "青蜜莓",
-    tags: [ "specialty", "natlan" ],
+    tags: ["specialty", "natlan"],
   },
   {
     en: "Saurian Claw Succulent",
     ja: "サウリアンサキュレント",
     zhCN: "肉龙掌",
     zhTW: "肉龍掌",
-    tags: [ "specialty", "natlan" ],
+    tags: ["specialty", "natlan"],
   },
   {
     en: "Brilliant Chrysanthemum",
     ja: "シャクギク",
     zhCN: "灼灼彩菊",
     zhTW: "灼灼彩菊",
-    tags: [ "specialty", "natlan" ],
+    tags: ["specialty", "natlan"],
   },
   {
     en: "Withering Purpurbloom",
     ja: "枯れ紫菖",
     zhCN: "枯叶紫英",
     zhTW: "枯葉紫英",
-    tags: [ "specialty", "natlan" ],
+    tags: ["specialty", "natlan"],
     pronunciationJa: "かれししょう", // TODO need check
   },
   {
@@ -408,7 +408,7 @@ export default [
     ja: "蛍光ツノキノコ",
     zhCN: "微光角菌",
     zhTW: "微光角菌",
-    tags: [ "specialty", "natlan" ],
+    tags: ["specialty", "natlan"],
     pronunciationJa: "けいこうツノキノコ",
   },
   {
@@ -416,7 +416,7 @@ export default [
     ja: "琉鱗石",
     zhCN: "琉鳞石",
     zhTW: "琉鱗石",
-    tags: [ "specialty", "natlan" ],
+    tags: ["specialty", "natlan"],
     pronunciationJa: "りゅうりんせき", // TODO need check
   },
   {
@@ -424,7 +424,7 @@ export default [
     ja: "岩裂の花",
     zhCN: "云岩裂叶",
     zhTW: "雲巖裂葉",
-    tags: [ "specialty", "natlan" ],
+    tags: ["specialty", "natlan"],
     pronunciationJa: "がんれつのはな", // TODO need check
   },
   // Nodkrai
@@ -433,7 +433,7 @@ export default [
     ja: "携帯型ベアリング",
     zhCN: "便携轴承",
     zhTW: "隨身軸承",
-    tags: [ "specialty", "nodkrai" ],
+    tags: ["specialty", "nodkrai"],
     pronunciationJa: "けいたいがたベアリング",
   },
   {
@@ -441,14 +441,14 @@ export default [
     ja: "フロストランプ",
     zhCN: "霜盏花",
     zhTW: "霜盞花",
-    tags: [ "specialty", "nodkrai" ],
+    tags: ["specialty", "nodkrai"],
   },
   {
     en: "Moonfall Silver",
     ja: "月落銀",
     zhCN: "月落银",
     zhTW: "月落銀",
-    tags: [ "specialty", "nodkrai" ],
+    tags: ["specialty", "nodkrai"],
     pronunciationJa: "げつらくぎん", // TODO need check
   },
   {
@@ -457,7 +457,7 @@ export default [
     zhCN: "冬凌草",
     zhTW: "冬凌草",
     pronunciationJa: "ヴィンテルそう",
-    tags: [ "specialty", "nodkrai" ],
+    tags: ["specialty", "nodkrai"],
   },
   {
     en: "Pine Amber",
@@ -465,7 +465,7 @@ export default [
     zhCN: "松珀香",
     zhTW: "松珀香",
     pronunciationJa: "こはくこう",
-    tags: [ "specialty", "nodkrai" ],
+    tags: ["specialty", "nodkrai"],
   },
   // Snezhnaya
   {
@@ -474,14 +474,14 @@ export default [
     zhCN: "焰中不灭花枝",
     zhTW: "焰中不滅花枝",
     pronunciationJa: "えんちゅうふめつのえだ",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
   {
     en: "Frostfairy Flower",
     ja: "フロストフラワー",
     zhCN: "霜仙花",
     zhTW: "霜仙花",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
   {
     en: "Flockingweed",
@@ -489,35 +489,35 @@ export default [
     zhCN: "植绒草",
     zhTW: "植絨草",
     pronunciationJa: "フロックそう",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
   {
     en: "Golden Fern",
     ja: "ザラトイアリャーク",
     zhCN: "金蕨",
     zhTW: "金蕨",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
   {
     en: "Rimecurrant",
     ja: "アイススグリ",
     zhCN: "冰醋栗",
     zhTW: "冰醋栗",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
   {
     en: "Snowball Flower",
     ja: "雪玉花",
     zhCN: "雪球花",
     zhTW: "雪球花",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
   {
     en: "Red Beet",
     ja: "ビーツ",
     zhCN: "红甜菜",
     zhTW: "紅甜菜",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
   {
     en: "Glaciafruit",
@@ -525,20 +525,20 @@ export default [
     zhCN: "冰星果",
     zhTW: "冰星果",
     pronunciationJa: "グレイシアのみ",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
   {
     en: "Kristallfold",
     ja: "晶石カサキノコ",
     zhCN: "析晶褶伞",
     zhTW: "析晶褶傘",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
   {
     en: "Fairy Wormwood",
     ja: "フェイヨモギ",
     zhCN: "妖精绿艾",
     zhTW: "妖精綠艾",
-    tags: [ "specialty", "snezhnaya" ],
+    tags: ["specialty", "snezhnaya"],
   },
 ] as const satisfies SourceWord[];

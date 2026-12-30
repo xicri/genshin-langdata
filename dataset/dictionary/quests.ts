@@ -10,7 +10,7 @@ export default [
     zhCN: "魔神任务",
     zhTW: "魔神任務",
     pronunciationJa: "まじんにんむ",
-    tags: [ "quest-archon" ],
+    tags: ["quest-archon"],
   },
 
   // Mondstadt
@@ -19,7 +19,7 @@ export default [
     ja: "風を捕まえる異邦人",
     zhCN: "捕风的异乡人",
     zhTW: "捕風的異鄉人",
-    tags: [ "mondstadt", "quest-archon" ],
+    tags: ["mondstadt", "quest-archon"],
     notes: "魔神任務序章第一幕",
   },
   {
@@ -27,7 +27,7 @@ export default [
     ja: "涙のない明日のために",
     zhCN: "为了没有眼泪的明天",
     zhTW: "為了沒有眼淚的明天",
-    tags: [ "mondstadt", "quest-archon" ],
+    tags: ["mondstadt", "quest-archon"],
     notes: "魔神任務序章第二幕",
   },
   {
@@ -35,7 +35,7 @@ export default [
     ja: "龍と自由の歌",
     zhCN: "巨龙与自由之歌",
     zhTW: "巨龍與自由之歌",
-    tags: [ "mondstadt", "quest-archon" ],
+    tags: ["mondstadt", "quest-archon"],
     notes: "魔神任務序章第三幕",
   },
   {
@@ -44,7 +44,7 @@ export default [
     zhCN: "悖理",
     zhTW: "悖理",
     pronunciationJa: "はいり",
-    tags: [ "mondstadt", "quest-archon" ],
+    tags: ["mondstadt", "quest-archon"],
     notes: "魔神任務第間章第四幕",
   },
 
@@ -54,7 +54,7 @@ export default [
     ja: "浮世浮生千岩間",
     zhCN: "浮世浮生千岩间",
     zhTW: "浮世浮生千巖間",
-    tags: [ "liyue", "quest-archon" ],
+    tags: ["liyue", "quest-archon"],
     notes: "魔神任務第一章第一幕",
   },
   {
@@ -63,7 +63,7 @@ export default [
     zhCN: "辞行久远之躯",
     zhTW: "辭行久遠之軀",
     pronunciationJa: "くおんのからだとのわかれ",
-    tags: [ "liyue", "quest-archon" ],
+    tags: ["liyue", "quest-archon"],
     notes: "魔神任務第一章第二幕",
   },
   {
@@ -72,7 +72,7 @@ export default [
     zhCN: "迫近的客星",
     zhTW: "迫近的客星",
     pronunciationJa: "せまるきゃくせい",
-    tags: [ "liyue", "quest-archon" ],
+    tags: ["liyue", "quest-archon"],
     notes: "魔神任務第一章第三幕",
   },
 
@@ -83,7 +83,7 @@ export default [
     zhCN: "我们终将重逢",
     zhTW: "我們終將重逢",
     pronunciationJa: "わたしたちはいずれさいかいする / おれたちはいずれさいかいする",
-    tags: [ "mondstadt", "liyue", "quest-archon" ],
+    tags: ["mondstadt", "liyue", "quest-archon"],
     notes: "魔神任務第一章第四幕。主人公が男 (空) の場合「私達」、女 (蛍) の場合「俺達」",
   },
   {
@@ -92,7 +92,7 @@ export default [
     zhCN: "非自愿的祭献",
     zhTW: "非自願的祭獻",
     pronunciationJa: "のぞまれないくぎ",
-    tags: [ "mondstadt", "liyue", "quest-archon" ],
+    tags: ["mondstadt", "liyue", "quest-archon"],
   },
   {
     en: "A Herald Without Adherents",
@@ -100,7 +100,7 @@ export default [
     zhCN: "无信者的使徒",
     zhTW: "無信者的使徒",
     pronunciationJa: "しんじゃのないしと",
-    tags: [ "mondstadt", "liyue", "quest-archon" ],
+    tags: ["mondstadt", "liyue", "quest-archon"],
   },
   {
     en: "Dishonorable Trial",
@@ -108,7 +108,7 @@ export default [
     zhCN: "不荣誉的试炼",
     zhTW: "不榮譽的試煉",
     pronunciationJa: "ほこりのないしれん",
-    tags: [ "mondstadt", "liyue", "quest-archon" ],
+    tags: ["mondstadt", "liyue", "quest-archon"],
   },
   {
     en: "A Soul Set Apart",
@@ -116,7 +116,7 @@ export default [
     zhCN: "有隔阂的魂灵",
     zhTW: "有隔閡的魂靈",
     pronunciationJa: "へだたりのあるたましい",
-    tags: [ "mondstadt", "liyue", "quest-archon" ],
+    tags: ["mondstadt", "liyue", "quest-archon"],
   },
 
   // Inazuma
@@ -126,7 +126,7 @@ export default [
     zhCN: "振袖秋风问红叶",
     zhTW: "振袖秋風問紅葉",
     pronunciationJa: "あきかぜにまいしもみじ",
-    tags: [ "inazuma", "quest-archon" ],
+    tags: ["inazuma", "quest-archon"],
     notes: "魔神任務第二章プロローグ",
   },
   {
@@ -135,7 +135,7 @@ export default [
     zhCN: "不动鸣神，恒常乐土",
     zhTW: "不動鳴神，恆常樂土",
     pronunciationJa: "なるかみふどう、こうじょうらくど",
-    tags: [ "inazuma", "quest-archon" ],
+    tags: ["inazuma", "quest-archon"],
     notes: "魔神任務第二章第一幕",
   },
   {
@@ -144,7 +144,7 @@ export default [
     zhCN: "无念无想，泡影断灭",
     zhTW: "無念無想，泡影斷滅",
     pronunciationJa: "むねんむそう、ほうえいをめっす",
-    tags: [ "inazuma", "quest-archon" ],
+    tags: ["inazuma", "quest-archon"],
     notes: "魔神任務第二章第二幕",
   },
   {
@@ -153,7 +153,7 @@ export default [
     zhCN: "千手百眼，天下人间",
     zhTW: "千手百眼，天下人間",
     pronunciationJa: "せんじゅひゃくもくのうきよ",
-    tags: [ "inazuma", "quest-archon" ],
+    tags: ["inazuma", "quest-archon"],
     notes: "魔神任務第二章第三幕",
   },
 
@@ -164,7 +164,7 @@ export default [
     zhCN: "风起鹤归",
     zhTW: "風起鶴歸",
     pronunciationJa: "かぜたちしつるのききょう",
-    tags: [ "liyue", "quest-archon" ],
+    tags: ["liyue", "quest-archon"],
     notes: "魔神任務間章第一幕",
   },
 
@@ -174,7 +174,7 @@ export default [
     ja: "淵底に響くレクイエム",
     zhCN: "回响渊底的安魂曲",
     zhTW: "迴響淵底的安魂曲",
-    tags: [ "liyue", "quest-archon" ],
+    tags: ["liyue", "quest-archon"],
     notes: "魔神任務第二章第四幕",
   },
 
@@ -185,7 +185,7 @@ export default [
     zhCN: "危途疑踪",
     zhTW: "危途疑蹤",
     pronunciationJa: "けんろかいせき",
-    tags: [ "liyue", "quest-archon" ],
+    tags: ["liyue", "quest-archon"],
     notes: "魔神任務間章第二幕",
   },
 
@@ -196,7 +196,7 @@ export default [
     zhCN: "穿越烟帷与暗林",
     zhTW: "穿越煙帷與暗林",
     pronunciationJa: "えんむのベールとくらきもりをぬけて",
-    tags: [ "sumeru", "quest-archon" ],
+    tags: ["sumeru", "quest-archon"],
     notes: "魔神任務第三章第一幕",
   },
   {
@@ -205,7 +205,7 @@ export default [
     zhCN: "千朵玫瑰带来的黎明",
     zhTW: "千朵玫瑰帶來的黎明",
     pronunciationJa: "れいめいをつげるせんのばら",
-    tags: [ "sumeru", "quest-archon" ],
+    tags: ["sumeru", "quest-archon"],
     notes: "魔神任務第三章第二幕",
   },
   {
@@ -214,7 +214,7 @@ export default [
     zhCN: "迷梦与空幻与欺骗",
     zhTW: "迷夢與空幻與欺騙",
     pronunciationJa: "めいむときょげんとぎまん",
-    tags: [ "sumeru", "quest-archon" ],
+    tags: ["sumeru", "quest-archon"],
     notes: "魔神任務第三章第三幕",
   },
   {
@@ -222,7 +222,7 @@ export default [
     ja: "赤砂の王と三人の巡礼者",
     zhCN: "赤土之王与三朝圣者",
     zhTW: "赤土之王與三朝聖者",
-    tags: [ "sumeru", "quest-archon" ],
+    tags: ["sumeru", "quest-archon"],
     notes: "魔神任務第三章第四幕",
   },
   {
@@ -230,7 +230,7 @@ export default [
     ja: "虚空の鼓動、熾盛の劫火",
     zhCN: "虚空鼓动，劫火高扬",
     zhTW: "虛空鼓動，劫火高揚",
-    tags: [ "sumeru", "quest-archon" ],
+    tags: ["sumeru", "quest-archon"],
     notes: "魔神任務第三章第五幕",
   },
 
@@ -241,7 +241,7 @@ export default [
     zhCN: "倾落伽蓝",
     zhTW: "傾落伽藍",
     pronunciationJa: "がらんにおちて",
-    tags: [ "sumeru", "quest-archon" ],
+    tags: ["sumeru", "quest-archon"],
     notes: "魔神任務間章第三幕",
   },
 
@@ -251,7 +251,7 @@ export default [
     ja: "カリベルト",
     zhCN: "卡利贝尔",
     zhTW: "卡利貝爾",
-    tags: [ "sumeru", "quest-archon", "character-sub" ],
+    tags: ["sumeru", "quest-archon", "character-sub"],
     notes: "魔神任務 第三章第六幕の任務名、並びに同任務に登場するキャラクター名",
   },
 
@@ -262,7 +262,7 @@ export default [
     zhCN: "白露与黑潮的序诗",
     zhTW: "白露與黑潮的序詩",
     pronunciationJa: "しらつゆとくろしおのじょし", // TODO Need Check
-    tags: [ "fontaine", "quest-archon" ],
+    tags: ["fontaine", "quest-archon"],
     notes: "魔神任務第四章第一幕",
   },
   {
@@ -271,7 +271,7 @@ export default [
     zhCN: "仿若无因飘落的轻雨",
     zhTW: "仿若無因飄落的輕雨",
     pronunciationJa: "ゆえなくけむるきりさめのように",
-    tags: [ "fontaine", "quest-archon" ],
+    tags: ["fontaine", "quest-archon"],
     notes: "魔神任務第四章第二幕",
   },
   {
@@ -280,7 +280,7 @@ export default [
     zhCN: "向深水中的晨星",
     zhTW: "向深水中的晨星",
     pronunciationJa: "しんかいにきらめくほしたちへ",
-    tags: [ "fontaine", "quest-archon" ],
+    tags: ["fontaine", "quest-archon"],
     notes: "魔神任務第四章第三幕",
   },
   {
@@ -289,7 +289,7 @@ export default [
     zhCN: "谕示胎动的终焉之刻",
     zhTW: "諭示胎動的終焉之刻",
     pronunciationJa: "たいどうをさとすしゅうえんのとき",
-    tags: [ "fontaine", "quest-archon" ],
+    tags: ["fontaine", "quest-archon"],
     notes: "魔神任務第四章第四幕",
   },
   {
@@ -298,7 +298,7 @@ export default [
     zhCN: "罪人舞步旋",
     zhTW: "罪人舞步旋",
     pronunciationJa: "ざいにんのワルツ",
-    tags: [ "fontaine", "quest-archon" ],
+    tags: ["fontaine", "quest-archon"],
     notes: "魔神任務第四章第五幕",
   },
 
@@ -308,7 +308,7 @@ export default [
     ja: "ベッドタイムストーリー",
     zhCN: "睡前故事",
     zhTW: "睡前故事",
-    tags: [ "sumeru", "quest-archon" ],
+    tags: ["sumeru", "quest-archon"],
     notes: "魔神任務第四章第六幕",
   },
 
@@ -319,7 +319,7 @@ export default [
     zhCN: "荣花与炎日之途",
     zhTW: "榮花與炎日之途",
     pronunciationJa: "えいがとえんてんのと",
-    tags: [ "natlan", "quest-archon" ],
+    tags: ["natlan", "quest-archon"],
     notes: "魔神任務第五章第一幕",
   },
   {
@@ -327,8 +327,8 @@ export default [
     ja: "白石に埋もれし黒石",
     zhCN: "黑石湮落白石下",
     zhTW: "黑石湮落白石下",
-    pronunciationJa: "はくせきにうもれしこくせき",  // TODO Need Check
-    tags: [ "natlan", "quest-archon" ],
+    pronunciationJa: "はくせきにうもれしこくせき", // TODO Need Check
+    tags: ["natlan", "quest-archon"],
     notes: "魔神任務第五章第二幕",
   },
   {
@@ -337,7 +337,7 @@ export default [
     zhCN: "镜与谜烟的彼方",
     zhTW: "鏡與謎煙的彼方",
     pronunciationJa: "かがみとめいえんのゆくえ",
-    tags: [ "natlan", "quest-archon" ],
+    tags: ["natlan", "quest-archon"],
     notes: "魔神任務第五章第三幕",
   },
   {
@@ -346,7 +346,7 @@ export default [
     zhCN: "命定将焚的虹光",
     zhTW: "命定將焚的虹光",
     pronunciationJa: "もゆるうんめいのこうこう",
-    tags: [ "natlan", "quest-archon" ],
+    tags: ["natlan", "quest-archon"],
     notes: "魔神任務第五章第四幕",
   },
   {
@@ -355,7 +355,7 @@ export default [
     zhCN: "万火归一",
     zhTW: "萬火歸一",
     pronunciationJa: "ばんかいちにきす",
-    tags: [ "natlan", "quest-archon" ],
+    tags: ["natlan", "quest-archon"],
     notes: "魔神任務第五章幕間",
   },
   {
@@ -364,7 +364,7 @@ export default [
     zhCN: "炽烈的还魂诗",
     zhTW: "熾烈的還魂詩",
     pronunciationJa: "しゃくれつのはんごんのうた",
-    tags: [ "natlan", "quest-archon" ],
+    tags: ["natlan", "quest-archon"],
     notes: "魔神任務第五章第五幕",
   },
 
@@ -375,7 +375,7 @@ export default [
     zhCN: "归途",
     zhTW: "歸途",
     pronunciationJa: "きと",
-    tags: [ "nodkrai", "natlan", "quest-archon" ],
+    tags: ["nodkrai", "natlan", "quest-archon"],
     notes: "空月の歌 序奏",
   },
   {
@@ -384,7 +384,7 @@ export default [
     zhCN: "雪浪与苍林之舞",
     zhTW: "雪浪與蒼林之舞",
     pronunciationJa: "はくぎんのなみとそうりんのまい",
-    tags: [ "nodkrai", "quest-archon" ],
+    tags: ["nodkrai", "quest-archon"],
     notes: "空月の歌 第一幕",
   },
   {
@@ -393,7 +393,7 @@ export default [
     zhCN: "尘与灯的挽歌",
     zhTW: "塵與燈的輓歌",
     pronunciationJa: "ちりとともしびのエレジー",
-    tags: [ "nodkrai", "quest-archon" ],
+    tags: ["nodkrai", "quest-archon"],
     notes: "空月の歌 第二幕",
   },
   {
@@ -402,7 +402,7 @@ export default [
     zhCN: "不存在的国土",
     zhTW: "不存在的國土",
     pronunciationJa: "そんざいしないくに",
-    tags: [ "nodkrai", "quest-archon" ],
+    tags: ["nodkrai", "quest-archon"],
     notes: "空月の歌 第三幕",
   },
   {
@@ -411,7 +411,7 @@ export default [
     zhCN: "回望湮灭的月光",
     zhTW: "回望湮滅的月光",
     pronunciationJa: "きえたげっこうにおもいをはせて",
-    tags: [ "nodkrai", "quest-archon" ],
+    tags: ["nodkrai", "quest-archon"],
     notes: "空月の歌 第四幕",
   },
   {
@@ -420,7 +420,7 @@ export default [
     zhCN: "终北的夜行诗",
     zhTW: "終北的夜行詩",
     pronunciationJa: "きたのはてのやそうし",
-    tags: [ "nodkrai", "quest-archon" ],
+    tags: ["nodkrai", "quest-archon"],
     notes: "空月の歌 第五幕",
   },
   {
@@ -429,7 +429,7 @@ export default [
     zhCN: "散于晨雾的月芒",
     zhTW: "散於晨霧的月芒",
     pronunciationJa: "あさぎりにちりゆくげっこう",
-    tags: [ "nodkrai", "quest-archon" ],
+    tags: ["nodkrai", "quest-archon"],
     notes: "空月の歌 第六幕",
   },
   {
@@ -438,7 +438,7 @@ export default [
     zhCN: "如果在冬夜，一个旅人",
     zhTW: "如果在冬夜，一個旅人",
     pronunciationJa: "ふゆのよる、あるたびびとが",
-    tags: [ "nodkrai", "quest-archon" ],
+    tags: ["nodkrai", "quest-archon"],
     notes: "空月の歌 第七幕",
   },
   {
@@ -447,7 +447,7 @@ export default [
     zhCN: "真实之月",
     zhTW: "真實之月",
     pronunciationJa: "しんじつのつき",
-    tags: [ "nodkrai", "quest-archon" ],
+    tags: ["nodkrai", "quest-archon"],
     notes: "空月の歌 第八幕",
   },
   {
@@ -456,7 +456,7 @@ export default [
     zhCN: "身土坏空, 五蕴识转",
     zhTW: "身土壞空, 五蘊識轉",
     pronunciationJa: "しんどえくう、ごうんしきてん", // source: https://m.hoyolab.com/#/article/45076839/
-    tags: [ "nodkrai", "sumeru", "quest-archon" ],
+    tags: ["nodkrai", "sumeru", "quest-archon"],
     notes: "空月の歌 第九幕",
   },
   {
@@ -465,7 +465,7 @@ export default [
     zhCN: "虚空劫灰往世书",
     zhTW: "虛空劫灰往世書",
     pronunciationJa: "こくうごうかいのプラーナ", // Source: Luna Ⅶ Live 6:36 https://www.youtube.com/live/BNIomgSPGtU?t=397
-    tags: [ "nodkrai", "sumeru", "quest-archon" ],
+    tags: ["nodkrai", "sumeru", "quest-archon"],
     notes: "空月の歌 第十幕",
   },
 
@@ -476,7 +476,7 @@ export default [
     zhCN: "无神怜爱的雪国",
     zhTW: "無神憐愛的雪國",
     pronunciationJa: "かみにあいされぬゆきぐに",
-    tags: [ "snezhnaya", "quest-archon" ],
+    tags: ["snezhnaya", "quest-archon"],
     notes: "魔神任務第七章第一幕",
   },
   {
@@ -485,7 +485,7 @@ export default [
     zhCN: "死魂灵的夜曲",
     zhTW: "死魂靈的夜曲",
     pronunciationJa: "しこんのやそうきょく",
-    tags: [ "snezhnaya", "quest-archon" ],
+    tags: ["snezhnaya", "quest-archon"],
     notes: "魔神任務第七章第二幕",
   },
   {
@@ -494,7 +494,7 @@ export default [
     zhCN: "白夜似梦初醒",
     zhTW: "白夜似夢初醒",
     pronunciationJa: "びゃくやのゆめのさめるがごとく",
-    tags: [ "snezhnaya", "quest-archon" ],
+    tags: ["snezhnaya", "quest-archon"],
     notes: "魔神任務第七章第三幕",
   },
   {
@@ -503,7 +503,7 @@ export default [
     zhCN: "往冥府的安魂歌",
     zhTW: "往冥府的安魂歌",
     pronunciationJa: "めいふへのレクイエム",
-    tags: [ "snezhnaya", "quest-archon" ],
+    tags: ["snezhnaya", "quest-archon"],
     notes: "魔神任務第七章第四幕",
   },
   {
@@ -512,7 +512,7 @@ export default [
     zhCN: "坏灭肇始之时",
     zhTW: "壞滅肇始之時",
     pronunciationJa: "しゅうえんへおちるとき",
-    tags: [ "snezhnaya", "quest-archon" ],
+    tags: ["snezhnaya", "quest-archon"],
     notes: "魔神任務第七章第五幕",
   },
   {
@@ -521,7 +521,7 @@ export default [
     zhCN: "寄自彼岸的昨日",
     zhTW: "寄自彼岸的昨日",
     pronunciationJa: "ひがんよりとどけられしきのう",
-    tags: [ "snezhnaya", "quest-archon" ],
+    tags: ["snezhnaya", "quest-archon"],
     notes: "魔神任務第七章第六幕",
   },
   {
@@ -530,7 +530,7 @@ export default [
     zhCN: "致无垢的黎明",
     zhTW: "致無垢的黎明",
     pronunciationJa: "むくなるよあけにささぐ",
-    tags: [ "snezhnaya", "quest-archon" ],
+    tags: ["snezhnaya", "quest-archon"],
     notes: "魔神任務第七章第七幕",
   },
   {
@@ -539,10 +539,10 @@ export default [
     zhCN: "她所眷爱的世界",
     zhTW: "她所眷愛的世界",
     pronunciationJa: "かのじょがあいするせかい",
-    tags: [ "snezhnaya", "quest-archon" ],
+    tags: ["snezhnaya", "quest-archon"],
     notes: "魔神任務第七章第八幕",
   },
-  
+
   // Traveler
   {
     en: "A Space and Time for You",
@@ -550,17 +550,17 @@ export default [
     zhCN: "你存在的时空",
     zhTW: "你存在的時空",
     pronunciationJa: "あなたのいるじくう",
-    tags: [ "natlan", "quest-archon" ],
+    tags: ["natlan", "quest-archon"],
     notes: "魔神任務第五章第六幕",
   },
-  
+
   {
     en: "Interlude",
     ja: "間章",
     zhCN: "间章",
     zhTW: "間章",
     pronunciationJa: "かんしょう", // TODO Need Check
-    tags: [ "quest-archon" ],
+    tags: ["quest-archon"],
     notes: "魔神任務の間章のこと",
   },
 
@@ -573,7 +573,7 @@ export default [
     zhCN: "世界任务",
     zhTW: "世界任務",
     pronunciationJa: "せかいにんむ",
-    tags: [ "quest-world" ],
+    tags: ["quest-world"],
   },
 
   // Mondstadt
@@ -583,7 +583,7 @@ export default [
     zhCN: "轻飘飘的花与芙萝拉",
     zhTW: "輕飄飄的花與芙蘿拉",
     pronunciationJa: "ふわふわしたはなとフローラ",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Mondstadt and Its Archon",
@@ -591,7 +591,7 @@ export default [
     zhCN: "风神与蒙德",
     zhTW: "風神與蒙德",
     pronunciationJa: "ふうじんとモンド",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Windrise, Windfall",
@@ -599,7 +599,7 @@ export default [
     zhCN: "风起风息",
     zhTW: "風起風息",
     pronunciationJa: "ふいてはとまるかぜ",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Question and Answer",
@@ -607,7 +607,7 @@ export default [
     zhCN: "骑士团手册问答",
     zhTW: "騎士團手冊問答",
     pronunciationJa: "きしだんがいどのおうとう",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Equivalent Exchange",
@@ -615,7 +615,7 @@ export default [
     zhCN: "等量交换",
     zhTW: "等量交換",
     pronunciationJa: "とうりょうこうかん",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Lingering Malady",
@@ -623,7 +623,7 @@ export default [
     zhCN: "风暴后遗症",
     zhTW: "風暴後遺症",
     pronunciationJa: "ぼうふうのあとのもんだい",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Leaves on the Wind",
@@ -631,7 +631,7 @@ export default [
     zhCN: "落叶归风",
     zhTW: "落葉歸風",
     pronunciationJa: "おちたははかぜとなる",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Thief-Catcher",
@@ -639,7 +639,7 @@ export default [
     zhCN: "捕盗",
     zhTW: "捕盜",
     pronunciationJa: "とうぞくをつかまえろ",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "After the Storm",
@@ -647,7 +647,7 @@ export default [
     zhCN: "风后宝矿",
     zhTW: "風后寶礦",
     pronunciationJa: "かぜのあとのおたから",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Cleanup At Dawn",
@@ -655,7 +655,7 @@ export default [
     zhCN: "酒庄大扫除",
     zhTW: "酒莊大掃除",
     pronunciationJa: "ワイナリーのおおそうじ",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "In the Aftermath",
@@ -663,7 +663,7 @@ export default [
     zhCN: "善后工作",
     zhTW: "善後工作",
     pronunciationJa: "あとかたづけ",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Break the Sword Cemetery Seal",
@@ -671,7 +671,7 @@ export default [
     zhCN: "探索剑冢封印",
     zhTW: "探索劍冢封印",
     pronunciationJa: "けんづかふういんをたんさく",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Time and Wind",
@@ -679,7 +679,7 @@ export default [
     zhCN: "时与风",
     zhTW: "時與風",
     pronunciationJa: "ときとかぜ",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Exploding Population",
@@ -687,7 +687,7 @@ export default [
     zhCN: "鱼群大爆发",
     zhTW: "魚群大爆發",
     pronunciationJa: "ぎょぐんだいはっせい",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
 
   // Dragonspine
@@ -697,7 +697,7 @@ export default [
     zhCN: "山中之物",
     zhTW: "山中之物",
     pronunciationJa: "やまにかくされしもの",
-    tags: [ "dragonspine", "quest-world" ],
+    tags: ["dragonspine", "quest-world"],
   },
   {
     en: "The Festering Fang",
@@ -705,7 +705,7 @@ export default [
     zhCN: "腐殖之牙",
     zhTW: "腐殖之牙",
     pronunciationJa: "ふしょくのきば",
-    tags: [ "dragonspine", "quest-world" ],
+    tags: ["dragonspine", "quest-world"],
   },
   {
     en: "The Great Mountain Survey",
@@ -713,7 +713,7 @@ export default [
     zhCN: "雪山大勘测",
     zhTW: "雪山大勘測",
     pronunciationJa: "ゆきやまだいとうさ",
-    tags: [ "dragonspine", "quest-world" ],
+    tags: ["dragonspine", "quest-world"],
   },
   {
     en: "The Great Mountain Survey Ⅱ",
@@ -721,7 +721,7 @@ export default [
     zhCN: "雪山再勘测",
     zhTW: "雪山再勘測",
     pronunciationJa: "ゆきやまさいとうさ",
-    tags: [ "dragonspine", "quest-world" ],
+    tags: ["dragonspine", "quest-world"],
   },
   {
     en: "Ah, Fresh Meat!",
@@ -729,7 +729,7 @@ export default [
     zhCN: "啊，新鲜的肉！",
     zhTW: "啊，新鮮的肉！",
     pronunciationJa: "あぁ、しんせんなにく",
-    tags: [ "dragonspine", "quest-world" ],
+    tags: ["dragonspine", "quest-world"],
   },
   {
     en: "A Land Entombed",
@@ -737,7 +737,7 @@ export default [
     zhCN: "覆雪之国",
     zhTW: "覆雪之國",
     pronunciationJa: "ゆきにおおわれたくに",
-    tags: [ "dragonspine", "quest-world" ],
+    tags: ["dragonspine", "quest-world"],
   },
   {
     en: "Lost in the Snow",
@@ -745,7 +745,7 @@ export default [
     zhCN: "雪山迷踪",
     zhTW: "雪山迷蹤",
     pronunciationJa: "ゆきやまめいそう",
-    tags: [ "dragonspine", "quest-world" ],
+    tags: ["dragonspine", "quest-world"],
   },
 
   {
@@ -754,7 +754,7 @@ export default [
     zhCN: "骰子、猫与卡牌的战场",
     zhTW: "骰子、貓與卡牌的戰場",
     pronunciationJa: "サイコロ、ねことカードのせんじょう",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
     pinyins: [{ char: "骰", pron: "tou2" }],
     zhuyins: [{ char: "骰", pron: "ㄊㄡˊ" }],
   },
@@ -764,7 +764,7 @@ export default [
     zhCN: "来试试「七圣召唤」吧！",
     zhTW: "來試試「七聖召喚」吧！",
     pronunciationJa: "しちせいしょうかんをやってみよう",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Witch's Homework",
@@ -772,7 +772,7 @@ export default [
     zhCN: "魔女的课业",
     zhTW: "魔女的課業",
     pronunciationJa: "まじょのかだい",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Unexpected Commission",
@@ -783,7 +783,7 @@ export default [
     notesEn: "World Quest \"Witch's Homework\" Story",
     notes: "世界任務「魔女の課題」内ストーリー",
     notesZh: "世界任务「魔女的课业」的故事",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Tales of Time and Wind",
@@ -794,7 +794,7 @@ export default [
     notesEn: "Homework: Venti \"Of the Waking of Wind\"",
     notes: "魔女の課題：ウェンティ「旅立ちの題」",
     notesZh: "课业: 温迪「风起之题」",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "The Great Mage's Journey of Trials",
@@ -805,7 +805,7 @@ export default [
     notesEn: "Homework: Klee \"Of Leaves That Spark\"",
     notes: "魔女の課題：クレー「火花葉の題」",
     notesZh: "课业: 可莉「火花叶之题」",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Old Friends and New Knowledge",
@@ -816,7 +816,7 @@ export default [
     notesEn: "Homework: Albedo \"Of Questions Beyond Question\"",
     notes: "魔女の課題：アルベド「題外の題」",
     notesZh: "课业: 阿贝多「题外之题」",
-    tags: [ "mondstadt", "dragonspine", "quest-world" ],
+    tags: ["mondstadt", "dragonspine", "quest-world"],
   },
   {
     en: "A Child Wandering the World",
@@ -827,7 +827,7 @@ export default [
     notesEn: "Homework:Durin \"Of This World\"",
     notes: "魔女の課題：ドゥリン「現世の題」",
     notesZh: "课业: 杜林「此世之题」",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "A Dry Well Doth Not Reflect the Stars",
@@ -838,7 +838,7 @@ export default [
     notesEn: "Homework: Mona \"Of Untested Insight\"",
     notes: "魔女の課題：モナ「乾慧の題」",
     notesZh: "课业: 莫娜「干慧之题」",
-    tags: [ "mondstadt", "sumeru", "quest-world" ],
+    tags: ["mondstadt", "sumeru", "quest-world"],
   },
   {
     en: "With Lupical...",
@@ -848,7 +848,7 @@ export default [
     notesEn: "Homework: Razor \"Of the Little Wolf Pack\"",
     notes: "魔女の課題：レザー「小狼の群れの題」",
     notesZh: "课业: 雷泽「小狼众之题」",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Alan Smithee, Author of Fischl",
@@ -858,7 +858,7 @@ export default [
     notesEn: "Homework: Fischl \"Of the Unexpected\"",
     notes: "魔女の課題：フィッシュル「予想外の題」",
     notesZh: "课业: 菲谢尔「意外之题」",
-    tags: [ "mondstadt", "liyue", "nodkrai", "quest-world" ],
+    tags: ["mondstadt", "liyue", "nodkrai", "quest-world"],
   },
   {
     en: "The Law of Boundaries",
@@ -868,7 +868,7 @@ export default [
     notesEn: "Homework: Fischl \"Of Wonderland Flowers\"",
     notes: "魔女の課題：スクロース「仙境花の題」",
     notesZh: "课业: 砂糖「仙境花之题」",
-    tags: [ "mondstadt", "dragonspine", "quest-world" ],
+    tags: ["mondstadt", "dragonspine", "quest-world"],
   },
   {
     en: "The Role of a Guilde...?",
@@ -878,7 +878,7 @@ export default [
     notesEn: "Homework: Nicole \"The Role of a Guilde...?\"",
     notes: "魔女の課題：ニコ「導きの職務…?」",
     notesZh: "课业: 尼可「导引之职…?」",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Stories to Sate the Glass and Scroll",
@@ -888,7 +888,7 @@ export default [
     notesEn: "Homework: Varka \"The Untitled Question\"",
     notes: "魔女の課題：ファルカ「無題の題」",
     notesZh: "课业: 法尔伽「无题之题」",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "A Proposition Beyond Refutation",
@@ -898,7 +898,7 @@ export default [
     notesEn: "Homework: Prume \"Of What Is Contested\"",
     notes: "魔女の課題：プルーネ「反論の題」",
     notesZh: "课业: 布伦妮「辩驳之题」",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   // Millhaven
   {
@@ -907,7 +907,7 @@ export default [
     zhCN: "山有林猪粗嗅花",
     zhTW: "山有林豬粗嗅花",
     pronunciationJa: "やまとはなばたけにイノシシあり",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   // Dornman Port
   {
@@ -916,7 +916,7 @@ export default [
     zhCN: "寂静之塔下的风向",
     zhTW: "寂靜之塔下的風向",
     pronunciationJa: "とうのあしもとにふくかぜ",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Magic Mountain Temple of Space",
@@ -924,7 +924,7 @@ export default [
     zhCN: "魔山",
     zhTW: "魔山",
     pronunciationJa: "まのやま",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "The Wind Has Ceased",
@@ -932,7 +932,7 @@ export default [
     zhCN: "风停了",
     zhTW: "風停了",
     pronunciationJa: "かぜがやむ",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   // Temple of Space
   {
@@ -941,7 +941,7 @@ export default [
     zhCN: "天堂",
     zhTW: "天堂",
     pronunciationJa: "てんごく",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "A Day the Grand Temple Inscribed with Ages",
@@ -949,7 +949,7 @@ export default [
     zhCN: "圣殿的一日春秋",
     zhTW: "聖殿的一日春秋",
     pronunciationJa: "いちにちせんしゅうのしんでん",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Long Live Life",
@@ -957,7 +957,7 @@ export default [
     zhCN: "生命万岁",
     zhTW: "生命萬歳",
     pronunciationJa: "うつくしきいのち",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Unofficial Chronicle of the Desert Pavilion",
@@ -965,7 +965,7 @@ export default [
     zhCN: "「沙上楼阁」稗记",
     zhTW: "「沙上樓閣」稗記",
     pronunciationJa: "さじょうのろうかくのざっき",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Counterfeit Classics",
@@ -973,7 +973,7 @@ export default [
     zhCN: "赝作古典",
     zhTW: "贗作古典",
     pronunciationJa: "がんさくのこてん",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Hell",
@@ -981,7 +981,7 @@ export default [
     zhCN: "地狱",
     zhTW: "地獄",
     pronunciationJa: "じごく",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Lion's Celerity",
@@ -989,7 +989,7 @@ export default [
     zhCN: "狮子奋迅",
     zhTW: "獅子奮迅",
     pronunciationJa: "ししふんじん",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "Judgment",
@@ -997,7 +997,7 @@ export default [
     zhCN: "审判",
     zhTW: "審判",
     pronunciationJa: "しんぱん",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
   {
     en: "The Final Judgment",
@@ -1005,7 +1005,7 @@ export default [
     zhCN: "最后的审判",
     zhTW: "最後的審判",
     pronunciationJa: "さいごのしんぱん",
-    tags: [ "mondstadt", "quest-world" ],
+    tags: ["mondstadt", "quest-world"],
   },
 
   // Liyue
@@ -1015,14 +1015,14 @@ export default [
     zhCN: "冒险家该干嘛",
     zhTW: "冒險家該干嘛",
     pronunciationJa: "ぼうけんしゃ…はなにするの?",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Will of Stone",
     ja: "重岩の意志",
     zhCN: "重岩之意",
     zhTW: "重巖之意",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "A Quiet Day in Liyue Harbor",
@@ -1030,9 +1030,9 @@ export default [
     zhCN: "璃月港平静的一天",
     zhTW: "璃月港平靜的一天",
     pronunciationJa: "りーゆぇこうのおだやかないちにち",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
     variants: {
-      ja: [ "りーゆえこうのおだやかないちにち" ],
+      ja: ["りーゆえこうのおだやかないちにち"],
     },
   },
   {
@@ -1040,7 +1040,7 @@ export default [
     ja: "黒岩の悩み",
     zhCN: "黑岩之困",
     zhTW: "黑巖之困",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "The Ocean Pearl",
@@ -1048,7 +1048,7 @@ export default [
     zhCN: "海上盛珠钿",
     zhTW: "海上盛珠鈿",
     pronunciationJa: "かいじょうのかでん",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
     pinyins: [{ char: "钿", pron: "dian4" }],
     zhuyins: [{ char: "鈿", pron: "ㄉㄧㄢˋ" }],
   },
@@ -1058,7 +1058,7 @@ export default [
     zhCN: "孤舰履孤云",
     zhTW: "孤艦履孤雲",
     pronunciationJa: "こうんのかんせん",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Pressing Deadlines",
@@ -1066,7 +1066,7 @@ export default [
     zhCN: "工作迫近",
     zhTW: "工作迫近",
     pronunciationJa: "せまるしごと",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "An Adeptal Summons",
@@ -1074,7 +1074,7 @@ export default [
     zhCN: "承仙所托",
     zhTW: "承仙所託",
     pronunciationJa: "せんにんのたのみ",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "The Adventurers' Guild's Affairs",
@@ -1082,7 +1082,7 @@ export default [
     zhCN: "冒险家协会的诸多事宜",
     zhTW: "冒險家協會的諸多事宜",
     pronunciationJa: "ぼうけんしゃきょうかいのかずかずなじじょう",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Necessary Procedures",
@@ -1090,7 +1090,7 @@ export default [
     zhCN: "必要手续",
     zhTW: "必要手續",
     pronunciationJa: "ひつようなてつづき",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Words Worth Their Weight in Mora",
@@ -1098,7 +1098,7 @@ export default [
     zhCN: "书抵万金",
     zhTW: "書抵萬金",
     pronunciationJa: "まんきんにあたいするほん",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Changchang's Little Friend",
@@ -1106,7 +1106,7 @@ export default [
     zhCN: "畅畅和她的小伙伴",
     zhTW: "暢暢和她的小夥伴",
     pronunciationJa: "チャンチャンとかのじょのなかま",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "The Secret of Nantianmen",
@@ -1114,7 +1114,7 @@ export default [
     zhCN: "南天门之谜",
     zhTW: "南天門之謎",
     pronunciationJa: "なんてんもんのなぞ",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "An Ode to Yonder City",
@@ -1122,7 +1122,7 @@ export default [
     zhCN: "此诗送此城",
     zhTW: "此詩送此城",
     pronunciationJa: "このまちにこのうたを",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Endless Research",
@@ -1130,7 +1130,7 @@ export default [
     zhCN: "永无止境的研究",
     zhTW: "永無止境的研究",
     pronunciationJa: "とまることのないけんきゅう",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Overstretched",
@@ -1138,7 +1138,7 @@ export default [
     zhCN: "独木难支",
     zhTW: "獨木難支",
     pronunciationJa: "ひとりのみはり",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Treasure Lost, Treasure Found",
@@ -1146,7 +1146,7 @@ export default [
     zhCN: "宝藏归离",
     zhTW: "寶藏歸離",
     pronunciationJa: "きりのおたから",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "The Tree who Stands Alone",
@@ -1154,7 +1154,7 @@ export default [
     zhCN: "孤木孑立，无林可依",
     zhTW: "孤木孑立，無林可依",
     pronunciationJa: "たよれないこぼく",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Old Tastes Die Hard",
@@ -1162,7 +1162,7 @@ export default [
     zhCN: "旧味难寻",
     zhTW: "舊味難尋",
     pronunciationJa: "なつかしいあじ",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Book in the Woods",
@@ -1170,7 +1170,7 @@ export default [
     zhCN: "林中小书",
     zhTW: "林中小書",
     pronunciationJa: "いっしょにあそぼう",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Share Not Your Treasures",
@@ -1178,7 +1178,7 @@ export default [
     zhCN: "怀宝应自珍",
     zhTW: "懷寶應自珍",
     pronunciationJa: "たからものはだいじにすべし",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "The Chi of Yore",
@@ -1186,11 +1186,11 @@ export default [
     zhCN: "古云有「螭」",
     zhTW: "古云有「螭」",
     pronunciationJa: "みずちのはなし",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
     variants: {
-      ja: [ "螭の話" ],
-      zhCN: [ "古云有螭" ],
-      zhTW: [ "古云有螭" ],
+      ja: ["螭の話"],
+      zhCN: ["古云有螭"],
+      zhTW: ["古云有螭"],
     },
     pinyins: [{ char: "螭", pron: "chi1" }],
     zhuyins: [{ char: "螭", pron: "ㄔ" }],
@@ -1201,7 +1201,7 @@ export default [
     zhCN: "暂行之策",
     zhTW: "暫行之策",
     pronunciationJa: "いちじてきなさく",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Big Business",
@@ -1209,7 +1209,7 @@ export default [
     zhCN: "大生意",
     zhTW: "大生意",
     pronunciationJa: "だいしょうばい",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "The Yaksha's Wish",
@@ -1217,7 +1217,7 @@ export default [
     zhCN: "夜叉之愿",
     zhTW: "夜叉之願",
     pronunciationJa: "やしゃのねがい",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Nine Pillars of Peace",
@@ -1225,7 +1225,7 @@ export default [
     zhCN: "靖世九柱",
     zhTW: "靖世九柱",
     pronunciationJa: "せいせいのきゅうちゅう",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "And This Treasure Goes To...",
@@ -1233,7 +1233,7 @@ export default [
     zhCN: "灵矩有宝予何人",
     zhTW: "靈矩有寶予何人",
     pronunciationJa: "れいくのおたから",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Trails in Tianqiu",
@@ -1241,7 +1241,7 @@ export default [
     zhCN: "循仙踪兮天遒",
     zhTW: "循仙蹤兮天遒",
     pronunciationJa: "せんせきをたどっててんきゅうにもどり",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Tianqiu Treasure Trail",
@@ -1249,7 +1249,7 @@ export default [
     zhCN: "天遒宝迹",
     zhTW: "天遒寶跡",
     pronunciationJa: "てんきゅうのたからのあと",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "There's no restoring this past land of beauty",
@@ -1257,7 +1257,7 @@ export default [
     zhCN: "恨繁囿兮作土",
     zhTW: "恨繁囿兮作土",
     pronunciationJa: "さかんだくにははいどにもどる",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
     pinyins: [{ char: "囿", pron: "you4" }],
     zhuyins: [{ char: "囿", pron: "ㄧㄡˋ" }],
   },
@@ -1266,7 +1266,7 @@ export default [
     ja: "ゲームしよう",
     zhCN: "游戏一场",
     zhTW: "遊戲一場",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Luhua Landscape",
@@ -1274,7 +1274,7 @@ export default [
     zhCN: "渌华景画",
     zhTW: "淥華景畫",
     pronunciationJa: "ろっかのふうけいが",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
     pinyins: [{ char: "渌", pron: "lu4" }],
     zhuyins: [{ char: "淥", pron: "ㄌㄨˋ" }],
   },
@@ -1284,7 +1284,7 @@ export default [
     zhCN: "海上拾玉",
     zhTW: "海上拾玉",
     pronunciationJa: "かいじょうしゅうぎょく",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Return of the Jade Chamber?",
@@ -1292,7 +1292,7 @@ export default [
     zhCN: "群玉阁…再现？",
     zhTW: "群玉閣…再現？",
     pronunciationJa: "ぐんぎょくかくを…さいげん?",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Snapshots",
@@ -1300,7 +1300,7 @@ export default [
     zhCN: "暂留此影",
     zhTW: "暫留此影",
     pronunciationJa: "しゃしんをとろう",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Perfect Shot",
@@ -1308,7 +1308,7 @@ export default [
     zhCN: "完美留影",
     zhTW: "完美留影",
     pronunciationJa: "かんぺきなしゃしん",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Hereafter: The Trail of Pervases",
@@ -1316,7 +1316,7 @@ export default [
     zhCN: "身后事·铜雀之迹",
     zhTW: "身後事·銅雀之跡",
     pronunciationJa: "しごのこと・どうじゃくのあと",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Hereafter: All is Well",
@@ -1324,7 +1324,7 @@ export default [
     zhCN: "身后事·诸事平安",
     zhTW: "身後事·諸事平安",
     pronunciationJa: "しごのこと・へいあんのしょじ",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Hereafter: Return to the Mountains",
@@ -1332,7 +1332,7 @@ export default [
     zhCN: "身后事·归于山中",
     zhTW: "身後事·歸於山中",
     pronunciationJa: "しごのこと・やまにかえりて",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "On the Stage, Behind the Stage",
@@ -1340,7 +1340,7 @@ export default [
     zhCN: "台上台下",
     zhTW: "臺上臺下",
     pronunciationJa: "ぶたいうえとぶたいした",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Garcia's Paean",
@@ -1348,7 +1348,7 @@ export default [
     zhCN: "加尔恰的赞歌",
     zhTW: "加爾恰的讚歌",
     pronunciationJa: "ガルシアのさんか",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   // The Chasm
   {
@@ -1356,42 +1356,42 @@ export default [
     ja: "層岩巨淵深遊記",
     zhCN: "层岩巨渊深游记",
     zhTW: "層岩巨淵深遊記",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "The Chasm Charters",
     ja: "層岩巨淵尋訪記",
     zhCN: "层岩巨渊寻访记",
     zhTW: "層岩巨淵尋訪記",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Surreptitious Seven-Star Seal Sundering",
     ja: "七星を欺き磐鍵を解く",
     zhCN: "巧瞒七星解磐键",
     zhTW: "巧瞞七星解磐鍵",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Chasm Spelunkers",
     ja: "巨淵初探査",
     zhCN: "方入巨渊初探勘",
     zhTW: "方入巨淵初探勘",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "First Miasmic Contact",
     ja: "深淵瘴気と初の対面",
     zhCN: "初识暗渊毒瘴现",
     zhTW: "初識暗淵毒瘴現",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
   {
     en: "Meeting New People... and Foiling Some Bandits",
     ja: "盗賊討伐と新たな出会い",
     zhCN: "踏破矿贼结新缘",
     zhTW: "踏破礦賊結新緣",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
   },
 
   {
@@ -1399,7 +1399,7 @@ export default [
     ja: "巨淵の恩恵",
     zhCN: "巨渊的馈赠",
     zhTW: "巨淵的饋贈",
-    tags: [ "liyue", "quest-world" ],
+    tags: ["liyue", "quest-world"],
     pronunciationJa: "きょえんのおんけい",
   },
 
@@ -1410,7 +1410,7 @@ export default [
     zhCN: "神樱大祓",
     zhTW: "神櫻大祓",
     pronunciationJa: "かみざくらおおはらい",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     pinyins: [{ char: "祓", pron: "fu2" }],
     zhuyins: [{ char: "祓", pron: "ㄈㄨˊ" }],
   },
@@ -1420,7 +1420,7 @@ export default [
     zhCN: "影向祓行",
     zhTW: "影向祓行",
     pronunciationJa: "ようごうばらい",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     pinyins: [{ char: "祓", pron: "fu2" }],
     zhuyins: [{ char: "祓", pron: "ㄈㄨˊ" }],
   },
@@ -1430,7 +1430,7 @@ export default [
     zhCN: "踏鞴物语",
     zhTW: "踏鞴物語",
     pronunciationJa: "たたらものがたり",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     pinyins: [{ char: "鞴", pron: "bei4" }],
     zhuyins: [{ char: "鞴", pron: "ㄅㄟˋ" }],
   },
@@ -1440,7 +1440,7 @@ export default [
     zhCN: "远吕羽氏遗事",
     zhTW: "遠呂羽氏遺事",
     pronunciationJa: "オロバシのいじ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     notes: "v2.1 以降、Orobashi と Orobaxi の両表記が混在しているが、こちらは Orobashi となっている",
   },
   {
@@ -1449,7 +1449,7 @@ export default [
     zhCN: "孤岛诊疗谭",
     zhTW: "孤島診療譚",
     pronunciationJa: "ことうしんりょうたん",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Gazing Three Thousand Miles Away",
@@ -1457,7 +1457,7 @@ export default [
     zhCN: "执望三千里",
     zhTW: "執望三千里",
     pronunciationJa: "さんぜんりのきたい",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Fate of a Fighter",
@@ -1465,7 +1465,7 @@ export default [
     zhCN: "武者的宿命",
     zhTW: "武者的宿命",
     pronunciationJa: "むしゃのしゅくめい",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Chisato's Letter",
@@ -1473,7 +1473,7 @@ export default [
     zhCN: "千里之信",
     zhTW: "千里之信",
     pronunciationJa: "ちさとのてがみ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Katheryne in Inazuma",
@@ -1481,7 +1481,7 @@ export default [
     zhCN: "凯瑟琳，在稻妻",
     zhTW: "凱瑟琳，在稻妻",
     pronunciationJa: "キャサリン、いなずまにて",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Ritou Road",
@@ -1489,7 +1489,7 @@ export default [
     zhCN: "离岛之路",
     zhTW: "離島之路",
     pronunciationJa: "りとうのみち",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Narukami Trail",
@@ -1497,7 +1497,7 @@ export default [
     zhCN: "鸣神寻踪",
     zhTW: "鳴神尋蹤",
     pronunciationJa: "なるかみついせき",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Fertilizer... Salesperson?",
@@ -1505,7 +1505,7 @@ export default [
     zhCN: "肥料…推销员？",
     zhTW: "肥料…推銷員？",
     pronunciationJa: "ひりょう…はんばいいん?",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Art of Horticulture",
@@ -1513,7 +1513,7 @@ export default [
     zhCN: "栽种之法",
     zhTW: "栽種之法",
     pronunciationJa: "さいばいのほうほう",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Sakura Arborism",
@@ -1521,7 +1521,7 @@ export default [
     zhCN: "医樱",
     zhTW: "醫櫻",
     pronunciationJa: "いおう",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Farmer's Treasure",
@@ -1529,7 +1529,7 @@ export default [
     zhCN: "农民的宝藏",
     zhTW: "農民的寶藏",
     pronunciationJa: "のうみんのたから",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Gourmet Supremos, Assemble!",
@@ -1537,7 +1537,7 @@ export default [
     zhCN: "全能美食队！",
     zhTW: "全能美食隊！",
     pronunciationJa: "ぜんのうグルメチーム!",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Gourmet Supremos: On the Road",
@@ -1545,7 +1545,7 @@ export default [
     zhCN: "全能美食队·寻食之旅",
     zhTW: "全能美食隊·尋食之旅",
     pronunciationJa: "ぜんのうグルメチーム・グルメめぐりのたび",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Gourmet Supremos: The Importance of Eating Well",
@@ -1553,7 +1553,7 @@ export default [
     zhCN: "全能美食队·吃饱的重要性",
     zhTW: "全能美食隊·吃飽的重要性",
     pronunciationJa: "ぜんのうグルメチーム・まんぷくのじゅうようせい",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Dreams of Sword Art",
@@ -1561,7 +1561,7 @@ export default [
     zhCN: "刀剑成梦",
     zhTW: "刀劍成夢",
     pronunciationJa: "かたなのゆめ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "O Archon, Have I Done Right?",
@@ -1569,7 +1569,7 @@ export default [
     zhCN: "神明啊，我做的对吗？",
     zhTW: "神明啊，我做的對嗎？",
     pronunciationJa: "かみさまよ、ぼくはただしかったの?",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Battle of Revenge",
@@ -1577,7 +1577,7 @@ export default [
     zhCN: "洗刷耻辱的一战",
     zhTW: "洗刷恥辱的一戰",
     pronunciationJa: "くつじょくをはらすいっせん",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Hiromi's Watch",
@@ -1585,7 +1585,7 @@ export default [
     zhCN: "广海的守望",
     zhTW: "廣海的守望",
     pronunciationJa: "ひろみのしゅご",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "\"The Seventh Samurai\"",
@@ -1593,7 +1593,7 @@ export default [
     zhCN: "《第七个武士》",
     zhTW: "《第七個武士》",
     pronunciationJa: "しちにんめのぶし",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "In Another Land",
@@ -1601,7 +1601,7 @@ export default [
     zhCN: "在他乡",
     zhTW: "在他鄉",
     pronunciationJa: "いきょうにて",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "International Travel Log",
@@ -1609,7 +1609,7 @@ export default [
     zhCN: "诸国游记",
     zhTW: "諸國遊記",
     pronunciationJa: "しょこくりょこうき",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Home Lies Over the Ocean",
@@ -1617,7 +1617,7 @@ export default [
     zhCN: "海的那头是故乡",
     zhTW: "海的那頭是故鄉",
     pronunciationJa: "うみのむこうがわはこきょうだ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Yae Publishing House's Invitation",
@@ -1625,7 +1625,7 @@ export default [
     zhCN: "「八重堂」的邀约",
     zhTW: "「八重堂」的邀約",
     pronunciationJa: "やえどうのおさそい",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Storytelling Method",
@@ -1633,7 +1633,7 @@ export default [
     zhCN: "故事构思法",
     zhTW: "故事構思法",
     pronunciationJa: "ものがたりのこうそうほう",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Lofty Gourmet", // Might be a random quest?
@@ -1641,7 +1641,7 @@ export default [
     zhCN: "孤高的美食家",
     zhTW: "孤高的美食家",
     pronunciationJa: "ここうのグルメ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Very Special Fortune Slip",
@@ -1649,7 +1649,7 @@ export default [
     zhCN: "特别的御神签",
     zhTW: "特別的御神籤",
     pronunciationJa: "とくべつなおみくじ",
-    tags: [ "quest-world", "inazuma" ],
+    tags: ["quest-world", "inazuma"],
   },
   {
     en: "Film Notes",
@@ -1657,7 +1657,7 @@ export default [
     zhCN: "映影书写札记",
     zhTW: "映影書寫札記",
     pronunciationJa: "えいえいがのこすおもいで",
-    tags: [ "quest-world", "inazuma" ],
+    tags: ["quest-world", "inazuma"],
   },
   // Watatsumi Island
   {
@@ -1665,7 +1665,7 @@ export default [
     ja: "「海祇の牙」",
     zhCN: "「海祇之牙」",
     zhTW: "「海祇之牙」",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     pinyins: [{ char: "祇", pron: "qi2" }],
     zhuyins: [{ char: "祇", pron: "ㄑㄧˊ" }],
   },
@@ -1674,7 +1674,7 @@ export default [
     ja: "「海祇の尾」",
     zhCN: "「海祇之尾」",
     zhTW: "「海祇之尾」",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     pinyins: [{ char: "祇", pron: "qi2" }],
     zhuyins: [{ char: "祇", pron: "ㄑㄧˊ" }],
   },
@@ -1683,7 +1683,7 @@ export default [
     ja: "「海祇の心」",
     zhCN: "「海祇之心」",
     zhTW: "「海祇之心」",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     pinyins: [{ char: "祇", pron: "qi2" }],
     zhuyins: [{ char: "祇", pron: "ㄑㄧˊ" }],
   },
@@ -1693,7 +1693,7 @@ export default [
     zhCN: "海渊仙草灵验记",
     zhTW: "海淵仙草靈驗記",
     pronunciationJa: "かいえんせんそうれいげんき",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Solitary Sea-Beast",
@@ -1701,7 +1701,7 @@ export default [
     zhCN: "孤独的海兽",
     zhTW: "孤獨的海獸",
     pronunciationJa: "こどくなかいじゅう",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Clean House",
@@ -1709,14 +1709,14 @@ export default [
     zhCN: "门户清理",
     zhTW: "門戶清理",
     pronunciationJa: "とぐちのそうじ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Moon-Bathed Deep",
     ja: "月浴の淵",
     zhCN: "月浴之渊",
     zhTW: "月浴之淵",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   // Enkanomiya
   {
@@ -1724,42 +1724,42 @@ export default [
     ja: "白夜国晨昏記",
     zhCN: "白夜国晨昏记",
     zhTW: "白夜國晨昏記",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Entrance to Tokoyo",
     ja: "常世の入り口",
     zhCN: "常世入口",
     zhTW: "常世入口",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Subterranean Trials of Drake and Serpent",
     ja: "龍蛇洞宮試練記",
     zhCN: "龙蛇洞宫试炼记",
     zhTW: "龍蛇洞宮試煉記",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Trail of Drake and Serpent",
     ja: "龍蛇追跡",
     zhCN: "寻得龙蛇踪",
     zhTW: "尋得龍蛇蹤",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Collection of Dragons and Snakes",
     ja: "龍蛇宝帰集録",
     zhCN: "龙蛇藏归辑录",
     zhTW: "龍蛇藏歸輯錄",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Antigonus",
     ja: "アンティゴノス",
     zhCN: "安提戈努斯",
     zhTW: "安提戈努斯",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     notes: "龍蛇宝帰集録に連なる一連の世界任務の1つ",
   },
   {
@@ -1768,7 +1768,7 @@ export default [
     zhCN: "伊达的挑战状",
     zhTW: "伊達的挑戰狀",
     pronunciationJa: "だてのちょうせんじょう",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     notes: "龍蛇宝帰集録に連なる一連の世界任務の1つ",
   },
   {
@@ -1777,7 +1777,7 @@ export default [
     zhCN: "三色档案",
     zhTW: "三色檔案",
     pronunciationJa: "さんしょくのちょうめん",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     notes: "龍蛇宝帰集録に連なる一連の世界任務の1つ",
   },
   {
@@ -1786,7 +1786,7 @@ export default [
     zhCN: "奥罗巴斯之心",
     zhTW: "奧羅巴斯之心",
     pronunciationJa: "ウロボロスのこころ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Dreams in the Gaps",
@@ -1794,7 +1794,7 @@ export default [
     zhCN: "缝隙间的梦",
     zhTW: "縫隙間的夢",
     pronunciationJa: "すきまのゆめ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Erebos' Secret",
@@ -1802,14 +1802,14 @@ export default [
     zhCN: "厄瑞玻斯的秘密",
     zhTW: "厄瑞玻斯的秘密",
     pronunciationJa: "エレボスのひみつ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Three Great Martial Trials",
     ja: "三隅道大演武",
     zhCN: "三隅道大演武",
     zhTW: "三隅道大演武",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Yachimatahiko's Trial",
@@ -1817,7 +1817,7 @@ export default [
     zhCN: "八衢彦之试炼",
     zhTW: "八衢彥之試煉",
     pronunciationJa: "やちまたひこのしれん",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     pinyins: [{ char: "衢", pron: "qu2" }],
     zhuyins: [{ char: "衢", pron: "ㄑㄩˊ" }],
   },
@@ -1827,7 +1827,7 @@ export default [
     zhCN: "八衢姬之试炼",
     zhTW: "八衢姬之試煉",
     pronunciationJa: "やちまたひめのしれん",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     pinyins: [{ char: "衢", pron: "qu2" }],
     zhuyins: [{ char: "衢", pron: "ㄑㄩˊ" }],
   },
@@ -1837,7 +1837,7 @@ export default [
     zhCN: "岐之试炼",
     zhTW: "岐之試煉",
     pronunciationJa: "くなどのしれん",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Hyperion's Dirge",
@@ -1845,7 +1845,7 @@ export default [
     zhCN: "许伯利翁哀歌",
     zhTW: "許伯利翁哀歌",
     pronunciationJa: "ハイペリオンあいか",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Temple Inquiry",
@@ -1853,7 +1853,7 @@ export default [
     zhCN: "庙前的叩问",
     zhTW: "廟前的叩問",
     pronunciationJa: "てらのまえをたずねる",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Narrow Inquiry",
@@ -1861,7 +1861,7 @@ export default [
     zhCN: "狭间的叩问",
     zhTW: "狹間的叩問",
     pronunciationJa: "はざまをたずねる",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Serpent's Heart Inquiry",
@@ -1869,7 +1869,7 @@ export default [
     zhCN: "蛇心的叩问",
     zhTW: "蛇心的叩問",
     pronunciationJa: "じゃしんをたずねる",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   // Seirai Island
   {
@@ -1878,7 +1878,7 @@ export default [
     zhCN: "清籁逐雷记",
     zhTW: "清籟逐雷記",
     pronunciationJa: "セイライちくらいき",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Neko Is a Cat",
@@ -1886,7 +1886,7 @@ export default [
     zhCN: "寝子是只猫",
     zhTW: "寢子是隻貓",
     pronunciationJa: "ねこはねこである",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Relics of Seirai",
@@ -1894,7 +1894,7 @@ export default [
     zhCN: "清籁旧宝",
     zhTW: "清籟舊寶",
     pronunciationJa: "セイライのいほう",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Reminiscence of Seirai",
@@ -1902,7 +1902,7 @@ export default [
     zhCN: "清籁旧忆",
     zhTW: "清籟舊憶",
     pronunciationJa: "セイライのきゅうじ",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   // Tsurumi Island
   {
@@ -1911,7 +1911,7 @@ export default [
     zhCN: "雾海纪行",
     zhTW: "霧海紀行",
     pronunciationJa: "むかいきこう",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "A particularly Particular Author",
@@ -1919,7 +1919,7 @@ export default [
     zhCN: "要求特别多的作家",
     zhTW: "要求特別多的作家",
     pronunciationJa: "ちゅうもんのおおいさっか",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "Octave of the Maushiro",
@@ -1927,21 +1927,21 @@ export default [
     zhCN: "倾听木簧笛的八音曲",
     zhTW: "傾聽木簧笛的八音曲",
     pronunciationJa: "マウシロのおとをきく",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Sea of Fog and the Rite of the Trees",
     ja: "霧海と樹とのまつり",
     zhCN: "雾海与树之祭",
     zhTW: "霧海與樹之祭",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Sun-Wheel and Mt. Kanna",
     ja: "日輪とカンナ山",
     zhCN: "日轮与菅名山",
     zhTW: "日輪與菅名山",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
     pinyins: [{ char: "菅", pron: "jian1" }],
     zhuyins: [{ char: "菅", pron: "ㄐㄧㄢ" }],
   },
@@ -1951,7 +1951,7 @@ export default [
     zhCN: "健忘大王历险记",
     zhTW: "健忘大王歷險記",
     pronunciationJa: "わすれんぼうだいおうのだいぼうけん",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
 
   {
@@ -1960,7 +1960,7 @@ export default [
     zhCN: "食莲者",
     zhTW: "食蓮者",
     pronunciationJa: "ロートパゴスぞく",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
   {
     en: "The Phaethons' Syrtos",
@@ -1968,7 +1968,7 @@ export default [
     zhCN: "法厄同们全跳舞",
     zhTW: "法厄同們全跳舞",
     pronunciationJa: "パエトーンたちはみなおどる",
-    tags: [ "inazuma", "quest-world" ],
+    tags: ["inazuma", "quest-world"],
   },
 
   // Sumeru
@@ -1978,7 +1978,7 @@ export default [
     zhCN: "与珍稀之鸟的短暂邂逅",
     zhTW: "與珍稀之鳥的短暫邂逅",
     pronunciationJa: "めずらしきとりとのみじかいであい",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "For a Dream I Tarry",
@@ -1986,7 +1986,7 @@ export default [
     zhCN: "趁梦想气息逗留",
     zhTW: "趁夢想氣息逗留",
     pronunciationJa: "ゆめのけはいがまだあるうちに",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Event Beasts Stumble",
@@ -1994,7 +1994,7 @@ export default [
     zhCN: "兽有失蹄",
     zhTW: "獸有失蹄",
     pronunciationJa: "けものもあしをふみはずす",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Where Are the Fierce Creatures?",
@@ -2002,7 +2002,7 @@ export default [
     zhCN: "凶猛动物在哪里",
     zhTW: "兇猛動物在哪裡",
     pronunciationJa: "きょうもうどうぶつはどこだ", // TODO Need Check
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Garcia's Paean: A Gift of Compatibility",
@@ -2010,7 +2010,7 @@ export default [
     zhCN: "加尔恰的赞歌·适配性赠礼",
     zhTW: "加爾恰的讚歌·適配性贈禮",
     pronunciationJa: "ガルシアのさんか・だとうなおくりもの",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Treasure of Wisdom: A New Plan",
@@ -2018,7 +2018,7 @@ export default [
     zhCN: "智中之宝·新计划",
     zhTW: "智中之寶·新計劃",
     pronunciationJa: "ちにあるたから・しんけいかく",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Static Views",
@@ -2026,7 +2026,7 @@ export default [
     zhCN: "静态风景",
     zhTW: "靜態風景",
     pronunciationJa: "せいたいてきふうけい",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "The Foolish Fatuus",
@@ -2034,21 +2034,21 @@ export default [
     zhCN: "愚人者人愚之",
     zhTW: "愚人者人愚之",
     pronunciationJa: "だますものはだまされる",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Next Time, On King of Invokations...",
     ja: "『召喚王・下! って…』",
     zhCN: "《召唤王·下集！是…》",
     zhTW: "《召喚王·下集！是…》",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Cost-Effective Hook",
     ja: "釣り針の有効活用",
     zhCN: "鱼钩的物尽其用",
     zhTW: "魚鉤的物盡其用",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Gourmet Supremos: Within Our Duties", // TODO Check if "The" is prepended after I checked this quest name
@@ -2056,7 +2056,7 @@ export default [
     zhCN: "全能美食队·职责之内",
     zhTW: "全能美食隊·職責之內",
     pronunciationJa: "ぜんのうグルメチーム・せきむのはんいない",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "The Gourmet Supremos: Cleanup",
@@ -2064,7 +2064,7 @@ export default [
     zhCN: "全能美食队·收束",
     zhTW: "全能美食隊·收束",
     pronunciationJa: "ぜんのうグルメチーム・しゅうそく",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "The Price",
@@ -2072,7 +2072,7 @@ export default [
     zhCN: "代价",
     zhTW: "代價",
     pronunciationJa: "だいか",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
 
   // Aranyaka and related
@@ -2082,7 +2082,7 @@ export default [
     zhCN: "失梦的苗圃",
     zhTW: "失夢的苗圃",
     pronunciationJa: "ゆめをうしなったなえはた",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "森林書 第三章",
   },
   {
@@ -2091,7 +2091,7 @@ export default [
     zhCN: "正法矩书",
     zhTW: "正法矩書",
     pronunciationJa: "アグニホトラきょう",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "森林書から連なる世界任務の1つ",
   },
   {
@@ -2100,7 +2100,7 @@ export default [
     zhCN: "吉祥具书",
     zhTW: "吉祥具書",
     pronunciationJa: "ヴィマナせいてん",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "森林書から連なる世界任務の1つ",
   },
   {
@@ -2109,7 +2109,7 @@ export default [
     zhCN: "直到「桓那」痊愈",
     zhTW: "直到「桓那」痊癒",
     pronunciationJa: "ヴァーナがかんちするまで",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "森林書から連なる世界任務の1つ",
     pinyins: [{ char: "桓", pron: "huan2" }],
     zhuyins: [{ char: "桓", pron: "ㄏㄨㄢˊ" }],
@@ -2120,7 +2120,7 @@ export default [
     zhCN: "勇气戴于心上",
     zhTW: "勇氣戴於心上",
     pronunciationJa: "ゆうきをこころにつけて",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Aranaga's Memory",
@@ -2128,7 +2128,7 @@ export default [
     zhCN: "兰纳迦的回忆",
     zhTW: "蘭納迦的回憶",
     pronunciationJa: "アランナガのおもいで",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Memory's Final Chapter",
@@ -2136,7 +2136,7 @@ export default [
     zhCN: "回忆终章",
     zhTW: "回憶終章",
     pronunciationJa: "かいそうしゅうしょう",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   // ▲▲ Aranyaka and related
 
@@ -2146,7 +2146,7 @@ export default [
     zhCN: "黄金梦乡",
     zhTW: "黃金夢鄉",
     pronunciationJa: "おうごんのねむり",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Old Notes and New Friends",
@@ -2154,7 +2154,7 @@ export default [
     zhCN: "旧语新知",
     zhTW: "舊語新知",
     pronunciationJa: "ふるきものがたりとあたらしきゆうじん",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "The Dirge of Bilqis",
@@ -2162,7 +2162,7 @@ export default [
     zhCN: "比勒琪丝的哀歌",
     zhTW: "比勒琪絲的哀歌",
     pronunciationJa: "ビルキースのあいか",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Rejoice With Me, for What Was Lost Is Now Found",
@@ -2170,7 +2170,7 @@ export default [
     zhCN: "失而复得者一同欢喜",
     zhTW: "失而復得者一同歡喜",
     pronunciationJa: "うせものをとりかえすよろこびをともに",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "「ビルキースの哀歌」に連なる一連の世界任務の1つ",
   },
   {
@@ -2179,7 +2179,7 @@ export default [
     zhCN: "「猎鹰」塔德菈",
     zhTW: "「獵鷹」塔德菈",
     pronunciationJa: "りょうようタッドラー", // TODO needs confirmation
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "「ビルキースの哀歌」に連なる一連の世界任務の1つ",
   },
   {
@@ -2188,7 +2188,7 @@ export default [
     zhCN: "「鹰猎」",
     zhTW: "「鷹獵」",
     pronunciationJa: "たかりょう",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "「ビルキースの哀歌」に連なる一連の世界任務の1つ",
   },
   {
@@ -2197,7 +2197,7 @@ export default [
     zhCN: "翅膀折断的猎鹰",
     zhTW: "翅膀折斷的獵鷹",
     pronunciationJa: "つばさのおれたりょうよう", // TODO needs confirmation
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "「ビルキースの哀歌」に連なる一連の世界任務の1つ",
   },
   {
@@ -2206,7 +2206,7 @@ export default [
     zhCN: "已逝去的末日",
     zhTW: "已逝去的末日",
     pronunciationJa: "すぎさりししゅうまつ",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "「ビルキースの哀歌」に連なる一連の世界任務の1つ",
   },
   {
@@ -2215,7 +2215,7 @@ export default [
     zhCN: "仇敌仿佛众水翻腾…",
     zhTW: "仇敵彷彿眾水翻騰…",
     pronunciationJa: "きゅうてきはわきかえるみずのごとく",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "「ビルキースの哀歌」に連なる一連の世界任務の1つ",
   },
   {
@@ -2224,7 +2224,7 @@ export default [
     zhCN: "沙上花",
     zhTW: "沙上花",
     pronunciationJa: "すなのうえのはな",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Join the Eremites and Embrace a Wonderful New Life!",
@@ -2232,7 +2232,7 @@ export default [
     zhCN: "加入镀金旅团，拥抱美好生活！",
     zhTW: "加入鍍金旅團，擁抱美好生活！",
     pronunciationJa: "エルマイトりょだんにはいって、すばらしいせいかつを",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "A Gifted Rose: Prickly as Thorns",
@@ -2240,7 +2240,7 @@ export default [
     zhCN: "献给某人的蔷薇·如荆棘一般多刺",
     zhTW: "獻給某人的薔薇·如荊棘一般多刺",
     pronunciationJa: "あるひとへのばら〜いばらのようなとげとげしさ〜",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "A Gifted Rose: Long Day Ahead",
@@ -2248,7 +2248,7 @@ export default [
     zhCN: "献给某人的蔷薇·度过长日的方式",
     zhTW: "獻給某人的薔薇·度過長日的方式",
     pronunciationJa: "あるひとへのばら〜ながいいちにちのすごしかた〜",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
 
   {
@@ -2257,7 +2257,7 @@ export default [
     zhCN: "善恶的赫瓦雷纳",
     zhTW: "善惡的赫瓦雷納",
     pronunciationJa: "ぜんあくのクヴァレナ",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
     notes: "クヴァレナ (Khvarena) とは、ゲーム中では霊光のことを意味する",
   },
   {
@@ -2266,7 +2266,7 @@ export default [
     zhCN: "微暗之火",
     zhTW: "微暗之火",
     pronunciationJa: "ほのぐらいほのお",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Monumental Study",
@@ -2274,21 +2274,21 @@ export default [
     zhCN: "碑铭的研究",
     zhTW: "碑銘的研究",
     pronunciationJa: "ひめいのけんきゅう",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "An Artist Adrift",
     ja: "画家漂流記",
     zhCN: "画家漂流记",
     zhTW: "畫家漂流記",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Lightcall Resonance",
     ja: "浮光鳴召",
     zhCN: "浮光鸣召",
     zhTW: "浮光鳴召",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
 
   {
@@ -2297,7 +2297,7 @@ export default [
     zhCN: "普尔比鲁尼之诫",
     zhTW: "普爾比魯尼之誡",
     pronunciationJa: "プルビルニのいましめ",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "Recollections of a Fontainian",
@@ -2305,7 +2305,7 @@ export default [
     zhCN: "一个枫丹人的回忆",
     zhTW: "一個楓丹人的回憶",
     pronunciationJa: "とあるフォンテーヌじんのおもいで",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
   {
     en: "The Path of Papers",
@@ -2313,7 +2313,7 @@ export default [
     zhCN: "求学漫漫路",
     zhTW: "求學漫漫路",
     pronunciationJa: "がくをもとむながきみち",
-    tags: [ "sumeru", "quest-world" ],
+    tags: ["sumeru", "quest-world"],
   },
 
   // Fontaine
@@ -2323,7 +2323,7 @@ export default [
     zhCN: "古老的颜色",
     zhTW: "古老的顏色",
     pronunciationJa: "ふるきいろあい",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "A Brush of Seafoam and Crimson",
@@ -2331,7 +2331,7 @@ export default [
     zhCN: "海沫与流红的绘染",
     zhTW: "海沫與流紅的繪染",
     pronunciationJa: "シーフォームとクリムゾンのかきぞめ", // TODO Need Check
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "古き色合い・第一幕",
   },
   {
@@ -2340,7 +2340,7 @@ export default [
     zhCN: "梦与赭黄色的渐变",
     zhTW: "夢與赭黃色的漸變",
     pronunciationJa: "ドリームとオーカーのへんか",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "古き色合い・第二幕",
   },
   {
@@ -2349,7 +2349,7 @@ export default [
     zhCN: "细雨将至",
     zhTW: "細雨將至",
     pronunciationJa: "こさめのよちょう",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "古き色合い・第二幕",
   },
   {
@@ -2358,7 +2358,7 @@ export default [
     zhCN: "心与月蓝色的思念",
     zhTW: "心與月藍色的思念",
     pronunciationJa: "ハートとブルームーンのじょうねん",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "古き色合い・第三幕",
   },
   {
@@ -2367,7 +2367,7 @@ export default [
     zhCN: "画、梦境和机器狗",
     zhTW: "畫、夢境和機器狗",
     pronunciationJa: "カイガ、ユメ&ロボットけん",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "古き色合い・第三幕",
   },
   {
@@ -2376,7 +2376,7 @@ export default [
     zhCN: "最后的问题",
     zhTW: "最後的問題",
     pronunciationJa: "さいしゅうもんだい",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "古き色合いのエピローグ的な世界任務",
   },
   {
@@ -2385,7 +2385,7 @@ export default [
     zhCN: "水仙的安",
     zhTW: "水仙的安",
     pronunciationJa: "すいせんのアン", // TODO Need Check
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "The Narzissenkreuz Adventure",
@@ -2393,7 +2393,7 @@ export default [
     zhCN: "「水仙十字大冒险」",
     zhTW: "「水仙十字大冒險」",
     pronunciationJa: "すいせんじゅうじだいぼうけん", // TODO Need Check
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "水仙のアン・第一幕",
   },
   {
@@ -2402,7 +2402,7 @@ export default [
     zhCN: "「镜中的王国」",
     zhTW: "「鏡中的王國」",
     pronunciationJa: "かがみのなかのおうこく",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "水仙のアン・第二幕",
   },
   {
@@ -2411,7 +2411,7 @@ export default [
     zhCN: "安的故事",
     zhTW: "安的故事",
     pronunciationJa: "アンのものがたり",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "水仙のアン・第二幕",
   },
   {
@@ -2420,7 +2420,7 @@ export default [
     zhCN: "「假如她不再梦到你…」",
     zhTW: "「假如她不再夢到你…」",
     pronunciationJa: "もしもかのじょがきみのゆめをみなくなったら",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "水仙のアン・第三幕",
   },
   {
@@ -2429,7 +2429,7 @@ export default [
     zhCN: "玛丽安的故事",
     zhTW: "瑪麗安的故事",
     pronunciationJa: "マリアンのものがたり",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "水仙のアン・第三幕",
   },
   {
@@ -2438,7 +2438,7 @@ export default [
     zhCN: "尚未结束的故事",
     zhTW: "尚未結束的故事",
     pronunciationJa: "まだおわらないものがたり",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "水仙のアンのエピローグ的な世界任務",
   },
   {
@@ -2447,28 +2447,28 @@ export default [
     zhCN: "水色潮痕",
     zhTW: "水色潮痕",
     pronunciationJa: "みずいろのちょうこん", // TODO Need Check
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "\"Hey, This Isn't Pumpkin Soup...\"",
     ja: "「こんなのかぼちゃスープじゃない…」",
     zhCN: "「这可不是南瓜汤…」",
     zhTW: "「這可不是南瓜湯…」",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Echoes of the Ancient World",
     ja: "旧世の残した音",
     zhCN: "旧世遗音",
     zhTW: "舊世遺音",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Book of Esoteric Revelations",
     ja: "秘教と啓示の書",
     zhCN: "秘诲揭示之书",
     zhTW: "秘誨揭示之書",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     // related: [ "book-of-revealing" ]
   },
   {
@@ -2476,14 +2476,14 @@ export default [
     ja: "孤帆幽影",
     zhCN: "孤帆幽影",
     zhTW: "孤帆幽影",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "A Fontainian Message",
     ja: "フォンテーヌからのメッセージ",
     zhCN: "一条枫丹信息",
     zhTW: "一條楓丹信息",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Danger Lurks Everywhere in Fontaine",
@@ -2491,14 +2491,14 @@ export default [
     zhCN: "危机四伏的枫丹廷",
     zhTW: "危機四伏的楓丹廷",
     pronunciationJa: "きけんだらけのフォンテーヌてい",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "In Expert Company?",
     ja: "三人寄れば…明師を探せ",
     zhCN: "三人行…先寻明师",
     zhTW: "三人行…先尋明師",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "A Certain Notice",
@@ -2506,7 +2506,7 @@ export default [
     zhCN: "一份通知",
     zhTW: "一份通知",
     pronunciationJa: "いっつうのしらせ",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     // related: [ "a-certain-trifle", "a-certain-stamp" ]
   },
   {
@@ -2515,7 +2515,7 @@ export default [
     zhCN: "一件小事",
     zhTW: "一件小事",
     pronunciationJa: "ささいなできごと",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "「一通の知らせ」に連なる世界任務の1つ",
     // related: [ "a-certain-notice", "a-certain-stamp" ]
   },
@@ -2525,7 +2525,7 @@ export default [
     zhCN: "一枚印章",
     zhTW: "一枚印章",
     pronunciationJa: "とあるいんしょう",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "「一通の知らせ」に連なる世界任務の1つ",
     // related: [ "a-certain-notice", "a-certain-trifle" ]
   },
@@ -2535,7 +2535,7 @@ export default [
     zhCN: "泉有重喷日",
     zhTW: "泉有重噴日",
     pronunciationJa: "いずみはふたたびわきいづる",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Upon a Flowery Field of Grass",
@@ -2543,7 +2543,7 @@ export default [
     zhCN: "在开满鲜花的草地上",
     zhTW: "在開滿鮮花的草地上",
     pronunciationJa: "はなさきほこるしばふにて",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Another Horizon of Adventure",
@@ -2551,7 +2551,7 @@ export default [
     zhCN: "冒险就要朝着远方",
     zhTW: "冒險就要朝著遠方",
     pronunciationJa: "ぼうけんはとおいちをめざす",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Steambird Interview",
@@ -2559,7 +2559,7 @@ export default [
     zhCN: "「蒸汽鸟报」的面试",
     zhTW: "「蒸汽鳥報」的面試",
     pronunciationJa: "スチームバードしんぶんのめんせつ",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
     notes: "フォンテーヌの評判任務の開放クエスト",
   },
   {
@@ -2568,7 +2568,7 @@ export default [
     zhCN: "半自动锤锻",
     zhTW: "半自動錘鍛",
     pronunciationJa: "はんオートたんぞう",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Strange Stone Chronicle",
@@ -2576,7 +2576,7 @@ export default [
     zhCN: "奇石历险记",
     zhTW: "奇石歷險記",
     pronunciationJa: "きせきぼうけんき", // TODO Need Check
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Were It So Easy",
@@ -2584,7 +2584,7 @@ export default [
     zhCN: "好事多磨",
     zhTW: "好事多磨",
     pronunciationJa: "こうじまおおし",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Truly Mouthwatering!",
@@ -2592,7 +2592,7 @@ export default [
     zhCN: "真是让人垂涎欲滴！",
     zhTW: "真是讓人垂涎欲滴！",
     pronunciationJa: "ぜんぜんよだれがとまらない",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Still Mouthwatering!",
@@ -2600,14 +2600,14 @@ export default [
     zhCN: "依旧让人垂涎欲滴！",
     zhTW: "依舊讓人垂涎欲滴！",
     pronunciationJa: "まだまだよだれがとまらない",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "The Wild Fairy of Erinnyes",
     ja: "エリニュスのはぐれ精霊",
     zhCN: "伊黎耶的野精灵",
     zhTW: "伊黎耶的野精靈",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "In the Wake of Narcissus",
@@ -2615,70 +2615,70 @@ export default [
     zhCN: "水仙的追迹",
     zhTW: "水仙的追跡",
     pronunciationJa: "すいせんのこんせきをおって",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Search in the Algae Sea",
     ja: "藻海が残したもの",
     zhCN: "藻海的寻踪",
     zhTW: "藻海的尋蹤",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Savior's Wake",
     ja: "救世主のお守り",
     zhCN: "救世者的守灵",
     zhTW: "救世者的守靈",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Waking from the Great Dream",
     ja: "大夢からの目覚め",
     zhCN: "大梦的醒转",
     zhTW: "大夢的醒轉",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Rowboat's Wake",
     ja: "船尾が描く波",
     zhCN: "溪舟的尾波",
     zhTW: "溪舟的尾波",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Questioning Melusine and Answering Machine",
     ja: "問題メリュジーヌと解決ロボ",
     zhCN: "问题美露莘与答案机器人",
     zhTW: "問題美露莘與答案機器人",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "An Expected Plan",
     ja: "想定内の計画",
     zhCN: "一份预期内的计划",
     zhTW: "一份預期內的計劃",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "An Expected Lie",
     ja: "想定内の嘘",
     zhCN: "一场预期内的谎言",
     zhTW: "一場預期內的謊言",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Free Verse",
     ja: "格律のない自由詩",
     zhCN: "无格律自由诗",
     zhTW: "無格律自由詩",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Wish-Fulfilling Treasure Hunt",
     ja: "念願の宝探しの旅",
     zhCN: "得偿所愿的寻宝之旅",
     zhTW: "得償所願的尋寶之旅",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Impromptu Poem of the Crimson Dawn",
@@ -2686,14 +2686,14 @@ export default [
     zhCN: "曙红即兴诗",
     zhTW: "曙紅即興詩",
     pronunciationJa: "あかつきのそっきょうし",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "Happy Birthday",
     ja: "誕生日おめでとう",
     zhCN: "生日快乐",
     zhTW: "生日快樂",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
   {
     en: "A Lady's Invitation",
@@ -2701,7 +2701,7 @@ export default [
     zhCN: "淑女之邀",
     zhTW: "淑女的邀",
     notes: "パーティにサンドローネが加入している状態で受付可能な世界任務",
-    tags: [ "fontaine", "quest-world" ],
+    tags: ["fontaine", "quest-world"],
   },
 
   // World Quests - Natlan
@@ -2710,126 +2710,126 @@ export default [
     ja: "約束と忘却の間に",
     zhCN: "在应许与遗忘之间",
     zhTW: "在應許與遺忘之間",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "In the Footsteps of the Chosen of Dragons",
     ja: "龍に選ばれし者の旅路",
     zhCN: "龙选者的旅迹",
     zhTW: "龍選者的旅跡",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Shadows of the Mountains",
     ja: "山々の影",
     zhCN: "群山的影子",
     zhTW: "群山的影子",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Tale of Dreams Plucked From Fire",
     ja: "炎から夢を取り出す話",
     zhCN: "火中取梦的故事",
     zhTW: "火中取夢的故事",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "The Call of Mystical Martial Arts",
     ja: "伝説の武術のいざない",
     zhCN: "神秘武学的召唤",
     zhTW: "神秘武學的召喚",
-    tags: [ "mondstadt", "liyue", "quest-world" ],
+    tags: ["mondstadt", "liyue", "quest-world"],
   },
   {
     en: "The Case of the Crafting Bench",
     ja: "合成台の謎",
     zhCN: "合成台疑案",
     zhTW: "合成臺疑案",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "The Road Ahead",
     ja: "先へ続く道",
     zhCN: "将行之路",
     zhTW: "將行之路",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "To Wish Upon a Star",
     ja: "星に願いを",
     zhCN: "向星星许愿",
     zhTW: "向星星許願",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Stride on Rainbows, Split the Waves",
     ja: "虹に乗って波を切り裂く！",
     zhCN: "踏虹破浪！",
     zhTW: "踏虹破浪！",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "To the Night, What is the Night's",
     ja: "夜に帰す夜",
     zhCN: "将夜晚放还于夜晚",
     zhTW: "將夜晚放還於夜晚",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Ripe For Trouble",
     ja: "熟れない実",
     zhCN: "熟是生非",
     zhTW: "熟是生非",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Toward Red-Hot Adventure!",
     ja: "燃える冒険へ！",
     zhCN: "朝着炽热的冒险！",
     zhTW: "朝著熾熱的冒險！",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "From One Case to Another",
     ja: "事件は次々に",
     zhCN: "从一案到另一案",
     zhTW: "從一案到另一案",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Beat the Clock: 24 Hours",
     ja: "タイムリミットは二十四時間",
     zhCN: "时限二十四小时",
     zhTW: "時限二十四小時",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Dancin' in the Moonlight",
     ja: "月光に舞え",
     zhCN: "月光中共舞",
     zhTW: "月光中共舞",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Lost Traveler in the Ashen Realm",
     ja: "流灰の国の迷える旅人",
     zhCN: "流灰之国的迷旅人",
     zhTW: "流灰之國的迷旅人",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Sauro-Vet's Dilemma",
     ja: "竜医の悩み",
     zhCN: "龙医生的困境",
     zhTW: "龍醫生的困境",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "A Saurian Lover's Ordinary Days",
     ja: "とある竜マニアの平凡な暮らし",
     zhCN: "爱龙人的平凡生活",
     zhTW: "愛龍人的平凡生活",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "A Saurian Returns to the Nest",
@@ -2837,7 +2837,7 @@ export default [
     zhCN: "龙的归巢",
     zhTW: "龍的歸巢",
     pronunciationJa: "りゅうのきそう",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Charge Forward! Go, Go, Go!",
@@ -2845,7 +2845,7 @@ export default [
     zhCN: "向前冲！冲！冲！",
     zhTW: "向前衝！衝！衝！",
     pronunciationJa: "すすめ・すすめ・すすめ",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Molting Season",
@@ -2853,7 +2853,7 @@ export default [
     zhCN: "换羽时节",
     zhTW: "換羽時節",
     pronunciationJa: "かんうき",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Every Aspect of a Warrior",
@@ -2861,7 +2861,7 @@ export default [
     zhCN: "勇士的每一面",
     zhTW: "勇士的每一面",
     pronunciationJa: "ゆうしのすがた",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "A Hero's Approval!",
@@ -2869,7 +2869,7 @@ export default [
     zhCN: "来自英雄的认证！",
     zhTW: "來自英雄的認證！",
     pronunciationJa: "えいゆうたちのおすみつき",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Path to the Flaming Peaks",
@@ -2877,7 +2877,7 @@ export default [
     zhCN: "朝向炎崖之路",
     zhTW: "朝向炎崖之路",
     pronunciationJa: "ほのおのがけにいたるみち",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Investigator of Ancient Ruins",
@@ -2885,7 +2885,7 @@ export default [
     zhCN: "觐山之路",
     zhTW: "覲山之路",
     pronunciationJa: "はいざんのみち",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Nahuatzin's Leap",
@@ -2893,7 +2893,7 @@ export default [
     zhCN: "纳华钦之跃",
     zhTW: "納華欽之躍",
     pronunciationJa: "ナワツィンのちょうやく",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "A Finale Emberforged",
@@ -2901,7 +2901,7 @@ export default [
     zhCN: "溯火而归的终局",
     zhTW: "溯火而歸的終局",
     pronunciationJa: "ほのおをたどり、しゅうきょくへとかえる",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "The Frozen, Rekindling Land",
@@ -2909,7 +2909,7 @@ export default [
     zhCN: "冷薪与重燃之地",
     zhTW: "冷薪與重燃之地",
     pronunciationJa: "れいかいとさいねんのち",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "An Omen of Annihilation and the Final Entreaty",
@@ -2917,7 +2917,7 @@ export default [
     zhCN: "毁灭预兆与最后的通牒",
     zhTW: "毀滅預兆與最後的通牒",
     pronunciationJa: "はめつのよちょうとさいごのつうちょう",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Sing, Ho, For the Greatness of Fat!",
@@ -2925,7 +2925,7 @@ export default [
     zhCN: "哦！伟大的脂肪！",
     zhTW: "哦！偉大的脂肪！",
     pronunciationJa: "おお・いだいなるしぼうよ",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Is \"Intensity\" Really the Key?",
@@ -2933,7 +2933,7 @@ export default [
     zhCN: "「烈度」，有用吗",
     zhTW: "「烈度」，有用嗎",
     pronunciationJa: "れつりきはやくにたつ",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "The Lone Isle Named Night",
@@ -2941,7 +2941,7 @@ export default [
     zhCN: "名为夜的孤岛",
     zhTW: "名為夜的孤島",
     pronunciationJa: "よるというなのことう",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Someday, We All Must Walk Alone",
@@ -2949,7 +2949,7 @@ export default [
     zhCN: "终有独行之日",
     zhTW: "終有獨行之日",
     pronunciationJa: "ひとりだちのひ",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "All Good Reunions Follow a Search",
@@ -2957,7 +2957,7 @@ export default [
     zhCN: "欢聚总在寻觅后",
     zhTW: "歡聚總在尋覓後",
     pronunciationJa: "まちのぞんださいかい",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Encounters Always Happen on a Holiday",
@@ -2965,7 +2965,7 @@ export default [
     zhCN: "邂逅总在悠闲时",
     zhTW: "邂逅總在悠閒時",
     pronunciationJa: "であいはよかとともに",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Shine On, Pipilpan Idol!",
@@ -2973,7 +2973,7 @@ export default [
     zhCN: "闪耀! 皮皮潘偶像大赛!",
     zhTW: "閃耀! 皮皮潘偶像大賽!",
     pronunciationJa: "かがやけ! ピピルパン・アイドルコンテスト!",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Traces of Chroma",
@@ -2981,7 +2981,7 @@ export default [
     zhCN: "流彩的踪迹",
     zhTW: "流彩的蹤跡",
     pronunciationJa: "りゅうさいのきせき",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Strange Encounter of the Tete Isle Kind",
@@ -2989,7 +2989,7 @@ export default [
     zhCN: "提提奇遇",
     zhTW: "提提奇遇",
     pronunciationJa: "ティティとうでのであい",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "Dreamy Paititi",
@@ -2997,7 +2997,7 @@ export default [
     zhCN: "美梦帕伊提提",
     zhTW: "美夢帕伊提提",
     pronunciationJa: "ゆめのパイティティ",
-    tags: [ "natlan", "quest-world" ],
+    tags: ["natlan", "quest-world"],
   },
   {
     en: "The Last Survivor of Tenochtzitoc",
@@ -3006,7 +3006,7 @@ export default [
     zhTW: "最後的特諾奇茲托克人",
     pronunciationJa: "さいごのテノチズトクじん",
     notes: "世界任務のタイトル、およびナタの地方伝説の1人の人物。演者はパパール",
-    tags: [ "natlan", "quest-world", "enemy", "enemy-legend", "character-sub" ],
+    tags: ["natlan", "quest-world", "enemy", "enemy-legend", "character-sub"],
   },
   {
     en: "Convert Investigation, Dirty Money Misdeeds",
@@ -3014,7 +3014,7 @@ export default [
     zhCN: "隠行谛勘, 秽金之罪",
     zhTW: "隠行諦勘, 穢金之罪",
     pronunciationJa: "ハラハラせんにゅうそうさ",
-    tags: [ "natlan", "quest-world", "event" ],
+    tags: ["natlan", "quest-world", "event"],
   },
 
   // World Quests - Nod-Krai
@@ -3024,7 +3024,7 @@ export default [
     zhCN: "月谕的半歩舞",
     zhTW: "月諭的半步舞",
     pronunciationJa: "げつゆのポルカ",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "East of the Moon, West of the Sun",
@@ -3032,7 +3032,7 @@ export default [
     zhCN: "月之東, 日之西",
     zhTW: "月之東, 日之西",
     pronunciationJa: "つきのひがし、たいようのにし",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "To the Lighthouse",
@@ -3040,7 +3040,7 @@ export default [
     zhCN: "到灯塔去",
     zhTW: "到燈塔去",
     pronunciationJa: "とうだいへ",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Problem-Sorting Robot",
@@ -3048,7 +3048,7 @@ export default [
     zhCN: "问题分拣机器人",
     zhTW: "問題分類機器人",
     pronunciationJa: "もんだいぶんべつロボット",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Food Matters",
@@ -3056,7 +3056,7 @@ export default [
     zhCN: "餐食大事",
     zhTW: "餐食大事",
     pronunciationJa: "しょくじはだいじ",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Stress of Changing Careers",
@@ -3064,7 +3064,7 @@ export default [
     zhCN: "转行总是令人焦虑",
     zhTW: "轉行總是令人焦慮",
     pronunciationJa: "てんしょくはいつもふあんになる",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Bell of Mouring Echoes",
@@ -3072,7 +3072,7 @@ export default [
     zhCN: "哀铃的余响",
     zhTW: "哀鈴的餘響",
     pronunciationJa: "かなしきすずのね",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Lost Child's Tale",
@@ -3080,7 +3080,7 @@ export default [
     zhCN: "迷路孩童的诉说",
     zhTW: "迷路孩童的訴說",
     pronunciationJa: "まいごのこどものかたり",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Chef's Tale",
@@ -3088,7 +3088,7 @@ export default [
     zhCN: "厨子的诉说",
     zhTW: "廚師的訴說",
     pronunciationJa: "りょうりにんのかたり",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Lightkeepers' Oath",
@@ -3096,7 +3096,7 @@ export default [
     zhCN: "执灯人誓言",
     zhTW: "執燈人誓言",
     pronunciationJa: "ライトキーパーのちかい",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Her Past",
@@ -3105,7 +3105,7 @@ export default [
     zhTW: "她的過去",
     pronunciationJa: "かのじょのかこ",
     notes: "伴月紀聞・1で発生するクエスト",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Artist By the Moon's Side (I)",
@@ -3114,7 +3114,7 @@ export default [
     zhTW: "伴月的小畫家·其一",
     pronunciationJa: "つきのそばのちいさながか・いち",
     notes: "伴月紀聞・1で発生するクエスト",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Moonlight Sonata",
@@ -3123,7 +3123,7 @@ export default [
     zhTW: "月光奏鳴曲",
     pronunciationJa: "げっこうのソナタ",
     notes: "伴月紀聞・1で発生するクエスト",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Homecoming's Faint Glow",
@@ -3132,7 +3132,7 @@ export default [
     zhTW: "歸家的微光",
     pronunciationJa: "かいきするかすかなひかり",
     notes: "伴月紀聞・1で発生するクエスト",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "May the Moonlight Connect Us",
@@ -3141,25 +3141,25 @@ export default [
     zhTW: "月光聯絡你我",
     pronunciationJa: "げっこうがわれらをむすばん",
     notes: "伴月紀聞・1で発生するクエスト、又は霜月の子の間で用いられる挨拶",
-    tags: [ "nodkrai", "quest-world", "dialogue" ],
+    tags: ["nodkrai", "quest-world", "dialogue"],
   },
-   {   
+  {
     en: "The Artist By the Moon's Side (II)",
     ja: "月のそばの小さな画家・２",
     zhCN: "伴月的小画家·其二",
     zhTW: "伴月的小畫家·其二",
     pronunciationJa: "つきのそばのちいさながか・に",
     notes: "伴月紀聞・2で発生するクエスト",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
-  {   
+  {
     en: "A Toast Beneath the Moon",
     ja: "月下の一献",
     zhCN: "月下小酌",
     zhTW: "月下小酌",
     pronunciationJa: "げっかのいっこん",
     notes: "伴月紀聞・2で発生するクエスト",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Empty Courtyard",
@@ -3168,7 +3168,7 @@ export default [
     zhTW: "無人的庭園",
     pronunciationJa: "だれもいないにわ",
     notes: "空月の歌 第六章クリアで発生するクエスト",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "A Gift From the Sea Spirits",
@@ -3176,7 +3176,7 @@ export default [
     zhCN: "海精灵们的礼物",
     zhTW: "海精靈們的禮物",
     pronunciationJa: "うみのせいれいたちのおくりもの",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Prelude to the Night Vigil",
@@ -3184,7 +3184,7 @@ export default [
     zhCN: "夜巡的先声",
     zhTW: "夜巡的先聲",
     pronunciationJa: "よまわりのプレリュード",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Witch's Lodge",
@@ -3192,7 +3192,7 @@ export default [
     zhCN: "魔女的小屋",
     zhTW: "魔女的小屋",
     pronunciationJa: "まじょのこや",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Moonlit Watcher",
@@ -3200,7 +3200,7 @@ export default [
     zhCN: "月下的守望者",
     zhTW: "月下的守望者",
     pronunciationJa: "げっかのまもりびと",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "On This Intoxicating Night",
@@ -3208,7 +3208,7 @@ export default [
     zhCN: "在他们都喝醉的夜里",
     zhTW: "在他们都喝醉的夜里",
     pronunciationJa: "みんながよったよるに",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Intel Exchange",
@@ -3217,7 +3217,7 @@ export default [
     zhTW: "情報交易",
     pronunciationJa: "じょうほうとりひき",
     notes: "パーティにヤフォダかネフェルが加入している状態で受付可能な世界任務",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Haunted Pirate Shipwreck",
@@ -3226,7 +3226,7 @@ export default [
     zhTW: "鬧鬼的海盜船殘骸",
     pronunciationJa: "かいぞくせんのゆうれいさわぎ",
     notes: "パーティにヤフォダかネフェルが加入している状態で受付可能な世界任務",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Chance Commission",
@@ -3235,7 +3235,7 @@ export default [
     zhTW: "偶現之委託",
     pronunciationJa: "ぐうぜんのいらい",
     notes: "パーティにヤフォダかネフェルが加入している状態で受付可能な世界任務",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Disturbance Caused by Theft",
@@ -3244,7 +3244,7 @@ export default [
     zhTW: "貨物失竊引發的騷亂",
     pronunciationJa: "かもつとうなんじけん",
     notes: "パーティにヤフォダかネフェルが加入している状態で受付可能な世界任務",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Suspicious Hermit",
@@ -3253,7 +3253,7 @@ export default [
     zhTW: "形跡反常的隱士",
     pronunciationJa: "ようすのおかしいいんじゃ",
     notes: "パーティにヤフォダかネフェルが加入している状態で受付可能な世界任務",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Minor Commission",
@@ -3262,7 +3262,7 @@ export default [
     zhTW: "小委託",
     pronunciationJa: "ちいさないらい",
     notes: "パーティにヤフォダかネフェルが加入している状態で受付可能な世界任務",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Vanishing Bounty Target",
@@ -3270,7 +3270,7 @@ export default [
     zhCN: "销声匿迹的悬赏对象",
     zhTW: "銷聲匿跡的懸賞對象",
     notes: "パーティにヤフォダかネフェルが加入している状態で受付可能な世界任務",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Dust Settles",
@@ -3278,7 +3278,7 @@ export default [
     zhCN: "尘埃落定",
     zhTW: "塵埃落定",
     notes: "パーティにヤフォダかネフェルが加入している状態で受付可能な世界任務",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "They Who Abandoned the Past",
@@ -3286,42 +3286,42 @@ export default [
     zhCN: "曾抛弃过去的人",
     zhTW: "曾拋棄過去的人",
     notes: "パーティにヤフォダが加入している状態で受付可能な世界任務",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "Beyond Silver and Fine Gold",
     ja: "金銀に勝るもの",
     zhCN: "胜过白银与精金",
     zhTW: "勝過白銀與精金",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Joyous Floating Island",
     ja: "賑わいの浮き島",
     zhCN: "欢腾浮岛",
     zhTW: "歡騰浮島",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Silent Theater",
     ja: "音のない劇場",
     zhCN: "无声剧场",
     zhTW: "無聲劇場",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Lost Palace",
     ja: "失われた宮殿",
     zhCN: "遗失宮殿",
     zhTW: "遺失宮殿",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
   {
     en: "The Forgotten Lighthouse",
     ja: "憂いなき灯台",
     zhCN: "忘忧灯塔",
     zhTW: "忘憂燈塔",
-    tags: [ "nodkrai", "quest-world" ],
+    tags: ["nodkrai", "quest-world"],
   },
 
   // Snezhnaya
@@ -3331,7 +3331,7 @@ export default [
     zhCN: "卑劣者的穷街陋巷",
     zhTW: "卑劣者的窮街陋巷",
     pronunciationJa: "ひれつもののろじうら",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Her Palace Collapses Into the Blizzard",
@@ -3339,7 +3339,7 @@ export default [
     zhCN: "她的宫殿正坍塌向风雪",
     zhTW: "她的宮殿正坍塌向風雪",
     pronunciationJa: "ふぶきにくずれゆくかのじょのきゅうでん",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Hesperides of Love and Hate",
@@ -3347,7 +3347,7 @@ export default [
     zhCN: "爱憎的赫斯珀利德斯",
     zhTW: "愛憎的赫斯珀利德斯",
     pronunciationJa: "あいぞうのヘスペリデス",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "For an Ice Mirror Fragment",
@@ -3355,7 +3355,7 @@ export default [
     zhCN: "为寻一块冰镜的碎片",
     zhTW: "為尋一塊冰鏡的碎片",
     pronunciationJa: "ひょうきょうのかけらをもとめて",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "In the Dwelling of Life",
@@ -3363,7 +3363,7 @@ export default [
     zhCN: "在生命的寓所",
     zhTW: "在生命的寓所",
     pronunciationJa: "いのちのあるばしょで",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "On One Side a Palace, On the Other a Tomb",
@@ -3371,7 +3371,7 @@ export default [
     zhCN: "一边是宫殿一边是陵阙",
     zhTW: "一邊是宮殿一邊是陵闕",
     pronunciationJa: "きゅうでんとりょうぼ",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "A Great Heart Fettered by Slender Chains",
@@ -3379,7 +3379,7 @@ export default [
     zhCN: "伟大的心锁于纤细之链",
     zhTW: "偉大的心鎖於纖細之鏈",
     pronunciationJa: "くさりにしばられたいだいなるこころ",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Like a Labyrinth Imprisons Her Servants",
@@ -3387,7 +3387,7 @@ export default [
     zhCN: "如迷宫囚禁她的奴仆",
     zhTW: "如迷宮囚禁她的奴僕",
     pronunciationJa: "どれいをとらえるめいきゅうのように",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "The Soft Song She Sang",
@@ -3395,7 +3395,7 @@ export default [
     zhCN: "为她所颂轻柔之歌",
     zhTW: "為她所頌輕柔之歌",
     pronunciationJa: "かのじょにささげるやわらかなうた",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Forested Snowfield",
@@ -3403,7 +3403,7 @@ export default [
     zhCN: "林场雪原",
     zhTW: "林場雪原",
     pronunciationJa: "えいりんじょうのせつげん",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "A Sprout Without a Gardener",
@@ -3411,7 +3411,7 @@ export default [
     zhCN: "无园丁的幼苗",
     zhTW: "無園丁的幼苗",
     pronunciationJa: "にわしなきなえぎ",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Ever Beneath the Waves",
@@ -3419,7 +3419,7 @@ export default [
     zhCN: "时常于水波之下",
     zhTW: "時常於水波之下",
     pronunciationJa: "みずのなかに",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "The Sunken Ship Sailed Past, Ringing No Bells",
@@ -3427,7 +3427,7 @@ export default [
     zhCN: "沉船驶过，没有敲钟",
     zhTW: "沉船駛過，沒有敲鐘",
     pronunciationJa: "かねもならさずしずみゆくふね",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "In the Tranquility of Cycles",
@@ -3435,7 +3435,7 @@ export default [
     zhCN: "在回环的宁静中",
     zhTW: "在迴環的寧靜中",
     pronunciationJa: "めぐるせいじゃくのなかで",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Remnants of the Shadow Realm",
@@ -3443,7 +3443,7 @@ export default [
     zhCN: "影域的遗留",
     zhTW: "影域的遺留",
     pronunciationJa: "あんいきのいぶつ",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Swords and Secrets",
@@ -3452,7 +3452,7 @@ export default [
     zhTW: "風仙亦是仙, 古劍通幽玄!",
     pronunciationJa: "かぜのせいとこけんのひみつ",
     notes: "ヴェスナの世界任務",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Upstream Variations",
@@ -3461,7 +3461,7 @@ export default [
     zhTW: "溯流的變奏曲",
     pronunciationJa: "ついそうのへんそうきょく",
     notes: "ヴォジャニーツァの世界任務",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Just Like a Snowball",
@@ -3469,7 +3469,7 @@ export default [
     zhCN: "像一个雪球一样",
     zhTW: "像一個雪球一樣",
     pronunciationJa: "ゆきだまのように",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "The Crystal City in the Gorge's Depths",
@@ -3477,7 +3477,7 @@ export default [
     zhCN: "长峡深处的晶石城",
     zhTW: "長峽深處的晶石城",
     pronunciationJa: "ふかきけいこくのしょうせきとし",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Palace Maid's Discipline",
@@ -3485,35 +3485,35 @@ export default [
     zhCN: "宫廷女仆的自我修养",
     zhTW: "宮廷女僕的自我修養",
     pronunciationJa: "きゅうていメイドのこころえ",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "First, Let the Earth Open Its Maw",
     ja: "大地に裂け目を",
     zhCN: "先使大地张开裂口",
     zhTW: "先使大地張開裂口",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "Ancient Streets Where Sorrows Linger",
     ja: "悲嘆にくれる旧き街",
     zhCN: "遗留悲响的旧街",
     zhTW: "遺留悲響的舊街",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "A Mirror That Reflects the Foe",
     ja: "仇敵を映す鏡影",
     zhCN: "映向仇雠的镜影",
     zhTW: "映向仇讎的鏡影",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
   {
     en: "The Kind Soul Who Brings Bread",
     ja: "パンをくれる親切な人",
     zhCN: "送面包的好心人",
     zhTW: "送麵包的好心人",
-    tags: [ "snezhnaya", "quest-world" ],
+    tags: ["snezhnaya", "quest-world"],
   },
 
   //
@@ -3525,7 +3525,7 @@ export default [
     zhCN: "帕拉德的困境",
     zhTW: "帕拉德的困境",
     pronunciationJa: "パラドのくきょう",
-    tags: [ "mondstadt", "quest-random" ],
+    tags: ["mondstadt", "quest-random"],
   },
   {
     en: "Explorer Jack's Dilemma",
@@ -3533,7 +3533,7 @@ export default [
     zhCN: "探险家杰克的困境",
     zhTW: "探險家傑克的困境",
     pronunciationJa: "ぼうけんしゃジャックのくきょう",
-    tags: [ "mondstadt", "quest-random" ],
+    tags: ["mondstadt", "quest-random"],
   },
   {
     en: "Lynn's Troubles",
@@ -3541,7 +3541,7 @@ export default [
     zhCN: "琳的苦恼",
     zhTW: "琳的苦惱",
     pronunciationJa: "リンのなやみ",
-    tags: [ "mondstadt", "quest-random" ],
+    tags: ["mondstadt", "quest-random"],
   },
   {
     en: "Lianne's Troubles",
@@ -3549,7 +3549,7 @@ export default [
     zhCN: "莉安的苦恼",
     zhTW: "莉安的苦惱",
     pronunciationJa: "リリアンのなやみ",
-    tags: [ "mondstadt", "quest-random" ],
+    tags: ["mondstadt", "quest-random"],
   },
   {
     en: "Dr. Livingstone's Transport Request",
@@ -3557,7 +3557,7 @@ export default [
     zhCN: "利文斯通博士的货运请求",
     zhTW: "利文斯通博士的貨運請求",
     pronunciationJa: "リヴィングストンはかせのうんぱんいらい",
-    tags: [ "mondstadt", "quest-random" ],
+    tags: ["mondstadt", "quest-random"],
   },
   {
     en: "The Way of Survival",
@@ -3565,14 +3565,14 @@ export default [
     zhCN: "生存的方式",
     zhTW: "生存的方式",
     pronunciationJa: "せいぞんのみち",
-    tags: [ "inazuma", "quest-random" ],
+    tags: ["inazuma", "quest-random"],
   },
   {
     en: "Click!",
     ja: "カシャッ!",
     zhCN: "咔嚓！",
     zhTW: "咔嚓！",
-    tags: [ "inazuma", "sumeru", "quest-random" ],
+    tags: ["inazuma", "sumeru", "quest-random"],
   },
 
   //
@@ -3584,7 +3584,7 @@ export default [
     zhCN: "传说任务",
     zhTW: "傳說任務",
     pronunciationJa: "でんせつにんむ",
-    tags: [ "quest-story" ],
+    tags: ["quest-story"],
   },
   {
     en: "Lepus Chapter",
@@ -3593,7 +3593,7 @@ export default [
     zhTW: "小兔之章",
     pronunciationJa: "こうさぎのしょう",
     notes: "アンバーの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Pavo Ocellus Chapter",
@@ -3602,7 +3602,7 @@ export default [
     zhTW: "孔雀羽之章",
     pronunciationJa: "くじゃくばねのしょう",
     notes: "ガイアの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Tempus Fugit Chapter",
@@ -3611,7 +3611,7 @@ export default [
     zhTW: "沙漏之章",
     pronunciationJa: "すなどけいのしょう",
     notes: "リサの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Lupus Minor Chapter",
@@ -3620,7 +3620,7 @@ export default [
     zhTW: "小狼之章",
     pronunciationJa: "おおかみのしょう",
     notes: "レザーの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Noctua Chapter",
@@ -3628,7 +3628,7 @@ export default [
     zhCN: "夜枭之章",
     zhTW: "夜梟之章",
     notes: "ディルックの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Trifolium Chapter",
@@ -3637,7 +3637,7 @@ export default [
     zhTW: "四葉草之章",
     pronunciationJa: "よつばのしょう",
     notes: "クレーの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Leo Minor Chapter",
@@ -3646,7 +3646,7 @@ export default [
     zhTW: "幼獅之章",
     pronunciationJa: "こじしのしょう",
     notes: "ジンの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Carmen Dei Chapter",
@@ -3655,7 +3655,7 @@ export default [
     zhTW: "歌仙之章",
     pronunciationJa: "かせんのしょう",
     notes: "ウェンティの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Astrolabos Chapter",
@@ -3664,7 +3664,7 @@ export default [
     zhTW: "映天之章",
     pronunciationJa: "えいてんのしょう",
     notes: "モナの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Aphros Delos Chapter",
@@ -3673,7 +3673,7 @@ export default [
     zhTW: "浪沫之章",
     pronunciationJa: "なみしぶきのしょう",
     notes: "エウルアの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Princeps Cretaceus Chapter",
@@ -3682,7 +3682,7 @@ export default [
     zhTW: "白堊之章",
     pronunciationJa: "はくあのしょう",
     notes: "アルベドの伝説任務。v1.2 期間限定イベント。",
-    tags: [ "event", "dragonspine", "quest-story" ],
+    tags: ["event", "dragonspine", "quest-story"],
   },
   {
     en: "Draco Rubedo Chapter",
@@ -3691,7 +3691,7 @@ export default [
     zhTW: "赤龍之章",
     pronunciationJa: "ドラコ・ルベドのしょう",
     notes: "ドゥリンの伝説任務",
-    tags: [ "mondstadt", "dragonspine", "quest-story" ],
+    tags: ["mondstadt", "dragonspine", "quest-story"],
   },
   {
     en: "Lupus Majoris Chapter",
@@ -3700,7 +3700,7 @@ export default [
     zhTW: "天狼之章",
     pronunciationJa: "てんろうのしょう",
     notes: "ファルカの伝説任務",
-    tags: [ "mondstadt", "nodkrai", "quest-story" ],
+    tags: ["mondstadt", "nodkrai", "quest-story"],
   },
   {
     en: "Lepus Miles Chapter",
@@ -3708,7 +3708,7 @@ export default [
     zhCN: "狡兔之章",
     zhTW: "狡兔之章",
     notes: "ローエンの伝説任務",
-    tags: [ "mondstadt", "quest-story" ],
+    tags: ["mondstadt", "quest-story"],
   },
   {
     en: "Trulla Chapter",
@@ -3717,7 +3717,7 @@ export default [
     zhTW: "長杓之章",
     pronunciationJa: "ながひしゃくのしょう",
     notes: "香菱の伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
     pinyins: [{ char: "杓", pron: "biāo" }],
     zhuyins: [{ char: "杓", pron: "ㄅㄧㄠ" }],
   },
@@ -3728,7 +3728,7 @@ export default [
     zhTW: "錦織之章",
     pronunciationJa: "にしきおりのしょう",
     notes: "行秋の伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
   },
   {
     en: "Monoceros Caeli Chapter",
@@ -3737,7 +3737,7 @@ export default [
     zhTW: "鯨天之章",
     pronunciationJa: "くうげいのしょう",
     notes: "タルタリヤの伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
   },
   {
     en: "Historia Antiqua Chapter",
@@ -3746,7 +3746,7 @@ export default [
     zhTW: "古聞之章",
     pronunciationJa: "こぶんのしょう",
     notes: "鍾離の伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
   },
   {
     en: "Sinae Unicornis Chapter",
@@ -3755,7 +3755,7 @@ export default [
     zhTW: "仙麟之章",
     pronunciationJa: "せんりんのしょう",
     notes: "甘雨の伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
   },
   {
     en: "Alatus Chapter",
@@ -3763,7 +3763,7 @@ export default [
     zhCN: "金翅鹏王之章",
     zhTW: "金翅鵬王之章",
     notes: "魈の伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
   },
   {
     en: "Papilio Charontis Chapter",
@@ -3771,7 +3771,7 @@ export default [
     zhCN: "引蝶之章",
     zhTW: "引蝶之章",
     notes: "胡桃の伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
   },
   {
     en: "Umbrabilis Orchis Chapter",
@@ -3779,7 +3779,7 @@ export default [
     zhCN: "幽客之章",
     zhTW: "幽客之章",
     notes: "夜蘭の伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
   },
   {
     en: "Lagenaria Chapter",
@@ -3788,7 +3788,7 @@ export default [
     zhTW: "懸壺之章",
     pronunciationJa: "けんこのしょう",
     notes: "白朮の伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
   },
   {
     en: "Carassius Auratus Chapter",
@@ -3797,7 +3797,7 @@ export default [
     zhTW: "琉金之章",
     pronunciationJa: "りゅうきんのしょう",
     notes: "宵宮の伝説任務",
-    tags: [ "inazuma", "quest-story" ],
+    tags: ["inazuma", "quest-story"],
   },
   {
     en: "Taurus Iracundus Chapter",
@@ -3805,7 +3805,7 @@ export default [
     zhCN: "天牛之章",
     zhTW: "天牛之章",
     notes: "荒瀧一斗の伝説任務",
-    tags: [ "inazuma", "quest-story" ],
+    tags: ["inazuma", "quest-story"],
   },
   {
     en: "Grus Nivis Chapter",
@@ -3813,7 +3813,7 @@ export default [
     zhCN: "雪鹤之章",
     zhTW: "雪鶴之章",
     notes: "神里綾華の伝説任務",
-    tags: [ "inazuma", "quest-story" ],
+    tags: ["inazuma", "quest-story"],
   },
   {
     en: "Imperatrix Umbrosa Chapter",
@@ -3822,7 +3822,7 @@ export default [
     zhCN: "天下人之章",
     zhTW: "天下人之章",
     notes: "雷電将軍の伝説任務",
-    tags: [ "inazuma", "quest-story" ],
+    tags: ["inazuma", "quest-story"],
   },
   {
     en: "Dracaena Somnolenta Chapter",
@@ -3830,7 +3830,7 @@ export default [
     zhCN: "眠龙之章",
     zhTW: "眠龍之章",
     notes: "珊瑚宮心海の伝説任務",
-    tags: [ "inazuma", "quest-story" ],
+    tags: ["inazuma", "quest-story"],
   },
   {
     en: "Divina Vulpes Chapter",
@@ -3839,7 +3839,7 @@ export default [
     zhCN: "仙狐之章",
     zhTW: "仙狐之章",
     notes: "八重神子の伝説任務",
-    tags: [ "inazuma", "quest-story" ],
+    tags: ["inazuma", "quest-story"],
   },
   {
     en: "Cypressus Custos Chapter",
@@ -3847,7 +3847,7 @@ export default [
     zhCN: "神守柏之章",
     zhTW: "神守柏之章",
     notes: "神里綾人の伝説任務",
-    tags: [ "inazuma", "quest-story" ],
+    tags: ["inazuma", "quest-story"],
   },
   {
     en: "Acer Palmatum Chapter",
@@ -3856,7 +3856,7 @@ export default [
     zhCN: "枫红之章",
     zhTW: "楓紅之章",
     notes: "楓原万葉の伝説任務",
-    tags: [ "inazuma", "quest-story" ],
+    tags: ["inazuma", "quest-story"],
   },
   {
     en: "Tapirus Somniator Chapter",
@@ -3865,7 +3865,7 @@ export default [
     zhCN: "貘枕之章",
     zhTW: "貘枕之章",
     notes: "夢見月瑞希の伝説任務",
-    tags: [ "inazuma", "quest-story" ],
+    tags: ["inazuma", "quest-story"],
   },
   {
     en: "Vulpes Zerda Chapter",
@@ -3874,7 +3874,7 @@ export default [
     zhCN: "郭狐之章",
     zhTW: "郭狐之章",
     notes: "ティナリの伝説任務",
-    tags: [ "sumeru", "quest-story" ],
+    tags: ["sumeru", "quest-story"],
   },
   {
     en: "Lupus Aureus Chapter",
@@ -3883,7 +3883,7 @@ export default [
     zhTW: "金狼之章",
     pronunciationJa: "きんろうのしょう",
     notes: "セノの伝説任務",
-    tags: [ "sumeru", "quest-story" ],
+    tags: ["sumeru", "quest-story"],
   },
   {
     en: "Lotos Somno Chapter",
@@ -3892,7 +3892,7 @@ export default [
     zhTW: "睡蓮之章",
     pronunciationJa: "すいれんのしょう",
     notes: "ニィロウの伝説任務",
-    tags: [ "sumeru", "quest-story" ],
+    tags: ["sumeru", "quest-story"],
   },
   {
     en: "Vultur Volans Chapter",
@@ -3901,7 +3901,7 @@ export default [
     zhTW: "天隼之章",
     pronunciationJa: "はやぶさのしょう",
     notes: "アルハイゼンの伝説任務",
-    tags: [ "sumeru", "quest-story" ],
+    tags: ["sumeru", "quest-story"],
     pinyins: [{ char: "隼", pron: "sun3" }],
     zhuyins: [{ char: "隼", pron: "ㄙㄨㄣˇ" }],
   },
@@ -3912,7 +3912,7 @@ export default [
     zhTW: "蠍尾鬃獅之章",
     pronunciationJa: "マンティコアのしょう",
     notes: "ディシアの伝説任務",
-    tags: [ "sumeru", "quest-story" ],
+    tags: ["sumeru", "quest-story"],
   },
   {
     en: "Sapientia Oromasdis Chapter",
@@ -3921,7 +3921,7 @@ export default [
     zhTW: "智慧主之章",
     pronunciationJa: "ちえのあるじのしょう",
     notes: "ナヒーダの伝説任務",
-    tags: [ "sumeru", "quest-story" ],
+    tags: ["sumeru", "quest-story"],
   },
   {
     en: "Felis Fuscus Chapter",
@@ -3929,7 +3929,7 @@ export default [
     zhCN: "黑斑猫之章",
     zhTW: "黑斑貓之章",
     notes: "リネの伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Diluvies Chapter",
@@ -3938,7 +3938,7 @@ export default [
     zhTW: "潮湧之章",
     pronunciationJa: "ちょうせきのしょう",
     notes: "ヌヴィレットの伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Cerberus Chapter",
@@ -3947,7 +3947,7 @@ export default [
     zhTW: "守獄犬之章",
     pronunciationJa: "ごくもりけんのしょう",
     notes: "リオセスリの伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Animula Choragi Chapter",
@@ -3956,7 +3956,7 @@ export default [
     zhTW: "司頌之章",
     pronunciationJa: "しょうかしゃのしょう",
     notes: "フリーナの伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Rosa Multiflora Chapter",
@@ -3965,7 +3965,7 @@ export default [
     zhTW: "野薔薇之章",
     pronunciationJa: "のばらのしょう",
     notes: "ナヴィアの伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Grus Serena Chapter",
@@ -3974,7 +3974,7 @@ export default [
     zhTW: "閒鶴之章",
     pronunciationJa: "かんかくのしょう",
     notes: "閑雲の伝説任務",
-    tags: [ "liyue", "quest-story" ],
+    tags: ["liyue", "quest-story"],
   },
   {
     en: "Cisoria Chapter",
@@ -3983,7 +3983,7 @@ export default [
     zhTW: "絲切鋏之章",
     pronunciationJa: "いときりばさみのしょう",
     notes: "千織の伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Ignis Purgatorius Chapter",
@@ -3991,7 +3991,7 @@ export default [
     zhCN: "净炼火之章",
     zhTW: "淨煉火之章",
     notes: "アルレッキーノの伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Rappiera Chapter",
@@ -3999,7 +3999,7 @@ export default [
     zhCN: "迅捷剑之章",
     zhTW: "迅捷劍之章",
     notes: "クロリンデの伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Nereides Chapter",
@@ -4007,7 +4007,7 @@ export default [
     zhCN: "海精之章",
     zhTW: "海精之章",
     notes: "シグウィンの伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Ponum de Ambra Chapter",
@@ -4015,7 +4015,7 @@ export default [
     zhCN: "香氛瓶之章",
     zhTW: "香氛瓶之章",
     notes: "エミリエの伝説任務",
-    tags: [ "sumeru", "quest-story" ],
+    tags: ["sumeru", "quest-story"],
   },
   {
     en: "Sol Invictus Chapter",
@@ -4024,7 +4024,7 @@ export default [
     zhTW: "不敗陽焔之章",
     pronunciationJa: "ふはいのにちりんのしょう",
     notes: "マーヴィカの伝説任務",
-    tags: [ "natlan", "quest-story" ],
+    tags: ["natlan", "quest-story"],
   },
   {
     en: "Dulciaria Structura Chapter",
@@ -4032,7 +4032,7 @@ export default [
     zhCN: "香糕塔之章",
     zhTW: "香糕塔之章",
     notes: "エスコフィエの伝説任務",
-    tags: [ "fontaine", "quest-story" ],
+    tags: ["fontaine", "quest-story"],
   },
   {
     en: "Crystallina Chapter",
@@ -4041,16 +4041,16 @@ export default [
     zhTW: "磷星之章",
     pronunciationJa: "クリスタリナのしょう",
     notes: "スカークの伝説任務",
-    tags: [ "quest-story" ],
+    tags: ["quest-story"],
   },
   {
     en: "Alcyon Chapter",
     ja: "予見鳥の章",
     zhCN: "启喻鸟之章",
     zhTW: "啟喻鳥之章",
-    pronunciationJa: "アルコノストのしょう",  // TODO: Need check
+    pronunciationJa: "アルコノストのしょう", // TODO: Need check
     notes: "リンネアの伝説任務",
-    tags: [ "quest-story" ],
+    tags: ["quest-story"],
   },
   //
   // Tribal Chronicles
@@ -4061,7 +4061,7 @@ export default [
     zhCN: "部族纪闻",
     zhTW: "部族紀聞",
     pronunciationJa: "ぶぞくけんぶん",
-    tags: [ "natlan", "quest-tribal" ],
+    tags: ["natlan", "quest-tribal"],
   },
 
   // Natlan
@@ -4071,7 +4071,7 @@ export default [
     zhCN: "流泉所归之处",
     zhTW: "流泉所歸之處",
     pronunciationJa: "りゅうせんのかえすばしょ",
-    tags: [ "natlan", "quest-tribal" ],
+    tags: ["natlan", "quest-tribal"],
   },
   {
     en: "Yupanqui's Turnfire",
@@ -4079,7 +4079,7 @@ export default [
     zhCN: "尤潘基的回火",
     zhTW: "尤潘基的回火",
     pronunciationJa: "ユパンキのかいえん",
-    tags: [ "natlan", "quest-tribal" ],
+    tags: ["natlan", "quest-tribal"],
   },
   {
     en: "A Prayer for Blessings, Told to Crested Peaks",
@@ -4087,7 +4087,7 @@ export default [
     zhCN: "祈祝福愿，倾告嵴锋",
     zhTW: "祈祝福願，傾告嵴鋒",
     pronunciationJa: "しゅくふくをいのりテペトルにつぐ",
-    tags: [ "natlan", "quest-tribal" ],
+    tags: ["natlan", "quest-tribal"],
   },
   {
     en: "Of Fading Flowers and Falling Feathers",
@@ -4095,7 +4095,7 @@ export default [
     zhCN: "花之归尘，羽之将坠",
     zhTW: "花之歸塵，羽之將墜",
     pronunciationJa: "ちりにきすはなおちるはね",
-    tags: [ "natlan", "quest-tribal" ],
+    tags: ["natlan", "quest-tribal"],
   },
   {
     en: "Memories Flowing With Color",
@@ -4103,7 +4103,7 @@ export default [
     zhCN: "流淌着色彩的回忆",
     zhTW: "流淌著色彩的回憶",
     pronunciationJa: "ながれゆくいろのきおく",
-    tags: [ "natlan", "quest-tribal" ],
+    tags: ["natlan", "quest-tribal"],
   },
   {
     en: "Mushroom Realm Mystery",
@@ -4111,7 +4111,7 @@ export default [
     zhCN: "蘑境菌奇",
     zhTW: "蘑境菌奇",
     pronunciationJa: "キノコきたん",
-    tags: [ "natlan", "quest-tribal" ],
+    tags: ["natlan", "quest-tribal"],
   },
 
   //
@@ -4123,7 +4123,7 @@ export default [
     zhCN: "月下纪闻",
     zhTW: "月下紀聞",
     pronunciationJa: "げっかけんぶん",
-    tags: [ "natlan", "quest-selenic" ],
+    tags: ["natlan", "quest-selenic"],
   },
   // Nod-Krai
   {
@@ -4132,7 +4132,7 @@ export default [
     zhCN: "居于门户之石",
     zhTW: "居於門戸之石",
     pronunciationJa: "とぐちにあるいし",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Gift of the Mirage",
@@ -4140,7 +4140,7 @@ export default [
     zhCN: "蜃楼之获",
     zhTW: "蜃樓之獲",
     pronunciationJa: "しんきろうのしゅうかく",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "The Mirrors, the Maze, and the Tsar",
@@ -4148,7 +4148,7 @@ export default [
     zhCN: "镜子、迷宫与国王",
     zhTW: "鏡子、迷宮與國王",
     pronunciationJa: "かがみとめいきゅうとこくおう",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "For a Green Island...",
@@ -4156,7 +4156,7 @@ export default [
     zhCN: "为一座绿色的岛屿…",
     zhTW: "為一座綠色的島嶼…",
     pronunciationJa: "みどりのしまのために",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Echoes of Unfinished Past",
@@ -4164,7 +4164,7 @@ export default [
     zhCN: "事犹未了",
     zhTW: "事猶未了",
     pronunciationJa: "これからはじまるものがたり",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "The Tale-Telling Heart",
@@ -4172,7 +4172,7 @@ export default [
     zhCN: "告密的心",
     zhTW: "告密的心",
     pronunciationJa: "みっこくのこころ",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Team Rigor, or Team Intuition?",
@@ -4180,7 +4180,7 @@ export default [
     zhCN: "是严谨派还是悟性派?",
     zhTW: "是嚴謹派還是悟性派?",
     pronunciationJa: "しんちょうは それともちょっかんは",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Whisper Beneath the Waves",
@@ -4188,7 +4188,7 @@ export default [
     zhCN: "浪底的低语",
     zhTW: "浪底的低語",
     pronunciationJa: "はていのささやき",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "The Power of Research",
@@ -4196,7 +4196,7 @@ export default [
     zhCN: "科研的动力",
     zhTW: "研究的動力",
     pronunciationJa: "けんきゅうのげんどうりょく",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Friends of Moleyvalley",
@@ -4204,7 +4204,7 @@ export default [
     zhCN: "莫雷谷的伙伴们",
     zhTW: "莫雷谷的夥伴們",
     pronunciationJa: "モレーたにのなかまたち",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "The Shoemaker's Children Go Barefoot",
@@ -4212,7 +4212,7 @@ export default [
     zhCN: "鞋匠的孩子总是光脚",
     zhTW: "鞋匠的孩子總是光脚",
     pronunciationJa: "くつしょくにんのこはいつもはだし",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Priorities First",
@@ -4220,7 +4220,7 @@ export default [
     zhCN: "要事优先",
     zhTW: "要事優先",
     pronunciationJa: "ゆうせんじこう",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Drifting Toward a Promised Sky",
@@ -4228,7 +4228,7 @@ export default [
     zhCN: "飞向天空的约定",
     zhTW: "飛向天空的約定",
     pronunciationJa: "そらへとぶやくそく",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Tower of Inversion",
@@ -4236,7 +4236,7 @@ export default [
     zhCN: "逆位之塔",
     zhTW: "逆位之塔",
     pronunciationJa: "ぎゃくいちのとう",
-    tags: [ "nodkrai", "quest-world", "quest-selenic" ],
+    tags: ["nodkrai", "quest-world", "quest-selenic"],
   },
   {
     en: "Echoes of a Forsaken Song",
@@ -4244,7 +4244,7 @@ export default [
     zhCN: "放逐者的荒歌",
     zhTW: "放逐者的荒歌",
     pronunciationJa: "ついほうしゃのさびしいうた",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Return to Sender",
@@ -4252,7 +4252,7 @@ export default [
     zhCN: "物归原主",
     zhTW: "物歸原主",
     pronunciationJa: "しゅのもとへ",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "When War Songs Rise",
@@ -4260,7 +4260,7 @@ export default [
     zhCN: "战歌吟唱时",
     zhTW: "戰歌吟唱時",
     pronunciationJa: "せんかをくちずさむとき",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Reverberation of Heroic Spirits",
@@ -4268,7 +4268,7 @@ export default [
     zhCN: "英灵的残响",
     zhTW: "英靈的殘響",
     pronunciationJa: "えいれいのざんきょう",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "Wind-Stirred Ripples",
@@ -4276,7 +4276,7 @@ export default [
     zhCN: "风起微澜",
     zhTW: "風起微瀾",
     pronunciationJa: "なみかぜ",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "The Last Night, the First Light",
@@ -4284,7 +4284,7 @@ export default [
     zhCN: "终至破晓",
     zhTW: "終至破曉",
     pronunciationJa: "よあけはいつかおとずれる",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "The Raven's Legacy",
@@ -4292,7 +4292,7 @@ export default [
     zhCN: "寒鸦的系谱",
     zhTW: "寒鴉的系譜",
     pronunciationJa: "かんがのけいふ",
-    tags: [ "nodkrai", "quest-selenic" ],
+    tags: ["nodkrai", "quest-selenic"],
   },
   {
     en: "To Turn Each Sin Against the Sinner",
@@ -4300,7 +4300,7 @@ export default [
     zhCN: "以罪行惩戒罪人",
     zhTW: "以罪行懲戒罪人",
     pronunciationJa: "つみをもってつみひとをばっす",
-    tags: [ "nodkrai", "quest-world", "quest-selenic" ],
+    tags: ["nodkrai", "quest-world", "quest-selenic"],
   },
   //
   // Meeting Point Chronicles
@@ -4313,7 +4313,7 @@ export default [
     zhCN: "雪原上的猎手",
     zhTW: "雪原上的獵手",
     pronunciationJa: "せつげんのかりゅうど",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "A Thread of Dawn-Light",
@@ -4321,7 +4321,7 @@ export default [
     zhCN: "曙光的一缕",
     zhTW: "曙光的一縷",
     pronunciationJa: "ひとすじのしょこう",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Daybreak After the Snow",
@@ -4329,7 +4329,7 @@ export default [
     zhCN: "雪后曙光",
     zhTW: "雪後曙光",
     pronunciationJa: "ゆきあがりのしょこう",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Like a Land Where the Tide's Song Whispers",
@@ -4337,7 +4337,7 @@ export default [
     zhCN: "如汐歌幽诉之地",
     zhTW: "如汐歌幽訴之地",
     pronunciationJa: "しおさいがひそやかにささやくち",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Awaiting the Dawn",
@@ -4345,7 +4345,7 @@ export default [
     zhCN: "待访曙光",
     zhTW: "待訪曙光",
     pronunciationJa: "ザーリャをたずねて",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "One Yet to Take a Bow",
@@ -4353,7 +4353,7 @@ export default [
     zhCN: "未谢幕者",
     zhTW: "未謝幕者",
     pronunciationJa: "まくをおろさぬもの",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Variations on Belyi and Chernyi",
@@ -4361,15 +4361,15 @@ export default [
     zhCN: "白与黑的变奏舞",
     zhTW: "白與黑的變奏舞",
     pronunciationJa: "しろとくろのヴァリエーション",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Atop the Floating Snow",
     ja: "浮雪の上",
     zhCN: "浮雪之上",
     zhTW: "浮雪之上",
-    pronunciationJa: "ふせつのうえ",  // TODO: Need check
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    pronunciationJa: "ふせつのうえ", // TODO: Need check
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Cycle Training",
@@ -4377,7 +4377,7 @@ export default [
     zhCN: "週期训演",
     zhTW: "週期訓演",
     pronunciationJa: "ていきえんしゅう",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Secret Tsarist Assignment",
@@ -4385,7 +4385,7 @@ export default [
     zhCN: "冰宫密令",
     zhTW: "冰宮密令",
     pronunciationJa: "こおりのきゅうでんのみつれい",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "A Letter From Zapolyarny Palace",
@@ -4393,7 +4393,7 @@ export default [
     zhCN: "至冬宫的来信",
     zhTW: "至冬宮的來信",
     pronunciationJa: "スネージナヤパレスからのてがみ",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Beneath Dust And Snow",
@@ -4401,7 +4401,7 @@ export default [
     zhCN: "覆干尘与雪",
     zhTW: "覆塵與雪",
     pronunciationJa: "ちりとゆきにおおわれて",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Citadel of the Ancient Fae",
@@ -4409,7 +4409,7 @@ export default [
     zhCN: "古老妖精之城",
     zhTW: "古老妖精之城",
     pronunciationJa: "ふるきフェイのまち",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "There's No One Right Answer",
@@ -4417,7 +4417,7 @@ export default [
     zhCN: "本无正解",
     zhTW: "本無正解",
     pronunciationJa: "もとよりせいかいはなし",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Let Not All Rivers Run Dry",
@@ -4425,7 +4425,7 @@ export default [
     zhCN: "不可使一切江河干涸",
     zhTW: "不可使一切江河乾涸",
     pronunciationJa: "すべてのかせんをからさぬために",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Penumbral Escape",
@@ -4433,7 +4433,7 @@ export default [
     zhCN: "自阴影中脱身",
     zhTW: "自陰影中脫身",
     pronunciationJa: "やみからのだっしゅつ",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Borrowing a Gold Coin From a Portrait",
@@ -4441,7 +4441,7 @@ export default [
     zhCN: "向肖像借一枚金币",
     zhTW: "向肖像借一枚金幣",
     pronunciationJa: "しょうぞうがにかりたきんか",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "A Lovely Oasis Holiday",
@@ -4449,7 +4449,7 @@ export default [
     zhCN: "绿洲旁的美丽假日",
     zhTW: "綠洲旁的美麗假日",
     pronunciationJa: "オアシスのほとりのうつくしききゅうじつ",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Companions on the Frost Road",
@@ -4457,7 +4457,7 @@ export default [
     zhCN: "酒瓶里乌云",
     zhTW: "酒瓶裡的烏雲",
     pronunciationJa: "さかびんにひろがるあんうん",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Beasts in a Gage",
@@ -4465,7 +4465,7 @@ export default [
     zhCN: "笼兽困斗",
     zhTW: "籠獸困鬥",
     pronunciationJa: "とらわれしけもののあがき",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "The Days of Old Were Days of Snow",
@@ -4473,7 +4473,7 @@ export default [
     zhCN: "往日亦是风雪之日",
     zhTW: "往日亦是風雪之日",
     pronunciationJa: "おうじつもまたふうせつのひび",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Through the Start-Piercing Valley",
@@ -4481,7 +4481,7 @@ export default [
     zhCN: "穿越星贯之谷",
     zhTW: "穿越星貫之谷",
     pronunciationJa: "ほしきのたにをこえて",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Where Scales and Calamitous Crystals Remain",
@@ -4489,7 +4489,7 @@ export default [
     zhCN: "遺鱗与灾厄之晶的空城",
     zhTW: "遺鱗與災厄之晶的空城",
     pronunciationJa: "うろことさいかのけっしょうがのこされたち",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Hatred, and the Throne of Those Who Hate",
@@ -4497,7 +4497,7 @@ export default [
     zhCN: "憎恨与憎恨者的宝座",
     zhTW: "憎恨與憎恨者的寶座",
     pronunciationJa: "ぞうおとぞうおしゃのぎょくざ",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "The Tsaritsa's New Portrait",
@@ -4505,7 +4505,7 @@ export default [
     zhCN: "女皇的新画像",
     zhTW: "女皇的新畫像",
     pronunciationJa: "じょこうのあたらしいしょうぞうが",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "Just the One Court Assembly",
@@ -4513,7 +4513,7 @@ export default [
     zhCN: "只是一次朝会",
     zhTW: "只是一次朝會",
     pronunciationJa: "たんなるかいぎ",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "A Gift for the Children",
@@ -4521,7 +4521,7 @@ export default [
     zhCN: "送给孩子们的礼物",
     zhTW: "送給孩子們的禮物",
     pronunciationJa: "こどもたちへのおくりもの",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
   {
     en: "A Winter's Night. Proper Ladies. Tea Party.",
@@ -4529,7 +4529,7 @@ export default [
     zhCN: "冬夜, 淑女, 茶会",
     zhTW: "冬夜、淑女、茶會",
     pronunciationJa: "ふゆのよる、しゅくじょたちのおちゃかい",
-    tags: [ "snezhnaya", "quest-meeting-point" ],
+    tags: ["snezhnaya", "quest-meeting-point"],
   },
 
   //
@@ -4541,7 +4541,7 @@ export default [
     zhCN: "每日委托",
     zhTW: "每日委託",
     pronunciationJa: "デイリーいらい",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Commission Quest",
@@ -4549,9 +4549,9 @@ export default [
     zhCN: "委托任务",
     zhTW: "委託任務",
     pronunciationJa: "いらいにんむ",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
     variants: {
-      ja: [ "デイリー" ],
+      ja: ["デイリー"],
     },
   },
   {
@@ -4560,7 +4560,7 @@ export default [
     zhCN: "攀高危险",
     zhTW: "攀高危險",
     pronunciationJa: "たかいところきけん",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "A Small Step for Hilichurls",
@@ -4568,7 +4568,7 @@ export default [
     zhCN: "丘丘人的一小步",
     zhTW: "丘丘人的一小步",
     pronunciationJa: "ヒルチャールのいっぽ",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Pudgy Pyrotechnicians",
@@ -4576,7 +4576,7 @@ export default [
     zhCN: "圆滚滚的易爆品",
     zhTW: "圓滾滾的易爆品",
     pronunciationJa: "まるいばくはつぶつ",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Icy Issues",
@@ -4584,7 +4584,7 @@ export default [
     zhCN: "冷冰冰的大麻烦",
     zhTW: "冷冰冰的大麻煩",
     pronunciationJa: "つめたきトラブル",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Big Pudgy Problem!",
@@ -4592,7 +4592,7 @@ export default [
     zhCN: "圆滚滚的大团骚乱！",
     zhTW: "圓滾滾的大團騷亂！",
     pronunciationJa: "まるいむれそうどう",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Rules of Safe Transportation / Safe Conduct",
@@ -4600,7 +4600,7 @@ export default [
     zhCN: "安全运输法则",
     zhTW: "安全運輸法則",
     pronunciationJa: "あんぜんなゆそうきそく",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Dangerous Haul",
@@ -4608,21 +4608,21 @@ export default [
     zhCN: "危险运输现象",
     zhTW: "危險運輸現象",
     pronunciationJa: "きけんなゆそうじょうきょう",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Impregnable Defense",
     ja: "金城湯池",
     zhCN: "固若金汤",
     zhTW: "固若金湯",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Ley Line Monolith",
     ja: "地脈鎮石",
     zhCN: "地脉镇石",
     zhTW: "地脈鎮石",
-    tags: [ "object" ],
+    tags: ["object"],
   },
   {
     en: "Straight to the Heart",
@@ -4630,7 +4630,7 @@ export default [
     zhCN: "长驱直入",
     zhTW: "長驅直入",
     pronunciationJa: "かけぬけろ",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Practice Makes Perfect",
@@ -4638,7 +4638,7 @@ export default [
     zhCN: "熟能生巧",
     zhTW: "熟能生巧",
     pronunciationJa: "ならうよりなれよ",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Capsizing Waves",
@@ -4646,7 +4646,7 @@ export default [
     zhCN: "波倾浪覆",
     zhTW: "波傾浪覆",
     pronunciationJa: "なみにおおわれ",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Emergency",
@@ -4654,7 +4654,7 @@ export default [
     zhCN: "临危受命",
     zhTW: "臨危受命",
     pronunciationJa: "きんきゅうじゅめい",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Spreading Evil",
@@ -4662,7 +4662,7 @@ export default [
     zhCN: "邪恶的扩张",
     zhTW: "邪惡的擴張",
     pronunciationJa: "かくちょうするじゃあく",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Wandering Evil",
@@ -4670,7 +4670,7 @@ export default [
     zhCN: "邪恶的游荡",
     zhTW: "邪惡的遊蕩",
     pronunciationJa: "さまよいしじゃあく",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "No Honor Among Thieves",
@@ -4678,7 +4678,7 @@ export default [
     zhCN: "盗亦无道",
     zhTW: "盜亦無道",
     pronunciationJa: "とうぞくとうばつ",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Full Speed Ahead",
@@ -4686,7 +4686,7 @@ export default [
     zhCN: "极速前进",
     zhTW: "極速前進",
     pronunciationJa: "ぜんそくぜんしん",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "\"For The Harbingers!\"",
@@ -4694,7 +4694,7 @@ export default [
     zhCN: "「为了执行官大人！」",
     zhTW: "「為了執行官大人！」",
     pronunciationJa: "しっこうかんさまのために!",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Why Hit Rocks?",
@@ -4702,7 +4702,7 @@ export default [
     zhCN: "何以击石",
     zhTW: "何以擊石",
     pronunciationJa: "いしをくだく",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "A Crackling Crisis",
@@ -4710,7 +4710,7 @@ export default [
     zhCN: "轰隆隆的大危机",
     zhTW: "轟隆隆的大危機",
     pronunciationJa: "とどろくだいきき",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "No Place for Banditry",
@@ -4718,7 +4718,7 @@ export default [
     zhCN: "穷寇猛追",
     zhTW: "窮寇猛追",
     pronunciationJa: "きゅうそをおいつめる",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Swift Slayer",
@@ -4726,7 +4726,7 @@ export default [
     zhCN: "走马斩群魔",
     zhTW: "走馬斬群魔",
     pronunciationJa: "しょあくたいさん",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
     notes: "実装直後からしばらくは、日本語版では「群魔を斬る」という名称だった",
   },
   {
@@ -4735,7 +4735,7 @@ export default [
     zhCN: "非法飘荡",
     zhTW: "非法飄蕩",
     pronunciationJa: "ふせいふゆう",
-    tags: [ "quest-daily", "inazuma" ],
+    tags: ["quest-daily", "inazuma"],
   },
   {
     en: "Recuperating From a Severe Illness",
@@ -4743,7 +4743,7 @@ export default [
     zhCN: "大病初愈",
     zhTW: "大病初癒",
     pronunciationJa: "やみあがり",
-    tags: [ "quest-daily", "mondstadt" ],
+    tags: ["quest-daily", "mondstadt"],
   },
   {
     en: "Urgent Repairs",
@@ -4751,7 +4751,7 @@ export default [
     zhCN: "紧急修理",
     zhTW: "緊急修理",
     pronunciationJa: "きんきゅうせいび",
-    tags: [ "quest-daily", "mondstadt" ],
+    tags: ["quest-daily", "mondstadt"],
   },
   {
     en: "Blocked?",
@@ -4759,14 +4759,14 @@ export default [
     zhCN: "此路不通？",
     zhTW: "此路不通？",
     pronunciationJa: "つうこうどめ",
-    tags: [ "quest-daily", "mondstadt" ],
+    tags: ["quest-daily", "mondstadt"],
   },
   {
     en: "Stop, Albert. Stop!",
     ja: "アルバート、ストップ!",
     zhCN: "艾伯特先生，别再冲了——！",
     zhTW: "艾伯特先生，別再衝了——！",
-    tags: [ "quest-daily", "mondstadt" ],
+    tags: ["quest-daily", "mondstadt"],
   },
   {
     en: "Long Distance Love",
@@ -4774,7 +4774,7 @@ export default [
     zhCN: "触不可及的恋人",
     zhTW: "觸不可及的戀人",
     pronunciationJa: "ふれられないこいびと",
-    tags: [ "quest-daily", "mondstadt" ],
+    tags: ["quest-daily", "mondstadt"],
   },
   {
     en: "Lost Key",
@@ -4782,7 +4782,7 @@ export default [
     zhCN: "钥匙是易丢品",
     zhTW: "鑰匙是易丟品",
     pronunciationJa: "よくなくなるかぎ",
-    tags: [ "quest-daily", "mondstadt" ],
+    tags: ["quest-daily", "mondstadt"],
   },
   {
     en: "Floral Fresh",
@@ -4790,7 +4790,7 @@ export default [
     zhCN: "趁鲜花气息逗留",
     zhTW: "趁鮮花氣息逗留",
     pronunciationJa: "かおりがのこっているうちに",
-    tags: [ "quest-daily", "mondstadt" ],
+    tags: ["quest-daily", "mondstadt"],
   },
   {
     en: "A Commission From \"That Guy\"",
@@ -4798,7 +4798,7 @@ export default [
     zhCN: "「那位先生」的委托",
     zhTW: "「那位先生」的委託",
     pronunciationJa: "あのかたのいらい",
-    tags: [ "quest-daily", "mondstadt" ],
+    tags: ["quest-daily", "mondstadt"],
   },
   {
     en: "Only Half-Frozen",
@@ -4806,7 +4806,7 @@ export default [
     zhCN: "中度冰寒",
     zhTW: "中度冰寒",
     pronunciationJa: "さむさしすう・ちゅう",
-    tags: [ "quest-daily", "dragonspine" ],
+    tags: ["quest-daily", "dragonspine"],
   },
   {
     en: "Business in a Marsh",
@@ -4814,7 +4814,7 @@ export default [
     zhCN: "花洲有客栈",
     zhTW: "花洲有客棧",
     pronunciationJa: "てきかしゅうのりょかん",
-    tags: [ "quest-daily", "liyue" ],
+    tags: ["quest-daily", "liyue"],
   },
   {
     en: "Pirate Invasion, in Liyue Harbor!",
@@ -4822,7 +4822,7 @@ export default [
     zhCN: "璃月港，有海盗！",
     zhTW: "璃月港，有海盜！",
     pronunciationJa: "リーユェこうにかいぞくあり!",
-    tags: [ "quest-daily", "liyue" ],
+    tags: ["quest-daily", "liyue"],
   },
   {
     en: "Where Is the Unseen Razor?",
@@ -4830,7 +4830,7 @@ export default [
     zhCN: "试问，藏锋何处？",
     zhTW: "試問，藏鋒何處？",
     pronunciationJa: "けんはいずこ",
-    tags: [ "quest-daily", "liyue" ],
+    tags: ["quest-daily", "liyue"],
   },
   {
     en: "Guest from Afar",
@@ -4838,7 +4838,7 @@ export default [
     zhCN: "客从远方来",
     zhTW: "客從遠方來",
     pronunciationJa: "とおくからきたきゃく",
-    tags: [ "quest-daily", "liyue" ],
+    tags: ["quest-daily", "liyue"],
   },
   {
     en: "Diamond in the Rough",
@@ -4846,7 +4846,7 @@ export default [
     zhCN: "点石成…什么",
     zhTW: "點石成…什麼",
     pronunciationJa: "いしを…にする",
-    tags: [ "quest-daily", "liyue" ],
+    tags: ["quest-daily", "liyue"],
   },
   {
     en: "A Little Raid",
@@ -4854,7 +4854,7 @@ export default [
     zhCN: "「夺宝」小行动",
     zhTW: "「奪寶」小行動",
     pronunciationJa: "ミッションおたからりゃくだつ",
-    tags: [ "quest-daily", "liyue" ],
+    tags: ["quest-daily", "liyue"],
   },
   {
     en: "Calling Down the Thunder",
@@ -4862,7 +4862,7 @@ export default [
     zhCN: "降雷之法",
     zhTW: "降雷之法",
     pronunciationJa: "らくらいのほうほう",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "A Gentleman Strikes in Broad Daylight",
@@ -4870,7 +4870,7 @@ export default [
     zhCN: "君子白日闯",
     zhTW: "君子白日闖",
     pronunciationJa: "はくじつにきたるくんし",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Bad Doggies",
@@ -4878,7 +4878,7 @@ export default [
     zhCN: "猛犬管理规范",
     zhTW: "猛犬管理規範",
     pronunciationJa: "もうけんのかんりきはん",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "The Thundering Wilds",
@@ -4886,7 +4886,7 @@ export default [
     zhCN: "雷野险踪",
     zhTW: "雷野險蹤",
     pronunciationJa: "らいむたいさく",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Voltage Charge",
@@ -4894,7 +4894,7 @@ export default [
     zhCN: "电压冲锋",
     zhTW: "電壓衝鋒",
     pronunciationJa: "でんあつのふか",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Lightning Bottler",
@@ -4903,7 +4903,7 @@ export default [
     zhTW: "霹靂收藏家",
     pronunciationJa: "へきれきしゅうしゅうか / かみなりコレクター",
     notes: "日本語版では「霹靂収集家」になったり「雷コレクター」になったりと、訳が安定していない。",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Plug-and-Play Plan",
@@ -4911,7 +4911,7 @@ export default [
     zhCN: "插电战斗方案",
     zhTW: "插電戰鬥方案",
     pronunciationJa: "じゅうでんせんとうけいかく",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Operation Thunderous Ignition",
@@ -4919,7 +4919,7 @@ export default [
     zhCN: "雷霆引爆计划",
     zhTW: "雷霆引爆計劃",
     pronunciationJa: "らいていきばくけいかく",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Perilous Watersport",
@@ -4927,7 +4927,7 @@ export default [
     zhCN: "戏水危险",
     zhTW: "戲水危險",
     pronunciationJa: "きけんなみずあそび",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "The Gourmet Supremos: Where'd the Ingredients Go?",
@@ -4935,7 +4935,7 @@ export default [
     zhCN: "全能美食队·食材在哪呀？",
     zhTW: "全能美食隊·食材在哪呀？",
     pronunciationJa: "ぜんのうグルメチーム・しょくざいはどこ?",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "The Gourmet Supremos: Foodie Quiz",
@@ -4943,7 +4943,7 @@ export default [
     zhCN: "全能美食队·美食小问答",
     zhTW: "全能美食隊·美食小問答",
     pronunciationJa: "ぜんのうグルメチーム・グルメクイズ",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "The Gourmet Supremos: Cook-Off",
@@ -4951,7 +4951,7 @@ export default [
     zhCN: "全能美食队·烹饪对决",
     zhTW: "全能美食隊·烹飪對決",
     pronunciationJa: "ぜんのうグルメチーム・りょうりたいけつ",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "The Gourmet Supremos: Extreme Cookery",
@@ -4959,7 +4959,7 @@ export default [
     zhCN: "全能美食队·厨道的极意",
     zhTW: "全能美食隊·廚道的極意",
     pronunciationJa: "ぜんのうグルメチーム・りょうりのごくい",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "O Archon, Hear Me!",
@@ -4967,7 +4967,7 @@ export default [
     zhCN: "神明啊，回应我吧！",
     zhTW: "神明啊，回應我吧！",
     pronunciationJa: "かみさまよ、こたえてくれますように",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "O Shrine, Show Your Power Once Again!",
@@ -4975,7 +4975,7 @@ export default [
     zhCN: "神龛啊，再次显灵吧！",
     zhTW: "神龕啊，再次顯靈吧！",
     pronunciationJa: "ほこらよ、もういちどすがたをあらわしてください",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
     pinyins: [{ char: "龛", pron: "kan1" }],
     zhuyins: [{ char: "龕", pron: "ㄎㄢ" }],
   },
@@ -4985,7 +4985,7 @@ export default [
     zhCN: "烟花试玩计划",
     zhTW: "煙花試玩計劃",
     pronunciationJa: "はなびためしうちけいかく",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Bantan Sango Case File: The Search",
@@ -4993,7 +4993,7 @@ export default [
     zhCN: "万端珊瑚事件簿·搜索工作",
     zhTW: "萬端珊瑚事件簿·搜索工作",
     pronunciationJa: "ばんたんさんごじけんぼ・そうさく",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Bantan Sango Case File: The Right Identity",
@@ -5001,7 +5001,7 @@ export default [
     zhCN: "万端珊瑚事件簿·合适的身份",
     zhTW: "萬端珊瑚事件簿·合適的身份",
     pronunciationJa: "ばんたんさんごじけんぼ・てきしたみぶん",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Bantan Sango Case File: Misdirection",
@@ -5009,7 +5009,7 @@ export default [
     zhCN: "万端珊瑚事件簿·迷惑行动",
     zhTW: "萬端珊瑚事件簿·迷惑行動",
     pronunciationJa: "ばんたんさんごじけんぼ・めいわくこうどう",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Bantan Sango Case File: Case-Closing Time",
@@ -5017,7 +5017,7 @@ export default [
     zhCN: "万端珊瑚事件簿·结案时刻",
     zhTW: "萬端珊瑚事件簿·結案時刻",
     pronunciationJa: "ばんたんさんごじけんぼ・じけんかいけつのとき",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "The Cat's Trail",
@@ -5025,7 +5025,7 @@ export default [
     zhCN: "猫之迹",
     zhTW: "貓之跡",
     pronunciationJa: "ねこのあと",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Shrine Cleanup",
@@ -5033,7 +5033,7 @@ export default [
     zhCN: "神社大扫除",
     zhTW: "神社大掃除",
     pronunciationJa: "じんじゃのおおそうじ",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "To Make a Cat Carving",
@@ -5041,7 +5041,7 @@ export default [
     zhCN: "雕猫之法",
     zhTW: "雕貓之法",
     pronunciationJa: "ねこをほるほうほう",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "To Make Cat Ornaments",
@@ -5049,7 +5049,7 @@ export default [
     zhCN: "饰猫之法",
     zhTW: "飾貓之法",
     pronunciationJa: "ねこのそうしょくひん",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "A Fishy Flavor",
@@ -5057,7 +5057,7 @@ export default [
     zhCN: "鱼之味",
     zhTW: "魚之味",
     pronunciationJa: "さかなのあじ",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Inazuma Sales Specialist",
@@ -5065,14 +5065,14 @@ export default [
     zhCN: "稻妻销售员",
     zhTW: "稻妻銷售員",
     pronunciationJa: "いなずまのはんばいいん",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Post-Sale Service",
     ja: "アフターサービス",
     zhCN: "售后服务",
     zhTW: "售後服務",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "The Taste of Home",
@@ -5080,7 +5080,7 @@ export default [
     zhCN: "家乡之味",
     zhTW: "家鄉之味",
     pronunciationJa: "こきょうのあじ",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Prayer in Progress...",
@@ -5088,7 +5088,7 @@ export default [
     zhCN: "众人祈祷中…",
     zhTW: "眾人祈禱中…",
     pronunciationJa: "いのりをささげる…",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Crash Course on Inazuma Fashion",
@@ -5096,7 +5096,7 @@ export default [
     zhCN: "稻妻时尚入门",
     zhTW: "稻妻時尚入門",
     pronunciationJa: "いなずまファッションにゅうもん",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Is This Novel Amazing?",
@@ -5104,7 +5104,7 @@ export default [
     zhCN: "这本小说…厉害吗？",
     zhTW: "這本小說…厲害嗎？",
     pronunciationJa: "このしょうせつ…すごいのか?",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "This Novel... Seems Familiar?",
@@ -5112,7 +5112,7 @@ export default [
     zhCN: "这本小说…好像看过？",
     zhTW: "這本小說…好像看過？",
     pronunciationJa: "このしょうせつ…よんだことあるかも?",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Archery Demonstration",
@@ -5120,7 +5120,7 @@ export default [
     zhCN: "箭术示范",
     zhTW: "箭術示範",
     pronunciationJa: "きゅうじゅつのてほん",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   {
     en: "Ceaseless Training",
@@ -5128,10 +5128,10 @@ export default [
     zhCN: "永不停歇的修炼",
     zhTW: "永不停歇的修煉",
     variants: {
-      ja: [ "止まらぬ鍛錬" ],
+      ja: ["止まらぬ鍛錬"],
     },
     pronunciationJa: "とまらぬたんれん",
-    tags: [ "inazuma", "quest-daily" ],
+    tags: ["inazuma", "quest-daily"],
   },
   // added on v2.4 ― TODO add location tag if required
   {
@@ -5140,7 +5140,7 @@ export default [
     zhCN: "不速之客",
     zhTW: "不速之客",
     pronunciationJa: "まねかれざるきゃく",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Adventurer Exam: Battle Tactics",
@@ -5148,7 +5148,7 @@ export default [
     zhCN: "冒险家测验·作战方式",
     zhTW: "冒險家測驗·作戰方式",
     pronunciationJa: "ぼうけんしゃテスト・さくせんのたてかた",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Adventurer Exam: The Art of Adventure",
@@ -5156,7 +5156,7 @@ export default [
     zhCN: "冒险家测验·冒险诀窍",
     zhTW: "冒險家測驗·冒險訣竅",
     pronunciationJa: "ぼうけんしゃテスト・ぼうけんのコツ",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Adventurer Exam: Taking Flight",
@@ -5164,7 +5164,7 @@ export default [
     zhCN: "冒险家测验·起飞方式",
     zhTW: "冒險家測驗·起飛方式",
     pronunciationJa: "ぼうけんしゃテスト・とびたつほうほう",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Anna the Adventurer!",
@@ -5172,7 +5172,7 @@ export default [
     zhCN: "冒险家，安娜！",
     zhTW: "冒險家，安娜！",
     pronunciationJa: "ぼうけんしゃ、アナ!",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Ahoy! A Pirate's Growth for Ye!",
@@ -5180,7 +5180,7 @@ export default [
     zhCN: "哎呀！海盗想长大！",
     zhTW: "哎呀！海盜想長大！",
     pronunciationJa: "ああかいぞくはおとなになりたい",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Troubles Traveling Through Tributaries",
@@ -5188,7 +5188,7 @@ export default [
     zhCN: "随水而来的烦恼",
     zhTW: "隨水而來的煩惱",
     pronunciationJa: "みずとともにながれてきたなやみ",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "The Little Pirate Goes Out to Sea",
@@ -5196,7 +5196,7 @@ export default [
     zhCN: "小海盗，要出海！",
     zhTW: "小海盜，要出海！",
     pronunciationJa: "ちいさいかいぞく、うみにでる",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "The Littlest Journey: Medicine On-Hand",
@@ -5204,7 +5204,7 @@ export default [
     zhCN: "小小的远行·常备药",
     zhTW: "小小的遠行·常備藥",
     pronunciationJa: "ちいさなとおで・じょうびやく",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "The Littlest Journey: Non-Emergency Food",
@@ -5212,7 +5212,7 @@ export default [
     zhCN: "小小的远行·非应急食物",
     zhTW: "小小的遠行·非應急食物",
     pronunciationJa: "ちいさなとおで・ひじょうしょくではない",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "The Littlest Journey: Means of Self-Defense?",
@@ -5220,7 +5220,7 @@ export default [
     zhCN: "小小的远行·防身的方法？",
     zhTW: "小小的遠行·防身的方法？",
     pronunciationJa: "ちいさなとおで・みをまもるほうほう?",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Owe Mora, Pay Mora",
@@ -5228,7 +5228,7 @@ export default [
     zhCN: "应付尽付",
     zhTW: "應付盡付",
     pronunciationJa: "はらうべきものはすべてはらう",
-    tags: [ "quest-daily", "mondstadt" ],
+    tags: ["quest-daily", "mondstadt"],
   },
   {
     en: "Return to Days of Winter",
@@ -5236,7 +5236,7 @@ export default [
     zhCN: "向冬日回归",
     zhTW: "向冬日迴歸",
     pronunciationJa: "ふゆへのかいき",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   // ▲▲ added on v2.4 ▲▲
 
@@ -5246,7 +5246,7 @@ export default [
     zhCN: "游光示现",
     zhTW: "遊光示現",
     pronunciationJa: "ゆうこうじげん",
-    tags: [ "quest-daily" ],
+    tags: ["quest-daily"],
   },
   {
     en: "Hammer of the Mushrooms",
@@ -5254,7 +5254,7 @@ export default [
     zhCN: "无槌敲菇法",
     zhTW: "無槌敲菇法",
     pronunciationJa: "キノコたたき・ハンマーはなし",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "The Measure of a Mushroom",
@@ -5262,49 +5262,49 @@ export default [
     zhCN: "菇测高度",
     zhTW: "菇測高度",
     pronunciationJa: "キノコのたかさそくてい",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Operation Halberd Breaker",
     ja: "折剣一掃",
     zhCN: "抹金折戟",
     zhTW: "抹金折戟",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Fungi Buster",
     ja: "絶対に許さない!",
     zhCN: "绝不菇息！",
     zhTW: "絕不菇息！",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Vine Collector",
     ja: "蔓草収集家",
     zhCN: "蔓草收藏家",
     zhTW: "蔓草收藏家",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Operation Graze",
     ja: "掠草終着",
     zhCN: "掠草行动",
     zhTW: "掠草行動",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Hey, Come Out!",
     ja: "おい、出てこい!",
     zhCN: "喂，出来！",
     zhTW: "喂，出來！",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "The Hook's Unexpected Adventure",
     ja: "釣り針の奇妙な時間?",
     zhCN: "鱼钩的奇异时光？",
     zhTW: "魚鉤的奇異時光？",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "King of Invokations",
@@ -5312,7 +5312,7 @@ export default [
     zhCN: "《召唤王》",
     zhTW: "《召喚王》",
     pronunciationJa: "しょうかんおう",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "The Great Tree: Rooted State",
@@ -5320,7 +5320,7 @@ export default [
     zhCN: "大树·扎根态",
     zhTW: "大樹·紮根態",
     pronunciationJa: "たいじゅ・ねをはる",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Doctor's Orders",
@@ -5328,7 +5328,7 @@ export default [
     zhCN: "谨遵医嘱",
     zhTW: "謹遵醫囑",
     pronunciationJa: "いしゃのいうことはぜったい",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Garcia's Paean: Substitutes",
@@ -5336,7 +5336,7 @@ export default [
     zhCN: "加尔恰的赞歌·替代物",
     zhTW: "加爾恰的讚歌·替代物",
     pronunciationJa: "ガルシアのさんか・だいたいひん",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Garcia's Paean: Key Items",
@@ -5344,49 +5344,49 @@ export default [
     zhCN: "加尔恰的赞歌·关键物品",
     zhTW: "加爾恰的讚歌·關鍵物品",
     pronunciationJa: "ガルシアのさんか・キーアイテム",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Concresoil",
     ja: "セメン土",
     zhCN: "凝成泥土",
     zhTW: "凝成泥土",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Price Comparison",
     ja: "価格比較",
     zhCN: "货比两价",
     zhTW: "貨比兩價",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "The Flowers That Won't Grow",
     ja: "育たない花",
     zhCN: "生不出的花",
     zhTW: "生不出的花",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Problem Conversion: The Underpinning Factor",
     ja: "問題の転換・肝心な点",
     zhCN: "问题的转化·关键在何？",
     zhTW: "問題的轉化·關鍵在何？",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Clean and Healthy",
     ja: "清潔と健康",
     zhCN: "洁净与健康",
     zhTW: "潔淨與健康",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Gold Devouring and Mora Gathering",
     ja: "千金と蓄財",
     zhCN: "吞金和蓄财",
     zhTW: "吞金和蓄財",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Attaché in Another Land",
@@ -5394,14 +5394,14 @@ export default [
     zhCN: "御用在他乡",
     zhTW: "御用在他鄉",
     pronunciationJa: "いこくのごようがかり",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Meow... Meow meow? Meow! Meow.",
     ja: "ニャ…ニャニャ? ニャ! ニャオ。",
     zhCN: "喵…喵喵？喵！喵。",
     zhTW: "喵…喵喵？喵！喵。",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Good Medicine Is Hard to Come By",
@@ -5409,7 +5409,7 @@ export default [
     zhCN: "良药难求",
     zhTW: "良藥難求",
     pronunciationJa: "りょうやくはえがたい",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "When Flowers Bloom",
@@ -5417,7 +5417,7 @@ export default [
     zhCN: "花开之时",
     zhTW: "花開之時",
     pronunciationJa: "はなひらくとき",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Desert Bloom",
@@ -5425,21 +5425,21 @@ export default [
     zhCN: "沙中花",
     zhTW: "沙中花",
     pronunciationJa: "すなのなかのはな",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Eat and Learn",
     ja: "食と学",
     zhCN: "食与学",
     zhTW: "食與學",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   {
     en: "Warehousing Business",
     ja: "倉庫保管事務",
     zhCN: "仓储事务",
     zhTW: "倉儲事務",
-    tags: [ "quest-daily", "sumeru" ],
+    tags: ["quest-daily", "sumeru"],
   },
   // Fontaine
   {
@@ -5448,7 +5448,7 @@ export default [
     zhCN: "枫丹廷，二三事",
     zhTW: "楓丹廷，二三事",
     pronunciationJa: "フォンテーヌていのじじょう",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "At Least the Fish Know",
@@ -5456,7 +5456,7 @@ export default [
     zhCN: "至少鱼知道",
     zhTW: "至少魚知道",
     pronunciationJa: "すくなくともおさかなはしっている",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Get a Drink at Least!",
@@ -5464,7 +5464,7 @@ export default [
     zhCN: "总得喝一杯",
     zhTW: "總得喝一杯",
     pronunciationJa: "とにかくいっぱいのもう",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     // related: [ "cafe-lucerne", "arouet" ],
   },
   {
@@ -5473,7 +5473,7 @@ export default [
     zhCN: "审美力批判·美学原理批判",
     zhTW: "審美力批判·美學原理批判",
     pronunciationJa: "しんびがんのひょうてい・びがくげんりのひはん",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     // related: [ "depierris" ],
   },
   {
@@ -5482,7 +5482,7 @@ export default [
     zhCN: "审美力批判·实践创作批判",
     zhTW: "審美力批判·實踐創作批判",
     pronunciationJa: "しんびがんのひょうてい・そうさくじっせんのひはん",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     // related: [ "depierris" ],
   },
   {
@@ -5491,7 +5491,7 @@ export default [
     zhCN: "审美力批判·自我批判",
     zhTW: "審美力批判·自我批判",
     pronunciationJa: "しんびがんのひょうてい・じこひはん",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     // related: [ "depierris" ],
   },
   {
@@ -5500,7 +5500,7 @@ export default [
     zhCN: "他们的童年",
     zhTW: "他們的童年",
     pronunciationJa: "かれらのこどもじだい",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Their Childhood: Time Waits for No One",
@@ -5508,7 +5508,7 @@ export default [
     zhCN: "他们的童年·时光不等人",
     zhTW: "他們的童年·時光不等人",
     pronunciationJa: "かれらのこどもじだい・ときはまってくれない",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Their Childhood: City Caper",
@@ -5516,7 +5516,7 @@ export default [
     zhCN: "他们的童年·游城记",
     zhTW: "他們的童年·遊城記",
     pronunciationJa: "かれらのこどもじだい・としりょこうき",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Their Childhood: Good Times",
@@ -5524,7 +5524,7 @@ export default [
     zhCN: "他们的童年·好时光",
     zhTW: "他們的童年·好時光",
     pronunciationJa: "かれらのこどもじだい・よきじだい",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Their Childhood: A Certain Passage",
@@ -5532,7 +5532,7 @@ export default [
     zhCN: "他们的童年·某一篇章",
     zhTW: "他們的童年·某一篇章",
     pronunciationJa: "かれらのこどもじだい・とあるしょう",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Alright, Iaune, Alright",
@@ -5540,7 +5540,7 @@ export default [
     zhCN: "好吧，艾尤恩",
     zhTW: "好吧，艾尤恩",
     pronunciationJa: "わかったよ、アイオーヌ",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     // related: [ "iaune" ]
   },
   {
@@ -5549,7 +5549,7 @@ export default [
     zhCN: "放松时间",
     zhTW: "放鬆時間",
     pronunciationJa: "きゅうけいじかん",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     // related: [ "roialte" ]
   },
   {
@@ -5558,7 +5558,7 @@ export default [
     zhCN: "工作的意义是…？",
     zhTW: "工作的意義是…？",
     pronunciationJa: "しごとのいみって",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     // related: [ "iaune" ]
   },
   {
@@ -5567,7 +5567,7 @@ export default [
     zhCN: "另有他职",
     zhTW: "另有他職",
     pronunciationJa: "やるべきことはほかにあり",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     // related: [ "semaine" ]
   },
   {
@@ -5576,7 +5576,7 @@ export default [
     zhCN: "水底的日子",
     zhTW: "水底的日子",
     pronunciationJa: "みなそこのひび",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Regulatory Issues",
@@ -5584,14 +5584,14 @@ export default [
     zhCN: "规章问题",
     zhTW: "規章問題",
     pronunciationJa: "きじょうのもんだい",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Interactive Tour",
     ja: "「インタラクティブツアー」",
     zhCN: "「交互式游览」",
     zhTW: "「交互式遊覽」",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     // related: [ "antoine-roger-aircraft" ],
   },
   {
@@ -5600,7 +5600,7 @@ export default [
     zhCN: "翻鱼搅浪",
     zhTW: "翻魚攪浪",
     pronunciationJa: "さかなとなみをかきわけて",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
     notes: "Fishnado とは、fish + tornado から成る言葉で、水中で魚が作る渦巻を指す",
   },
   {
@@ -5609,7 +5609,7 @@ export default [
     zhCN: "陆上飞沫",
     zhTW: "陸上飛沫",
     pronunciationJa: "ちじょうのみずしぶき",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Don't Get Crabby",
@@ -5617,7 +5617,7 @@ export default [
     zhCN: "有蟹有还",
     zhTW: "有蟹有還",
     pronunciationJa: "だんがんにはカニを",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Dagger in the Water",
@@ -5625,7 +5625,7 @@ export default [
     zhCN: "游刃由鱼",
     zhTW: "遊刃由魚",
     pronunciationJa: "やいばをえたさかなのよう",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Aim Upstream",
@@ -5633,7 +5633,7 @@ export default [
     zhCN: "力争上游",
     zhTW: "力爭上游",
     pronunciationJa: "たかみをめざせ",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
   {
     en: "Traces of Back Pain",
@@ -5641,7 +5641,7 @@ export default [
     zhCN: "腰痛的痕迹",
     zhTW: "腰痛的痕跡",
     pronunciationJa: "ようつうのこんせき",
-    tags: [ "quest-daily", "fontaine" ],
+    tags: ["quest-daily", "fontaine"],
   },
 
   // Natlan
@@ -5651,7 +5651,7 @@ export default [
     zhCN: "嗨！冷静点！",
     zhTW: "嗨！冷靜點！",
     pronunciationJa: "おーいおちつけ",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Internal Combustion Change",
@@ -5659,7 +5659,7 @@ export default [
     zhCN: "内燃奔进",
     zhTW: "內燃奔進",
     pronunciationJa: "かえんにむかってすすめ",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Cloud-Soaring Saurians",
@@ -5667,7 +5667,7 @@ export default [
     zhCN: "龙共云飞",
     zhTW: "龍共雲飛",
     pronunciationJa: "うんじょうのりゅうとともに",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Swelling Springs",
@@ -5675,7 +5675,7 @@ export default [
     zhCN: "飞泉游隙",
     zhTW: "飛泉遊隙",
     pronunciationJa: "ひせんのスピリット",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Just a Lil' Flaunting",
@@ -5683,7 +5683,7 @@ export default [
     zhCN: "略显身手",
     zhTW: "略顯身手",
     pronunciationJa: "こてしらべ",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Saurian Versus Mountain",
@@ -5691,7 +5691,7 @@ export default [
     zhCN: "龙与山",
     zhTW: "龍與山",
     pronunciationJa: "りゅうとやま",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Hmm? Natlan?",
@@ -5699,7 +5699,7 @@ export default [
     zhCN: "咦？纳塔？",
     zhTW: "咦？納塔？",
     pronunciationJa: "えっナタ",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Sharpshooter on Hand",
@@ -5707,7 +5707,7 @@ export default [
     zhCN: "妙影在手",
     zhTW: "妙影在手",
     pronunciationJa: "てにみょうえん",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Prophets of Pop",
@@ -5715,7 +5715,7 @@ export default [
     zhCN: "流行音乐，谁先知？",
     zhTW: "流行音樂，誰先知？",
     pronunciationJa: "はやりのおんがく",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Daydream Club: Thermal Hypnosis",
@@ -5723,7 +5723,7 @@ export default [
     zhCN: "空想俱乐部·热能催眠",
     zhTW: "空想俱樂部·熱能催眠",
     pronunciationJa: "くうそうクラブねつエネルギーすいみんどうにゅう",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Grow Up Quickly, Littl'Un",
@@ -5731,7 +5731,7 @@ export default [
     zhCN: "小小人儿，快长大",
     zhTW: "小小人兒，快長大",
     pronunciationJa: "はやくおおきくなーれ",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Grow Up Quickly, Littl'Un...? (Epilogue)", // The original title does not have (Epilogue) ― TODO: Allow the same English title
@@ -5742,7 +5742,7 @@ export default [
     notes: "英語の原題には (Epilogue) はついていません。システム制約によりキーを重複させないための処置です。",
     notesZh: "原英文标题不包括（Epilogue）。这是为了防止由于系统限制而出现重复密钥的措施。",
     pronunciationJa: "はやくおおきくなーれ",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "An Official Mission",
@@ -5750,7 +5750,7 @@ export default [
     zhCN: "一场公差",
     zhTW: "一場公差",
     pronunciationJa: "おおやけのようけん",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Tending to a Tepetlisaurus",
@@ -5758,7 +5758,7 @@ export default [
     zhCN: "洗理嵴锋",
     zhTW: "洗理嵴鋒",
     pronunciationJa: "テペトルりゅうサロン",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Tending to a Tepetlisaurus: In Need of a Trim",
@@ -5766,7 +5766,7 @@ export default [
     zhCN: "洗理嵴锋·修锋",
     zhTW: "洗理嵴鋒·修鋒",
     pronunciationJa: "テペトルりゅうサロンおていれ",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Tending to a Tepetlisaurus: In Search of a Recipe",
@@ -5774,7 +5774,7 @@ export default [
     zhCN: "洗理嵴锋·新奇食物",
     zhTW: "洗理嵴鋒·新奇食物",
     pronunciationJa: "テペトルりゅうサロンめずらしいしょくざい",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Steaming Hot Swim",
@@ -5782,7 +5782,7 @@ export default [
     zhCN: "热乎乎的鳍游",
     zhTW: "熱乎乎的鰭遊",
     pronunciationJa: "ポカポカのコホラりゅう",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "How to Make Friends",
@@ -5790,7 +5790,7 @@ export default [
     zhCN: "交友之法",
     zhTW: "交友之法",
     pronunciationJa: "ともだちをつくるほうほう",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   {
     en: "Hey, Your Letter!",
@@ -5798,7 +5798,7 @@ export default [
     zhCN: "嘿！你的信！",
     zhTW: "嘿！你的信！",
     pronunciationJa: "おーいおまえのてがみだぞ",
-    tags: [ "quest-daily", "natlan" ],
+    tags: ["quest-daily", "natlan"],
   },
   // Nod-Krai
   {
@@ -5807,7 +5807,7 @@ export default [
     zhCN: "正中靶心！",
     zhTW: "正中靶心！",
     pronunciationJa: "まんなかにてきちゅう",
-    tags: [ "quest-daily", "nodkrai" ],
+    tags: ["quest-daily", "nodkrai"],
   },
   {
     en: "Moonlit Dash",
@@ -5815,7 +5815,7 @@ export default [
     zhCN: "月流奔引",
     zhTW: "月流奔引",
     pronunciationJa: "げつりゅうほんそう",
-    tags: [ "quest-daily", "nodkrai" ],
+    tags: ["quest-daily", "nodkrai"],
   },
   {
     en: "Even Steel Can't Stop Them",
@@ -5823,7 +5823,7 @@ export default [
     zhCN: "铁亦无用",
     zhTW: "鐵亦無用",
     pronunciationJa: "てつもむよう",
-    tags: [ "quest-daily", "nodkrai" ],
+    tags: ["quest-daily", "nodkrai"],
   },
   // Snezhnaya
   {
@@ -5832,7 +5832,7 @@ export default [
     zhCN: "为兽莫怪",
     zhTW: "為獸莫怪",
     pronunciationJa: "けものをとがむるなかれ",
-    tags: [ "quest-daily", "snezhnaya" ],
+    tags: ["quest-daily", "snezhnaya"],
   },
   {
     en: "Up to Snow Good",
@@ -5840,7 +5840,7 @@ export default [
     zhCN: "为雪不净",
     zhTW: "為雪不淨",
     pronunciationJa: "ゆきはきよならかならず",
-    tags: [ "quest-daily", "snezhnaya" ],
+    tags: ["quest-daily", "snezhnaya"],
   },
   {
     en: "Frost Collector",
@@ -5848,7 +5848,7 @@ export default [
     zhCN: "霜冰收藏家",
     zhTW: "霜冰收藏家",
     pronunciationJa: "ひょうそうコレクター",
-    tags: [ "quest-daily", "snezhnaya" ],
+    tags: ["quest-daily", "snezhnaya"],
   },
 
   //
@@ -5890,7 +5890,7 @@ export default [
     zhCN: "邀约任务",
     zhTW: "邀約任務",
     variants: {
-      en: [ "Hangout" ],
+      en: ["Hangout"],
     },
   },
   {
@@ -5899,6 +5899,6 @@ export default [
     zhCN: "银月之庭·伴月纪闻",
     zhTW: "銀月之庭·伴月紀聞",
     pronunciationJa: "ぎんげつのにわ・ばんげつきぶん",
-    tags: [ "nodkrai" ],
+    tags: ["nodkrai"],
   },
 ] as const satisfies SourceWord[];

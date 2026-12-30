@@ -7,7 +7,7 @@ export default [
     zhCN: "秘境",
     zhTW: "秘境",
     pronunciationJa: "ひきょう",
-    tags: [ "domain" ],
+    tags: ["domain"],
   },
   {
     en: "Domain of Forgery",
@@ -15,7 +15,7 @@ export default [
     zhCN: "炼武秘境",
     zhTW: "煉武秘境",
     pronunciationJa: "れんぶひきょう",
-    tags: [ "domain" ],
+    tags: ["domain"],
   },
   {
     en: "Domain of Blessing",
@@ -23,7 +23,7 @@ export default [
     zhCN: "祝圣秘境",
     zhTW: "祝聖秘境",
     pronunciationJa: "きせいひきょう",
-    tags: [ "domain" ],
+    tags: ["domain"],
   },
   {
     en: "Domain of Mastery",
@@ -31,7 +31,7 @@ export default [
     zhCN: "精通秘境",
     zhTW: "精通秘境",
     pronunciationJa: "じゅくちひきょう",
-    tags: [ "domain" ],
+    tags: ["domain"],
   },
   {
     en: "Trounce Domain",
@@ -39,7 +39,7 @@ export default [
     zhCN: "征讨领域",
     zhTW: "征討領域",
     pronunciationJa: "せいとうりょういき",
-    tags: [ "domain", "enemy-boss" ],
+    tags: ["domain", "enemy-boss"],
     notes: "いわゆる「週ボス」(アンドリアスを除く) がいる秘境",
     notesZh: "即「周本」。",
     notesZhTW: "即「周本」。",
@@ -58,11 +58,11 @@ export default [
     zhTW: "深境螺旋",
     pronunciationJa: "しんきょうらせん",
     variants: {
-      ja: [ "深層", "しんそう" ],
-      zhCN: [ "深渊" ],
-      zhTW: [ "深淵" ],
+      ja: ["深層", "しんそう"],
+      zhCN: ["深渊"],
+      zhTW: ["深淵"],
     },
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Abyss Corridor",
@@ -91,7 +91,7 @@ export default [
     zhCN: "塞西莉亚苗圃",
     zhTW: "塞西莉亞苗圃",
     pronunciationJa: "セシリアのなえどこ",
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Midsummer Courtyard",
@@ -100,10 +100,10 @@ export default [
     zhTW: "仲夏庭園",
     pronunciationJa: "ちゅうかのていえん",
     variants: {
-      zhCN: [ "雷本" ],
-      zhTW: [ "雷本" ],
+      zhCN: ["雷本"],
+      zhTW: ["雷本"],
     },
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Temple of the Falcon",
@@ -111,7 +111,7 @@ export default [
     zhCN: "西风之鹰的庙宇",
     zhTW: "西風之鷹的廟宇",
     pronunciationJa: "セピュロスのたかのしんでん",
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Forsaken Rift",
@@ -122,7 +122,7 @@ export default [
     notes: "清泉町南にある秘境",
     notesZh: "清泉镇南方的秘境。",
     notesZhTW: "清泉鎮南方的秘境。",
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Valley of Remembrance",
@@ -134,10 +134,10 @@ export default [
     notesZh: "晨曦酒庄东南方的秘境。",
     notesZhTW: "晨曦酒莊東南方的秘境。",
     variants: {
-      zhCN: [ "风本", "少女本" ],
-      zhTW: [ "風本", "少女本" ],
+      zhCN: ["风本", "少女本"],
+      zhTW: ["風本", "少女本"],
     },
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Peak of Vindagnyr",
@@ -148,11 +148,11 @@ export default [
     notes: "ドラゴンスパイン頂上にある秘境",
     notesZh: "龙脊雪山顶端的秘境。",
     notesZhTW: "龍脊雪山頂端的秘境。",
-    tags: [ "dragonspine", "domain" ],
+    tags: ["dragonspine", "domain"],
     variants: {
-      ja: [ "ファンドニールの頂上", "ファンドニール" ],
-      zhCN: [ "冰本", "水本" ],
-      zhTW: [ "冰本", "水本" ],
+      ja: ["ファンドニールの頂上", "ファンドニール"],
+      zhCN: ["冰本", "水本"],
+      zhTW: ["冰本", "水本"],
     },
   },
   {
@@ -161,7 +161,7 @@ export default [
     zhCN: "北风之狼的庙宇",
     zhTW: "北風之狼的廟宇",
     pronunciationJa: "ほくふうのろうのしんでん",
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Temple of the Lion",
@@ -169,7 +169,7 @@ export default [
     zhCN: "南风之狮的庙宇",
     zhTW: "南風之獅的廟宇",
     pronunciationJa: "なんぷうのししのしんでん",
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Eagle's Gate",
@@ -177,7 +177,7 @@ export default [
     zhCN: "鹰之门",
     zhTW: "鷹之門",
     pronunciationJa: "たかのもん",
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Thorny Crown of the Mountain Wind",
@@ -185,7 +185,7 @@ export default [
     zhCN: "山风的荆冕",
     zhTW: "山風的荊冕",
     pronunciationJa: "さんぷうのけいかん",
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Imaginarium Theater",
@@ -196,7 +196,7 @@ export default [
     notes: "モンド騎士団本部の図書館の奥にある高難易度ダンジョン",
     notesZh: "蒙德骑士团图书馆深处的高难度秘境。",
     notesZhTW: "蒙德騎士團圖書館深處的高難度秘境。",
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
   {
     en: "Unresolved Chess Fame",
@@ -207,7 +207,7 @@ export default [
     notesEn: "A hidden place accessible from the floating island at the \"The Mages' Tea Party\" venue, which also appeared in the Limited time event \"Windblume's Breath\" in v3.5",
     notes: "v3.5 期間限定イベント「風花の吐息」でも登場した「魔女のお茶会」会場の浮島から行ける秘境",
     notesZh: "隐藏区域,「魔女的茶会」场地的漂浮岛。这个场地在 v3.5 的限时活动「风花的呼吸」中也出现过。",
-    tags: [ "mondstadt", "domain" ],
+    tags: ["mondstadt", "domain"],
   },
 
   //
@@ -223,10 +223,10 @@ export default [
     notesZh: "位于龙脊雪山和璃月石门之间的秘境。",
     notesZhTW: "位於龍脊雪山和璃月石門之間的秘境。",
     variants: {
-      zhCN: [ "千岩本", "苍白本" ],
-      zhTW: [ "千巖本", "蒼白本" ],
+      zhCN: ["千岩本", "苍白本"],
+      zhTW: ["千巖本", "蒼白本"],
     },
-    tags: [ "mondstadt", "liyue", "domain" ],
+    tags: ["mondstadt", "liyue", "domain"],
   },
 
   //
@@ -242,10 +242,10 @@ export default [
     notesZh: "孤云阁的秘境。",
     notesZhTW: "孤雲閣的秘境。",
     variants: {
-      zhCN: [ "岩本" ],
-      zhTW: [ "巖本" ],
+      zhCN: ["岩本"],
+      zhTW: ["巖本"],
     },
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
   },
   {
     en: "Domain of the Wayward Path",
@@ -253,7 +253,7 @@ export default [
     zhCN: "曲径通幽之处",
     zhTW: "曲徑通幽之處",
     pronunciationJa: "きょくけいつうゆうのところ",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
   },
   {
     en: "Hidden Palace of Guizang Formula",
@@ -264,7 +264,7 @@ export default [
     notes: "漉華の池にある秘境",
     notesZh: "渌华池的秘境。",
     notesZhTW: "淥華池的秘境。",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
   },
   {
     en: "Clear Pool and Mountain Cavern",
@@ -273,10 +273,10 @@ export default [
     zhTW: "華池巖岫",
     pronunciationJa: "かちがんしゅう",
     variants: {
-      zhCN: [ "宗室本" ],
-      zhTW: [ "宗室本" ],
+      zhCN: ["宗室本"],
+      zhTW: ["宗室本"],
     },
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
     pinyins: [{ char: "岫", pron: "xiu4" }],
     zhuyins: [{ char: "岫", pron: "ㄒㄧㄡˋ" }],
   },
@@ -290,10 +290,10 @@ export default [
     notesZh: "无妄坡的秘境。",
     notesZhTW: "無妄坡的秘境。",
     variants: {
-      zhCN: [ "火本" ],
-      zhTW: [ "火本" ],
+      zhCN: ["火本"],
+      zhTW: ["火本"],
     },
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
   },
   {
     en: "Domain of Forsaken Ruins",
@@ -301,7 +301,7 @@ export default [
     zhCN: "墟散人离之处",
     zhTW: "墟散人離之處",
     pronunciationJa: "きょさんじんりのところ",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
   },
   {
     en: "Beneath the Dragon-Queller",
@@ -312,7 +312,7 @@ export default [
     notes: "若陀龍王戦の秘境名",
     notesZh: "若陀龙王周本的秘境。",
     notesZhTW: "若陀龍王周本的秘境。",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
   },
   {
     en: "Taishan Mansion",
@@ -320,7 +320,7 @@ export default [
     zhCN: "太山府",
     zhTW: "太山府",
     pronunciationJa: "たいざんふ",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
   },
   {
     en: "Hidden Palace of Lianshan Formula",
@@ -328,7 +328,7 @@ export default [
     zhCN: "震雷连山密宫",
     zhTW: "震雷連山密宮",
     pronunciationJa: "しんらいれんざんみっきゅう",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
   },
   {
     en: "The Lost Valley",
@@ -336,7 +336,7 @@ export default [
     zhCN: "岩中幽谷",
     zhTW: "岩中幽谷",
     pronunciationJa: "さんかんゆうこく",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
   },
 
   {
@@ -344,7 +344,7 @@ export default [
     ja: "細径折旋の処",
     zhCN: "鹤径折旋之所",
     zhTW: "鶴徑折旋之所",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
     notes: "魔神任務間章 険路怪跡で登場する秘境",
     notesZh: "魔神任务 间章·第二幕「危途疑踪」中出现的秘境。",
     notesZhTW: "魔神任務 間章·第二幕「危途疑蹤」中出現的秘境。",
@@ -355,7 +355,7 @@ export default [
     zhCN: "机符遁藏之城",
     zhTW: "機符遁藏之城",
     pronunciationJa: "ちょうこういんとんのしろ",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
     notes: "魔神任務間章 険路怪跡で登場する秘境",
     notesZh: "魔神任务 间章·第二幕「危途疑踪」中出现的秘境。",
     notesZhTW: "魔神任務 間章·第二幕「危途疑蹤」中出現的秘境。",
@@ -365,7 +365,7 @@ export default [
     ja: "錯迷幻杳の境",
     zhCN: "迷错幻渺之境",
     zhTW: "迷錯幻渺之境",
-    tags: [ "liyue", "domain" ],
+    tags: ["liyue", "domain"],
     notes: "魔神任務間章 険路怪跡で登場する秘境",
     notesZh: "魔神任务 间章·第二幕「危途疑踪」中出现的秘境。",
     notesZhTW: "魔神任務 間章·第二幕「危途疑蹤」中出現的秘境。",
@@ -380,7 +380,7 @@ export default [
     zhCN: "菫色之庭",
     zhTW: "菫色之庭",
     pronunciationJa: "すみれいろノにわ",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
     pinyins: [{ char: "菫", pron: "jin3" }],
     zhuyins: [{ char: "菫", pron: "ㄐㄧㄣˇ" }],
   },
@@ -390,14 +390,14 @@ export default [
     zhCN: "砂流之庭",
     zhTW: "砂流之庭",
     pronunciationJa: "さりゅうノにわ",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
   },
   {
     en: "Empty Boat of a Thousand Gates",
     ja: "千門の虚舟",
     zhCN: "千门虚舟",
     zhTW: "千門虛舟",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
   },
   {
     en: "Shakkei Pavilion",
@@ -405,7 +405,7 @@ export default [
     zhCN: "借景之馆",
     zhTW: "借景之館",
     pronunciationJa: "しゃっけいノやかた",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
   },
   {
     en: "Momiji-Dyed Court",
@@ -413,7 +413,7 @@ export default [
     zhCN: "椛染之庭",
     zhTW: "椛染之庭",
     pronunciationJa: "もみじノにわ",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
     pinyins: [{ char: "椛", pron: "hua1" }],
     zhuyins: [{ char: "椛", pron: "ㄏㄨㄚ" }],
   },
@@ -423,7 +423,7 @@ export default [
     zhCN: "阵代屋敷",
     zhTW: "陣代屋敷",
     pronunciationJa: "じんだいやしき",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
   },
   {
     en: "Palace in a Pool",
@@ -431,7 +431,7 @@ export default [
     zhCN: "池中宅邸",
     zhTW: "池中宅邸",
     pronunciationJa: "いけのなかにあるていたく",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
   },
   {
     en: "Moshiri Kara",
@@ -439,7 +439,7 @@ export default [
     zhCN: "茂知之壳",
     zhTW: "茂知之殼",
     pronunciationJa: "モシリのから",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
   },
   {
     en: "Slumbering Court",
@@ -447,7 +447,7 @@ export default [
     zhCN: "沉眠之庭",
     zhTW: "沉眠之庭",
     pronunciationJa: "じゅくみんのにわ",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
   },
   {
     en: "Narukami Island: Tenshukaku",
@@ -455,7 +455,7 @@ export default [
     zhCN: "鸣神岛·天守",
     zhTW: "鳴神島·天守",
     pronunciationJa: "なるかみじま・てんしゅ",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
     notes: "シニョーラ戦の秘境名。",
     notesZh: "「女士」周本的秘境。",
     notesZhTW: "「女士」周本的秘境。",
@@ -466,7 +466,7 @@ export default [
     zhCN: "梦想乐土之殁",
     zhTW: "夢想樂土之歿",
     pronunciationJa: "むそうらくどのけつまつ",
-    tags: [ "inazuma", "domain" ],
+    tags: ["inazuma", "domain"],
     notes: "禍津御建鳴神命戦の秘境名。",
     notesZh: "「祸津御建鸣神命」周本的秘境。",
     notesZhTW: "「禍津御建鳴神命」周本的秘境。",
@@ -483,7 +483,7 @@ export default [
     pronunciationJa: "うちょうのとう", // TODO Need Check
     zhCN: "有顶塔",
     zhTW: "有頂塔",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Steeple of Ignorance",
@@ -491,21 +491,21 @@ export default [
     pronunciationJa: "むがくのとう",
     zhCN: "昏识塔",
     zhTW: "昏識塔",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Spire of Solitary Enlightenment",
     ja: "縁覚の塔",
     zhCN: "缘觉塔",
     zhTW: "緣覺塔",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Under the Umbrella's Shade",
     ja: "傘蓋の庇護",
     zhCN: "伞盖的荫蔽",
     zhTW: "傘蓋的廕庇",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Fragment of Childhood Dreams",
@@ -513,7 +513,7 @@ export default [
     pronunciationJa: "ようむのかけら", // TODO Need Check
     zhCN: "童梦的切片",
     zhTW: "童夢的切片",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "The Coordinates of Sun and Rain",
@@ -521,7 +521,7 @@ export default [
     // pronunciationJa: "せいうのけいい", // TODO Need Check
     zhCN: "晴雨的经纬",
     zhTW: "晴雨的經緯",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "The Dark Valley",
@@ -529,7 +529,7 @@ export default [
     pronunciationJa: "かこくのやみじ", // TODO Need Check
     zhCN: "河谷的黯道",
     zhTW: "河谷的黯道",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Red Desert Threshold",
@@ -537,7 +537,7 @@ export default [
     pronunciationJa: "せきさのおり", // TODO Need Check
     zhCN: "赤沙之槛",
     zhTW: "赤沙之檻",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Altar of Mirages",
@@ -545,21 +545,21 @@ export default [
     pronunciationJa: "ミラージュさいじょう",
     zhCN: "蜃景祭场",
     zhTW: "蜃景祭場",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Garden of Endless Pillars",
     ja: "千柱の花園",
     zhCN: "千柱的花园",
     zhTW: "千柱的花園",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "City of Gold",
     ja: "赤金の廃城",
     zhCN: "赤金的城墟",
     zhTW: "赤金的城墟",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "City of the Deceased",
@@ -567,7 +567,7 @@ export default [
     pronunciationJa: "もうじゃのみやこ",
     zhCN: "「亡者之城」",
     zhTW: "「亡者之城」",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Fane of Panjvahe",
@@ -575,21 +575,21 @@ export default [
     pronunciationJa: "ごだいオアシスのでんどう",
     zhCN: "五绿洲之殿堂",
     zhTW: "五綠洲之殿堂",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Molten Iron Fortress",
     ja: "熔鉄の孤砦",
     zhCN: "熔铁的孤塞",
     zhTW: "熔鐵的孤塞",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Somalata Inland Sea",
     ja: "地中の香海",
     zhCN: "地中的香海",
     zhTW: "地中的香海",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Purification Spring",
@@ -597,7 +597,7 @@ export default [
     zhCN: "净罪之井",
     zhTW: "淨罪之井",
     pronunciationJa: "じょうざいのいど",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
   {
     en: "Joururi Workshop",
@@ -605,7 +605,7 @@ export default [
     zhCN: "净琉璃工坊",
     zhTW: "淨琉璃工坊",
     pronunciationJa: "じょうるりこうぼう",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
     notes: "正機の神 (スカラマシュ) 戦の秘境名",
     notesZh: "「正机之神」周本的秘境。",
     notesZhTW: "「正機之神」周本的秘境。",
@@ -616,7 +616,7 @@ export default [
     zhCN: "肇始之乡",
     zhTW: "肇始之鄉",
     pronunciationJa: "げんしょのさと", // TODO Need Check
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
     notes: "アペプのオアシス守護者戦の秘境名",
     notesZh: "「阿佩普的绿洲守望者」周本的秘境。",
     notesZhTW: "「阿佩普的綠洲守望者」周本的秘境。",
@@ -627,7 +627,7 @@ export default [
     zhCN: "归寂之庭",
     zhTW: "歸寂之庭",
     pronunciationJa: "きげんノにわ",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
     notes: "セノの伝説任務で登場する秘境",
     notesZh: "赛诺的传说任务 金狼之章·第一幕「沉沙归寂」中出现的秘境。",
     notesZhTW: "賽諾的傳說任務 金狼之章·第一幕「沉沙歸寂」中出現的秘境。",
@@ -638,7 +638,7 @@ export default [
     zhCN: "染境",
     zhTW: "染境",
     pronunciationJa: "せんきょう", // Need Check
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
     notes: "万種母樹の中から慈心を手に入れるために入る秘境",
     notesZh: "世界任务「蒂尔·亚什特的赞歌」中，进入万种母树中获取慈心的秘境。",
     notesZhTW: "世界任務「蒂爾·亞什特的讚歌」中，進入萬種母樹中獲取慈心的秘境。",
@@ -648,7 +648,7 @@ export default [
     ja: "万有涅槃縛境",
     zhCN: "万有涅槃缚境",
     zhTW: "萬有涅槃縛境",
-    tags: [ "sumeru", "domain" ],
+    tags: ["sumeru", "domain"],
   },
 
   //
@@ -659,7 +659,7 @@ export default [
     ja: "深潮の余韻",
     zhCN: "深潮的余响",
     zhTW: "深潮的餘響",
-    tags: [ "fontaine", "domain" ],
+    tags: ["fontaine", "domain"],
   },
   {
     en: "Pale Forgotten Glory",
@@ -667,7 +667,7 @@ export default [
     zhCN: "苍白的遗荣",
     zhTW: "蒼白的遺榮",
     pronunciationJa: "そうはくのいえい", // TODO Need Check
-    tags: [ "fontaine", "domain" ],
+    tags: ["fontaine", "domain"],
     notesZh: "吞星之鲸的掉落物。",
     notesZhTW: "吞星之鯨的掉落物。",
   },
@@ -677,7 +677,7 @@ export default [
     zhCN: "罪祸的终末",
     zhTW: "罪禍的終末",
     pronunciationJa: "ざいかのしゅうまつ", // TODO Need Check
-    tags: [ "fontaine", "domain" ],
+    tags: ["fontaine", "domain"],
     notesZh: "吞星之鲸的掉落物。",
     notesZhTW: "吞星之鯨的掉落物。",
   },
@@ -687,7 +687,7 @@ export default [
     zhCN: "异界余影",
     zhTW: "異界餘影",
     pronunciationJa: "いかいのよかげ",
-    tags: [ "fontaine", "domain" ],
+    tags: ["fontaine", "domain"],
     notesZh: "吞星之鲸的掉落物。",
     notesZhTW: "吞星之鯨的掉落物。",
   },
@@ -697,7 +697,7 @@ export default [
     zhCN: "临瀑之城",
     zhTW: "臨瀑之城",
     pronunciationJa: "たきをのぞむはいと",
-    tags: [ "fontaine", "domain" ],
+    tags: ["fontaine", "domain"],
   },
   {
     en: "Faded Theater",
@@ -705,7 +705,7 @@ export default [
     zhCN: "褪色的剧场",
     zhTW: "褪色的劇場",
     pronunciationJa: "いろあせたげきじょう",
-    tags: [ "fontaine", "domain" ],
+    tags: ["fontaine", "domain"],
   },
   {
     en: "Scattered Ruins",
@@ -713,7 +713,7 @@ export default [
     zhCN: "零落丘墟",
     zhTW: "零落丘墟",
     pronunciationJa: "ぼろぼろのはいきょ",
-    tags: [ "fontaine", "domain" ],
+    tags: ["fontaine", "domain"],
   },
   //
   // Natlan
@@ -724,7 +724,7 @@ export default [
     zhCN: "夜魂试炼",
     zhTW: "夜魂試煉",
     pronunciationJa: "やこんのしれん",
-    tags: [ "natlan", "domain" ],
+    tags: ["natlan", "domain"],
   },
   {
     en: "Blazing Ruins",
@@ -732,7 +732,7 @@ export default [
     zhCN: "蕴火的幽墟",
     zhTW: "蘊火的幽墟",
     pronunciationJa: "ひえんのゆうきょ",
-    tags: [ "natlan", "domain" ],
+    tags: ["natlan", "domain"],
   },
   {
     en: "Ancient Watchowner",
@@ -740,7 +740,7 @@ export default [
     zhCN: "深古瞭望所",
     zhTW: "深古瞭望所",
     pronunciationJa: "いにしえのちょうぼうだい",
-    tags: [ "natlan", "domain" ],
+    tags: ["natlan", "domain"],
   },
   {
     en: "Sanctum of Rainbow Spirits",
@@ -748,7 +748,7 @@ export default [
     zhCN: "虹灵的净土",
     zhTW: "虹靈的淨土",
     pronunciationJa: "レインボースピリットのち",
-    tags: [ "natlan", "domain" ],
+    tags: ["natlan", "domain"],
   },
   {
     en: "Stone Stele Records",
@@ -756,7 +756,7 @@ export default [
     zhCN: "碑碣的记录",
     zhTW: "碑碣的記錄",
     pronunciationJa: "せきひのきろく",
-    tags: [ "natlan", "domain" ],
+    tags: ["natlan", "domain"],
   },
   {
     en: "Derelict Masonry Dock",
@@ -764,7 +764,7 @@ export default [
     zhCN: "荒废砌造坞",
     zhTW: "荒廢砌造塢",
     pronunciationJa: "あれはてたそうぞうのち",
-    tags: [ "natlan", "domain" ],
+    tags: ["natlan", "domain"],
   },
   {
     en: "Rest Area Entrance",
@@ -772,7 +772,7 @@ export default [
     zhCN: "歇息处的入口",
     zhTW: "歇息處的入口",
     pronunciationJa: "きゅうけいしょのいりぐち",
-    tags: [ "natlan", "domain" ],
+    tags: ["natlan", "domain"],
   },
   //
   // Nod-Krai
@@ -783,23 +783,23 @@ export default [
     zhCN: "失落的月庭",
     zhTW: "失落的月庭",
     pronunciationJa: "うしなわれたつきのにわ",
-    tags: [ "nodkrai", "domain" ],
+    tags: ["nodkrai", "domain"],
   },
   {
     en: "Frostladen Machinery",
     ja: "霜つく機軸",
     zhCN: "霜凝的机枢",
     zhTW: "霜凝的機樞",
-    pronunciationJa: "しもつくきじく",  // TODO Need Check
-    tags: [ "nodkrai", "domain" ],
+    pronunciationJa: "しもつくきじく", // TODO Need Check
+    tags: ["nodkrai", "domain"],
   },
   {
     en: "Lightless Capital",
     ja: "光なき深都",
     zhCN: "无光的深都",
     zhTW: "無光的深都",
-    pronunciationJa: "ひかりなきしんと",  // TODO Need Check
-    tags: [ "nodkrai", "domain" ],
+    pronunciationJa: "ひかりなきしんと", // TODO Need Check
+    tags: ["nodkrai", "domain"],
   },
   {
     en: "Moonchild's Treasures",
@@ -807,7 +807,7 @@ export default [
     zhCN: "月童的库藏",
     zhTW: "月童的庫藏",
     pronunciationJa: "つきのこのたからもの",
-    tags: [ "nodkrai", "domain" ],
+    tags: ["nodkrai", "domain"],
   },
   {
     en: "False Moon Institute",
@@ -815,7 +815,7 @@ export default [
     zhCN: "赝月的研究所",
     zhTW: "贗月的研究所",
     pronunciationJa: "ぎげつのけんきゅうじょ",
-    tags: [ "nodkrai", "domain" ],
+    tags: ["nodkrai", "domain"],
   },
   //
   // Snezhnaya
@@ -826,7 +826,7 @@ export default [
     zhCN: "逆悬的冰河",
     zhTW: "逆懸的冰河",
     pronunciationJa: "さかさまのひょうが",
-    tags: [ "snezhnaya", "domain" ],
+    tags: ["snezhnaya", "domain"],
   },
   {
     en: "Scars of Cursed Obsession",
@@ -834,7 +834,7 @@ export default [
     zhCN: "妄念的创痕",
     zhTW: "妄念的創痕",
     pronunciationJa: "もうしゅうのきずあと",
-    tags: [ "snezhnaya", "domain" ],
+    tags: ["snezhnaya", "domain"],
   },
   {
     en: "Relics of the Fallen Grace",
@@ -842,7 +842,7 @@ export default [
     zhCN: "荒坠的圣迹",
     zhTW: "荒墜的聖跡",
     pronunciationJa: "あれはてたせいせき",
-    tags: [ "snezhnaya", "domain" ],
+    tags: ["snezhnaya", "domain"],
   },
 
 ] as const satisfies SourceWord[];

@@ -9,42 +9,42 @@ export default [
     ja: "花言葉",
     zhCN: "花语",
     zhTW: "花語",
-    tags: [ "mondstadt", "facility" ],
+    tags: ["mondstadt", "facility"],
   },
   {
     en: "Mondstadt General Goods",
     ja: "モンドショップ",
     zhTW: "蒙德百货",
     zhCN: "蒙德百貨",
-    tags: [ "mondstadt", "facility" ],
+    tags: ["mondstadt", "facility"],
   },
   {
     en: "Angel's Share",
     ja: "エンジェルズシェア",
     zhCN: "天使的馈赠",
     zhTW: "天使的饋贈",
-    tags: [ "mondstadt", "facility" ],
+    tags: ["mondstadt", "facility"],
   },
   {
     en: "Cat's Tail",
     ja: "キャッツテール",
     zhCN: "猫尾酒馆",
     zhTW: "貓尾酒館",
-    tags: [ "mondstadt", "facility" ],
+    tags: ["mondstadt", "facility"],
   },
   {
     en: "Good Hunter",
     ja: "鹿狩り",
     zhCN: "猎鹿人",
     zhTW: "獵鹿人",
-    tags: [ "mondstadt", "facility" ],
+    tags: ["mondstadt", "facility"],
   },
   {
     en: "With Wind Comes Glory",
     ja: "栄光の風",
     zhCN: "荣光之风",
     zhTW: "榮光之風",
-    tags: [ "mondstadt", "facility" ],
+    tags: ["mondstadt", "facility"],
     notes: "風の印をアイテムと交換できる店",
   },
   {
@@ -52,7 +52,7 @@ export default [
     ja: "西風大聖堂",
     zhCN: "西风大教堂",
     zhTW: "西風大教堂",
-    tags: [ "mondstadt", "facility" ],
+    tags: ["mondstadt", "facility"],
   },
 
   //
@@ -64,7 +64,7 @@ export default [
     zhCN: "玉京台",
     zhTW: "玉京臺",
     pronunciationJa: "ぎょくけいだい",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
   },
   {
     en: "Yuehai Pavilion",
@@ -72,7 +72,7 @@ export default [
     zhCN: "月海亭",
     zhTW: "月海亭",
     pronunciationJa: "げつかいてい",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
   },
   {
     en: "Wangsheng Funeral Parlor",
@@ -80,7 +80,7 @@ export default [
     zhCN: "往生堂",
     zhTW: "往生堂",
     pronunciationJa: "おうじょうどう",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
   },
   {
     en: "Wanmin Restaurant",
@@ -88,7 +88,7 @@ export default [
     zhCN: "万民堂",
     zhTW: "萬民堂",
     pronunciationJa: "ばんみんどう",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある食堂",
   },
   {
@@ -97,10 +97,10 @@ export default [
     zhCN: "不卜庐",
     zhTW: "不卜廬",
     pronunciationJa: "ふぼくろ",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある薬屋",
     variants: {
-      ja: [ "不卜盧" ],
+      ja: ["不卜盧"],
     },
   },
   {
@@ -109,7 +109,7 @@ export default [
     zhCN: "万文集舍",
     zhTW: "萬文集舍",
     pronunciationJa: "まんぶんしゅうしゃ",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある書店",
   },
   {
@@ -118,7 +118,7 @@ export default [
     zhCN: "岩上茶室",
     zhTW: "岩上茶室",
     pronunciationJa: "がんじょうちゃしつ",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある茶屋",
   },
   {
@@ -127,10 +127,10 @@ export default [
     zhCN: "琉璃亭",
     zhTW: "琉璃亭",
     pronunciationJa: "るりてい",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある店",
     variants: {
-      ja: [ "瑠璃亭" ],
+      ja: ["瑠璃亭"],
     },
   },
   {
@@ -139,7 +139,7 @@ export default [
     zhCN: "新月轩",
     zhTW: "新月軒",
     pronunciationJa: "しんげつけん",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある店",
   },
   {
@@ -148,7 +148,7 @@ export default [
     zhCN: "三碗不过港",
     zhTW: "三碗不過港",
     pronunciationJa: "さんばいよい",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある酒場",
   },
   {
@@ -157,14 +157,14 @@ export default [
     zhCN: "寒锋铁器",
     zhTW: "寒鋒鐵器",
     pronunciationJa: "かんほうてっき",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
   },
   {
     en: "Heyu Tea House",
     ja: "和裕茶館",
     zhCN: "和裕茶馆",
     zhTW: "和裕茶館",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある茶館",
   },
   {
@@ -172,7 +172,7 @@ export default [
     ja: "春香窯",
     zhCN: "春香窑",
     zhTW: "春香窯",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある鶯の店",
   },
   {
@@ -180,7 +180,7 @@ export default [
     ja: "解翠行",
     zhCN: "解翠行",
     zhTW: "解翠行",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある石商の鉱石店",
   },
   {
@@ -189,7 +189,7 @@ export default [
     zhCN: "明星斋",
     zhTW: "明星齋",
     pronunciationJa: "みょうじょうさい",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある岩の印をアイテムと交換できる店",
   },
   {
@@ -197,7 +197,7 @@ export default [
     ja: "白駒逆旅",
     zhCN: "白驹逆旅",
     zhTW: "白駒逆旅",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある旅館",
   },
   {
@@ -205,7 +205,7 @@ export default [
     ja: "希古居",
     zhCN: "希古居",
     zhTW: "希古居",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある店",
   },
   {
@@ -213,7 +213,7 @@ export default [
     ja: "万有商舗",
     zhCN: "万有铺子",
     zhTW: "萬有鋪子",
-    tags: [ "liyue", "facility" ],
+    tags: ["liyue", "facility"],
     notes: "璃月港にある店",
   },
 
@@ -226,7 +226,7 @@ export default [
     zhCN: "长野原烟花店",
     zhTW: "長野原煙花店",
     pronunciationJa: "ながのはらはなびや",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
   },
   {
     en: "Komore Teahouse",
@@ -234,7 +234,7 @@ export default [
     zhCN: "木漏茶室",
     zhTW: "木漏茶室",
     pronunciationJa: "こもれちゃや",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
   },
   {
     en: "Yae Publishing House",
@@ -243,7 +243,7 @@ export default [
     zhTW: "八重堂",
     pronunciationJa: "やえどう",
     notes: "稲妻城にある本屋および出版社",
-    tags: [ "inazuma", "organization", "facility" ],
+    tags: ["inazuma", "organization", "facility"],
   },
   {
     en: "Bantan Sango Detective Agency",
@@ -251,7 +251,7 @@ export default [
     zhCN: "万端珊瑚侦探社",
     zhTW: "萬端珊瑚偵探社",
     pronunciationJa: "ばんたんさんごたんていしょ",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
   },
   {
     en: "Amenoma Smithy",
@@ -259,7 +259,7 @@ export default [
     zhCN: "天目锻冶屋",
     zhTW: "天目鍛冶屋",
     pronunciationJa: "あめのまかじや",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
   },
   {
     en: "Netsuke no Gen Crafts",
@@ -267,7 +267,7 @@ export default [
     zhCN: "根付之源",
     zhTW: "根付之源",
     pronunciationJa: "ねつけのげん",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
     notes: "雷の印をアイテムと交換できる店",
   },
   {
@@ -276,7 +276,7 @@ export default [
     zhCN: "乌有亭",
     zhTW: "烏有亭",
     pronunciationJa: "うゆうてい",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
   },
   {
     en: "Shimura's",
@@ -284,14 +284,14 @@ export default [
     zhCN: "志村屋",
     zhTW: "志村屋",
     pronunciationJa: "しむらや",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
   },
   {
     en: "Outlander Affairs Agency",
     ja: "遠国監察",
     zhCN: "远国监司",
     zhTW: "遠國監司",
-    tags: [ "inazuma", "facility", "organization" ],
+    tags: ["inazuma", "facility", "organization"],
   },
   {
     en: "Syavushi Bakshesh Shoppe",
@@ -299,14 +299,14 @@ export default [
     zhCN: "葱茏之愿",
     zhTW: "蔥蘢之願",
     pronunciationJa: "ほうじょうのねがい",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
   },
   {
     en: "Sailing Breeze",
     ja: "セーリングブリーズ",
     zhCN: "远航之风",
     zhTW: "遠航之風",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
   },
   {
     en: "Aisa Bathhouse",
@@ -314,14 +314,14 @@ export default [
     zhCN: "秋沙钱汤",
     zhTW: "秋沙錢湯",
     pronunciationJa: "あいさせんとう",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
   },
   {
     en: "Chuyu Trading Company",
     ja: "楚瑜商行",
     zhCN: "楚瑜商行",
     zhTW: "楚瑜商行",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
     notes: "離島にある店。【注意】日本語表示ではフォント制約により「瑜」の右下を「刂」表示できません",
   },
   {
@@ -330,7 +330,7 @@ export default [
     zhCN: "天顶屋",
     zhTW: "天頂屋",
     pronunciationJa: "てんじょうや",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
     notes: "離島にある店",
   },
   {
@@ -339,7 +339,7 @@ export default [
     zhCN: "木南料亭",
     zhTW: "木南料亭",
     pronunciationJa: "こなんりょうてい",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
     notes: "稲妻城にある料理屋",
   },
   {
@@ -348,7 +348,7 @@ export default [
     zhCN: "九十九物",
     zhTW: "九十九物",
     pronunciationJa: "つくもぶつ",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
     notes: "稲妻城にある店",
     notesEn: "A shop in the Inazuma City. It is pronounced Tsukumobutsu in Japanese version, and English version might be mistranslated.",
   },
@@ -358,7 +358,7 @@ export default [
     zhCN: "弥生漆器",
     zhTW: "彌生漆器",
     pronunciationJa: "やよいしっき",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
     notes: "稲妻城にある店",
   },
   {
@@ -367,7 +367,7 @@ export default [
     zhCN: "小仓屋",
     zhTW: "小倉屋",
     pronunciationJa: "おぐらや",
-    tags: [ "inazuma", "facility" ],
+    tags: ["inazuma", "facility"],
     notes: "稲妻城にある店",
   },
 
@@ -379,35 +379,35 @@ export default [
     ja: "ズバイルシアター",
     zhCN: "祖拜尔剧场",
     zhTW: "祖拜爾劇場",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
   {
     en: "Puspa Café",
     ja: "プスパカフェ",
     zhCN: "普斯帕咖啡馆",
     zhTW: "普斯帕咖啡館",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
   {
     en: "Citadel of Regzar",
     ja: "レグザー庁",
     zhCN: "聚砂厅",
     zhTW: "聚砂廳",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
   {
     en: "Lambad's Tavern",
     ja: "ランバド酒場",
     zhCN: "兰巴德酒馆",
     zhTW: "蘭巴德酒館",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
   {
     en: "Menakeri's Treasure Shop",
     ja: "メナケリーショップ",
     zhCN: "梅娜卡里商铺",
     zhTW: "梅娜卡里商鋪",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
     notes: "草の印をアイテムと交換できる店",
   },
   {
@@ -415,14 +415,14 @@ export default [
     ja: "ビマリスタン",
     zhCN: "健康之家",
     zhTW: "健康之家",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
   {
     en: "House of Daena",
     ja: "知恵の殿堂",
     zhCN: "智慧宫",
     zhTW: "智慧宮",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
     notes: "スメール教令院の奥にある図書館",
   },
   {
@@ -430,7 +430,7 @@ export default [
     ja: "ジャファータバーン",
     zhCN: "迪亚法饭店",
     zhTW: "迪亞法飯店",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
   {
     en: "Wikala Funduq",
@@ -438,7 +438,7 @@ export default [
     zhCN: "维卡拉商栈",
     zhTW: "維卡拉商棧",
     pronunciationJa: "ウィカラたいしょうやど", // Need Confirmation
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
   {
     en: "Acara Crafts",
@@ -446,7 +446,7 @@ export default [
     zhCN: "阿折罗造像",
     zhTW: "阿折羅造像",
     pronunciationJa: "アジャンタちょうこくてん",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
   {
     en: "Pharos Lighthouse",
@@ -454,7 +454,7 @@ export default [
     zhCN: "法逻斯灯塔",
     zhTW: "法邏斯燈塔",
     pronunciationJa: "ファロスとうだい",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
   {
     en: "Amrita Pool",
@@ -462,7 +462,7 @@ export default [
     zhCN: "甘露池",
     zhTW: "甘露池",
     pronunciationJa: "かんろのいけ",
-    tags: [ "sumeru", "facility" ],
+    tags: ["sumeru", "facility"],
   },
 
   //
@@ -473,7 +473,7 @@ export default [
     ja: "セントラルポートホール",
     zhCN: "总站大厅",
     zhTW: "總站大廳",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     notes: "フォンテーヌ廷の巡水船乗り場の1F",
   },
   {
@@ -481,7 +481,7 @@ export default [
     ja: "カーレス線",
     zhCN: "卡雷斯线",
     zhTW: "卡雷斯線",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     notes: "フォンテーヌの巡水船の線の1つ",
   },
   {
@@ -489,7 +489,7 @@ export default [
     ja: "クレメンタイン線",
     zhCN: "克莱门汀线",
     zhTW: "克萊門汀線",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     notes: "フォンテーヌの巡水船の線の1つ",
   },
   {
@@ -497,7 +497,7 @@ export default [
     ja: "ナヴィア線",
     zhCN: "娜维娅线",
     zhTW: "娜維婭線",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     notes: "フォンテーヌの巡水船の線の1つ",
   },
   {
@@ -505,7 +505,7 @@ export default [
     ja: "ポート・ロマリタイム",
     zhCN: "海露站",
     zhTW: "海露站",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     notes: "英訳から察するに、「ロマリタイムハーバー」は国外からの船を含め、様々な船舶が停泊する港としての意味を示す一方、「ポート・ロマリタイム」は巡水船の駅を示していると思われる。",
   },
   {
@@ -513,21 +513,21 @@ export default [
     ja: "ホテル・ドゥボール",
     zhCN: "德波大饭店",
     zhTW: "德波大飯店",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
   },
   {
     en: "Café Lucerne",
     ja: "カフェ・ルツェルン",
     zhCN: "露泽咖啡厅",
     zhTW: "露澤咖啡廳",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
   },
   {
     en: "Chioriya Boutique",
     ja: "千織屋",
     zhCN: "千织屋",
     zhTW: "千織屋",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
   },
   {
     en: "Bertin's House of Curiosities",
@@ -535,7 +535,7 @@ export default [
     zhCN: "白棠珍奇屋",
     zhTW: "白棠珍奇屋",
     pronunciationJa: "バーティンのちんきかん",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     notes: "水の印交換ショップ",
   },
   {
@@ -544,7 +544,7 @@ export default [
     zhCN: "博蒙特工坊",
     zhTW: "博蒙特工坊",
     pronunciationJa: "ボーモントこうぼう",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     notes: "フォンテーヌの鍛冶屋",
   },
   {
@@ -553,7 +553,7 @@ export default [
     zhCN: "莱舒的发条工坊",
     zhTW: "萊舒的發條工坊",
     pronunciationJa: "レシュッツのクロックワークこうぼう",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
   },
   {
     en: "Lepaute Horlogerie",
@@ -561,7 +561,7 @@ export default [
     zhCN: "勒波特钟表店",
     zhTW: "勒波特鐘錶店",
     pronunciationJa: "ルポートとけいてん",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
   },
   {
     en: "Damoville Purveyor",
@@ -569,7 +569,7 @@ export default [
     zhCN: "达莫维百货",
     zhTW: "達莫維百貨",
     pronunciationJa: "ダーモヴィルざっかてん",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     // related: [ "boucicaut" ]
   },
   {
@@ -578,7 +578,7 @@ export default [
     zhCN: "特许食堂",
     zhTW: "特許食堂",
     pronunciationJa: "とくべつきょかしょくどう",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     notes: "メロピデ要塞の食堂",
   },
   {
@@ -587,7 +587,7 @@ export default [
     zhCN: "福利餐",
     zhTW: "福利餐",
     pronunciationJa: "サービスしょく",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
     notes: "特別許可食堂で1日1食、無料で提供されるランダムな料理とおみくじのセット",
   },
   {
@@ -595,7 +595,7 @@ export default [
     ja: "ラグ&ボーンショップ",
     zhCN: "破烂骨头商店",
     zhTW: "破爛骨頭商店",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
     notes: "メロピデ要塞の非公認ショップ",
   },
   {
@@ -603,14 +603,14 @@ export default [
     ja: "鉄拳闘技場",
     zhCN: "拳力斗技场",
     zhTW: "拳力鬥技場",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
   },
   {
     en: "Pankration",
     ja: "鉄拳闘技",
     zhCN: "拳力斗技",
     zhTW: "拳力鬥技",
-    tags: [ "fontaine" ],
+    tags: ["fontaine"],
   },
   {
     en: "The Rusty Rudder",
@@ -618,7 +618,7 @@ export default [
     zhCN: "锈舵",
     zhTW: "鏽舵",
     notes: "ルミドゥースハーバーにある、座礁した船を活用した酒場",
-    tags: [ "fontaine", "facility" ],
+    tags: ["fontaine", "facility"],
   },
 
   //
@@ -630,7 +630,7 @@ export default [
     zhCN: "倦意之屋",
     zhTW: "倦意之屋",
     pronunciationJa: "くさぶしのいえ",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Zakan's Street Bites",
@@ -638,7 +638,7 @@ export default [
     zhCN: "扎坎小吃摊",
     zhTW: "扎坎小吃攤",
     pronunciationJa: "ザカンのやたい",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Muhuru's Gemporium",
@@ -646,7 +646,7 @@ export default [
     zhCN: "穆胡鲁宝石铺",
     zhTW: "穆胡魯寶石鋪",
     pronunciationJa: "ムフルほうせきてん",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Throne of the Primal Fire",
@@ -654,7 +654,7 @@ export default [
     zhCN: "源火之圣座",
     zhTW: "源火之聖座",
     pronunciationJa: "げんかのぎょくざ",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Djembe Studios",
@@ -662,7 +662,7 @@ export default [
     zhCN: "金贝乐棚",
     zhTW: "金貝樂棚",
     pronunciationJa: "ジャンペがっきてん",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "\"Yumekizuki's Cozy Cornder\"",
@@ -670,7 +670,7 @@ export default [
     zhCN: "「梦见月的舒心小站」",
     zhTW: "「夢見月的舒心小站」",
     pronunciationJa: "ゆめみづきのホッとひといき",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Shoal's Haven",
@@ -678,14 +678,14 @@ export default [
     zhCN: "鱼群之家",
     zhTW: "魚群之家",
     pronunciationJa: "さかなたちのいえ",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Me & Dew",
     ja: "ドランクハニー",
     zhCN: "醅蜜",
     zhTW: "醅蜜",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Asha's Treasure Trove",
@@ -693,7 +693,7 @@ export default [
     zhCN: "阿夏的宝库",
     zhTW: "阿夏的寶庫",
     pronunciationJa: "アシャのほうこ",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Sun",
@@ -701,14 +701,14 @@ export default [
     zhCN: "太阳",
     zhTW: "太陽",
     pronunciationJa: "たいよう",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Floral Whispers",
     ja: "フローラルウィスパー",
     zhCN: "繁花之语",
     zhTW: "繁花之語",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
   {
     en: "Street Fighting Fontainian",
@@ -716,7 +716,7 @@ export default [
     zhCN: "灰河街斗士",
     zhTW: "灰河街鬥士",
     notes: "中国語での店名を直訳すると「サーンドル河のストリートファイター」",
-    tags: [ "natlan", "facility" ],
+    tags: ["natlan", "facility"],
   },
 
   //
@@ -728,7 +728,7 @@ export default [
     zhCN: "旗舰",
     zhTW: "旗艦",
     notes: "ナシャタウンのバー・ホテル",
-    tags: [ "nodkrai", "facility" ],
+    tags: ["nodkrai", "facility"],
   },
   {
     en: "Speranza",
@@ -736,7 +736,7 @@ export default [
     zhCN: "斯偑兰扎",
     zhTW: "斯偑蘭扎",
     notes: "ナシャタウンの食堂",
-    tags: [ "nodkrai", "facility" ],
+    tags: ["nodkrai", "facility"],
   },
   {
     en: "Mead-Boy",
@@ -744,7 +744,7 @@ export default [
     zhCN: "蜜酒小子",
     zhTW: "蜜酒小子",
     notes: "ナシャタウンの店",
-    tags: [ "nodkrai", "facility" ],
+    tags: ["nodkrai", "facility"],
   },
   {
     en: "Nuts \"N\" Nuts",
@@ -752,7 +752,7 @@ export default [
     zhCN: "坚果与螺钉",
     zhTW: "堅果與螺釘",
     notes: "ナシャタウンの店",
-    tags: [ "nodkrai", "facility" ],
+    tags: ["nodkrai", "facility"],
   },
   {
     en: "Mimisbrunnr Books",
@@ -760,7 +760,7 @@ export default [
     zhCN: "秘谜书屋",
     zhTW: "秘謎書屋",
     notes: "ナシャタウンの店",
-    tags: [ "nodkrai", "facility" ],
+    tags: ["nodkrai", "facility"],
   },
   {
     en: "Voynich Guild",
@@ -769,7 +769,7 @@ export default [
     zhTW: "伏尼契商會",
     pronunciationJa: "ヴォイニッチしょうかい",
     notes: "ナシャタウンの店",
-    tags: [ "nodkrai", "facility" ],
+    tags: ["nodkrai", "facility"],
   },
   {
     en: "Vesnici Proleca Greenhouse",
@@ -777,7 +777,7 @@ export default [
     zhCN: "春景花房",
     zhTW: "春景花房",
     notes: "ナシャタウンの店",
-    tags: [ "nodkrai", "facility" ],
+    tags: ["nodkrai", "facility"],
   },
 
   //
@@ -790,7 +790,7 @@ export default [
     zhCN: "曙光餐厅",
     zhTW: "曙光餐廳",
     notes: "ザーリャ駅にあるレストラン",
-    tags: [ "snezhnaya", "facility" ],
+    tags: ["snezhnaya", "facility"],
   },
   {
     en: "\"Kvasnik\"",
@@ -798,7 +798,7 @@ export default [
     zhCN: "「格瓦斯尼克」",
     zhTW: "「格瓦斯尼克」",
     notes: "ゾルヌィ区にある食堂",
-    tags: [ "snezhnaya", "facility" ],
+    tags: ["snezhnaya", "facility"],
   },
   {
     en: "\"Bratsukaya\"",
@@ -806,7 +806,7 @@ export default [
     zhCN: "「布莱茨卡」",
     zhTW: "「布萊茨卡」",
     notes: "ゾルヌィ区にある店舗",
-    tags: [ "snezhnaya", "facility" ],
+    tags: ["snezhnaya", "facility"],
   },
   {
     en: "\"Torchlight Books\"",
@@ -814,7 +814,7 @@ export default [
     zhCN: "「火炬书行」",
     zhTW: "「火炬書行」",
     notes: "スネージナヤ・グラードにある本屋",
-    tags: [ "snezhnaya", "facility" ],
+    tags: ["snezhnaya", "facility"],
   },
   {
     en: "\"Kuznets\"",
@@ -822,7 +822,7 @@ export default [
     zhCN: "「库兹涅茨」",
     zhTW: "「庫茲涅茨」",
     notes: "スネージナヤ・グラードにある鍛冶屋",
-    tags: [ "snezhnaya", "facility" ],
+    tags: ["snezhnaya", "facility"],
   },
   {
     en: "Podvorye Restaurant",
@@ -830,7 +830,7 @@ export default [
     zhCN: "老庭院餐厅",
     zhTW: "老庭院餐廳",
     notes: "スネージナヤ・グラードにあるレストラン",
-    tags: [ "snezhnaya", "facility" ],
+    tags: ["snezhnaya", "facility"],
   },
   // TODO need check
   {
@@ -839,6 +839,6 @@ export default [
     zhCN: "北国银行",
     zhTW: "北國銀行",
     pronunciationJa: "きたくにぎんこう",
-    tags: [ "snezhnaya", "liyue", "fontaine", "nodkrai", "facility" ],
+    tags: ["snezhnaya", "liyue", "fontaine", "nodkrai", "facility"],
   },
 ] as const satisfies SourceWord[];

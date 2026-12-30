@@ -9,7 +9,7 @@ export default [
     ja: "ムアラニ",
     zhCN: "玛拉妮",
     zhTW: "瑪拉妮",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Umoja",
@@ -20,14 +20,14 @@ export default [
     notes: "ムアラニが継承した古名",
     notesZh: "玛拉妮继承的「古名」。",
     notesZhTW: "瑪拉妮繼承的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Kachina",
     ja: "カチーナ",
     zhCN: "卡齐娜",
     zhTW: "卡齊娜",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Uthabiti",
@@ -38,14 +38,14 @@ export default [
     notes: "カチーナが継承した古名",
     notesZh: "卡齐娜继承的「古名」。",
     notesZhTW: "卡齊娜繼承的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Kinich",
     ja: "キィニチ",
     zhCN: "基尼奇",
     zhTW: "基尼奇",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Malipo",
@@ -56,28 +56,28 @@ export default [
     notes: "キィニチが継承した古名",
     notesZh: "基尼奇继承的「古名」。",
     notesZhTW: "基尼奇繼承的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "K'uhul Ajaw",
     ja: "クフル・アハウ",
     zhCN: "库胡勒阿乔",
     zhTW: "庫胡勒阿喬",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Almighty Dragonlord (Self-Proclaimed)",
     ja: "偉大なる聖龍 (自称)",
     zhCN: "伟大圣龙 (自称)",
     zhTW: "偉大聖龍 (自稱)",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Citlali",
     ja: "シトラリ",
     zhCN: "茜特菈莉",
     zhTW: "茜特菈莉",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Ukumbuko",
@@ -88,7 +88,7 @@ export default [
     notes: "シトラリが継承した古名",
     notesZh: "茜特菈莉继承的「古名」。",
     notesZhTW: "茜特菈莉繼承的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Granny Itztli",
@@ -97,14 +97,14 @@ export default [
     zhTW: "黑曜石奶奶",
     pronunciationJa: "グラスバーバ",
     notes: "シトラリへの敬称",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Xilonen",
     ja: "シロネン",
     zhCN: "希诺宁",
     zhTW: "希諾寧",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Baraka",
@@ -115,14 +115,14 @@ export default [
     notes: "シロネンが継承した古名",
     notesZh: "希诺宁继承的「古名」。",
     notesZhTW: "希諾寧繼承的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Iansan",
     ja: "イアンサ",
     zhCN: "伊安珊",
     zhTW: "伊安珊",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Uwezo",
@@ -133,14 +133,14 @@ export default [
     notes: "イアンサが継承した古名",
     notesZh: "伊安珊继承的「古名」。",
     notesZhTW: "伊安珊繼承的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Chasca",
     ja: "チャスカ",
     zhCN: "恰斯卡",
     zhTW: "恰斯卡",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Vuka",
@@ -151,24 +151,24 @@ export default [
     notes: "チャスカが継承した古名",
     notesZh: "恰斯卡继承的「古名」。",
     notesZhTW: "恰斯卡繼承的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Mavuika",
     ja: "マーヴィカ",
     zhCN: "玛薇卡",
     zhTW: "瑪薇卡",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Pyro Archon",
     ja: "炎神",
     zhCN: "火神",
     zhTW: "火神",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
     pronunciationJa: "えんじん",
     variants: {
-      en: [ "Pyro God", "God of Pyro" ],
+      en: ["Pyro God", "God of Pyro"],
     },
   },
   {
@@ -180,43 +180,43 @@ export default [
     notes: "初代炎神",
     notesZh: "初代火神。",
     notesZhTW: "初代火神。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Haborym",
-    ja: "ハボリム",  // Notes:【原神】ストーリームービー「夜明け前」の字幕で確認
+    ja: "ハボリム", // Notes:【原神】ストーリームービー「夜明け前」の字幕で確認
     zhCN: "赫布里穆",
     zhTW: "赫布里穆",
     notesEn: "Mavuika's Goetic name.",
     notes: "マーヴィカの魔神名",
     notesZh: "玛薇卡的魔神名。",
     notesZhTW: "瑪薇卡的魔神名。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Kiongozi",
-    ja: "キオンゴズイ",  // Notes: アイテム「聖宵の旅織り」で確認
+    ja: "キオンゴズイ", // Notes: アイテム「聖宵の旅織り」で確認
     zhCN: "基扬戈兹",
     zhTW: "基揚戈茲",
     notesEn: "The Ancient Name inherited by Mavuika.",
     notes: "マーヴィカが継承した古名",
     notesZh: "玛薇卡继承的「古名」。",
     notesZhTW: "瑪薇卡繼承的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Ororon",
     ja: "オロルン",
     zhCN: "欧洛伦",
     zhTW: "歐洛倫",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Varesa",
     ja: "ヴァレサ",
     zhCN: "瓦雷莎",
     zhTW: "瓦雷莎",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Ifa",
@@ -227,7 +227,7 @@ export default [
     notes: "「花翼の集」の獣医",
     notesZh: "「花羽会」中的兽医。",
     notesZhTW: "「花羽會」中的獸醫。",
-    tags: [ "natlan", "character-main" ],
+    tags: ["natlan", "character-main"],
   },
   {
     en: "Cacucu",
@@ -237,7 +237,7 @@ export default [
     notes: "イファが連れているクク竜",
     notesZh: "伊法养的绒翼龙。",
     notesZhTW: "伊法養的絨翼龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Bidii",
@@ -248,7 +248,7 @@ export default [
     notes: "オロルンが継承した古名",
     notesZh: "欧洛伦继承的「古名」。",
     notesZhTW: "歐洛倫繼承的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Pacal",
@@ -259,7 +259,7 @@ export default [
     notes: "「こだまの子」族長",
     notesZh: "「回声之子」首领。",
     notesZhTW: "「回聲之子」首領。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Wayna",
@@ -270,7 +270,7 @@ export default [
     notes: "「懸木の民」族長",
     notesZh: "「悬木人」首领。",
     notesZhTW: "「懸木人」首領。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Amina",
@@ -281,7 +281,7 @@ export default [
     notes: "「流泉の衆」族長",
     notesZh: "「流泉之众」首领。",
     notesZhTW: "「流泉之眾」首領。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Balam",
@@ -291,7 +291,7 @@ export default [
     notes: "「帰火聖夜の巡礼」大会運営者",
     notesZh: "「归火圣夜巡礼」的主持人。",
     notesZhTW: "「歸火聖夜巡禮」的主持人。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Lamanai",
@@ -301,7 +301,7 @@ export default [
     notes: "「帰火聖夜の巡礼」大会運営者",
     notesZh: "「归火圣夜巡礼」的运营者。",
     notesZhTW: "「歸火聖夜巡禮」的運營者。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tonina",
@@ -311,7 +311,7 @@ export default [
     notes: "「帰火聖夜の巡礼」大会運営者",
     notesZh: "「归火圣夜巡礼」的运营者。",
     notesZhTW: "「歸火聖夜巡禮」的運營者。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Keita",
@@ -321,7 +321,7 @@ export default [
     notes: "聖火競技場内での灼石の円盤管理者",
     notesZh: "圣火竞技场内「煅石之轮」的管理者。",
     notesZhTW: "聖火競技場內「鍛石之輪」的管理者。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Alom",
@@ -331,7 +331,7 @@ export default [
     notes: "聖火競技場内の鍛冶職人",
     notesZh: "圣火竞技场内「皈礼熔炉」的老板。",
     notesZhTW: "聖火競技場內「歸禮熔爐」的老闆。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Echuah",
@@ -341,7 +341,7 @@ export default [
     notes: "聖火競技場内の屋台店主",
     notesZh: "圣火竞技场内的摊贩。",
     notesZhTW: "聖火競技場內的攤販。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cipac",
@@ -351,7 +351,7 @@ export default [
     notes: "聖火競技場内の「ザカンの屋台」店主",
     notesZh: "圣火竞技场内「扎坎小吃摊」的摊主。",
     notesZhTW: "聖火競技場內「扎坎小吃攤」的攤主。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Agemo",
@@ -361,7 +361,7 @@ export default [
     notes: "聖火競技場内の「ザカンの屋台」配達員",
     notesZh: "圣火竞技场内「扎坎小吃摊」的外卖员。",
     notesZhTW: "聖火競技場內「扎坎小吃攤」的外賣員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cintli",
@@ -371,7 +371,7 @@ export default [
     notes: "聖火競技場内の屋台店主",
     notesZh: "圣火竞技场内的摊贩。",
     notesZhTW: "聖火競技場內的攤販。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Chanca",
@@ -381,7 +381,7 @@ export default [
     notes: "聖火競技場内の「草臥の家」オーナー",
     notesZh: "圣火竞技场内「倦意之屋」的老板。",
     notesZhTW: "聖火競技場內「倦意之屋」的老闆。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Hiia",
@@ -391,7 +391,7 @@ export default [
     notes: "聖火競技場内の「草臥の家」接客係",
     notesZh: "圣火竞技场内「倦意之屋」的接待员。",
     notesZhTW: "聖火競技場內「倦意之屋」的接待員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mansa",
@@ -401,7 +401,7 @@ export default [
     notes: "聖火競技場内の冒険者協会の支部長",
     notesZh: "圣火竞技场内的冒险家协会分会长。",
     notesZhTW: "聖火競技場內的冒險家協會分會長。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Bounama",
@@ -411,7 +411,7 @@ export default [
     notes: "聖火競技場内の合成台管理者",
     notesZh: "圣火竞技场内的合成台的管理者。",
     notesZhTW: "聖火競技場內的合成台的管理者。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Siyah",
@@ -421,7 +421,7 @@ export default [
     notes: "聖火競技場内の「龍の遺物研究会」管理人",
     notesZh: "圣火竞技场内「龙遗物研究协会」的管理员。",
     notesZhTW: "聖火競技場內「龍遺物研究協會」的管理員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Namaka",
@@ -431,7 +431,7 @@ export default [
     notes: "聖火競技場内の竜の世話係",
     notesZh: "圣火竞技场内的龙的照料员。",
     notesZhTW: "聖火競技場內的龍的照料員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Sumac",
@@ -441,7 +441,7 @@ export default [
     notes: "世界任務「合成台の謎」に登場する人物",
     notesZh: "世界任务「合成台疑案」中的登场角色。",
     notesZhTW: "世界任務「合成台疑案」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Hampeq",
@@ -451,7 +451,7 @@ export default [
     notes: "世界任務「合成台の謎」に登場する人物",
     notesZh: "世界任务「合成台疑案」中的登场角色。",
     notesZhTW: "世界任務「合成台疑案」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Yantasar",
@@ -461,7 +461,7 @@ export default [
     notes: "聖火競技場内のカフェ店主",
     notesZh: "圣火竞技场内的咖啡店老板。",
     notesZhTW: "聖火競技場內的咖啡店老闆。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Caramuru",
@@ -471,7 +471,7 @@ export default [
     notes: "「流泉の衆」の黒曜石の日中のトーテムポール管理人",
     notesZh: "「流泉之众」的「曜石图腾柱」6:00~19:00的管理员。",
     notesZhTW: "「流泉之眾」的「曜石圖騰柱」6:00~19:00的管理員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kahuna",
@@ -481,7 +481,7 @@ export default [
     notes: "「流泉の衆」の黒曜石の夜間のトーテムポール管理人",
     notesZh: "「流泉之众」的「曜石图腾柱」19:00~6:00的管理员。",
     notesZhTW: "「流泉之眾」的「曜石圖騰柱」19:00~6:00的管理員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Milu Nui",
@@ -491,7 +491,7 @@ export default [
     notes: "「流泉の衆」のミュージシャン",
     notesZh: "「流泉之众」的音乐家。",
     notesZhTW: "「流泉之眾」的音樂家。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Pakaa Nui",
@@ -501,7 +501,7 @@ export default [
     notes: "「流泉の衆」のレコード店主",
     notesZh: "「流泉之众」的唱片店老板。",
     notesZhTW: "「流泉之眾」的唱片店老闆。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kupo Nui",
@@ -511,7 +511,7 @@ export default [
     notes: "「流泉の衆」の食堂店主",
     notesZh: "「流泉之众」的食堂老板。",
     notesZhTW: "「流泉之眾」的食堂老闆。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mahina Nui",
@@ -521,7 +521,7 @@ export default [
     notes: "「流泉の衆」の食堂接客係",
     notesZh: "「流泉之众」的食堂接待员。",
     notesZhTW: "「流泉之眾」的食堂接待員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Wakea Nui",
@@ -531,7 +531,7 @@ export default [
     notes: "「流泉の衆」のガイド",
     notesZh: "「流泉之众」的导游。",
     notesZhTW: "「流泉之眾」的導遊。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Pele Nui",
@@ -541,7 +541,7 @@ export default [
     notes: "「流泉の衆」の温泉の管理人",
     notesZh: "「流泉之众」的温泉管理员。",
     notesZhTW: "「流泉之眾」的溫泉管理員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Anchieta",
@@ -551,7 +551,7 @@ export default [
     notes: "「流泉の衆」の古楽器店主",
     notesZh: "「流泉之众」的「金贝乐棚」老板。",
     notesZhTW: "「流泉之眾」的「金貝樂棚」老闆。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Manaia",
@@ -559,7 +559,7 @@ export default [
     zhCN: "梅内娅",
     zhTW: "梅內婭",
     notes: "「流泉の衆」にいるメリュジーヌ",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Moo",
@@ -567,7 +567,7 @@ export default [
     zhCN: "莫乌",
     zhTW: "莫烏",
     notes: "「流泉の衆」にいるコホラ仔竜",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Aclla",
@@ -577,7 +577,7 @@ export default [
     notes: "医者。「懸木の民」の黒曜石のトーテムポール管理人",
     notesZh: "医生，「悬木人」的「曜石图腾柱」管理员。",
     notesZhTW: "醫生，「懸木人」的「曜石圖騰柱」管理員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Michica",
@@ -587,7 +587,7 @@ export default [
     notes: "「懸木の民」の伝達局員。デイリー依頼「公の用件」などに登場する人物",
     notesZh: "「悬木人」的「讯使长屋」管理员，每日委托「一场公差」等中的登场角色。",
     notesZhTW: "「懸木人」的「訊使長屋」管理員，每日委託「一場公差」等中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tundama",
@@ -597,7 +597,7 @@ export default [
     notes: "「懸木の民」の伝達使",
     notesZh: "「悬木人」的讯使。",
     notesZhTW: "「懸木人」的訊使。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Legba",
@@ -607,7 +607,7 @@ export default [
     notes: "世界任務「夜に帰す夜」に登場する人物",
     notesZh: "世界任务「将夜晚放还于夜晚」中的登场角色。",
     notesZhTW: "世界任務「將夜晚放還於夜晚」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Titu",
@@ -617,7 +617,7 @@ export default [
     notes: "世界任務「山々の影」に登場する人物",
     notesZh: "世界任务「群山的影子」中的登场角色。",
     notesZhTW: "世界任務「群山的影子」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Jinghe",
@@ -628,7 +628,7 @@ export default [
     notes: "璃月の宝石商",
     notesZh: "璃月的宝石商。",
     notesZhTW: "璃月的寶石商。",
-    tags: [ "liyue", "natlan", "character-sub" ],
+    tags: ["liyue", "natlan", "character-sub"],
   },
   {
     en: "Tahmures",
@@ -638,7 +638,7 @@ export default [
     notes: "スメールの学者。デイリー依頼「はやく大きくなーれ！」などに登場する人物",
     notesZh: "须弥的学者，每日委托「小小人儿，快长大」等中的登场角色。",
     notesZhTW: "須彌的學者，每日委託「小小人兒，快長大」等中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cauich",
@@ -648,7 +648,7 @@ export default [
     notes: "守衛。「こだまの子」の黒曜石のトーテムポール管理人",
     notesZh: "守卫，「回声之子」的「曜石图腾柱」管理员。",
     notesZhTW: "守衛，「回聲之子」的「曜石圖騰柱」管理員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Apoxpalon",
@@ -658,7 +658,7 @@ export default [
     notes: "「こだまの子」の工房店主。部族見聞「祝福を祈り、テペトルに告ぐ」などに登場する人物",
     notesZh: "「回声之子」的工坊老板，部族见闻「祈祝福愿，倾告嵴锋」中的登场角色。",
     notesZhTW: "「回聲之子」的工坊老闆，部族見聞「祈祝福願，傾告嵴鋒」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Iknal",
@@ -668,7 +668,7 @@ export default [
     notes: "「こだまの子」の竜戦士。部族見聞「祝福を祈り、テペトルに告ぐ」などに登場する人物",
     notesZh: "「回声之子」的龙形武士，部族见闻「祈祝福愿，倾告嵴锋」中的登场角色。",
     notesZhTW: "「回聲之子」的龍形武士，部族見聞「祈祝福願，傾告嵴鋒」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Orqo",
@@ -678,7 +678,7 @@ export default [
     notes: "世界任務「星に願いを」に登場する人物",
     notesZh: "世界任务「向星星许愿」中的登场角色。",
     notesZhTW: "世界任務「向星星許願」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mama Coco",
@@ -688,7 +688,7 @@ export default [
     notes: "世界任務「星に願いを」に登場する人物",
     notesZh: "世界任务「向星星许愿」中的登场角色。",
     notesZhTW: "世界任務「向星星許願」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cazcal",
@@ -698,7 +698,7 @@ export default [
     notes: "デイリー依頼「テペトル竜サロン」などに登場する人物",
     notesZh: "每日委托「洗理嵴锋」等中的登场角色。",
     notesZhTW: "每日委託「洗理嵴鋒」等中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tlamot",
@@ -708,7 +708,7 @@ export default [
     notes: "デイリー依頼「友達を作る方法」に登場する人物",
     notesZh: "每日委托「交友之法」中的登场角色。",
     notesZhTW: "每日委託「交友之法」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nkunga",
@@ -718,7 +718,7 @@ export default [
     notes: "「帰火聖夜の巡礼」大会参加者。第五章第一幕に登場する人物",
     notesZh: "「归火圣夜巡礼」的参赛者，魔神任务 第五章·第一幕「荣花与炎日之途」中的登场角色。",
     notesZhTW: "「歸火聖夜巡禮」的參賽者，魔神任務 第五章·第一幕「榮花與炎日之途」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Liliuo",
@@ -728,7 +728,7 @@ export default [
     notes: "「帰火聖夜の巡礼」大会参加者。第五章第一幕に登場する人物",
     notesZh: "「归火圣夜巡礼」的参赛者，魔神任务 第五章·第一幕「荣花与炎日之途」中的登场角色。",
     notesZhTW: "「歸火聖夜巡禮」的參賽者，魔神任務 第五章·第一幕「榮花與炎日之途」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kaiulani",
@@ -738,7 +738,7 @@ export default [
     notes: "「帰火聖夜の巡礼」大会参加者。第五章第一幕に登場する人物",
     notesZh: "「归火圣夜巡礼」的参赛者，魔神任务 第五章·第一幕「荣花与炎日之途」中的登场角色。",
     notesZhTW: "「歸火聖夜巡禮」的參賽者，魔神任務 第五章·第一幕「榮花與炎日之途」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kibangu",
@@ -748,7 +748,7 @@ export default [
     notes: "「帰火聖夜の巡礼」大会参加者。第五章第一幕に登場する人物",
     notesZh: "「归火圣夜巡礼」的参赛者，魔神任务 第五章·第一幕「荣花与炎日之途」中的登场角色。",
     notesZhTW: "「歸火聖夜巡禮」的參賽者，魔神任務 第五章·第一幕「榮花與炎日之途」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Atea",
@@ -758,7 +758,7 @@ export default [
     notes: "第五章第一幕に登場する人物",
     notesZh: "魔神任务 第五章·第一幕「荣花与炎日之途」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第一幕「榮花與炎日之途」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Chuychu",
@@ -768,7 +768,7 @@ export default [
     notes: "チャスカの義妹",
     notesZh: "恰斯卡的义妹。",
     notesZhTW: "恰斯卡的義妹。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Vichama",
@@ -778,7 +778,7 @@ export default [
     notes: "第五章第二幕に登場する人物",
     notesZh: "魔神任务 第五章·第二幕「黑石湮落白石下」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第二幕「黑石湮落白石下」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mallko",
@@ -788,7 +788,7 @@ export default [
     notes: "第五章第二幕に登場する人物",
     notesZh: "魔神任务 第五章·第二幕「黑石湮落白石下」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第二幕「黑石湮落白石下」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Comonqui",
@@ -798,7 +798,7 @@ export default [
     notes: "第五章第二幕に登場するアビスの詠唱者・淵炎",
     notesZh: "魔神任务 第五章·第二幕「黑石湮落白石下」中的登场角色，深渊咏者・渊火。",
     notesZhTW: "魔神任務 第五章·第二幕「黑石湮落白石下」中的登場角色，深淵詠者・淵火。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tupac",
@@ -808,7 +808,7 @@ export default [
     notes: "過去の英雄。第五章第二幕に登場する人物",
     notesZh: "魔神任务 第五章·第二幕「黑石湮落白石下」中的登场角色，过去的英雄。",
     notesZhTW: "魔神任務 第五章·第二幕「黑石湮落白石下」中的登場角色，過去的英雄。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Karya",
@@ -818,7 +818,7 @@ export default [
     notes: "部族見聞「流泉の帰す場所」に登場する人物",
     notesZh: "部族见闻「流泉所归之处」中的登场角色。",
     notesZhTW: "部族見聞「流泉所歸之處」中的登場角色。",
-    tags: [ "sumeru", "natlan", "character-sub" ],
+    tags: ["sumeru", "natlan", "character-sub"],
   },
   {
     en: "Viramdra",
@@ -828,7 +828,7 @@ export default [
     notes: "部族見聞「流泉の帰す場所」に登場する人物",
     notesZh: "部族见闻「流泉所归之处」中的登场角色。",
     notesZhTW: "部族見聞「流泉所歸之處」中的登場角色。",
-    tags: [ "sumeru", "natlan", "character-sub" ],
+    tags: ["sumeru", "natlan", "character-sub"],
   },
   {
     en: "Koolau",
@@ -838,7 +838,7 @@ export default [
     notes: "部族見聞「流泉の帰す場所」に登場する人物",
     notesZh: "部族见闻「流泉所归之处」中的登场角色。",
     notesZhTW: "部族見聞「流泉所歸之處」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kaulu",
@@ -848,7 +848,7 @@ export default [
     notes: "部族見聞「流泉の帰す場所」第二幕に登場する人物",
     notesZh: "部族见闻「流泉所归之处」第二幕中的登场角色。",
     notesZhTW: "部族見聞「流泉所歸之處」第二幕中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kaeho",
@@ -858,7 +858,7 @@ export default [
     notes: "部族見聞「流泉の帰す場所」第二幕に登場する人物",
     notesZh: "部族见闻「流泉所归之处」第二幕中的登场角色。",
     notesZhTW: "部族見聞「流泉所歸之處」第二幕中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nuu",
@@ -868,7 +868,7 @@ export default [
     notes: "部族見聞「流泉の帰す場所」第三幕に登場する人物",
     notesZh: "部族见闻「流泉所归之处」第三幕中的登场角色。",
     notesZhTW: "部族見聞「流泉所歸之處」第三幕中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Chikya",
@@ -878,7 +878,7 @@ export default [
     notes: "世界任務「炎から夢を取り出す話」に登場する人物",
     notesZh: "世界任务「火中取梦的故事」中的登场角色。",
     notesZhTW: "世界任務「火中取夢的故事」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Huni",
@@ -888,7 +888,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」に登場する人物",
     notesZh: "部族见闻「尤潘基的回火」中的登场角色。",
     notesZhTW: "部族見聞「尤潘基的回火」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Toba",
@@ -898,7 +898,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」に登場する人物",
     notesZh: "部族见闻「尤潘基的回火」中的登场角色。",
     notesZhTW: "部族見聞「尤潘基的回火」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Sanka",
@@ -910,7 +910,7 @@ export default [
     notesEn: "The same character as Enjou. His Japanese name is pronunced Yamashita and the English name Sanka may be a mistranslation.",
     notesZh: "即深渊教团的「渊上」，在部族见闻「尤潘基的回火」中登场。日文「山下」应读作「Yamashita」，英文版中译为「Sanka」可能是翻译错误。",
     notesZhTW: "即深淵教團的「淵上」，在部族見聞「尤潘基的回火」中登場。日文「山下」應讀作「Yamashita」，英文版中譯為「Sanka」可能是翻譯錯誤。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Trinidad",
@@ -920,7 +920,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」に登場する人物",
     notesZh: "部族见闻「尤潘基的回火」中的登场角色。",
     notesZhTW: "部族見聞「尤潘基的回火」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Thiago",
@@ -930,7 +930,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」第三幕に登場する人物",
     notesZh: "部族见闻「尤潘基的回火」第三幕中的登场角色。",
     notesZhTW: "部族見聞「尤潘基的回火」第三幕中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ponche",
@@ -940,7 +940,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」第三幕に登場する人物",
     notesZh: "部族见闻「尤潘基的回火」第三幕中的登场角色。",
     notesZhTW: "部族見聞「尤潘基的回火」第三幕中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Burkina",
@@ -950,7 +950,7 @@ export default [
     notes: "過去の英雄。部族見聞「ユパンキの廻焔」に登場する人物",
     notesZh: "部族见闻「尤潘基的回火」中的登场角色，过去的英雄。",
     notesZhTW: "部族見聞「尤潘基的回火」中的登場角色，過去的英雄。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kongamato",
@@ -960,7 +960,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」に登場する巨大なユムカ竜",
     notesZh: "部族见闻「尤潘基的回火」中登场的「贪食匿叶龙山王」。",
     notesZhTW: "部族見聞「尤潘基的回火」中登場的「貪食匿葉龍山王」。",
-    tags: [ "natlan", "character-sub", "enemy-boss" ],
+    tags: ["natlan", "character-sub", "enemy-boss"],
   },
   {
     en: "Mountain King",
@@ -971,7 +971,7 @@ export default [
     notes: "コンガマトーへの敬称",
     notesZh: "对康加玛托的尊称。",
     notesZhTW: "對康加瑪託的尊稱。",
-    tags: [ "natlan", "character-sub", "how-to-call", "enemy-boss" ],
+    tags: ["natlan", "character-sub", "how-to-call", "enemy-boss"],
   },
   {
     en: "Ponini",
@@ -981,7 +981,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」に登場するユムカ竜",
     notesZh: "部族见闻「尤潘基的回火」中登场的匿叶龙。",
     notesZhTW: "部族見聞「尤潘基的回火」中登場的匿葉龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Poggi",
@@ -991,7 +991,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」に登場するユムカ竜",
     notesZh: "部族见闻「尤潘基的回火」中登场的匿叶龙。",
     notesZhTW: "部族見聞「尤潘基的回火」中登場的匿葉龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Pocchi",
@@ -1001,7 +1001,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」に登場するユムカ竜",
     notesZh: "部族见闻「尤潘基的回火」中登场的匿叶龙。",
     notesZhTW: "部族見聞「尤潘基的回火」中登場的匿葉龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nanna",
@@ -1011,7 +1011,7 @@ export default [
     notes: "部族見聞「ユパンキの廻焔」に登場するユムカ竜",
     notesZh: "部族见闻「尤潘基的回火」中登场的匿叶龙。",
     notesZhTW: "部族見聞「尤潘基的回火」中登場的匿葉龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Imix",
@@ -1021,7 +1021,7 @@ export default [
     notes: "部族見聞「祝福を祈り、テペトルに告ぐ」に登場する人物",
     notesZh: "部族见闻「祈祝福愿，倾告嵴锋」中的登场角色。",
     notesZhTW: "部族見聞「祈祝福願，傾告嵴鋒」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cheven",
@@ -1031,7 +1031,7 @@ export default [
     notes: "部族見聞「祝福を祈り、テペトルに告ぐ」に登場する人物",
     notesZh: "部族见闻「祈祝福愿，倾告嵴锋」中的登场角色。",
     notesZhTW: "部族見聞「祈祝福願，傾告嵴鋒」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tlazplli",
@@ -1041,7 +1041,7 @@ export default [
     notes: "部族見聞「祝福を祈り、テペトルに告ぐ」に登場する人物",
     notesZh: "部族见闻「祈祝福愿，倾告嵴锋」中的登场角色。",
     notesZhTW: "部族見聞「祈祝福願，傾告嵴鋒」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nechca",
@@ -1051,7 +1051,7 @@ export default [
     notes: "部族見聞「祝福を祈り、テペトルに告ぐ」に登場する人物",
     notesZh: "部族见闻「祈祝福愿，倾告嵴锋」中的登场角色。",
     notesZhTW: "部族見聞「祈祝福願，傾告嵴鋒」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nepecha",
@@ -1061,7 +1061,7 @@ export default [
     notes: "部族見聞「祝福を祈り、テペトルに告ぐ」第三幕に登場する人物",
     notesZh: "部族见闻「祈祝福愿，倾告嵴锋」第三幕中的登场角色。",
     notesZhTW: "部族見聞「祈祝福願，傾告嵴鋒」第三幕中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Yohualtecuhtin, Lord of the Night",
@@ -1069,7 +1069,7 @@ export default [
     zhCN: "夜神",
     zhTW: "夜神",
     pronunciationJa: "やがみ",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Coyopa",
@@ -1079,7 +1079,7 @@ export default [
     notes: "聖火競技場内の竜戦士。第五章第三幕に登場する人物",
     notesZh: "圣火竞技场内的龙形武士，魔神任务 第五章·第三幕「镜与谜烟的彼方」中的登场角色。",
     notesZhTW: "聖火競技場內的龍形武士，魔神任務 第五章·第三幕「鏡與謎煙的彼方」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kosterlitzky",
@@ -1089,7 +1089,7 @@ export default [
     notes: "第五章第三幕に登場する人物",
     notesZh: "魔神任务 第五章·第三幕「镜与谜烟的彼方」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第三幕「鏡與謎煙的彼方」中的登場角色。",
-    tags: [ "fatui", "natlan", "character-sub" ],
+    tags: ["fatui", "natlan", "character-sub"],
   },
   {
     en: "Baranov",
@@ -1099,7 +1099,7 @@ export default [
     notes: "第五章第三幕に登場する人物",
     notesZh: "魔神任务 第五章·第三幕「镜与谜烟的彼方」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第三幕「鏡與謎煙的彼方」中的登場角色。",
-    tags: [ "fatui", "natlan", "character-sub" ],
+    tags: ["fatui", "natlan", "character-sub"],
   },
   {
     en: "Golikov",
@@ -1109,7 +1109,7 @@ export default [
     notes: "第五章第三幕に登場する人物",
     notesZh: "魔神任务 第五章·第三幕「镜与谜烟的彼方」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第三幕「鏡與謎煙的彼方」中的登場角色。",
-    tags: [ "fatui", "natlan", "character-sub" ],
+    tags: ["fatui", "natlan", "character-sub"],
   },
   {
     en: "Yanovksy",
@@ -1119,7 +1119,7 @@ export default [
     notes: "第五章第三幕に登場する人物",
     notesZh: "魔神任务 第五章·第三幕「镜与谜烟的彼方」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第三幕「鏡與謎煙的彼方」中的登場角色。",
-    tags: [ "fatui", "natlan", "character-sub" ],
+    tags: ["fatui", "natlan", "character-sub"],
   },
   {
     en: "Tarko",
@@ -1129,7 +1129,7 @@ export default [
     notes: "第五章第三幕に登場する人物",
     notesZh: "魔神任务 第五章·第三幕「镜与谜烟的彼方」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第三幕「鏡與謎煙的彼方」中的登場角色。",
-    tags: [ "fatui", "natlan", "character-sub" ],
+    tags: ["fatui", "natlan", "character-sub"],
   },
   {
     en: "Totec",
@@ -1139,7 +1139,7 @@ export default [
     notes: "こだまの子の民の竜戦士。第五章第四幕に登場する人物",
     notesZh: "「回声之子」的龙形武士，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "「回聲之子」的龍形武士，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kunnau",
@@ -1149,7 +1149,7 @@ export default [
     notes: "オロルンの育ての祖父 。第五章第四幕に登場する人物",
     notesZh: "欧洛伦的养祖父，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "歐洛倫的養祖父，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kuymi",
@@ -1159,7 +1159,7 @@ export default [
     notes: "オロルンの育ての祖母。第五章第四幕に登場する人物",
     notesZh: "欧洛伦的养祖母，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "歐洛倫的養祖母，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Guthred",
@@ -1169,7 +1169,7 @@ export default [
     notes: "カールンイア時代の「隊長」の部下。第五章第四幕に登場する人物",
     notesZh: "坎瑞亚时期「队长」的部下，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "坎瑞亞時期「隊長」的部下，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "khaenriah", "natlan", "character-sub" ],
+    tags: ["khaenriah", "natlan", "character-sub"],
   },
   {
     en: "Sanhaj",
@@ -1179,7 +1179,7 @@ export default [
     notes: "過去の英雄。第五章第四幕に登場する人物",
     notesZh: "过去的英雄，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "過去的英雄，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Sanhaj Kompore",
@@ -1188,7 +1188,7 @@ export default [
     zhTW: "桑哈傑·康波雷",
     notesEn: "Sanhaj's full name",
     notes: "サンハジのフルネーム",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Menilek",
@@ -1198,7 +1198,7 @@ export default [
     notes: "過去の英雄。第五章第四幕に登場する人物",
     notesZh: "过去的英雄，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "過去的英雄，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Dargo",
@@ -1208,7 +1208,7 @@ export default [
     notes: "避難する商人。第五章第四幕に登場する人物",
     notesZh: "避难的商人，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "避難的商人，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kokpon",
@@ -1218,7 +1218,7 @@ export default [
     notes: "避難する商人。第五章第四幕に登場する人物",
     notesZh: "避难的商人，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "避難的商人，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ardra",
@@ -1228,7 +1228,7 @@ export default [
     notes: "避難する商人。第五章第四幕に登場する人物",
     notesZh: "避难的商人，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "避難的商人，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Pumpu",
@@ -1238,7 +1238,7 @@ export default [
     notes: "懸木の民の伝達使。第五章第四幕に登場する人物",
     notesZh: "「悬木人」的讯使，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "「懸木人」的訊使，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nusta",
@@ -1248,7 +1248,7 @@ export default [
     notes: "第五章第四幕に登場する人物",
     notesZh: "魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Raman",
@@ -1258,7 +1258,7 @@ export default [
     notes: "懸木の民の伝達使。第五章第四幕に登場する人物",
     notesZh: "「悬木人」的讯使，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "「懸木人」的訊使，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Osawe",
@@ -1268,7 +1268,7 @@ export default [
     notes: "逃げ遅れた市民。第五章第四幕に登場する人物",
     notesZh: "逃难的市民，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "逃難的市民，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Iyoba",
@@ -1278,7 +1278,7 @@ export default [
     notes: "逃げ遅れた市民。第五章第四幕に登場する人物",
     notesZh: "逃难的市民，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "逃難的市民，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kunak",
@@ -1288,7 +1288,7 @@ export default [
     notes: "逃げ遅れた市民。第五章第四幕に登場する人物",
     notesZh: "逃难的市民，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "逃難的市民，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Libiac",
@@ -1298,7 +1298,7 @@ export default [
     notes: "逃げ遅れた市民。第五章第四幕に登場する人物",
     notesZh: "逃难的市民，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "逃難的市民，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Jember",
@@ -1308,7 +1308,7 @@ export default [
     notes: "ナタを守る竜戦士。第五章第四幕に登場する人物",
     notesZh: "保卫纳塔的龙形武士，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "保衛納塔的龍形武士，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Chimalli",
@@ -1318,7 +1318,7 @@ export default [
     notes: "ナタを守る竜戦士。第五章第四幕に登場する人物",
     notesZh: "保卫纳塔的龙形武士，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "保衛納塔的龍形武士，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Yaretzi",
@@ -1328,7 +1328,7 @@ export default [
     notes: "ナタを守る竜戦士。第五章第四幕に登場する人物",
     notesZh: "保卫纳塔的龙形武士，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "保衛納塔的龍形武士，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Acama",
@@ -1338,7 +1338,7 @@ export default [
     notes: "ナタを守る竜戦士。第五章第四幕に登場する人物",
     notesZh: "保卫纳塔的龙形武士，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "保衛納塔的龍形武士，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ullanta",
@@ -1348,7 +1348,7 @@ export default [
     notes: "懸木の民の伝達使。第五章第四幕に登場する人物",
     notesZh: "「悬木人」的讯使，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "「懸木人」的訊使，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Stadukhin",
@@ -1358,7 +1358,7 @@ export default [
     notes: "ナタを守るファデュイ。第五章第四幕に登場する人物",
     notesZh: "保卫纳塔的愚人众，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "保衛納塔的愚人眾，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "fatui", "character-sub" ],
+    tags: ["natlan", "fatui", "character-sub"],
   },
   {
     en: "Maztla",
@@ -1368,7 +1368,7 @@ export default [
     notes: "ナタを守る竜戦士。第五章第四幕に登場する人物",
     notesZh: "保卫纳塔的龙形武士，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "保衛納塔的龍形武士，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nellan",
@@ -1378,7 +1378,7 @@ export default [
     notes: "ナタを守る竜戦士。第五章第四幕に登場する人物",
     notesZh: "保卫纳塔的龙形武士，魔神任务 第五章·第四幕「命定将焚的虹光」中的登场角色。",
     notesZhTW: "保衛納塔的龍形武士，魔神任務 第五章·第四幕「命定將焚的虹光」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mutota",
@@ -1389,7 +1389,7 @@ export default [
     notes: "「花翼の集」族長",
     notesZh: "「花羽会」首领。",
     notesZhTW: "「花羽會」首領。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Yopia",
@@ -1399,7 +1399,7 @@ export default [
     notes: "第五章幕間に登場する人物",
     notesZh: "魔神任务 第五章·幕间「万火归一」中的登场角色。",
     notesZhTW: "魔神任務 第五章·幕間「萬火歸一」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Hueliyo",
@@ -1409,7 +1409,7 @@ export default [
     notes: "第五章幕間に登場する人物",
     notesZh: "魔神任务 第五章·幕间「万火归一」中的登场角色。",
     notesZhTW: "魔神任務 第五章·幕間「萬火歸一」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Matlan",
@@ -1419,7 +1419,7 @@ export default [
     notes: "第五章幕間に登場する人物",
     notesZh: "魔神任务 第五章·幕间「万火归一」中的登场角色。",
     notesZhTW: "魔神任務 第五章·幕間「萬火歸一」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Atoco",
@@ -1429,7 +1429,7 @@ export default [
     notes: "第五章幕間に登場する人物",
     notesZh: "魔神任务 第五章·幕间「万火归一」中的登场角色。",
     notesZhTW: "魔神任務 第五章·幕間「萬火歸一」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cochitta",
@@ -1439,7 +1439,7 @@ export default [
     notes: "第五章幕間に登場する人物",
     notesZh: "魔神任务 第五章·幕间「万火归一」中的登场角色。",
     notesZhTW: "魔神任務 第五章·幕間「萬火歸一」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ocotlan",
@@ -1449,7 +1449,7 @@ export default [
     notes: "第五章幕間に登場する人物",
     notesZh: "魔神任务 第五章·幕间「万火归一」中的登场角色。",
     notesZhTW: "魔神任務 第五章·幕間「萬火歸一」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Izcalli",
@@ -1459,7 +1459,7 @@ export default [
     notes: "第五章幕間に登場する人物",
     notesZh: "魔神任务 第五章·幕间「万火归一」中的登场角色。",
     notesZhTW: "魔神任務 第五章·幕間「萬火歸一」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cuallee",
@@ -1469,7 +1469,7 @@ export default [
     notes: "第五章幕間に登場する人物",
     notesZh: "魔神任务 第五章·幕间「万火归一」中的登场角色。",
     notesZhTW: "魔神任務 第五章·幕間「萬火歸一」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Munay",
@@ -1479,18 +1479,18 @@ export default [
     notes: "第五章幕間に登場する人物",
     notesZh: "魔神任务 第五章·幕间「万火归一」中的登场角色。",
     notesZhTW: "魔神任務 第五章·幕間「萬火歸一」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Abundi",
     ja: "アバンディ",
     zhCN: "阿邦迪",
     zhTW: "阿邦迪",
-    notesEn: 'The manager of the Obsidian Totem Pole of the Flower-Feather Clan.',
+    notesEn: "The manager of the Obsidian Totem Pole of the Flower-Feather Clan.",
     notes: "「花翼の集」の黒曜石のトーテムポール管理人",
     notesZh: "「花羽会」的「曜石图腾柱」管理员。",
     notesZhTW: "「花羽會」的「曜石圖騰柱」管理员。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cusco",
@@ -1500,7 +1500,7 @@ export default [
     notes: "チャスカの義父",
     notesZh: "恰斯卡的义父，部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "恰斯卡的義父，部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Allpa",
@@ -1510,7 +1510,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場する人物",
     notesZh: "部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Coyllur",
@@ -1520,7 +1520,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場する人物",
     notesZh: "部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Zhunan",
@@ -1530,7 +1530,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場する人物",
     notesZh: "部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mukki",
@@ -1540,7 +1540,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場する人物",
     notesZh: "部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Huascar",
@@ -1550,7 +1550,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場する人物",
     notesZh: "部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Pixica",
@@ -1560,7 +1560,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場する人物",
     notesZh: "部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Coya",
@@ -1570,7 +1570,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場するチャスカの義姉にあたるクク竜",
     notesZh: "恰斯卡的义姐，部族见闻「花之归尘，羽之将坠」中登场的绒翼龙。",
     notesZhTW: "恰斯卡的義姐，部族見聞「花之歸塵，羽之將墜」中登場的絨翼龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Chime",
@@ -1580,7 +1580,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場するコヤの子供のクク仔竜",
     notesZh: "科娅的孩子，部族见闻「花之归尘，羽之将坠」中登场的绒翼龙。",
     notesZhTW: "科婭的孩子，部族見聞「花之歸塵，羽之將墜」中登場的絨翼龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Himpu",
@@ -1590,7 +1590,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場するチャスカの育ての母のクク竜",
     notesZh: "恰斯卡的养母，部族见闻「花之归尘，羽之将坠」中登场的绒翼龙。",
     notesZhTW: "恰斯卡的養母，部族見聞「花之歸塵，羽之將墜」中登場的絨翼龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Inkanak",
@@ -1600,7 +1600,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場する人物",
     notesZh: "部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tepal",
@@ -1610,7 +1610,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場する人物",
     notesZh: "部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Puma",
@@ -1620,7 +1620,7 @@ export default [
     notes: "部族見聞「塵に帰す花、堕ちる羽」に登場する人物",
     notesZh: "部族见闻「花之归尘，羽之将坠」中的登场角色。",
     notesZhTW: "部族見聞「花之歸塵，羽之將墜」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Biram",
@@ -1631,18 +1631,18 @@ export default [
     notes: "「謎煙の主」族長",
     notesZh: "「烟谜主」首领。",
     notesZhTW: "「煙謎主」首領。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cip",
     ja: "シプ",
     zhCN: "奇普",
     zhTW: "奇普",
-    notesEn: 'The manager of the Obsidian Totem Pole of the Masters of the Night-Wind.',
+    notesEn: "The manager of the Obsidian Totem Pole of the Masters of the Night-Wind.",
     notes: "「謎煙の主」の黒曜石トーテムポール管理人",
     notesZh: "「烟谜主」的「曜石图腾柱」管理员。",
     notesZhTW: "「煙謎主」的「曜石圖騰柱」管理员。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Caholom",
@@ -1652,7 +1652,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場する人物",
     notesZh: "部族见闻「流淌着色彩的回忆」中的登场角色。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Toltec",
@@ -1662,7 +1662,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場する人物",
     notesZh: "部族见闻「流淌着色彩的回忆」中的登场角色。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Paran",
@@ -1672,7 +1672,7 @@ export default [
     notes: "世界任務「事件は次々に」に登場する人物",
     notesZh: "世界任务「从一案到另一案」中的登场角色。",
     notesZhTW: "世界任務「從一案到另一案」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Temach",
@@ -1682,7 +1682,7 @@ export default [
     notes: "世界任務「事件は次々に」に登場する人物",
     notesZh: "世界任务「从一案到另一案」中的登场角色。",
     notesZhTW: "世界任務「從一案到另一案」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Lliwa",
@@ -1692,7 +1692,7 @@ export default [
     notes: "世界任務「事件は次々に」に登場する人物",
     notesZh: "世界任务「从一案到另一案」中的登场角色。",
     notesZhTW: "世界任務「從一案到另一案」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Lamizana",
@@ -1702,7 +1702,7 @@ export default [
     notes: "世界任務「事件は次々に」に登場する人物",
     notesZh: "世界任务「从一案到另一案」中的登场角色。",
     notesZhTW: "世界任務「從一案到另一案」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Taruka",
@@ -1712,7 +1712,7 @@ export default [
     notes: "世界任務「事件は次々に」に登場する人物",
     notesZh: "世界任务「从一案到另一案」中的登场角色。",
     notesZhTW: "世界任務「從一案到另一案」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Oberon",
@@ -1722,27 +1722,27 @@ export default [
     notes: "世界任務「事件は次々に」に登場するクク仔竜",
     notesZh: "世界任务「从一案到另一案」中登场的幼绒翼龙。",
     notesZhTW: "世界任務「從一案到另一案」中登場的幼絨翼龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
-    en: '"Dopey Dazzler"',
+    en: "\"Dopey Dazzler\"",
     ja: "「カラフルノロマ」",
     zhCN: "「炫彩呆子」",
     zhTW: "「炫彩呆子」",
     notes: "「ラクガキユニオン」メンバー。v5.0 期間限定イベント「巡れ! ワンダフルグラフィティ」などに登場する人物",
     notesZh: "「涂鸦联盟」成员，v5.0 期间限定活动「绮绘的踪绪」中的登场角色。",
     notesZhTW: "「塗鴉聯盟」成員，v5.0 期間限定活動「奇繪的蹤緒」中的登場角色。",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
   {
-    en: '"Mural Maniac"',
+    en: "\"Mural Maniac\"",
     ja: "「マッドマンハンター」",
     zhCN: "「狂图捕手」",
     zhTW: "「狂圖捕手」",
     notes: "「ラクガキユニオン」リーダー",
     notesZh: "「涂鸦联盟」的首领。",
     notesZhTW: "「塗鴉聯盟」的首領。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Bona",
@@ -1752,7 +1752,7 @@ export default [
     notes: "世界任務「流灰の国の迷える旅人」に登場する人物",
     notesZh: "世界任务「流灰之国的迷旅人」中的登场角色。",
     notesZhTW: "世界任務「流灰之國的迷旅人」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cocouik",
@@ -1762,7 +1762,7 @@ export default [
     notes: "世界任務「流灰の国の迷える旅人」に登場する竜。英語版では愛称として Coco とも呼ばれる",
     notesZh: "世界任务「流灰之国的迷旅人」中的登场角色。英文版中也有着「Coco」的昵称。",
     notesZhTW: "世界任務「流灰之國的迷旅人」中的登場角色。英文版中也有著「Coco」的暱稱。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Copan",
@@ -1772,7 +1772,7 @@ export default [
     notes: "世界任務「流灰の国の迷える旅人」に登場する人物",
     notesZh: "世界任务「流灰之国的迷旅人」中的登场角色。",
     notesZhTW: "世界任務「流灰之國的迷旅人」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Och-Kan",
@@ -1782,7 +1782,7 @@ export default [
     notes: "世界任務「流灰の国の迷える旅人」に登場する竜",
     notesZh: "世界任务「流灰之国的迷旅人」中登场的龙。",
     notesZhTW: "世界任務「流灰之國的迷旅人」中登場的龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Liriwu",
@@ -1792,7 +1792,7 @@ export default [
     notes: "世界任務「流灰の国の迷える旅人」に名前だけ登場する人物。リリウともリリムとも呼ばれている。「帰火聖夜の巡礼」大会参加者とは別人",
     notesZh: "世界任务「流灰之国的迷旅人」中仅以名字登场的角色。日文版中有「リリウ (Ririu)」和「リリム (Ririmu)」两种称呼。与「归火圣夜巡礼」的参赛者「莉琉」并非同一人。",
     notesZhTW: "世界任務「流灰之國的迷旅人」中僅以名字登場的角色。日文版中有「リリウ (Ririu)」和「リリム (Ririmu)」兩種稱呼。與「歸火聖夜巡禮」的參賽者「莉琉」並非同一人。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Waxaklahun Ubah Kan",
@@ -1802,7 +1802,7 @@ export default [
     notes: "世界任務「流灰の国の迷える旅人」「破滅の予兆と最後の通牒」などに登場する竜",
     notesZh: "世界任务「流灰之国的迷旅人」、「毁灭预兆与最后的通牒」中的登场角色。",
     notesZhTW: "世界任務「流灰之國的迷旅人」、「毀滅預兆與最後的通牒」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ixlel",
@@ -1813,7 +1813,7 @@ export default [
     notes: "正式名は「イ・クェクシ・ツボロン・ク・レール」。世界任務「流灰の国の迷える旅人」に登場する竜",
     notesZh: "真名是「伊·奎库叙·茨博隆·库·雷尔」。世界任务「流灰之国的迷旅人」中登场的龙。",
     notesZhTW: "真名是「伊·奎庫敘·茨博隆·庫·雷爾」。世界任務「流灰之國的迷旅人」中登場的龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ix Uxul Tz'ib Bolon Ch'ule-L",
@@ -1823,14 +1823,14 @@ export default [
     notes: "世界任務「流灰の国の迷える旅人」に登場する竜",
     notesZh: "世界任务「流灰之国的迷旅人」中登场的龙。",
     notesZhTW: "世界任務「流灰之國的迷旅人」中登場的龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Quenin",
     ja: "クエニン",
     zhCN: "夸恩因",
     zhTW: "誇恩因",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Conulaf",
@@ -1841,7 +1841,7 @@ export default [
     notes: "ナタの漁師",
     notesZh: "纳塔的渔夫。",
     notesZhTW: "納塔的漁夫。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Magnifico",
@@ -1851,7 +1851,7 @@ export default [
     notes: "世界任務「月光に舞え」などに登場する人物",
     notesZh: "世界任务「月光中共舞」等中的登场角色。",
     notesZhTW: "世界任務「月光中共舞」等中的登場角色。",
-    tags: [ "natlan", "fontaine", "character-sub" ],
+    tags: ["natlan", "fontaine", "character-sub"],
   },
   {
     en: "Mazkal",
@@ -1861,17 +1861,17 @@ export default [
     notes: "世界任務「竜医の悩み」に登場する人物",
     notesZh: "世界任务「龙医生的困境」中的登场角色。",
     notesZhTW: "世界任務「龍醫生的困境」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
-    en: '"Kururuk"',
+    en: "\"Kururuk\"",
     ja: "「グルル」",
     zhCN: "「咕噜噜」",
     zhTW: "「咕嚕嚕」",
     notes: "世界任務「竜医の悩み」に登場するクク竜",
     notesZh: "世界任务「龙医生的困境」中登场的绒翼龙。",
     notesZhTW: "世界任務「龍醫生的困境」中登場的絨翼龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Icayo",
@@ -1881,37 +1881,37 @@ export default [
     notes: "世界任務「とある竜マニアの平凡な暮らし」に登場する人物",
     notesZh: "世界任务「爱龙人的平凡生活」中的登场角色。",
     notesZhTW: "世界任務「愛龍人的平凡生活」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
-    en: '"Ripple"',
+    en: "\"Ripple\"",
     ja: "「ナミ」",
     zhCN: "「小波」",
     zhTW: "「小波」",
     notes: "世界任務「とある竜マニアの平凡な暮らし」に登場するコホラ竜",
     notesZh: "世界任务「爱龙人的平凡生活」中登场的鳍游龙。",
     notesZhTW: "世界任務「愛龍人的平凡生活」中登場的鰭游龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
-    en: '"Jade"',
+    en: "\"Jade\"",
     ja: "「ヒスイ」",
     zhCN: "「翡翠」",
     zhTW: "「翡翠」",
     notes: "世界任務「とある竜マニアの平凡な暮らし」に登場するユムカ仔竜",
     notesZh: "世界任务「爱龙人的平凡生活」中登场的幼匿叶龙。",
     notesZhTW: "世界任務「愛龍人的平凡生活」中登場的幼匿葉龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
-    en: '"Marigold"',
+    en: "\"Marigold\"",
     ja: "「マリーゴールド」",
     zhCN: "「金盏花」",
     zhTW: "「金盞花」",
     notes: "世界任務「とある竜マニアの平凡な暮らし」に登場するテペトル竜",
     notesZh: "世界任务「爱龙人的平凡生活」中登场的嵴锋龙。",
     notesZhTW: "世界任務「愛龍人的平凡生活」中登場的嵴鋒龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Xueyoni",
@@ -1921,7 +1921,7 @@ export default [
     notes: "世界任務「勇士の姿」に登場する人物。マニョーヤ、アコミト、マターガの父",
     notesZh: "世界任务「勇士的每一面」中的登场角色。曼尤雅、阿科米蒂、马塔伽的父亲。",
     notesZhTW: "世界任務「勇士的每一面」中的登場角色。曼尤雅、阿科米蒂、馬塔伽的父親。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Manyoya",
@@ -1931,7 +1931,7 @@ export default [
     notes: "「竜の帰巣」「勇士の姿」などに登場する人物",
     notesZh: "世界任务「龙的归巢」、「勇士的每一面」等中的登场角色。",
     notesZhTW: "世界任務「龍的歸巢」、「勇士的每一面」等中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Acomitl",
@@ -1941,7 +1941,7 @@ export default [
     notes: "世界任務「換羽期」「勇士の姿」に登場する人物",
     notesZh: "世界任务「换羽时节」、「勇士的每一面」中的登场角色。",
     notesZhTW: "世界任務「換羽時節」、「勇士的每一面」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Matahga",
@@ -1951,7 +1951,7 @@ export default [
     notes: "世界任務「進め！進め！進め！」「勇士の姿」に登場する人物",
     notesZh: "世界任务「向前冲！冲！冲！」、「勇士的每一面」中的登场角色。",
     notesZhTW: "世界任務「向前衝！衝！衝！」、「勇士的每一面」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Hine",
@@ -1961,7 +1961,7 @@ export default [
     notes: "マーヴィカの妹",
     notesZh: "玛薇卡的妹妹。",
     notesZhTW: "瑪薇卡的妹妹。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Haumia",
@@ -1971,7 +1971,7 @@ export default [
     notes: "マーヴィカの母",
     notesZh: "玛薇卡的母亲。",
     notesZhTW: "瑪薇卡的母親。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Acatl",
@@ -1982,7 +1982,7 @@ export default [
     notes: "「豊穣の邦」族長",
     notesZh: "「沃陆之邦」首领。",
     notesZhTW: "「沃陸之邦」首領。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nlteego",
@@ -1992,7 +1992,7 @@ export default [
     notes: "伝説任務「あの烈日のように 」に登場する人物",
     notesZh: "玛薇卡的传说任务 不败阳焰之章·第一幕「正如那烈日」中的登场角色。",
     notesZhTW: "瑪薇卡的傳說任務 不敗陽焰之章·第一幕「正如那烈日」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mausau",
@@ -2002,7 +2002,7 @@ export default [
     notes: "伝説任務「あの烈日のように 」に登場する人物",
     notesZh: "玛薇卡的传说任务 不败阳焰之章·第一幕「正如那烈日」中的登场角色。",
     notesZhTW: "瑪薇卡的傳說任務 不敗陽焰之章·第一幕「正如那烈日」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Montluson",
@@ -2012,7 +2012,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場する人物",
     notesZh: "部族见闻「流淌着色彩的回忆」中的登场角色。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的登場角色。",
-    tags: [ "natlan", "fontaine", "character-sub" ],
+    tags: ["natlan", "fontaine", "character-sub"],
   },
   {
     en: "Grudoc",
@@ -2022,7 +2022,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場するファデュイ",
     notesZh: "部族见闻「流淌着色彩的回忆」中的愚人众。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的愚人眾。",
-    tags: [ "natlan", "fatui", "character-sub" ],
+    tags: ["natlan", "fatui", "character-sub"],
   },
   {
     en: "Allier",
@@ -2032,7 +2032,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場する人物",
     notesZh: "部族见闻「流淌着色彩的回忆」中的登场角色。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的登場角色。",
-    tags: [ "natlan", "fontaine", "character-sub" ],
+    tags: ["natlan", "fontaine", "character-sub"],
   },
   {
     en: "Aywastin",
@@ -2042,7 +2042,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場する人物",
     notesZh: "部族见闻「流淌着色彩的回忆」中的登场角色。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Besuci",
@@ -2052,7 +2052,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場する人物",
     notesZh: "部族见闻「流淌着色彩的回忆」中的登场角色。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Chogan",
@@ -2062,7 +2062,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場する人物",
     notesZh: "部族见闻「流淌着色彩的回忆」中的登场角色。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Huitzilin",
@@ -2072,7 +2072,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場する人物",
     notesZh: "部族见闻「流淌着色彩的回忆」中的登场角色。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Otila",
@@ -2082,7 +2082,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場するメリュジーヌ",
     notesZh: "部族见闻「流淌着色彩的回忆」中的美露莘。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的美露辛。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tlapo",
@@ -2092,7 +2092,7 @@ export default [
     notes: "部族見聞「流れゆく色の記憶」に登場するイクトミ竜",
     notesZh: "部族见闻「流淌着色彩的回忆」中的暝视龙。",
     notesZhTW: "部族見聞「流淌著色彩的回憶」中的暝視龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mint Daifuku",
@@ -2102,7 +2102,7 @@ export default [
     notes: "「夢見月のホッと一息」の店員",
     notesZh: "食梦貘，「梦见月的舒心小站」的店员。",
     notesZhTW: "食夢貘，「夢見月的舒心小站」的店員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tonaca",
@@ -2113,7 +2113,7 @@ export default [
     notes: "「豊穣の邦」の黒曜石トーテムポール管理人",
     notesZh: "「沃陆之邦」的「曜石图腾柱」管理员。",
     notesZhTW: "「沃陸之邦」的「曜石圖騰柱」管理员。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Urubamba",
@@ -2123,49 +2123,49 @@ export default [
     notes: "「豊穣の邦」トレーニングマスター",
     notesZh: "「沃陆之邦」的训练大师。",
     notesZhTW: "「沃陸之邦」的訓練大師。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Loshts",
     ja: "ルーシー",
     zhCN: "卢施",
     zhTW: "盧施",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mposo",
     ja: "エンポゾ",
     zhCN: "恩波索",
     zhTW: "恩波索",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Dutta",
     ja: "デュータ",
     zhCN: "杜塔",
     zhTW: "杜塔",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Runtuma",
     ja: "ロント",
     zhCN: "伦图",
     zhTW: "倫圖",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nappa",
     ja: "ナパ",
     zhCN: "娜帕",
     zhTW: "娜帕",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cipitz",
     ja: "チピッツ",
     zhCN: "奇皮茨",
     zhTW: "奇皮茨",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nanaxa",
@@ -2175,7 +2175,7 @@ export default [
     notes: "ナパが管理するライノ仔竜",
     notesZh: "娜帕管理的幼突角龙。",
     notesZhTW: "娜帕管理的幼突角龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Yolo",
@@ -2185,14 +2185,14 @@ export default [
     notes: "「ラクガキユニオン」メンバー",
     notesZh: "「涂鸦联盟」成员。",
     notesZhTW: "「塗鴉聯盟」成員。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ixcatl",
     ja: "ヨカ",
     zhCN: "约卡",
     zhTW: "約卡",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Waaj",
@@ -2202,7 +2202,7 @@ export default [
     notes: "ヨカが管理するライノ竜",
     notesZh: "约卡管理的突角龙。",
     notesZhTW: "約卡管理的突角龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Pahua",
@@ -2212,7 +2212,7 @@ export default [
     notes: "「豊穣の邦」トレーニング器具商人",
     notesZh: "「沃陆之邦」的训练器材商人。",
     notesZhTW: "「沃陸之邦」的訓練器材商人。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tecoma",
@@ -2222,7 +2222,7 @@ export default [
     notes: "「豊穣の邦」フィットネストレーナー",
     notesZh: "「沃陆之邦」的健身教练。",
     notesZhTW: "「沃陸之邦」的健身教練。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Capulin",
@@ -2232,7 +2232,7 @@ export default [
     notes: "「豊穣の邦」健康ドリンク職人",
     notesZh: "「沃陆之邦」的健康饮品商人。",
     notesZhTW: "「沃陸之邦」的健康飲品商人。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Atolli",
@@ -2242,14 +2242,14 @@ export default [
     notes: "「豊穣の邦」料理人",
     notesZh: "「沃陆之邦」的厨师。",
     notesZhTW: "「沃陸之邦」的廚師。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Xoctli",
     ja: "ショクトリ",
     zhCN: "豪特利",
     zhTW: "豪特利",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Masa",
@@ -2259,7 +2259,7 @@ export default [
     notes: "ショクトリが管理するライノ竜",
     notesZh: "豪特利管理的突角龙。",
     notesZhTW: "豪特利管理的突角龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Macacoz",
@@ -2269,7 +2269,7 @@ export default [
     notes: "「豊穣の邦」レスリングのレフェリー",
     notesZh: "「沃陆之邦」的摔角裁判。",
     notesZhTW: "「沃陸之邦」的摔角裁判。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Xona",
@@ -2279,7 +2279,7 @@ export default [
     notes: "「豊穣の邦」鍛冶屋",
     notesZh: "「沃陆之邦」的铁匠。",
     notesZhTW: "「沃陸之邦」的鐵匠。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Vanana",
@@ -2289,7 +2289,7 @@ export default [
     notes: "ヴァレサが管理するライノ竜",
     notesZh: "瓦雷莎管理的突角龙。",
     notesZhTW: "瓦雷莎管理的突角龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kulemana",
@@ -2299,7 +2299,7 @@ export default [
     notes: "「流泉の衆」ミュージシャン",
     notesZh: "「流泉之众」的音乐家。",
     notesZhTW: "「流泉之眾」的音樂家。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Sage-Lord of Fungi",
@@ -2309,7 +2309,7 @@ export default [
     notes: "部族見聞「キノコ奇譚」に登場するキノコン",
     notesZh: "部族见闻「蘑境菌奇」中登场的蕈兽魔神。",
     notesZhTW: "部族見聞「蘑境菌奇」中登場的蕈獸魔神。",
-    tags: [ "natlan", "character-sub", "sumeru", "title", "how-to-call" ],
+    tags: ["natlan", "character-sub", "sumeru", "title", "how-to-call"],
   },
   {
     en: "Mushwatalli",
@@ -2319,7 +2319,7 @@ export default [
     notes: "部族見聞「キノコ奇譚」に登場するキノコン",
     notesZh: "部族见闻「蘑境菌奇」中登场的蕈兽。",
     notesZhTW: "部族見聞「蘑境菌奇」中登場的蕈獸。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Asmu",
@@ -2329,7 +2329,7 @@ export default [
     notes: "部族見聞「キノコ奇譚」に登場するキノコン",
     notesZh: "部族见闻「蘑境菌奇」中登场的蕈兽。",
     notesZhTW: "部族見聞「蘑境菌奇」中登場的蕈獸。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Huzziya",
@@ -2339,7 +2339,7 @@ export default [
     notes: "部族見聞「キノコ奇譚」に登場するキノコン",
     notesZh: "部族见闻「蘑境菌奇」中登场的蕈兽。",
     notesZhTW: "部族見聞「蘑境菌奇」中登場的蕈獸。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ammuna",
@@ -2349,7 +2349,7 @@ export default [
     notes: "部族見聞「キノコ奇譚」に登場するキノコン",
     notesZh: "部族见闻「蘑境菌奇」中登场的蕈兽。",
     notesZhTW: "部族見聞「蘑境菌奇」中登場的蕈獸。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Bifrons",
@@ -2360,7 +2360,7 @@ export default [
     notes: "「キノコの賢主」の魔神名",
     notesZh: "「蕈之贤主」的魔神名。",
     notesZhTW: "「蕈之賢主」的魔神名。",
-    tags: [ "natlan", "sumeru", "character-sub" ],
+    tags: ["natlan", "sumeru", "character-sub"],
   },
   {
     en: "Chatraka",
@@ -2370,7 +2370,7 @@ export default [
     notes: "部族見聞「キノコ奇譚」に登場する人物",
     notesZh: "部族见闻「蘑境菌奇」中的登场角色。",
     notesZhTW: "部族見聞「蘑境菌奇」中的登場角色。",
-    tags: [ "natlan", "sumeru", "character-sub" ],
+    tags: ["natlan", "sumeru", "character-sub"],
   },
   {
     en: "Ma'chah",
@@ -2380,7 +2380,7 @@ export default [
     notes: "世界任務「烈力は役に立つ？」に登場する人物",
     notesZh: "世界任务「『烈度』，有用吗」中的登场角色。",
     notesZhTW: "世界任務「『烈度』有用嗎？」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Yoleehe",
@@ -2390,7 +2390,7 @@ export default [
     notes: "世界任務「烈力は役に立つ？」に登場する人物",
     notesZh: "世界任务「『烈度』，有用吗」中的登场角色。",
     notesZhTW: "世界任務「『烈度』有用嗎？」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Linaha",
@@ -2400,7 +2400,7 @@ export default [
     notes: "世界任務「烈力は役に立つ？」に登場する人物",
     notesZh: "世界任务「『烈度』，有用吗」中的登场角色。",
     notesZhTW: "世界任務「『烈度』有用嗎？」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Illimani",
@@ -2410,7 +2410,7 @@ export default [
     notes: "世界任務「おお！偉大なる脂肪よ！」に登場する人物",
     notesZh: "世界任务「哦！伟大的脂肪！」中的登场角色。",
     notesZhTW: "世界任務「哦！偉大的脂肪！」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Suriqui",
@@ -2420,7 +2420,7 @@ export default [
     notes: "世界任務「おお！偉大なる脂肪よ！」に登場する人物",
     notesZh: "世界任务「哦！伟大的脂肪！」中的登场角色。",
     notesZhTW: "世界任務「哦！偉大的脂肪！」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kimosi",
@@ -2430,7 +2430,7 @@ export default [
     notes: "世界任務「拝山の道」に登場する人物",
     notesZh: "世界任务「觐山之路」中的登场角色。",
     notesZhTW: "世界任務「覲山之路」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nzaya",
@@ -2440,7 +2440,7 @@ export default [
     notes: "世界任務「拝山の道」に登場する人物",
     notesZh: "世界任务「觐山之路」中的登场角色。",
     notesZhTW: "世界任務「覲山之路」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Secret Source Servant",
@@ -2450,7 +2450,7 @@ export default [
     notes: "世界任務「冷灰と再燃の地」「破滅の予兆と最後の通牒」などに登場する機械龍。「エカトル」「アマル」「ククルカン」など、かつての龍の記憶の器",
     notesZh: "世界任务「冷薪与重燃之地」、「毁灭预兆与最后的通牒」等中登场的机械龙。是厄卡特尔、阿玛鲁、库库尔坎等曾经的龙的记忆容器。",
     notesZhTW: "世界任務「冷薪與重燃之地」、「毀滅預兆與最後的通牒」等中登場的機械龍。是厄卡特爾、阿瑪魯、庫庫爾坎等曾經的龍的記憶容器。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ehecatl",
@@ -2460,7 +2460,7 @@ export default [
     notes: "世界任務「冷灰と再燃の地」に登場する竜",
     notesZh: "世界任务「冷薪与重燃之地」中登场的龙。",
     notesZhTW: "世界任務「冷薪與重燃之地」中登場的龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Amaru",
@@ -2470,7 +2470,7 @@ export default [
     notes: "世界任務「冷灰と再燃の地」に登場する竜",
     notesZh: "世界任务「冷薪与重燃之地」中登场的龙。",
     notesZhTW: "世界任務「冷薪與重燃之地」中登場的龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Xiuhcoatl",
@@ -2480,7 +2480,7 @@ export default [
     notes: "炎龍",
     notesZh: "火之龙。",
     notesZhTW: "火之龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kukulkan",
@@ -2491,7 +2491,7 @@ export default [
     notes: "「ワシャクラフン・ウバ・カン」の本名",
     notesZh: "「瓦萨克拉胡巴肯」的本名。",
     notesZhTW: "「瓦薩克拉胡巴肯」的本名。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Sage of the Stolen Flame",
@@ -2501,7 +2501,7 @@ export default [
     notes: "ククルカンの肩書き",
     notesZh: "库库尔坎的称号。",
     notesZhTW: "庫庫爾坎的稱號。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ayo",
@@ -2511,17 +2511,17 @@ export default [
     notes: "カチーナが管理するテペトル仔竜",
     notesZh: "卡齐娜管理的幼嵴锋龙。",
     notesZhTW: "卡齊娜管理的幼嵴鋒龍。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
-    en: "Metzcala",  // Notes: ※情報元はイアンサのプロフィール > キャラクターストーリー2より
+    en: "Metzcala", // Notes: ※情報元はイアンサのプロフィール > キャラクターストーリー2より
     ja: "メツカーラ",
     zhCN: "梅兹卡拉",
     zhTW: "梅茲卡拉",
     notes: "かつての「豊穣の邦」族長",
     notesZh: "曾经的「沃陆之邦」首领。",
     notesZhTW: "曾經的「沃陸之邦」首領。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Bro.",
@@ -2533,7 +2533,7 @@ export default [
     notes: "イファやカクークが日常生活で使う二人称の呼び方",
     notesZh: "伊法和咔库库常用的第二人称。",
     notesZhTW: "伊法和咔庫庫常用的第二人稱。",
-    tags: [ "natlan", "how-to-call" ],
+    tags: ["natlan", "how-to-call"],
   },
   {
     en: "Tumaini",
@@ -2544,7 +2544,7 @@ export default [
     notes: "旅人に命名された古名",
     notesZh: "旅行者获得的「古名」。",
     notesZhTW: "旅行者獲得的「古名」。",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Aguara",
@@ -2555,7 +2555,7 @@ export default [
     notes: "世界任務「夜という名の孤島」で持ち帰った竜の卵から生まれるテペトル仔竜。世界任務「独り立ちの日」後に休憩所の入り口を訪れると発生するイベント報酬",
     notesZh: "从世界任务「名为夜的孤岛」带回的龙蛋孵化出的幼嵴锋龙。在世界任务「终有独行之日」完成后，前往歇息处的入口可获得。",
     notesZhTW: "從世界任務「名為夜的孤島」帶回的龍蛋孵化出的幼嵴鋒龍。在世界任務「終有獨行之日」完成後，前往歇息處的入口可獲得。",
-    tags: [ "natlan", "character-sub", "item" ],
+    tags: ["natlan", "character-sub", "item"],
   },
   {
     en: "Sutura",
@@ -2565,7 +2565,7 @@ export default [
     notes: "魔神任務「あなたのいる時空」に登場する人物",
     notesZh: "魔神任务 第五章·第六幕「你存在的时空」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第六幕「你存在的時空」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kantalo",
@@ -2575,7 +2575,7 @@ export default [
     notes: "魔神任務「あなたのいる時空」に登場する人物",
     notesZh: "魔神任务 第五章·第六幕「你存在的时空」中的登场角色。",
     notesZhTW: "魔神任務 第五章·第六幕「你存在的時空」中的登場角色。",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Lianca",
@@ -2583,7 +2583,7 @@ export default [
     zhCN: "莉安歌",
     zhTW: "莉安歌",
     notes: "魔神任務「帰途」に登場する過去の人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ixquieh",
@@ -2591,7 +2591,7 @@ export default [
     zhCN: "伊葵",
     zhTW: "伊葵",
     notes: "魔神任務「帰途」に登場する過去の人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Fajeyi",
@@ -2599,7 +2599,7 @@ export default [
     zhCN: "法杰伊",
     zhTW: "法傑伊",
     notes: "魔神任務「帰途」に登場するファデュイ",
-    tags: [ "fatui", "natlan", "character-sub" ],
+    tags: ["fatui", "natlan", "character-sub"],
   },
   {
     en: "Gulebu",
@@ -2607,7 +2607,7 @@ export default [
     zhCN: "格列布",
     zhTW: "格列布",
     notes: "魔神任務「帰途」に登場するファデュイ",
-    tags: [ "fatui", "natlan", "character-sub" ],
+    tags: ["fatui", "natlan", "character-sub"],
   },
   {
     en: "Velimiru",
@@ -2615,7 +2615,7 @@ export default [
     zhCN: "维李米尔",
     zhTW: "維李米爾",
     notes: "魔神任務「帰途」に登場するファデュイ。ファデュイ執行官「傀儡」に作られた人形らしい",
-    tags: [ "fatui", "natlan", "character-sub" ],
+    tags: ["fatui", "natlan", "character-sub"],
   },
   {
     en: "Little Tobot",
@@ -2624,7 +2624,7 @@ export default [
     zhTW: "小機器人",
     pronunciationJa: "ちいさなロボット",
     notes: "イネファと一緒に行動している小型ロボット「ビルギッタ」のこと。アイノは「ピポピポ」と呼んでいる",
-    tags: [ "natlan", "nodkrai", "character-sub", "how-to-call" ],
+    tags: ["natlan", "nodkrai", "character-sub", "how-to-call"],
   },
   {
     en: "Birgitta",
@@ -2632,7 +2632,7 @@ export default [
     zhCN: "薇尔琪塔",
     zhTW: "薇爾琪塔",
     notes: "イネファと一緒に行動している小型ロボット。アイノは「ピポピポ」と呼んでいる",
-    tags: [ "natlan", "nodkrai", "character-sub" ],
+    tags: ["natlan", "nodkrai", "character-sub"],
   },
   {
     en: "\"Sovereign ruler\"",
@@ -2642,7 +2642,7 @@ export default [
     pronunciationJa: "しこうなるりょうしゅ",
     notesEn: "It refers to the 13 dragonlords who ruled Natlan in ancient times. An artifical intellience created using secret source technology.",
     notes: "ナタを統治していた十三の龍。秘源の技術で作られた聖龍の意識",
-    tags: [ "natlan", "character-sub", "title" ],
+    tags: ["natlan", "character-sub", "title"],
   },
   {
     en: "Priestess of Floral Candles and Skyborne Feathers",
@@ -2651,7 +2651,7 @@ export default [
     zhTW: "「花燭與風羽的司巫」",
     pronunciationJa: "かしょくとやばねのしさい",
     notes: "魔神任務「帰途」に登場する聖龍の意識。十三の至高なる領主 第八席。「小さなロボット」に意識が移されていた",
-    tags: [ "natlan", "character-sub", "title" ],
+    tags: ["natlan", "character-sub", "title"],
   },
   {
     en: "Ix Ajkotz'i'j Iq'ismal Waxak",
@@ -2659,7 +2659,7 @@ export default [
     zhCN: "伊·卡科茨·伊齐玛瓦夏",
     zhTW: "伊·卡科茨·伊齊瑪瓦夏",
     notes: "「花燭と矢羽根の司祭」の本名。十三の至高なる領主 第八席",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Exile's Curse",
@@ -2668,7 +2668,7 @@ export default [
     zhTW: "「無歸之詛咒」",
     pronunciationJa: "かえるばしょなきのろい",
     notes: "魔神任務「帰途」に登場する聖龍の意識。「曙光の鏡」の眷属",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Mirror of the Dawning Morn",
@@ -2677,7 +2677,7 @@ export default [
     zhTW: "「明晨之鏡」",
     pronunciationJa: "しょこうのかがみ",
     notes: "魔神任務「帰途」に登場する聖龍の意識。十三の至高なる領主 第十一席。イネファのコアに意識が移されていた",
-    tags: [ "natlan", "title" ],
+    tags: ["natlan", "title"],
   },
   {
     en: "Ix Raq'lapuj Chue'q Buluk",
@@ -2686,21 +2686,21 @@ export default [
     zhTW: "伊·萊拉普赫·楚伊博盧",
     pronunciationJa: "しょこうのかがみ",
     notes: "「曙光の鏡」の本名。十三の至高なる領主 第十一席",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Eighth Load",
     ja: "第八席",
     zhCN: "第八席",
     zhTW: "第八席",
-    tags: [ "natlan", "how-to-call" ],
+    tags: ["natlan", "how-to-call"],
   },
   {
     en: "Eleventh Load",
     ja: "第十一席",
     zhCN: "第十一席",
     zhTW: "第十一席",
-    tags: [ "natlan", "how-to-call" ],
+    tags: ["natlan", "how-to-call"],
   },
   // Easybreeze Holiday Resort(Tenochtzitoc) in natlan
   {
@@ -2708,14 +2708,14 @@ export default [
     ja: "ミッチリ",
     zhCN: "蜜琪莉",
     zhTW: "蜜琪莉",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ukucha",
     ja: "ウクシャ",
     zhCN: "欧库夏",
     zhTW: "歐庫夏",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kanei",
@@ -2723,7 +2723,7 @@ export default [
     zhCN: "卡内",
     zhTW: "卡內",
     notes: "コホラ竜のぬいぐるみを作る職人",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Zhaka",
@@ -2731,7 +2731,7 @@ export default [
     zhCN: "扎卡",
     zhTW: "扎卡",
     notes: "カーネイの弟子でコホラ竜のぬいぐるみを作る職人",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "\"Teteltetl\"",
@@ -2739,7 +2739,7 @@ export default [
     zhCN: "「特特尔特特尔」",
     zhTW: "「特特爾特特爾」",
     notes: "のびのびマーケット案内人",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Challwa",
@@ -2748,7 +2748,7 @@ export default [
     zhTW: "察爾瓦",
     notesEn: "Gift Egg Ambassador of the Easybreeze Holiday Resort",
     notes: "のびのびマーケットの「キラキラエッグ」大使",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Teuciztli",
@@ -2758,7 +2758,7 @@ export default [
     notesEn: "Owner of \"Shoal's Haven\"",
     notes: "のびのびマーケットの「魚たちの家」店主",
     notesZh: "「鱼群之家」店主",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Lawaia",
@@ -2768,17 +2768,17 @@ export default [
     notesEn: "\"Shoal's Haven\" Employee",
     notes: "のびのびマーケットの「魚たちの家」スタッフ",
     notesZh: "「鱼群之家」员工",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Macuahuitl",
     ja: "マゴホイトル",
     zhCN: "马夸胡伊特尔",
-    zhTW: "馬夸胡伊特爾",   // Note: "馬「夸」胡伊特爾" is the official translation in the game v5.8. Isn't it normal to use "誇"?
+    zhTW: "馬夸胡伊特爾", // Note: "馬「夸」胡伊特爾" is the official translation in the game v5.8. Isn't it normal to use "誇"?
     notesEn: "Owner of \"Asha's Treasure Trove\"",
     notes: "のびのびマーケットの「アシャの宝庫」店主",
     notesZh: "「阿夏的宝库」店主",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nataba",
@@ -2788,7 +2788,7 @@ export default [
     notesEn: "\"Sun\" Seller",
     notes: "のびのびマーケットの「太陽」の販売員",
     notesZh: "「太阳」贩卖员",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Motolinia",
@@ -2798,7 +2798,7 @@ export default [
     notesEn: "Owner of \"Floral Whispers\"",
     notes: "のびのびマーケットの「フローラルウィスパー」店主",
     notesZh: "「繁花之语」店主",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tzompantli",
@@ -2808,7 +2808,7 @@ export default [
     notesEn: "Owner of \"Street Fighting Fontainian\"",
     notes: "のびのびマーケットの「ストリート ファイティング フォンテニアン」店主",
     notesZh: "「灰河街斗士」店主",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Fournier",
@@ -2817,7 +2817,7 @@ export default [
     zhTW: "富尼耶",
     notesEn: "Dessert Vendor",
     notes: "のびのびマーケットのお菓子売り場の店主",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tlapalli",
@@ -2827,63 +2827,63 @@ export default [
     notesEn: "Owner of \"Me & Dew\"",
     notes: "ティティ島の「ドランクハニー」店主",
     notesZh: "「醉蜜」店主",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tecuhtli",
     ja: "テクトリ",
     zhCN: "秦克胡",
     zhTW: "秦克胡",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Rhythmos",
     ja: "「リズミカル職人」",
     zhCN: "「律动魔匠」",
     zhTW: "「律動魔匠」",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tobahaq",
     ja: "トワハック",
     zhCN: "图瓦哈克",
     zhTW: "圖瓦哈克",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nahuatlalli",
     ja: "ナワトラリ",
     zhCN: "纳瓦特拉利",
     zhTW: "納瓦特拉利",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Kahinda",
     ja: "カシンテ",
     zhCN: "卡欣妲",
     zhTW: "卡欣妲",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Mwindo",
     ja: "ムウェンダ",
     zhCN: "穆温达",
     zhTW: "穆溫達",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ipacura",
     ja: "イパクラ",
     zhCN: "伊帕库拉",
     zhTW: "伊帕庫拉",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Elmi",
     ja: "エルミ",
     zhCN: "厄尔蜜",
     zhTW: "厄爾蜜",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Aroni",
@@ -2891,7 +2891,7 @@ export default [
     zhCN: "阿洛妮",
     zhTW: "阿洛妮",
     notes: "ベネットの母親。「燧石の鋒」冒険団団員",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Macani",
@@ -2899,7 +2899,7 @@ export default [
     zhCN: "马坎尼",
     zhTW: "馬坎尼",
     notes: "ベネットの父親。「燧石の鋒」冒険団団長",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Chaco",
@@ -2907,7 +2907,7 @@ export default [
     zhCN: "查丘",
     zhTW: "查丘",
     notes: "チャーチュ叔父さんと呼ばれている。「燧石の鋒」冒険団団員",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Anja",
@@ -2915,7 +2915,7 @@ export default [
     zhCN: "安洁娅",
     zhTW: "安潔婭",
     notes: "「燧石の鋒」冒険団団員",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Atzilli",
@@ -2923,7 +2923,7 @@ export default [
     zhCN: "埃兹莉",
     zhTW: "埃茲莉",
     notes: "世界任務「夢のパイティティ」に登場する人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "\"Campa\"",
@@ -2931,7 +2931,7 @@ export default [
     zhCN: "「坎帕」",
     zhTW: "「坎帕」",
     notes: "世界任務「輝け! ピピルパン・アイドルコンテスト! 」に登場するキャラクター",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "\"Chiton\"",
@@ -2939,7 +2939,7 @@ export default [
     zhCN: "「希顿」",
     zhTW: "「希頓」",
     notes: "世界任務「輝け! ピピルパン・アイドルコンテスト! 」に登場するキャラクター",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ohuitia",
@@ -2947,7 +2947,7 @@ export default [
     zhCN: "奥胡帝亚",
     zhTW: "奥胡帝亞",
     notes: "世界任務「輝け! ピピルパン・アイドルコンテスト! 」に登場する人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Ionna",
@@ -2955,7 +2955,7 @@ export default [
     zhCN: "约娜",
     zhTW: "約娜",
     notes: "世界任務「輝け! ピピルパン・アイドルコンテスト! 」に登場する人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Cozatl",
@@ -2963,7 +2963,7 @@ export default [
     zhCN: "科扎特利",
     zhTW: "科扎特利",
     notes: "世界任務「流彩の軌跡」に登場する人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Zolin",
@@ -2971,7 +2971,7 @@ export default [
     zhCN: "索林",
     zhTW: "索林",
     notes: "世界任務「流彩の軌跡」に登場する人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Alvo",
@@ -2979,7 +2979,7 @@ export default [
     zhCN: "阿尔沃",
     zhTW: "阿爾沃",
     notes: "世界任務「流彩の軌跡」に登場する人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Tochtli",
@@ -2987,7 +2987,7 @@ export default [
     zhCN: "托奇特莉",
     zhTW: "托奇特莉",
     notes: "世界任務「流彩の軌跡」に登場する人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Zolton",
@@ -2995,7 +2995,7 @@ export default [
     zhCN: "索尔顿",
     zhTW: "索爾頓",
     notes: "世界任務「流彩の軌跡」に登場するアシャ",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Icahua",
@@ -3003,7 +3003,7 @@ export default [
     zhCN: "伊凯卡",
     zhTW: "伊凱卡",
     notes: "世界任務「ティティ島での出会い」に登場する人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "\"Willapi\"",
@@ -3011,7 +3011,7 @@ export default [
     zhCN: "「维拉庇」",
     zhTW: "「維拉庇」",
     notes: "パイン峠の守衛",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Alpaca Sheriff",
@@ -3019,7 +3019,7 @@ export default [
     zhCN: "绵驮兽警长",
     zhTW: "綿馱獸警長",
     notes: "「目指すは…パイン峠！」に登場するキャラクター",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "\"Nanasian\"",
@@ -3027,7 +3027,7 @@ export default [
     zhCN: "「娜娜丝梨人」",
     zhTW: "「娜娜絲梨人」",
     notes: "「目指すは…パイン峠！」に登場するキャラクター",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "\"El Capoctus joquiratto\"",
@@ -3035,7 +3035,7 @@ export default [
     zhCN: "「乔克力老大」",
     zhTW: "「喬克力老大」",
     notes: "「目指すは…パイン峠！」に登場するキャラクター",
-    tags: [ "natlan", "character-sub", "enemy" ],
+    tags: ["natlan", "character-sub", "enemy"],
   },
   {
     en: "Pucli",
@@ -3043,7 +3043,7 @@ export default [
     zhCN: "普克莱",
     zhTW: "普克萊",
     notes: "世界任務「最後のテノチズトク人」に登場する人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "\"Tenoyollotzin\"",
@@ -3051,7 +3051,7 @@ export default [
     zhCN: "「特诺约洛钦」",
     zhTW: "「特諾約洛欽」",
     notes: "世界任務「最後のテノチズトク人」に登場するキャラクター",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Papar",
@@ -3059,14 +3059,14 @@ export default [
     zhCN: "帕帕",
     zhTW: "帕帕",
     notes: "世界任務「最後のテノチズトク人」に登場する人物。ナタの地方伝説の1人でもある。彼の会話に出て来る「海内くん」は「淵上」と称するものと同一人物",
-    tags: [ "natlan", "character-sub", "enemy", "enemy-legend" ],
+    tags: ["natlan", "character-sub", "enemy", "enemy-legend"],
   },
   {
     en: "Leyla",
     ja: "ルラ",
     zhCN: "勒拉",
     zhTW: "勒拉",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
     notes: "世界任務「最後のテノチズトク人」および v5.2 期間限定イベント「スピリットを求めしウォーベン」に登場する人物",
   },
   {
@@ -3075,7 +3075,7 @@ export default [
     zhCN: "特诺切",
     zhTW: "特諾切",
     notes: "世界任務「最後のテノチズトク人」に名前が登場する過去の英雄",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Sundjatta",
@@ -3083,7 +3083,7 @@ export default [
     zhCN: "松伽塔",
     zhTW: "松伽塔",
     notes: "世界任務「最後のテノチズトク人」に名前が登場する過去の英雄",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Wanjiru",
@@ -3091,7 +3091,7 @@ export default [
     zhCN: "万杰鲁",
     zhTW: "萬傑魯",
     notes: "世界任務「最後のテノチズトク人」に名前が登場する過去の英雄",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nocht",
@@ -3100,7 +3100,7 @@ export default [
     zhTW: "諾奇特",
     notesEn: "Maybe, The same character as Enjou",
     notes: "世界任務「最後のテノチズトク人」で取得できる誰かのボロボロなノート・1に記された人物。おそらく「淵上」と称するものと同一人物",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Nanas",
@@ -3108,7 +3108,7 @@ export default [
     zhCN: "娜娜丝",
     zhTW: "娜娜絲",
     notes: "世界任務「最後のテノチズトク人」で取得できる誰かのボロボロなノート・2に記された人物。ちなみにナナズパインケーキの「ナナズ」部分の英語(Nanas)および中国語(娜娜丝)の綴りと同一",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
   {
     en: "Fietena",
@@ -3116,7 +3116,7 @@ export default [
     zhCN: "菲耶蒂娜",
     zhTW: "菲耶蒂娜",
     notes: "ヴァレサの会話や書籍「炎魂戦記」に名前が登場する過去の英雄",
-    tags: [ "natlan", "character-sub" ],
+    tags: ["natlan", "character-sub"],
   },
 
 ] as const satisfies SourceWord[];

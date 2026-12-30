@@ -8,11 +8,11 @@ export default [
     zhTW: "機關棋譚",
     pronunciationJa: "きかんきたん",
     notes: "不定期開催の期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
     variants: {
-      ja: [ "機関奇譚" ],
-      zhCN: [ "机关奇谭" ],
-      zhTW: [ "機關奇譚" ],
+      ja: ["機関奇譚"],
+      zhCN: ["机关奇谭"],
+      zhTW: ["機關奇譚"],
     },
   },
   {
@@ -22,7 +22,7 @@ export default [
     zhTW: "精通移湧",
     pronunciationJa: "じゅくちのほんりゅう",
     notes: "不定期開催の期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Ley Line Overflow",
@@ -31,7 +31,7 @@ export default [
     zhTW: "地脈移湧",
     pronunciationJa: "ちみゃくのほんりゅう",
     notes: "不定期開催の期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Marvelous Merchandise",
@@ -40,7 +40,7 @@ export default [
     zhTW: "百貨奇貨",
     pronunciationJa: "ひゃっかちんぴん",
     notes: "不定期開催の期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Liben",
@@ -49,7 +49,7 @@ export default [
     zhTW: "立本",
     pronunciationJa: "りつほん",
     notes: "不定期開催の期間限定イベント「百貨珍品」に登場するキャラクター",
-    tags: [ "character-sub", "event" ],
+    tags: ["character-sub", "event"],
   },
 
   {
@@ -59,7 +59,7 @@ export default [
     zhTW: "秘寶迷蹤",
     pronunciationJa: "ひほうのゆくえ",
     notes: "不定期開催の期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Ulman",
@@ -67,7 +67,7 @@ export default [
     zhCN: "乌尔曼",
     zhTW: "烏爾曼",
     notes: "不定期開催の期間限定イベント「秘宝の行方」で登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Treasure-Seeking Seelie",
@@ -76,7 +76,7 @@ export default [
     zhTW: "尋寶仙靈",
     pronunciationJa: "たからさがしせんれい",
     notes: "不定期開催の期間限定イベント「秘宝の行方」で用いるアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Mini Seelie: Dayflower",
@@ -85,7 +85,7 @@ export default [
     zhTW: "迷你仙靈·露草",
     pronunciationJa: "ちいさなせんれい・つゆくさ",
     notes: "不定期開催の期間限定イベント「秘宝の行方」で獲得できるアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Mini Seelie: Rosé",
@@ -94,7 +94,7 @@ export default [
     zhTW: "迷你仙靈·薄紅",
     pronunciationJa: "ちいさなせんれい・うすべに",
     notes: "不定期開催の期間限定イベント「秘宝の行方」で獲得できるアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Mini Seelie: Curcuma",
@@ -103,7 +103,7 @@ export default [
     zhTW: "迷你仙靈·鬱金",
     pronunciationJa: "ちいさなせんれい・うこん",
     notes: "不定期開催の期間限定イベント「秘宝の行方」で獲得できるアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Mini Seelie: Viola",
@@ -112,7 +112,7 @@ export default [
     zhTW: "迷你仙靈·紫苑",
     pronunciationJa: "ちいさなせんれい・しおん",
     notes: "不定期開催の期間限定イベント「秘宝の行方」で獲得できるアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Iron Coin",
@@ -121,7 +121,7 @@ export default [
     zhTW: "鐵錢",
     pronunciationJa: "てっせん",
     notes: "不定期開催の期間限定イベント「秘宝の行方」で獲得できる通貨",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Ancient Iron Coin",
@@ -130,7 +130,7 @@ export default [
     zhTW: "古鐵錢",
     pronunciationJa: "こてっせん",
     notes: "v3.0 で開催された「秘宝の行方」で、鉄銭の代わりに獲得できる通貨",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   {
@@ -140,7 +140,7 @@ export default [
     zhTW: "海燈節",
     pronunciationJa: "かいとうさい",
     notes: "v1.3、v2.4、v3.4、v4.4、v5.3 及び v6.3(LunaIV) 期間限定イベント。璃月の祭り。",
-    tags: [ "liyue", "event" ],
+    tags: ["liyue", "event"],
   },
   {
     en: "Happy Lantern Rite!",
@@ -148,14 +148,14 @@ export default [
     zhCN: "海灯节快乐！",
     zhTW: "海燈節快樂！",
     pronunciationJa: "かいとうさいをしゅくして",
-    tags: [ "liyue", "event", "dialogue" ],
+    tags: ["liyue", "event", "dialogue"],
   },
   {
     en: "Mingxiao Lantern",
     ja: "明霄の灯",
     zhCN: "明霄灯",
     zhTW: "明霄燈",
-    tags: [ "liyue", "object", "event" ],
+    tags: ["liyue", "object", "event"],
     notes: "海灯祭で飛ばされる巨大な仙人を模した像",
   },
 
@@ -166,7 +166,7 @@ export default [
     zhTW: "風行迷蹤",
     pronunciationJa: "かぜのゆくえ",
     notes: "不定期開催 (v1.5、v2.4、v3.3) の期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Windtrace Coin",
@@ -175,7 +175,7 @@ export default [
     zhTW: "迷蹤幣",
     pronunciationJa: "ついせきコイン",
     notes: "不定期開催の期間限定イベント「風の行方」(Windtrace) で獲得できる通貨",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Hunter",
@@ -183,7 +183,7 @@ export default [
     zhCN: "猎手",
     zhTW: "獵手",
     notes: "不定期開催の期間限定イベント「風の行方」(Windtrace) におけるかくれんぼの鬼役",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Gygax",
@@ -191,7 +191,7 @@ export default [
     zhCN: "吉盖克斯",
     zhTW: "吉蓋克斯",
     notes: "不定期開催の期間限定イベント「風の行方」(Windtrace) を主催するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
 
   {
@@ -200,7 +200,7 @@ export default [
     zhCN: "富贵登门",
     zhTW: "富貴登門",
     notes: "不定期に期間限定で行われるログインボーナス",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   {
@@ -209,7 +209,7 @@ export default [
     zhCN: "胡塞尼",
     zhTW: "胡塞尼",
     notes: "いくつかの期間限定イベントで登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
 
   {
@@ -218,7 +218,7 @@ export default [
     zhCN: "致自由之风",
     zhTW: "致自由之風",
     pronunciationJa: "じゆうのかぜにむかって",
-    tags: [ "event", "quest-world", "mondstadt" ],
+    tags: ["event", "quest-world", "mondstadt"],
   },
   {
     en: "Repertoire of Myriad Melodies",
@@ -227,7 +227,7 @@ export default [
     zhTW: "千音雅集",
     pronunciationJa: "いくせんのメロディー",
     notes: "イベント「自由の風に向かって」報酬アイテム",
-    tags: [ "item", "mondstadt", "event" ],
+    tags: ["item", "mondstadt", "event"],
   },
   // v7.3
   {
@@ -239,7 +239,7 @@ export default [
     notesEn: "Limited Time Event in v7.3",
     notes: "v7.3 期間限定イベント",
     notesZh: "v7.3 中的限时活动",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   // v7.2
   {
@@ -251,7 +251,7 @@ export default [
     notesEn: "Limited Time Event in v7.2",
     notes: "v7.2 期間限定イベント",
     notesZh: "v7.2 中的限时活动",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Trial of Usurpation",
@@ -262,7 +262,7 @@ export default [
     notesEn: "v7.2 Sub-events of the Limited Time Event \"The Grand Defense: Defy the Unjust Judgment\"",
     notes: "v7.2 期間限定イベント「全域防衛・不当なる裁きへの叛逆」の子イベント",
     notesZh: "限时活动「全域镇卫·逆捍谬罚」v7.2 子活动",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Reinforce Combat Zone",
@@ -273,7 +273,7 @@ export default [
     notesEn: "v7.2 Sub-events of the Limited Time Event \"The Grand Defense: Defy the Unjust Judgment\"",
     notes: "v7.2 期間限定イベント「全域防衛・不当なる裁きへの叛逆」の子イベント",
     notesZh: "限时活动「全域镇卫·逆捍谬罚」v7.2 子活动",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Stress Block Smashing Project",
@@ -283,7 +283,7 @@ export default [
     notesEn: "Limited Time Event in v7.2",
     notes: "v7.2 期間限定イベント",
     notesZh: "v7.2 中的限时活动",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
   },
   {
     en: "Frames of Fierce Splendor",
@@ -294,7 +294,7 @@ export default [
     notesEn: "Limited Time Event in v7.2",
     notes: "v7.2 期間限定イベント",
     notesZh: "v7.2 中的限时活动",
-    tags: [ "event", "snezhnaya" ],
+    tags: ["event", "snezhnaya"],
   },
   {
     en: "Esfir",
@@ -303,7 +303,7 @@ export default [
     zhTW: "葉斯菲莉",
     pronunciationJa: "エスフィル",
     notes: "v7.2 期間限定イベント「凛影の記録」に登場する人物",
-    tags: [ "event", "character-sub", "snezhnaya" ],
+    tags: ["event", "character-sub", "snezhnaya"],
   },
   // v7.1
   {
@@ -315,7 +315,7 @@ export default [
     notesEn: "Limited Time Event in v7.1",
     notes: "v7.1 期間限定イベント",
     notesZh: "v7.1 中的限时活动",
-    tags: [ "event", "snezhnaya" ],
+    tags: ["event", "snezhnaya"],
   },
   {
     en: "Predictive Victory Dynamic",
@@ -326,7 +326,7 @@ export default [
     notesEn: "Limited Time Event in v7.1",
     notes: "v7.1 期間限定イベント",
     notesZh: "v7.1 中的限时活动",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
   },
   {
     en: "Silverwing in Pursuit of the Moon",
@@ -337,7 +337,7 @@ export default [
     notesEn: "Limited Time Event in v7.1",
     notes: "v7.1 期間限定イベント",
     notesZh: "v7.1 中的限时活动",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
   },
   {
     en: "Special Wilds Across Wuwang Hill",
@@ -348,7 +348,7 @@ export default [
     notesEn: "v7.1 Sub-events of the Limited Time Event \"Silverwing in Pursuit of the Moon\"",
     notes: "v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」の子イベント",
     notesZh: "限时活动「银翎溯月, 玄鸟结璘」v7.1 子活动",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
   },
   {
     en: "Flames Roar, And Demons Are Purged from the World",
@@ -359,7 +359,7 @@ export default [
     notesEn: "v7.1 Sub-events of the Limited Time Event \"Silverwing in Pursuit of the Moon\"",
     notes: "v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」の子イベント",
     notesZh: "限时活动「银翎溯月, 玄鸟结璘」v7.1 子活动",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
   },
   {
     en: "Miasmic Haze",
@@ -370,7 +370,7 @@ export default [
     notesEn: "v7.1 Sub-events of the Limited Time Event \"Silverwing in Pursuit of the Moon\"",
     notes: "v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」の子イベント",
     notesZh: "限时活动「银翎溯月, 玄鸟结璘」v7.1 子活动",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
   },
   {
     en: "Bublik",
@@ -378,7 +378,7 @@ export default [
     zhCN: "布布莉克",
     zhTW: "布布莉克",
     notes: "v7.1 期間限定イベント「自由気ままな雪合戦」に登場する人物",
-    tags: [ "event", "snezhnaya", "character-sub" ],
+    tags: ["event", "snezhnaya", "character-sub"],
   },
   {
     en: "Budanova",
@@ -386,7 +386,7 @@ export default [
     zhCN: "布达诺娃",
     zhTW: "布達諾娃",
     notes: "v7.1 期間限定イベント「自由気ままな雪合戦」に登場するファデュイ",
-    tags: [ "event", "snezhnaya", "character-sub", "fatui" ],
+    tags: ["event", "snezhnaya", "character-sub", "fatui"],
   },
   {
     en: "Chernova",
@@ -394,7 +394,7 @@ export default [
     zhCN: "婕鲁诺娃",
     zhTW: "婕魯諾娃",
     notes: "v7.1 期間限定イベント「自由気ままな雪合戦」に登場するドモヴォーイ",
-    tags: [ "event", "snezhnaya", "character-sub" ],
+    tags: ["event", "snezhnaya", "character-sub"],
   },
   {
     en: "Mowang",
@@ -402,7 +402,7 @@ export default [
     zhCN: "墨忘",
     zhTW: "墨忘",
     notes: "7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」に登場する人物",
-    tags: [ "event", "liyue", "character-sub" ],
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Lan Ying",
@@ -411,7 +411,7 @@ export default [
     zhTW: "藍穎",
     pronunciationJa: "らんえん",
     notes: "7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」に登場する人物",
-    tags: [ "event", "liyue", "character-sub" ],
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Lan Junming",
@@ -421,7 +421,7 @@ export default [
     pronunciationJa: "らんじゅんみん",
     notesEn: "Wind Reader's Real Name",
     notes: "万象風角霊官の本名。v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」に登場する人物",
-    tags: [ "event", "liyue", "character-sub" ],
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Silverwing",
@@ -431,7 +431,7 @@ export default [
     pronunciationJa: "げんちょうせんし",
     notesEn: "Jade-Plumed Silverwing's Short Name",
     notes: "銀翎翦玉玄鳥の略称。v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」に登場する仙人",
-    tags: [ "event", "liyue", "character-sub" ],
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Lan Yu",
@@ -440,7 +440,7 @@ export default [
     zhTW: "藍輿",
     pronunciationJa: "らんゆう",
     notes: "v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」に登場する人物",
-    tags: [ "event", "liyue", "character-sub" ],
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Pain-Grocer",
@@ -449,7 +449,7 @@ export default [
     zhTW: "「怪力三十三」",
     pronunciationJa: "かいりきさんじゅうさん",
     notes: "v3.4 期間限定イベント「荒瀧極意堂々虫相撲大試合」、v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」などに登場する人物",
-    tags: [ "event", "liyue", "inazuma", "character-sub" ],
+    tags: ["event", "liyue", "inazuma", "character-sub"],
   },
   {
     en: "Alphonse",
@@ -457,7 +457,7 @@ export default [
     zhCN: "阿尔方斯",
     zhTW: "阿爾方斯",
     notes: "エスコフィエの伝説任務、v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」に登場する人物",
-    tags: [ "event", "liyue", "fontaine", "character-sub" ],
+    tags: ["event", "liyue", "fontaine", "character-sub"],
   },
   {
     en: "Gaspard",
@@ -465,7 +465,7 @@ export default [
     zhCN: "加斯帕德",
     zhTW: "加斯帕德",
     notes: "エスコフィエの伝説任務、v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」に登場する人物",
-    tags: [ "event", "liyue", "fontaine", "character-sub" ],
+    tags: ["event", "liyue", "fontaine", "character-sub"],
   },
   {
     en: "Freda",
@@ -473,7 +473,7 @@ export default [
     zhCN: "芙里达",
     zhTW: "芙里達",
     notes: "v7.1 期間限定イベント「銀翎月を遡りて、玄鳥煌めきを結ぶ」に登場する西風騎士団",
-    tags: [ "event", "liyue", "mondstadt", "character-sub" ],
+    tags: ["event", "liyue", "mondstadt", "character-sub"],
   },
   {
     en: "Vigee",
@@ -481,7 +481,7 @@ export default [
     zhCN: "维热",
     zhTW: "維熱",
     notes: "v7.1 期間限定イベント「勝者は誰だ!?」に登場する人物",
-    tags: [ "event", "natlan", "fontaine", "character-sub" ],
+    tags: ["event", "natlan", "fontaine", "character-sub"],
   },
   // v7.0
   {
@@ -493,7 +493,7 @@ export default [
     notesEn: "Limited Time Event in v7.0",
     notes: "v7.0 期間限定イベント",
     notesZh: "v7.0 中的限时活动",
-    tags: [ "event", "snezhnaya" ],
+    tags: ["event", "snezhnaya"],
   },
   {
     en: "Great Expeditionist Challenge",
@@ -504,7 +504,7 @@ export default [
     notesEn: "Limited Time Event in v7.0",
     notes: "v7.0 期間限定イベント",
     notesZh: "v7.0 中的限时活动",
-    tags: [ "event", "snezhnaya" ],
+    tags: ["event", "snezhnaya"],
   },
   {
     en: "Precision Express Handling",
@@ -514,7 +514,7 @@ export default [
     notesEn: "v7.0 Sub-events of the Limited Time Event \"Great Expeditionist Challenge\"",
     notes: "v7.0 期間限定イベント「冒険者競技大会」の子イベント",
     notesZh: "限时活动「险境征者竞锋大赛」v7.0 子活动",
-    tags: [ "event", "snezhnaya" ],
+    tags: ["event", "snezhnaya"],
   },
   {
     en: "Roly-Poly Domain Raid",
@@ -525,7 +525,7 @@ export default [
     notesEn: "v7.0 Sub-events of the Limited Time Event \"Great Expeditionist Challenge\"",
     notes: "v7.0 期間限定イベント「冒険者競技大会」の子イベント",
     notesZh: "限时活动「险境征者竞锋大赛」v7.0 子活动",
-    tags: [ "event", "snezhnaya" ],
+    tags: ["event", "snezhnaya"],
   },
   {
     en: "Maze of Frost and Foresight",
@@ -536,7 +536,7 @@ export default [
     notesEn: "v7.0 Sub-events of the Limited Time Event \"Great Expeditionist Challenge\"",
     notes: "v7.0 期間限定イベント「冒険者競技大会」の子イベント",
     notesZh: "限时活动「险境征者竞锋大赛」v7.0 子活动",
-    tags: [ "event", "snezhnaya" ],
+    tags: ["event", "snezhnaya"],
   },
   {
     en: "Trigger Reflex Trial",
@@ -546,7 +546,7 @@ export default [
     notesEn: "v7.0 Sub-events of the Limited Time Event \"Great Expeditionist Challenge\"",
     notes: "v7.0 期間限定イベント「冒険者競技大会」の子イベント",
     notesZh: "限时活动「险境征者竞锋大赛」v7.0 子活动",
-    tags: [ "event", "snezhnaya" ],
+    tags: ["event", "snezhnaya"],
   },
   {
     en: "Trial of the Bastion",
@@ -557,7 +557,7 @@ export default [
     notesEn: "Limited Time Event in v7.0",
     notes: "v7.0 期間限定イベント",
     notesZh: "v7.0 中的限时活动",
-    tags: [ "event", "snezhnaya" ],
+    tags: ["event", "snezhnaya"],
   },
   {
     en: "Little Pinecone",
@@ -565,7 +565,7 @@ export default [
     zhCN: "「小松果」",
     zhTW: "「小松果」",
     notes: "v7.0 期間限定イベント「若葉の助け合い～初めての雪原～」などに登場する人物",
-    tags: [ "event", "snezhnaya", "character-sub" ],
+    tags: ["event", "snezhnaya", "character-sub"],
   },
   {
     en: "Flammabomb Wood Figure",
@@ -574,7 +574,7 @@ export default [
     zhTW: "「燃爆木頭人」",
     pronunciationJa: "もえるつみき",
     notes: "v7.0 期間限定イベント「若葉の助け合い～初めての雪原～」などに登場する人物",
-    tags: [ "event", "snezhnaya", "character-sub" ],
+    tags: ["event", "snezhnaya", "character-sub"],
   },
   {
     en: "Da Xi'er",
@@ -582,7 +582,7 @@ export default [
     zhCN: "大喜儿",
     zhTW: "大喜兒",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」、v7.0 期間限定イベント「若葉の助け合い～初めての雪原～」などに登場する人物",
-    tags: [ "event", "liyue", "snezhnaya", "character-sub" ],
+    tags: ["event", "liyue", "snezhnaya", "character-sub"],
   },
   {
     en: "Chichikova",
@@ -590,7 +590,7 @@ export default [
     zhCN: "琪琪科娃",
     zhTW: "琪琪科娃",
     notes: "v7.0 期間限定イベント「若葉の助け合い～初めての雪原～」に登場する人物",
-    tags: [ "event", "snezhnaya", "character-sub" ],
+    tags: ["event", "snezhnaya", "character-sub"],
   },
   {
     en: "Sukhrab",
@@ -598,7 +598,7 @@ export default [
     zhCN: "苏赫拉布",
     zhTW: "蘇赫拉布",
     notes: "v7.0 期間限定イベント「冒険者競技大会」に登場する人物",
-    tags: [ "event", "sumeru", "snezhnaya", "character-sub" ],
+    tags: ["event", "sumeru", "snezhnaya", "character-sub"],
   },
   {
     en: "Rika",
@@ -607,7 +607,7 @@ export default [
     zhTW: "梨香",
     pronunciationJa: "りか",
     notes: "v7.0 期間限定イベント「冒険者競技大会」に登場する人物",
-    tags: [ "event", "inazuma", "snezhnaya", "character-sub" ],
+    tags: ["event", "inazuma", "snezhnaya", "character-sub"],
   },
   {
     en: "Talalikhin",
@@ -615,7 +615,7 @@ export default [
     zhCN: "塔拉利欣",
     zhTW: "塔拉利欣",
     notes: "v7.0 期間限定イベント「冒険者競技大会」「禁域陣取り合戦」などに登場する冒険者協会の事務員",
-    tags: [ "event", "snezhnaya", "character-sub" ],
+    tags: ["event", "snezhnaya", "character-sub"],
   },
   // v6.7 (LunaVIII)
   {
@@ -627,7 +627,7 @@ export default [
     notesEn: "Limited Time Event in v6.7(LunaVIII)",
     notes: "v6.7(LunaVIII) 期間限定イベント",
     notesZh: "v6.7(LunaVIII) 中的限时活动",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "Final Long-Range Sightlines",
@@ -638,7 +638,7 @@ export default [
     notesEn: "Limited Time Event in v6.7(LunaVIII)",
     notes: "v6.7(LunaVIII) 期間限定イベント",
     notesZh: "v6.7(LunaVIII) 中的限时活动",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "Sunny Summer Fontinalia",
@@ -649,7 +649,7 @@ export default [
     notesEn: "Limited Time Event in v6.7(LunaVIII)",
     notes: "v6.7(LunaVIII) 期間限定イベント",
     notesZh: "v6.7(LunaVIII) 中的限时活动",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "Should We Meet Again",
@@ -660,7 +660,7 @@ export default [
     notesEn: "v6.7(LunaVIII) Sub-events of the Limited Time Event \"Sunny Summer Fontinalia\"",
     notes: "v6.7(LunaVIII) 期間限定イベント「帰夏! 映影? 千霊祭! 」の子イベント",
     notesZh: "限时活动「映夏! 归乡? 千灵节!」v6.7(LunaVIII) 子活动",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "Those We Have Lost",
@@ -671,7 +671,7 @@ export default [
     notesEn: "v6.7(LunaVIII) Sub-events of the Limited Time Event \"Sunny Summer Fontinalia\"",
     notes: "v6.7(LunaVIII) 期間限定イベント「帰夏! 映影? 千霊祭! 」の子イベント",
     notesZh: "限时活动「映夏! 归乡? 千灵节!」v6.7(LunaVIII) 子活動",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "Those We Have Kept",
@@ -682,7 +682,7 @@ export default [
     notesEn: "v6.7(LunaVIII) Sub-events of the Limited Time Event \"Sunny Summer Fontinalia\"",
     notes: "v6.7(LunaVIII) 期間限定イベント「帰夏! 映影? 千霊祭!」の子イベント",
     notesZh: "限时活动「映夏! 归乡? 千灵节!」v6.7(LunaVIII) 子活動",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "Fisharium Open For Business!",
@@ -692,7 +692,7 @@ export default [
     notesEn: "v6.7(LunaVIII) Story of the Limited Time Event \"Sunny Summer Fontinalia\"",
     notes: "v6.7(LunaVIII) 期間限定イベント「帰夏! 映影? 千霊祭!」内ストーリー",
     notesZh: "v6.7(LunaVIII) 活动故事",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "Something's Wrong With the Water",
@@ -703,7 +703,7 @@ export default [
     notesEn: "v6.7(LunaVIII) Story of the Limited Time Event \"Sunny Summer Fontinalia\"",
     notes: "v6.7(LunaVIII) 期間限定イベント「帰夏! 映影? 千霊祭!」内ストーリー",
     notesZh: "v6.7(LunaVIII) 活动故事",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "Danger? Keep Away!",
@@ -714,7 +714,7 @@ export default [
     notesEn: "v6.7(LunaVIII) Story of the Limited Time Event \"Sunny Summer Fontinalia\"",
     notes: "v6.7(LunaVIII) 期間限定イベント「帰夏! 映影? 千霊祭!」内ストーリー",
     notesZh: "v6.7(LunaVIII) 活动故事",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "The Cantankerous Fish Have Their Circumstances?",
@@ -725,7 +725,7 @@ export default [
     notesEn: "v6.7(LunaVIII) Story of the Limited Time Event \"Sunny Summer Fontinalia\"",
     notes: "v6.7(LunaVIII) 期間限定イベント「帰夏! 映影? 千霊祭!」内ストーリー",
     notesZh: "v6.7(LunaVIII) 活动故事",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "Disco in Motion, Holiday Emotion!",
@@ -736,7 +736,7 @@ export default [
     notesEn: "v6.7(LunaVIII) Story of the Limited Time Event \"Dance Dance Easy-Breezy Disco\"",
     notes: "v6.7(LunaVIII) 期間限定イベント「まったりリズムビートパーティー」内ストーリー",
     notesZh: "v6.7(LunaVIII) 活动故事",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
   },
   {
     en: "Turenna",
@@ -744,7 +744,7 @@ export default [
     zhCN: "蒂蕾娜",
     zhTW: "蒂蕾娜",
     notes: "v6.7(LunaVIII) 期間限定イベント「狙え! ロングショット」などに登場する人物",
-    tags: [ "event", "character-sub", "fontaine" ],
+    tags: ["event", "character-sub", "fontaine"],
   },
   {
     en: "Enghiene",
@@ -752,7 +752,7 @@ export default [
     zhCN: "昂吉安妮",
     zhTW: "昂吉安妮",
     notes: "v6.7(LunaVIII) 期間限定イベント「まったりリズムビートパーティー」「狙え! ロングショット」などに登場するメリュジーヌ",
-    tags: [ "event", "character-sub", "fontaine", "natlan" ],
+    tags: ["event", "character-sub", "fontaine", "natlan"],
   },
   // v6.6 (LunaVII)
   {
@@ -764,7 +764,7 @@ export default [
     notesEn: "Limited Time Event in v6.6(LunaVII)",
     notes: "v6.6(LunaVII) 期間限定イベント",
     notesZh: "v6.6(LunaVII) 中的限时活动",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
   },
   {
     en: "Trials of the Brave Warrior",
@@ -775,7 +775,7 @@ export default [
     notesEn: "Limited Time Event in v6.6(LunaVII)",
     notes: "v6.6(LunaVII) 期間限定イベント",
     notesZh: "v6.6(LunaVII) 中的限时活动",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
   },
   {
     en: "Diminished Seventh Arpeggio",
@@ -783,7 +783,7 @@ export default [
     zhCN: "减七琶音",
     zhTW: "減七琶音",
     notes: "v6.6(LunaVII) 期間限定イベント「勇猛なる戦士の試練」に登場するファデュイ従者",
-    tags: [ "event", "character-sub", "fatui", "nodkrai" ],
+    tags: ["event", "character-sub", "fatui", "nodkrai"],
   },
   {
     en: "Phantasmal Pals",
@@ -794,7 +794,7 @@ export default [
     notesEn: "Limited Time Event in v6.6(LunaVII)",
     notes: "v6.6(LunaVII) 期間限定イベント",
     notesZh: "v6.6(LunaVII) 中的限时活动",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
   },
   {
     en: "The Forest Boar and the Little Witch",
@@ -804,7 +804,7 @@ export default [
     pronunciationJa: "イノシシとちいさなまじょ",
     notesEn: "v6.6(LunaVII) Story of the Limited Time Event \"Phantasmal Pals\"",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」内ストーリー",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
   },
   {
     en: "If You Should Forget the Entrance to Dream",
@@ -814,7 +814,7 @@ export default [
     pronunciationJa: "ゆめのいりぐちをわすれたなら",
     notesEn: "v6.6(LunaVII) Story of the Limited Time Event \"Phantasmal Pals\"",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」内ストーリー",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
   },
   {
     en: "Hunting Training",
@@ -825,7 +825,7 @@ export default [
     notesEn: "v6.6(LunaVII) Sub-events of the Limited Time Event \"Phantasmal Pals\"",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」の子イベント",
     notesZh: "限时活动「幻友绮旅」v6.6(LunaVII) 子活动",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
   },
   {
     en: "Fantasy Realm Performance",
@@ -836,18 +836,18 @@ export default [
     notesEn: "v6.6(LunaVII) Sub-events of the Limited Time Event \"Phantasmal Pals\"",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」の子イベント",
     notesZh: "限时活动「幻友绮旅」v6.6(LunaVII) 子活动",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
   },
   {
     en: "Gena's Great Escape",
     ja: "利大貉の逃走劇",
     zhCN: "礼貉出逃记",
     zhTW: "禮貉出逃記",
-    pronunciationJa: "りだいむじなのとうそうげき",  // TODO need check
+    pronunciationJa: "りだいむじなのとうそうげき", // TODO need check
     notesEn: "v6.6(LunaVII) Sub-events of the Limited Time Event \"Phantasmal Pals\"",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」の子イベント",
     notesZh: "限时活动「幻友绮旅」v6.6(LunaVII) 子活动",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
   },
   {
     en: "A Little Walk Home",
@@ -858,7 +858,7 @@ export default [
     notesEn: "v6.6(LunaVII) Sub-events of the Limited Time Event \"Phantasmal Pals\"",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」の子イベント",
     notesZh: "限时活动「幻友绮旅」v6.6(LunaVII) 子活动",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
   },
   {
     en: "Dodoco's Bomb-Rally Ruckus",
@@ -869,7 +869,7 @@ export default [
     notesEn: "v6.6(LunaVII) Sub-events of the Limited Time Event \"Phantasmal Pals\"",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」の子イベント",
     notesZh: "限时活动「幻友绮旅」v6.6(LunaVII) 子活动",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
   },
   {
     en: "Popcorn",
@@ -877,7 +877,7 @@ export default [
     zhCN: "爆米花",
     zhTW: "爆米花",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」で登場するイノシシ",
-    tags: [ "event", "character-sub", "inazuma" ],
+    tags: ["event", "character-sub", "inazuma"],
   },
   {
     en: "Tuanttuan",
@@ -886,7 +886,7 @@ export default [
     zhTW: "團團",
     pronunciationJa: "たんたん",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」内の小イベント「おてて繋いで帰りましょ」で登場するヤマガラ",
-    tags: [ "event", "character-sub", "inazuma", "liyue" ],
+    tags: ["event", "character-sub", "inazuma", "liyue"],
   },
   {
     en: "Dough King",
@@ -895,7 +895,7 @@ export default [
     zhTW: "麵團大王",
     pronunciationJa: "ドウだいおう",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」で登場する夢喰い獏",
-    tags: [ "event", "character-sub", "inazuma" ],
+    tags: ["event", "character-sub", "inazuma"],
   },
   {
     en: "Homura",
@@ -904,9 +904,9 @@ export default [
     zhTW: "小焔",
     pronunciationJa: "ほむら",
     notes: "v6.6(LunaVII) 期間限定イベント「空想の友と巡る旅」で登場する人物",
-    tags: [ "event", "character-sub", "inazuma" ],
+    tags: ["event", "character-sub", "inazuma"],
   },
-   // v6.5 (LunaVI)
+  // v6.5 (LunaVI)
   {
     en: "Rapid Capture",
     ja: "フラッシュ・キャプチャー!",
@@ -915,7 +915,7 @@ export default [
     notesEn: "Limited Time Event in v6.5(LunaVI)",
     notes: "v6.5(LunaVI) 期間限定イベント",
     notesZh: "v6.5(LunaVI) 中的限时活动",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
   },
   {
     en: "A Robust Theoretical Discussion",
@@ -924,7 +924,7 @@ export default [
     zhTW: "激烈的開端理論",
     pronunciationJa: "かいしまえのはげしいぎろん",
     notes: "v6.5(LunaVI) 期間限定イベント「フラッシュ・キャプチャー!」内ストーリー",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Petit Lumiere",
@@ -932,7 +932,7 @@ export default [
     zhCN: "小露米埃尔",
     zhTW: "小露米埃爾",
     notes: "v6.5(LunaVI) 期間限定イベント「フラッシュ・キャプチャー!」など多くの映影イベントに登場する人物",
-    tags: [ "character-sub", "event", "fontaine" ],
+    tags: ["character-sub", "event", "fontaine"],
   },
   {
     en: "Melies",
@@ -940,7 +940,7 @@ export default [
     zhCN: "梅里爱",
     zhTW: "梅里愛",
     notes: "v6.5(LunaVI) 期間限定イベント「フラッシュ・キャプチャー!」など多くの映影イベントに登場する人物",
-    tags: [ "character-sub", "event", "fontaine" ],
+    tags: ["character-sub", "event", "fontaine"],
   },
   {
     en: "Surveying & Mapping Studies",
@@ -951,7 +951,7 @@ export default [
     notesEn: "Limited Time Event in v6.5(LunaVI)",
     notes: "v6.5(LunaVI) 期間限定イベント",
     notesZh: "v6.5(LunaVI) 中的限时活动",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
   },
   {
     en: "Where Waves Meet the Reef",
@@ -962,7 +962,7 @@ export default [
     notesEn: "Limited Time Event in v6.5(LunaVI)",
     notes: "v6.5(LunaVI) 期間限定イベント",
     notesZh: "v6.5(LunaVI) 中的限时活动",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
   },
   {
     en: "Fire Support Assault",
@@ -973,7 +973,7 @@ export default [
     notesEn: "v6.5(LunaVI) Sub-events of the Limited Time Event \"Where Waves Meet the Reef\"",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」の子イベント",
     notesZh: "限时活动「礁与浪的相逢」v6.5(LunaVI) 子活动",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
   },
   {
     en: "Thwack'n Smack Defense Bots",
@@ -984,7 +984,7 @@ export default [
     notesEn: "v6.5(LunaVI) Sub-events of the Limited Time Event \"Where Waves Meet the Reef\"",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」の子イベント",
     notesZh: "限时活动「礁与浪的相逢」v6.5(LunaVI) 子活动",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
   },
   {
     en: "Pneumoisia Barrage Countermeasure",
@@ -995,7 +995,7 @@ export default [
     notesEn: "v6.5(LunaVI) Sub-events of the Limited Time Event \"Where Waves Meet the Reef\"",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」の子イベント",
     notesZh: "限时活动「礁与浪的相逢」v6.5(LunaVI) 子活动",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
   },
   {
     en: "A Commission From the Curatorium of Secrets",
@@ -1004,7 +1004,7 @@ export default [
     zhTW: "來自秘聞館的委託",
     pronunciationJa: "ひぶんのやかんからのいらい",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」内ストーリー",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
   },
   {
     en: "Encirclement of Bullets and Silk",
@@ -1013,7 +1013,7 @@ export default [
     zhTW: "槍彈與絲線的合圍",
     pronunciationJa: "だんがんといとのほういもう",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」内ストーリー",
-    tags: [ "event", "nodkrai" ]
+    tags: ["event", "nodkrai"],
   },
   {
     en: "Toys for the Children",
@@ -1022,7 +1022,7 @@ export default [
     zhTW: "留給孩子們的「玩具」",
     pronunciationJa: "こどもたちにおくるおもちゃ",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」内ストーリー",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
   },
   {
     en: "Elowen",
@@ -1030,7 +1030,7 @@ export default [
     zhCN: "埃洛雯",
     zhTW: "埃洛雯",
     notes: "v6.5(LunaVI) 期間限定イベント「測量＆スケッチ研修」に登場する西風騎士",
-    tags: [ "mondstadt", "character-sub", "event" ],
+    tags: ["mondstadt", "character-sub", "event"],
   },
   {
     en: "Tres",
@@ -1038,7 +1038,7 @@ export default [
     zhCN: "特雷斯",
     zhTW: "特雷斯",
     notes: "v6.5 (Luna Ⅵ) 期間限定イベント「測量＆スケッチ研修」に登場する西風騎士",
-    tags: [ "mondstadt", "character-sub", "event" ],
+    tags: ["mondstadt", "character-sub", "event"],
   },
   {
     en: "Raya",
@@ -1046,7 +1046,7 @@ export default [
     zhCN: "阿娅",
     zhTW: "阿婭",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する人物",
-    tags: [ "sumeru", "character-sub", "event" ],
+    tags: ["sumeru", "character-sub", "event"],
   },
   {
     en: "Neb",
@@ -1054,7 +1054,7 @@ export default [
     zhCN: "阿诺",
     zhTW: "阿諾",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する人物",
-    tags: [ "sumeru", "character-sub", "event" ],
+    tags: ["sumeru", "character-sub", "event"],
   },
   {
     en: "Ati",
@@ -1062,7 +1062,7 @@ export default [
     zhCN: "阿提",
     zhTW: "阿提",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する人物",
-    tags: [ "sumeru", "character-sub", "event" ],
+    tags: ["sumeru", "character-sub", "event"],
   },
   {
     en: "Ashvapati",
@@ -1070,7 +1070,7 @@ export default [
     zhCN: "阿梵波谛",
     zhTW: "阿梵波諦",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する人物",
-    tags: [ "sumeru", "character-sub", "event" ],
+    tags: ["sumeru", "character-sub", "event"],
   },
   {
     en: "Lakkaberry (character)",
@@ -1081,7 +1081,7 @@ export default [
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する宝盗団「秩序のフルーツ団」の自称団員。原題には (character)、(人物)、(角色) はついていません。システム制約によりキーを重複させないための処置です。",
     notesZh: "原文标题不包括(character)、(人物)、(角色)。这是为了防止由于系统限制而出现重复密钥的措施。",
     notesZhTW: "原文標題不包括(character)、(人物)、(角色)。這是為了防止由於系統限制而出現重複密鑰的措施。",
-    tags: [ "fontaine", "character-sub", "event" ],
+    tags: ["fontaine", "character-sub", "event"],
   },
   {
     en: "\"Ruthless Calla Lily\"",
@@ -1089,7 +1089,7 @@ export default [
     zhCN: "残酷嘟嘟莲",
     zhTW: "残酷嘟嘟蓮",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する宝盗団「秩序のフルーツ団」の団員",
-    tags: [ "fontaine", "character-sub", "event" ],
+    tags: ["fontaine", "character-sub", "event"],
   },
   {
     en: "Fassbender",
@@ -1097,7 +1097,7 @@ export default [
     zhCN: "法斯宾德",
     zhTW: "法斯賓德",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する人物",
-    tags: [ "natlan", "event", "character-sub" ],
+    tags: ["natlan", "event", "character-sub"],
   },
   {
     en: "Wislawa",
@@ -1105,7 +1105,7 @@ export default [
     zhCN: "维斯菈娃",
     zhTW: "維斯菈娃",
     notes: "v6.3(LunaIV) 期間限定イベント「巡月演習」、v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場するファデュイ",
-    tags: [ "fatui", "character-sub", "event" ],
+    tags: ["fatui", "character-sub", "event"],
   },
   {
     en: "Nkrumah",
@@ -1113,7 +1113,7 @@ export default [
     zhCN: "恩胡马",
     zhTW: "恩胡馬",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する人物",
-    tags: [ "mondstadt", "character-sub", "event" ],
+    tags: ["mondstadt", "character-sub", "event"],
   },
   {
     en: "Gongmiao",
@@ -1121,7 +1121,7 @@ export default [
     zhCN: "龚妙",
     zhTW: "龔妙",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する「死兆星号」級二番艦の船員",
-    tags: [ "liyue", "character-sub", "event" ],
+    tags: ["liyue", "character-sub", "event"],
   },
   {
     en: "Huoxiang",
@@ -1129,7 +1129,7 @@ export default [
     zhCN: "霍香",
     zhTW: "霍香",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する「死兆星号」級二番艦の船員",
-    tags: [ "liyue", "character-sub", "event" ],
+    tags: ["liyue", "character-sub", "event"],
   },
   {
     en: "Zhiyao",
@@ -1137,7 +1137,7 @@ export default [
     zhCN: "志遥",
     zhTW: "志遙",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する「死兆星号」級二番艦の船員",
-    tags: [ "liyue", "character-sub", "event" ],
+    tags: ["liyue", "character-sub", "event"],
   },
   {
     en: "Fengyun",
@@ -1145,7 +1145,7 @@ export default [
     zhCN: "丰运",
     zhTW: "豐運",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する「死兆星号」級二番艦の船員",
-    tags: [ "liyue", "character-sub", "event" ],
+    tags: ["liyue", "character-sub", "event"],
   },
   {
     en: "Stone Stool",
@@ -1153,7 +1153,7 @@ export default [
     zhCN: "石墩儿",
     zhTW: "石墩兒",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する「死兆星号」級二番艦の船員",
-    tags: [ "liyue", "character-sub", "event" ],
+    tags: ["liyue", "character-sub", "event"],
   },
   {
     en: "Seahawk",
@@ -1161,7 +1161,7 @@ export default [
     zhCN: "海鷹",
     zhTW: "海鷹",
     notes: "v6.5(LunaVI) 期間限定イベント「波と岩礁の邂逅」に登場する「死兆星号」級二番艦の船員",
-    tags: [ "liyue", "character-sub", "event" ],
+    tags: ["liyue", "character-sub", "event"],
   },
   // v6.4 (Luna V)
   {
@@ -1172,7 +1172,7 @@ export default [
     notesEn: "Limited Time Event in v6.4(LunaV)",
     notes: "v6.4(LunaV) 期間限定イベント",
     notesZh: "v6.4(LunaV) 中的限时活动",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Homeward, He Who Caught the Wind",
@@ -1183,7 +1183,7 @@ export default [
     notesEn: "Limited Time Event in v6.4(LunaV)",
     notes: "v6.4(LunaV) 期間限定イベント",
     notesZh: "v6.4(LunaV) 中的限时活动",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
   },
   {
     en: "Echoes of Memory",
@@ -1194,7 +1194,7 @@ export default [
     notesEn: "v6.4(LunaV) Sub-events of the Limited Time Event \"Homeward, He Who Caught the Wind\"",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」の子イベント",
     notesZh: "限时活动「捕风的归客」v6.4(LunaV) 子活动",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
   },
   {
     en: "Favonius Falcon's Recon Log",
@@ -1205,7 +1205,7 @@ export default [
     notesEn: "v6.4(LunaV) Sub-events of the Limited Time Event \"Homeward, He Who Caught the Wind\"",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」の子イベント",
     notesZh: "限时活动「捕风的归客」v6.4(LunaV) 子活动",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
   },
   {
     en: "A Chat Over Fine Drinks",
@@ -1216,7 +1216,7 @@ export default [
     notesEn: "v6.4(LunaV) Sub-events of the Limited Time Event \"Homeward, He Who Caught the Wind\"",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」の子イベント",
     notesZh: "限时活动「捕风的归客」v6.4(LunaV) 子活动",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
   },
   {
     en: "Lionfang's Radiant Onslaught",
@@ -1227,7 +1227,7 @@ export default [
     notesEn: "v6.4(LunaV) Sub-events of the Limited Time Event \"Homeward, He Who Caught the Wind\"",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」の子イベント",
     notesZh: "限时活动「捕风的归客」v6.4(LunaV) 子活动",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
   },
   {
     en: "Sightseeing With Friends",
@@ -1238,7 +1238,7 @@ export default [
     notesEn: "Limited Time Event in v6.4(LunaV)",
     notes: "v6.4(LunaV) 期間限定イベント",
     notesZh: "v6.4(LunaV) 中的限时活动",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Operation Stronghold Defense",
@@ -1249,7 +1249,7 @@ export default [
     notesEn: "Limited Time Event in v6.4(LunaV)",
     notes: "v6.4(LunaV) 期間限定イベント",
     notesZh: "v6.4(LunaV) 中的限时活动",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
   },
   {
     en: "Eija",
@@ -1257,7 +1257,7 @@ export default [
     zhCN: "耶嘉",
     zhTW: "耶嘉",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」に登場する人物。西風騎士団所属",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
   },
   {
     en: "Vesper",
@@ -1265,7 +1265,7 @@ export default [
     zhCN: "灰郁香",
     zhTW: "灰鬱香",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」に登場するキャラクター。西風騎士団偵察鷹",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
   },
   {
     en: "Hedwig",
@@ -1273,7 +1273,7 @@ export default [
     zhCN: "赫得蔚格",
     zhTW: "赫得蔚格",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」に登場する人物。西風騎士団所属",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
   },
   {
     en: "Glenfidia",
@@ -1281,7 +1281,7 @@ export default [
     zhCN: "格兰菲狄",
     zhTW: "格蘭菲狄",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」に登場する人物。西風騎士団所属",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
   },
   {
     en: "Horken",
@@ -1289,7 +1289,7 @@ export default [
     zhCN: "霍肯",
     zhTW: "霍肯",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」に登場する人物。西風騎士団所属",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
   },
   {
     en: "Valerina",
@@ -1297,7 +1297,7 @@ export default [
     zhCN: "瓦乐瑞娜",
     zhTW: "瓦樂瑞娜",
     notes: "v4.5 期間限定イベント「モフモフの城、にゃん冒険！」、v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」などに登場する人物。冒険者",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
   },
   {
     en: "Helene",
@@ -1305,7 +1305,7 @@ export default [
     zhCN: "伊莲",
     zhTW: "伊蓮",
     notes: "v4.3 期間限定イベント「薔薇と銃士」、v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」などに登場する人物",
-    tags: [ "event", "character-sub", "fontaine", "mondstadt" ],
+    tags: ["event", "character-sub", "fontaine", "mondstadt"],
   },
   {
     en: "Dunkhas",
@@ -1313,7 +1313,7 @@ export default [
     zhCN: "敦克哈斯",
     zhTW: "敦克哈斯",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」に登場する人物。西風騎士団諜報員",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
   },
   {
     en: "Elishka",
@@ -1321,7 +1321,7 @@ export default [
     zhCN: "埃利什卡",
     zhTW: "埃利什卡",
     notes: "v6.4(LunaV) 期間限定イベント「風を捕まえる帰郷者」に登場する人物。西風騎士団諜報員",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
   },
   {
     en: "Marine",
@@ -1329,7 +1329,7 @@ export default [
     zhCN: "玛因",
     zhTW: "瑪因",
     notes: "v5.7 期間限定イベント「ハチャメチャ・カラフルバズーカ」やv6.4(LunaV) 期間限定イベント「チエキノコンの旅日記」などに登場するメリュジーヌ",
-    tags: [ "event", "character-sub", "fontaine" ],
+    tags: ["event", "character-sub", "fontaine"],
   },
   {
     en: "Blue Bolt",
@@ -1337,7 +1337,7 @@ export default [
     zhCN: "青霆",
     zhTW: "青霆",
     notes: "v6.4(LunaV) 期間限定イベント「拠点防衛線」に登場する人物",
-    tags: [ "event", "character-sub", "natlan" ],
+    tags: ["event", "character-sub", "natlan"],
   },
   {
     en: "Sproutie",
@@ -1345,7 +1345,7 @@ export default [
     zhCN: "洋葱尾巴",
     zhTW: "洋蔥尾巴",
     notes: "v6.4(LunaV) 期間限定イベント「拠点防衛線」に登場する青雷イタチ",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   // v6.3 (Luna IV)
   {
@@ -1353,7 +1353,7 @@ export default [
     ja: "一瞬一瞬が最高の思い出!",
     zhCN: "瞬影旅集",
     zhTW: "瞬影旅集",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
     pronunciationJa: "いっしゅんいっしゅんがさいこうのおもいで",
     notesEn: "Limited Time Event in v6.3(LunaIV)",
     notes: "v6.3(LunaIV) 期間限定イベント",
@@ -1364,7 +1364,7 @@ export default [
     ja: "巡月演習",
     zhCN: "月引周巡之述演",
     zhTW: "月引週巡之述演",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notesEn: "Limited Time Event in v6.3(LunaIV)",
     pronunciationJa: "じゅんげつえんしゅう",
     notes: "v6.3(LunaIV) 期間限定イベント",
@@ -1375,7 +1375,7 @@ export default [
     ja: "天を翔ける玉輪の軌跡",
     zhCN: "奔霄颂玉轮",
     zhTW: "奔霄頌玉輪",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
     notesEn: "Limited Time Event in v6.3(LunaIV)",
     pronunciationJa: "てんをかけるぎょくりんのきせき",
     notes: "v6.3(LunaIV) 期間限定イベント",
@@ -1386,7 +1386,7 @@ export default [
     ja: "龍飛鳳舞",
     zhCN: "笔腾墨跃",
     zhTW: "筆騰墨躍",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
     notesEn: "v6.3(LunaIV) Sub-events of the Limited Time Event \"A Lanternlit Ode to the Silver Moon\"",
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」の子イベント",
     notesZh: "限时活动「奔霄颂玉轮」v6.3(LunaIV) 子活动",
@@ -1396,7 +1396,7 @@ export default [
     ja: "如意闘彩",
     zhCN: "如意斗彩",
     zhTW: "如意鬥彩",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
     notesEn: "v6.3(LunaIV) Sub-events of the Limited Time Event \"A Lanternlit Ode to the Silver Moon\"",
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」の子イベント",
     notesZh: "限时活动「奔霄颂玉轮」v6.3(LunaIV) 子活动",
@@ -1406,7 +1406,7 @@ export default [
     ja: "月影の仙跡",
     zhCN: "月映仙踪",
     zhTW: "月映仙蹤",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
     notesEn: "v6.3(LunaIV) Sub-events of the Limited Time Event \"A Lanternlit Ode to the Silver Moon\"",
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」の子イベント",
     notesZh: "限时活动「奔霄颂玉轮」v6.3(LunaIV) 子活动",
@@ -1416,7 +1416,7 @@ export default [
     ja: "白馬の仙人、璃月港で白馬の仙人を見る",
     zhCN: "白马仙人在璃月港参观白马仙人",
     zhTW: "白馬仙人在璃月港參觀白馬仙人",
-    tags: [ "event", "liyue", "item" ],
+    tags: ["event", "liyue", "item"],
     pronunciationJa: "はくばのせんにん りーゆえこうではくばのせんにんをみる",
     notesEn: "v6.3(LunaIV) Limited Time Event \"A Lanternlit Ode to the Silver Moon\" Reward",
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」報酬",
@@ -1427,7 +1427,7 @@ export default [
     ja: "萍渓",
     zhCN: "萍溪",
     zhTW: "萍溪",
-    tags: [ "event", "character-sub", "liyue" ],
+    tags: ["event", "character-sub", "liyue"],
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」に登場する人物",
   },
   {
@@ -1435,7 +1435,7 @@ export default [
     ja: "満目",
     zhCN: "满目",
     zhTW: "滿目",
-    tags: [ "event", "character-sub", "liyue" ],
+    tags: ["event", "character-sub", "liyue"],
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」に登場する人物",
   },
   {
@@ -1443,7 +1443,7 @@ export default [
     ja: "バオフェイ",
     zhCN: "报菲",
     zhTW: "報菲",
-    tags: [ "event", "character-sub", "liyue" ],
+    tags: ["event", "character-sub", "liyue"],
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」に登場する人物",
   },
   {
@@ -1451,7 +1451,7 @@ export default [
     ja: "聞冀",
     zhCN: "闻冀",
     zhTW: "聞冀",
-    tags: [ "event", "character-sub", "liyue" ],
+    tags: ["event", "character-sub", "liyue"],
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」に登場する人物",
   },
   {
@@ -1459,7 +1459,7 @@ export default [
     ja: "桂瀾",
     zhCN: "桂澜",
     zhTW: "桂瀾",
-    tags: [ "event", "character-sub", "liyue" ],
+    tags: ["event", "character-sub", "liyue"],
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」に登場する人物",
   },
   {
@@ -1467,7 +1467,7 @@ export default [
     ja: "盧香香",
     zhCN: "卢香香",
     zhTW: "盧香香",
-    tags: [ "event", "character-sub", "liyue" ],
+    tags: ["event", "character-sub", "liyue"],
     pronunciationJa: "ろこうこう",
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」に登場する人物。盧じいの孫",
   },
@@ -1476,7 +1476,7 @@ export default [
     ja: "盧じい",
     zhCN: "卢翁",
     zhTW: "盧翁",
-    tags: [ "event", "character-sub", "liyue" ],
+    tags: ["event", "character-sub", "liyue"],
     pronunciationJa: "ろじい",
     notesEn: "Owner, Baiju Guesthouse. v6.3(LunaIV) Limited Time Event \"A Lanternlit Ode to the Silver Moon\" character",
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」に登場する人物。「白駒逆旅」旅館のオーナー",
@@ -1486,7 +1486,7 @@ export default [
     ja: "力くん",
     zhCN: "阿力",
     zhTW: "阿力",
-    tags: [ "event", "character-sub", "liyue" ],
+    tags: ["event", "character-sub", "liyue"],
     pronunciationJa: "りきくん",
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」に登場する人物",
   },
@@ -1495,7 +1495,7 @@ export default [
     ja: "甘ちゃん",
     zhCN: "阿甜",
     zhTW: "阿甜",
-    tags: [ "event", "character-sub", "liyue" ],
+    tags: ["event", "character-sub", "liyue"],
     pronunciationJa: "あまちゃん",
     notes: "v6.3(LunaIV) 期間限定イベント「天を翔ける玉輪の軌跡」に登場する人物",
   },
@@ -1504,7 +1504,7 @@ export default [
     ja: "「瞬影」レンズ! 早くも人気に陰りあり!?",
     zhCN: "「瞬影」镜头! 瞬间遇冷?",
     zhTW: "「瞬影」鏡頭! 瞬間遇冷?",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
     pronunciationJa: "しゅんえいレンズ はやくもにんきにかげりあり",
     notesEn: "v6.3(LunaIV) Story of the Limited Time Event Limited \"Shutterflash Memory Hunt\"",
     notes: "v6.3(LunaIV) 期間限定イベント「一瞬一瞬が最高の思い出!」内ストーリー",
@@ -1515,7 +1515,7 @@ export default [
     ja: "ニネット",
     zhCN: "妮内特",
     zhTW: "妮內特",
-    tags: [ "event", "fontaine", "character-sub" ],
+    tags: ["event", "fontaine", "character-sub"],
     notes: "v6.3(LunaIV) 期間限定イベント『「瞬影」レンズ! 早くも人気に陰りあり!?』に登場する人物",
   },
   {
@@ -1523,7 +1523,7 @@ export default [
     ja: "勇気を競え! 竜バトル",
     zhCN: "飒勇争锋, 龙之劲斗",
     zhTW: "颯勇爭鋒, 龍之勁鬥",
-    tags: [ "event" ],
+    tags: ["event"],
     pronunciationJa: "しゅんえいレンズ はやくもにんきにかげりあり",
     notesEn: "Limited Time Event in v6.2(LunaIII)",
     notes: "v6.2(LunaIII) 期間限定イベント",
@@ -1535,7 +1535,7 @@ export default [
     ja: "魂を炎やす戦士の雪の旅",
     zhCN: "炽魂斗士的雪界之旅",
     zhTW: "熾魂鬥士的雪界之旅",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "たましいをほむらやすせんしのゆきのたび",
     notesEn: "Limited Time Event in v6.2(LunaIII)",
     notes: "v6.2(LunaIII) 期間限定イベント",
@@ -1546,7 +1546,7 @@ export default [
     ja: "輝かしき戦士たちの登場",
     zhCN: "闪亮的斗士们登场",
     zhTW: "閃亮的鬥士們登場",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "かがやかしきせんしたちのとうじょう",
     notesEn: "v6.2(Luna III) Sub-events of the Limited Time Event \"Soulblazers' Snowbound Journey\"",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」内ストーリー",
@@ -1557,7 +1557,7 @@ export default [
     ja: "涙を流す暇はない",
     zhCN: "现在不是撒娇哭泣的时候",
     zhTW: "現在不是撒嬌哭泣的時候",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "なみだをながすひまはない",
     notesEn: "v6.2(Luna III) Sub-events of the Limited Time Event \"Soulblazers' Snowbound Journey\"",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」内ストーリー",
@@ -1568,7 +1568,7 @@ export default [
     ja: "いけ! フィエテナ!",
     zhCN: "冲! 冲! 菲耶蒂娜!",
     zhTW: "衝! 衝! 菲耶蒂娜!",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "いけ フィエテナ",
     notesEn: "v6.2(Luna III) Sub-events of the Limited Time Event \"Soulblazers' Snowbound Journey\"",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」内ストーリー",
@@ -1579,7 +1579,7 @@ export default [
     ja: "雪界の訪問者",
     zhCN: "雪界访客",
     zhTW: "雪界訪客",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "せつかいのほうもんしゃ",
     notesEn: "v6.2(Luna III) Sub-events of the Limited Time Event \"Soulblazers' Snowbound Journey\"",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」内ストーリー",
@@ -1590,7 +1590,7 @@ export default [
     ja: "八重堂からの贈り物",
     zhCN: "来自八重堂的礼物",
     zhTW: "來自八重堂的禮物",
-    tags: [ "event", "mondstadt", "inazuma" ],
+    tags: ["event", "mondstadt", "inazuma"],
     pronunciationJa: "やえどうからのおくりもの",
     notesEn: "Yae Miko's story of \"Snowrealm Visitors\" In the v6.2(LunaIII) limited-time event \"Soulblazers\".",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」内、八重神子の「雪国への訪問者」ストーリー",
@@ -1600,7 +1600,7 @@ export default [
     ja: "火花騎士からの招待状",
     zhCN: "来自火花骑士的邀请",
     zhTW: "來自火花騎士的邀請",
-    tags: [ "event", "mondstadt", "inazuma" ],
+    tags: ["event", "mondstadt", "inazuma"],
     pronunciationJa: "はなびきしからのしょうたいじょう",
     notesEn: "Klee's story of \"Snowrealm Visitors\" In the v6.2(LunaIII) limited-time event \"Soulblazers\".",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」内、クレーの「雪国への訪問者」ストーリー",
@@ -1610,7 +1610,7 @@ export default [
     ja: "漫画仲間からのサプライズ",
     zhCN: "来自漫画同好的惊喜",
     zhTW: "來自漫畫同好的驚喜",
-    tags: [ "event", "mondstadt", "inazuma" ],
+    tags: ["event", "mondstadt", "inazuma"],
     pronunciationJa: "まんがなかまからのサプライズ",
     notesEn: "Yoimiya's story of \"Snowrealm Visitors\" In the v6.2(LunaIII) limited-time event \"Soulblazers\".",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」内、宵宮の「雪国への訪問者」ストーリー",
@@ -1620,7 +1620,7 @@ export default [
     ja: "「後輩」からの共有",
     zhCN: "来自「后辈」的分享",
     zhTW: "來自「后辈」的分享",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "こうはいからのきょうゆう",
     notesEn: "Mika's story of \"Snowrealm Visitors\" In the v6.2(LunaIII) limited-time event \"Soulblazers\".",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」内、ミカの「雪国への訪問者」ストーリー",
@@ -1630,7 +1630,7 @@ export default [
     ja: "騎士団からの差し入れ",
     zhCN: "来自骑士团的慰问",
     zhTW: "來自騎士團的慰問",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "きしだんからのさしいれ",
     notesEn: "Amber's story of \"Snowrealm Visitors\" In the v6.2(LunaIII) limited-time event \"Soulblazers\".",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」内、アンバーの「雪国への訪問者」ストーリー",
@@ -1640,7 +1640,7 @@ export default [
     ja: "雪の行方",
     zhCN: "雪白迷踪",
     zhTW: "雪白迷蹤",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "ゆきのゆくえ",
     notesEn: "v6.2(LunaIII) Sub-events of the Limited Time Event \"Soulblazers' Snowbound Journey\"",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」の子イベント",
@@ -1651,7 +1651,7 @@ export default [
     ja: "偵察! 竜の痕跡",
     zhCN: "前哨龙迹",
     zhTW: "前哨龍跡",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "ていさつ りゅうのこんせき",
     notesEn: "v6.2(LunaIII) Sub-events of the Limited Time Event \"Soulblazers' Snowbound Journey\"",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」の子イベント",
@@ -1662,7 +1662,7 @@ export default [
     ja: "雪玉チャレンジ",
     zhCN: "飞玉趣掷",
     zhTW: "飛玉趣擲",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "ゆきだまチャレンジ",
     notesEn: "v6.2(LunaIII) Sub-events of the Limited Time Event \"Soulblazers' Snowbound Journey\"",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」の子イベント",
@@ -1673,7 +1673,7 @@ export default [
     ja: "バトルソウル試練",
     zhCN: "斗魂试炼",
     zhTW: "鬥魂試練",
-    tags: [ "event", "mondstadt" ],
+    tags: ["event", "mondstadt"],
     pronunciationJa: "バトルソウルしれん",
     notesEn: "v6.2(LunaIII) Sub-events of the Limited Time Event \"Soulblazers' Snowbound Journey\"",
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」の子イベント",
@@ -1684,7 +1684,7 @@ export default [
     ja: "ヤマガラがやっぱり一番可愛い",
     zhCN: "团雀还会最可愛",
     zhTW: "團雀還會最可愛",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "v6.2(Luna III) Sub-events of the Limited Time Event \"Bing-Bang Finchball\"",
     notes: "v6.2(Luna III) 期間限定イベント「カラコロ! チュンボール」内ストーリー",
     notesZh: "限时活动「哐哐当当雀雀球」v6.2(Luna III) 活动故事",
@@ -1694,7 +1694,7 @@ export default [
     ja: "タン・イーガン",
     zhCN: "汤义刚",
     zhTW: "湯義剛",
-    tags: [ "event", "character-sub", "natlan", "mondstadt" ],
+    tags: ["event", "character-sub", "natlan", "mondstadt"],
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」に登場する人物",
   },
   {
@@ -1702,7 +1702,7 @@ export default [
     ja: "「バンバンローリングストーン」",
     zhCN: "「邦邦滚石」",
     zhTW: "「邦邦滾石」",
-    tags: [ "event", "character-sub", "fontaine", "natlan", "mondstadt" ],
+    tags: ["event", "character-sub", "fontaine", "natlan", "mondstadt"],
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」、v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」などに登場する人物",
   },
   {
@@ -1710,7 +1710,7 @@ export default [
     ja: "ミニー",
     zhCN: "明妮",
     zhTW: "明妮",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」に登場する人物",
   },
   {
@@ -1718,7 +1718,7 @@ export default [
     ja: "モリッツ",
     zhCN: "莫里茨",
     zhTW: "莫里茨",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」に登場する人物。ミニーの父親",
   },
   {
@@ -1726,7 +1726,7 @@ export default [
     ja: "シェリリン",
     zhCN: "雪琳",
     zhTW: "雪琳",
-    tags: [ "event", "character-sub", "mondstadt" ],
+    tags: ["event", "character-sub", "mondstadt"],
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」に登場する人物。ミニーの母親",
   },
   {
@@ -1734,7 +1734,7 @@ export default [
     ja: "薫",
     zhCN: "堇葵",
     zhTW: "堇葵",
-    tags: [ "event", "character-sub", "mondstadt", "inazuma" ],
+    tags: ["event", "character-sub", "mondstadt", "inazuma"],
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」に登場する人物",
   },
   {
@@ -1742,7 +1742,7 @@ export default [
     ja: "ガウ丸",
     zhCN: "咕咕丸",
     zhTW: "咕咕丸",
-    tags: [ "event", "character-sub", "mondstadt", "inazuma" ],
+    tags: ["event", "character-sub", "mondstadt", "inazuma"],
     notes: "v6.2(LunaIII) 期間限定イベント「魂を炎やす戦士の雪の旅」に登場するキャタクター",
   },
   {
@@ -1750,7 +1750,7 @@ export default [
     ja: "バシマ五世",
     zhCN: "拜希麦·五世",
     zhTW: "拜希麥·五世",
-    tags: [ "event", "character-sub", "natlan", "sumeru" ],
+    tags: ["event", "character-sub", "natlan", "sumeru"],
     notes: "v4.8 期間限定イベントおよび v6.2(Luna III) 期間限定イベント「カラコロ! チュンボール」に登場する人物",
   },
   // v6.1 (Luna II)
@@ -1760,7 +1760,7 @@ export default [
     zhCN: "參究故墟·穏健知行",
     zhTW: "參究故墟·穏健知行",
     pronunciationJa: "いせきをたんけん ちこうごういつプロジェクト",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v6.1(Luna II)",
     notes: "v6.1(Luna II) 期間限定イベント",
     notesZh: "v6.1(Luna II) 中的限时活动",
@@ -1771,7 +1771,7 @@ export default [
     zhCN: "机关破谜范式",
     zhTW: "機關破謎典範",
     pronunciationJa: "なぞときギミックこうりゃくほう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v6.1 Sub-events of the Limited Time Event \"Ruins Exploration: Fieldwise Center\"",
     notes: "v6.1(LunaII) 期間限定イベント「遺跡を探検? 知行合一プロジェクト!」の子イベント",
     notesZh: "限时活动「參究故墟·穏健知行」v6.1(Luna II) 子活动",
@@ -1782,7 +1782,7 @@ export default [
     zhCN: "伙伴侦察妙法",
     zhTW: "夥伴偵察妙法",
     pronunciationJa: "こうそくパートナーていさつほう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v6.1 Sub-events of the Limited Time Event \"Ruins Exploration: Fieldwise Center\"",
     notes: "v6.1(LunaII) 期間限定イベント「遺跡を探検? 知行合一プロジェクト!」の子イベント",
     notesZh: "限时活动「參究故墟·穏健知行」v6.1(Luna II) 子活动",
@@ -1793,7 +1793,7 @@ export default [
     zhCN: "安全接敌实训",
     zhTW: "安全接敵實訓",
     pronunciationJa: "セーフティついげきくんれん",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v6.1 Sub-events of the Limited Time Event \"Ruins Exploration: Fieldwise Center\"",
     notes: "v6.1(LunaII) 期間限定イベント「遺跡を探検? 知行合一プロジェクト!」の子イベント",
     notesZh: "限时活动「參究故墟·穏健知行」v6.1(Luna II) 子活动",
@@ -1804,7 +1804,7 @@ export default [
     zhCN: "自谜域归",
     zhTW: "自謎域歸",
     pronunciationJa: "なぞのちからからのきかん",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v6.1 Story of the Limited Time Event \"Ruins Exploration: Fieldwise Center\"",
     notes: "v6.1(LunaII) 期間限定イベント「遺跡を探検? 知行合一プロジェクト!」内ストーリー",
     notesZh: "限时活动「參究故墟·穏健知行」v6.1(Luna II) 活动故事",
@@ -1815,7 +1815,7 @@ export default [
     zhCN: "向沙中去",
     zhTW: "向沙中去",
     pronunciationJa: "すなのさきへ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v6.1 Story of the Limited Time Event \"Ruins Exploration: Fieldwise Center\"",
     notes: "v6.1(LunaII) 期間限定イベント「遺跡を探検? 知行合一プロジェクト!」内ストーリー",
     notesZh: "限时活动「參究故墟·穏健知行」v6.1(Luna II) 活动故事",
@@ -1825,7 +1825,7 @@ export default [
     ja: "リズムビートパーティ",
     zhCN: "跃跃律动舞力聚会",
     zhTW: "躍躍律動舞力聚會",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v6.1(Luna II)",
     notes: "v6.1(Luna II) 期間限定イベント",
     notesZh: "v6.1(Luna II) 中的限时活动",
@@ -1836,7 +1836,7 @@ export default [
     zhCN: "「舞力交流」的开幕",
     zhTW: "「舞力交流」的開幕",
     pronunciationJa: "ダンスこうりゅうかいかいまく",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v6.1 Story of the Limited Time Event \"Dance Dance Dynamic Disco\"",
     notes: "v6.1(LunaII) 期間限定イベント「リズムビートパーティ」内ストーリー",
     notesZh: "限时活动「跃跃律动舞力聚会」v6.1(Luna II) 活动故事",
@@ -1846,7 +1846,7 @@ export default [
     ja: "サウリアンギミック",
     zhCN: "龙龙同游",
     zhTW: "龍龍同遊",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v6.1(Luna II)",
     notes: "v6.1(Luna II) 期間限定イベント",
     notesZh: "v6.1(Luna II) 中的限时活动",
@@ -1856,7 +1856,7 @@ export default [
     ja: "コミナ",
     zhCN: "科米娜",
     zhTW: "科米娜",
-    tags: [ "event", "character-sub", "natlan" ],
+    tags: ["event", "character-sub", "natlan"],
     notes: "v6.1(Luna II) 期間限定イベント「サウリアンギミック」に登場する人物",
   },
   {
@@ -1864,7 +1864,7 @@ export default [
     ja: "クウェク",
     zhCN: "克维库",
     zhTW: "克維庫",
-    tags: [ "event", "character-sub", "natlan" ],
+    tags: ["event", "character-sub", "natlan"],
     notes: "v6.1(Luna II) 期間限定イベント「サウリアンギミック」に登場する人物",
   },
   {
@@ -1872,7 +1872,7 @@ export default [
     ja: "「イェーイェー副教官」",
     zhCN: "「耶耶副教官」",
     zhTW: "「耶耶副教官」",
-    tags: [ "event", "character-sub", "natlan" ],
+    tags: ["event", "character-sub", "natlan"],
     notes: "v6.1(Luna II) 期間限定イベント「サウリアンギミック」に登場するテペトル仔竜",
   },
   {
@@ -1880,7 +1880,7 @@ export default [
     ja: "ジェル",
     zhCN: "捷勒",
     zhTW: "捷勅",
-    tags: [ "event", "character-sub", "sumeru" ],
+    tags: ["event", "character-sub", "sumeru"],
     notes: "v6.1(LunaII) 期間限定イベント「遺跡を探検? 知行合一プロジェクト!」中の「謎の力からの帰還」に登場する人物",
   },
   {
@@ -1889,7 +1889,7 @@ export default [
     zhCN: "「弯刀大叔」",
     zhTW: "「彎刀大叔」",
     pronunciationJa: "シャムシールつかいのおっさん",
-    tags: [ "event", "character-sub", "sumeru" ],
+    tags: ["event", "character-sub", "sumeru"],
     notes: "期間限定イベント「ハーモニック・ワルツ」「リズムビートパーティ」に登場する人物",
   },
 
@@ -1900,7 +1900,7 @@ export default [
     zhCN: "旅途拾光集",
     zhTW: "旅途拾光集",
     pronunciationJa: "たびのしゃしんにかがやきを",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v6.0(Luna I)",
     notes: "v6.0(Luna I) 期間限定イベント",
     notesZh: "v6.0(Luna I) 中的限时活动",
@@ -1911,7 +1911,7 @@ export default [
     zhCN: "嘟嘟可爆轰大乱斗",
     zhTW: "嘟嘟可爆轟大亂鬥",
     pronunciationJa: "ドドコドッカンだいらんとう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v6.0(Luna I)",
     notes: "v6.0(Luna I) 期間限定イベント",
     notesZh: "v6.0(Luna I) 中的限时活动",
@@ -1921,7 +1921,7 @@ export default [
     ja: "西の彼方の宝物・満ちゆく月",
     zhCN: "虹旅藏金·朔望流辉",
     zhTW: "虹旅藏金·朔望流輝",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v6.0(Luna I)",
     notes: "v6.0(Luna I) 期間限定イベント(ログインボーナス)",
     notesZh: "v6.0(Luna I) 中的限时活动",
@@ -1932,7 +1932,7 @@ export default [
     zhCN: "叮铃哐啷大作战",
     zhTW: "叮鈴哐啷大作戰",
     pronunciationJa: "カチャカチャだいさくせん",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notesEn: "Limited Time Event in v6.0(Luna I)",
     notes: "v6.0(Luna I) 期間限定イベント",
     notesZh: "v6.0(Luna I) 中的限时活动",
@@ -1943,7 +1943,7 @@ export default [
     zhCN: "追击! 失控飞兵!",
     zhTW: "追撃! 失控飛兵!",
     pronunciationJa: "ついげき ぼうそうユニット",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notesEn: "v6.0(Luna I) Sub-events of the Limited Time Event \"Clink Clank Clash\"",
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」の子イベント",
     notesZh: "限时活动「叮铃哐啷大作战」v6.0(Luna I) 子活动",
@@ -1954,7 +1954,7 @@ export default [
     zhCN: "轰隆! 测试威力!",
     zhTW: "轟隆! 測試威力!",
     pronunciationJa: "ドッカン いりょくテスト",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notesEn: "v6.0(Luna I) Sub-events of the Limited Time Event \"Clink Clank Clash\"",
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」の子イベント",
     notesZh: "限时活动「叮铃哐啷大作战」v6.0(Luna I) 子活动",
@@ -1965,7 +1965,7 @@ export default [
     zhCN: "寻踪! 故障机器!",
     zhTW: "尋蹤! 故障機器!",
     pronunciationJa: "さがせ ボロボロロボット",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notesEn: "v6.0(Luna I) Sub-events of the Limited Time Event \"Clink Clank Clash\"",
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」の子イベント",
     notesZh: "限时活动「叮铃哐啷大作战」v6.0(Luna I) 子活动",
@@ -1976,7 +1976,7 @@ export default [
     zhCN: "静音! 谋械潜行!",
     zhTW: "靜音! 謀械潜行!",
     pronunciationJa: "シーッ せんにゅうロボット",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notesEn: "v6.0(Luna I) Sub-events of the Limited Time Event \"Clink Clank Clash\"",
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」の子イベント",
     notesZh: "限时活动「叮铃哐啷大作战」v6.0(Luna I) 子活动",
@@ -1987,7 +1987,7 @@ export default [
     zhCN: "走失的创意",
     zhTW: "走失的創意",
     pronunciationJa: "うしなわれたそうぞうせい",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」内のストーリー",
   },
   {
@@ -1996,7 +1996,7 @@ export default [
     zhCN: "外包的保密事项",
     zhTW: "外包的保密事項",
     pronunciationJa: "がいちゅうのひみつほじにかんして",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」内のストーリー",
   },
   {
@@ -2005,7 +2005,7 @@ export default [
     zhCN: "冒险家的烦恼",
     zhTW: "冒險家的煩惱",
     pronunciationJa: "ぼうけんしゃのなやみ",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」内のストーリー",
   },
   {
@@ -2014,7 +2014,7 @@ export default [
     zhCN: "备用法案",
     zhTW: "備用法案",
     pronunciationJa: "よびプラン",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」内のストーリー",
   },
   {
@@ -2023,7 +2023,7 @@ export default [
     zhCN: "暗处的规则",
     zhTW: "暗處的規則",
     pronunciationJa: "あんもくのルール",
-    tags: [ "event", "nodkrai" ],
+    tags: ["event", "nodkrai"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」内のストーリー",
   },
   {
@@ -2032,15 +2032,15 @@ export default [
     zhCN: "叮铃哐啷軍团",
     zhTW: "叮鈴哐啷軍團",
     pronunciationJa: "カチャカチャぐんだん",
-    tags: [ "event", "character-sub", "nodkrai" ],
+    tags: ["event", "character-sub", "nodkrai"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」に登場するキャラクター",
   },
   {
-    en: "Krum-Clank 70 percent Sweet",  // Literal: Krum-Clank 70% Sweet
+    en: "Krum-Clank 70 percent Sweet", // Literal: Krum-Clank 70% Sweet
     ja: "カンカン・アマサヒカエメ",
     zhCN: "铛铛七分甜",
     zhTW: "鐺鐺七分甜",
-    tags: [ "event", "character-sub", "nodkrai" ],
+    tags: ["event", "character-sub", "nodkrai"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」に登場するキャラクター",
   },
   {
@@ -2048,7 +2048,7 @@ export default [
     ja: "ビュンビュンスパイ1号",
     zhCN: "㕲㕲㕲间谋1号",
     zhTW: "㕲㕲㕲間謀1號",
-    tags: [ "event", "character-sub", "nodkrai" ],
+    tags: ["event", "character-sub", "nodkrai"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」に登場するキャラクター",
   },
   {
@@ -2056,7 +2056,7 @@ export default [
     ja: "ジェネット",
     zhCN: "茜涅特",
     zhTW: "茜涅特",
-    tags: [ "event", "character-sub", "nodkrai", "fontaine" ],
+    tags: ["event", "character-sub", "nodkrai", "fontaine"],
     notes: "ナシャタウンにいる人物。v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」ではカチャカチャ・クルムカケ工房にいる",
   },
   {
@@ -2064,7 +2064,7 @@ export default [
     ja: "サリーン",
     zhCN: "萨林",
     zhTW: "薩林",
-    tags: [ "event", "character-sub", "nodkrai" ],
+    tags: ["event", "character-sub", "nodkrai"],
     notes: "ナシャタウンにいる人物。v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」ではカチャカチャ・クルムカケ工房にいる",
   },
   {
@@ -2072,7 +2072,7 @@ export default [
     ja: "ゴウデンティ",
     zhCN: "格乌登提",
     zhTW: "格烏登提",
-    tags: [ "event", "character-sub", "nodkrai" ],
+    tags: ["event", "character-sub", "nodkrai"],
     notes: "ナシャタウンにいる人物。v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」ではカチャカチャ・クルムカケ工房にいる",
   },
   {
@@ -2080,7 +2080,7 @@ export default [
     ja: "アシッコ",
     zhCN: "阿斯科",
     zhTW: "阿斯科",
-    tags: [ "event", "character-sub", "nodkrai" ],
+    tags: ["event", "character-sub", "nodkrai"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」に登場する人物。闇市の商人",
   },
   {
@@ -2088,7 +2088,7 @@ export default [
     ja: "セディル",
     zhCN: "瑟琪",
     zhTW: "瑟琪",
-    tags: [ "event", "character-sub", "nodkrai", "fontaine" ],
+    tags: ["event", "character-sub", "nodkrai", "fontaine"],
     notes: "エリュシー村にいるメリュジーヌ。v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」に登場",
   },
   {
@@ -2096,7 +2096,7 @@ export default [
     ja: "ユースタチ",
     zhCN: "尤斯塔奇",
     zhTW: "尤斯塔奇",
-    tags: [ "event", "character-sub", "nodkrai", "fontaine" ],
+    tags: ["event", "character-sub", "nodkrai", "fontaine"],
     notes: "v6.0(Luna I) 期間限定イベント「カチャカチャ大作戦」に登場する人物",
   },
   {
@@ -2105,7 +2105,7 @@ export default [
     zhCN: "尤约拉猫",
     zhTW: "尤約拉貓",
     notes: "v6.0(Luna I) 期間限定イベント「西の彼方の宝物・満ちゆく月」配布アイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Rotor Hovering Daybed",
@@ -2114,7 +2114,7 @@ export default [
     zhTW: "旋翼浮空憩榻",
     pronunciationJa: "そらとぶくつろぎクッション",
     notes: "v6.0(Luna I) 期間限定イベント「西の彼方の宝物・満ちゆく月」配布アイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
 
   // v5.8
@@ -2124,7 +2124,7 @@ export default [
     zhCN: "提瓦特忆画·雪幕前事",
     zhTW: "提瓦特憶畫·雪幕前事",
     pronunciationJa: "テイワットのおもいで・ぎんせかいへのプレリュード",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.8",
     notes: "v5.8 期間限定イベント",
     notesZh: "v5.8 中的限时活动",
@@ -2135,7 +2135,7 @@ export default [
     zhCN: "谛踪匿行",
     zhTW: "諦蹤匿行",
     pronunciationJa: "ひそかなついせき",
-    tags: [ "event", "liyue", "fontaine" ],
+    tags: ["event", "liyue", "fontaine"],
     notesEn: "Limited Time Event in v5.8",
     notes: "v5.8 期間限定イベント",
     notesZh: "v5.8 中的限时活动",
@@ -2145,7 +2145,7 @@ export default [
     ja: "のんびりナタののびのびサマー!",
     zhCN: "悠悠纳塔, 悠悠夏天!",
     zhTW: "悠悠納塔，悠悠夏天!",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "Limited Time Event in v5.8",
     notes: "v5.8 期間限定イベント",
     notesZh: "v5.8 中的限时活动",
@@ -2156,7 +2156,7 @@ export default [
     zhCN: "绘夏! 烈日? 度假村",
     zhTW: "繪夏! 烈日? 度假村!",
     pronunciationJa: "せんか! れつじつ? リゾートまんきつ",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "Limited Time Event in v5.8",
     notes: "v5.8 期間限定イベント",
     notesZh: "v5.8 中的限时活动",
@@ -2167,7 +2167,7 @@ export default [
     zhCN: "遥遥同旅",
     zhTW: "遙遙同旅",
     pronunciationJa: "はるかなたびじ",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "v5.8 Sub-events of the Limited Time Event \"Sunspray Summer Resort\"",
     notes: "v5.8 期間限定イベント「染夏! 烈日? リゾート満喫!」の子イベント",
     notesZh: "限时活动「绘夏! 烈日? 度假村」v5.8 子活动",
@@ -2178,7 +2178,7 @@ export default [
     zhCN: "急风狙击",
     zhTW: "急風狙擊",
     pronunciationJa: "はやてのそげきしゅ / しっぷうのそげきしゅ",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "v5.8 Sub-events of the Limited Time Event \"Sunspray Summer Resort\"",
     notes: "v5.8 期間限定イベント「染夏! 烈日? リゾート満喫!」の子イベント",
     notesZh: "限时活动「绘夏! 烈日? 度假村」v5.8 子活动",
@@ -2188,7 +2188,7 @@ export default [
     ja: "メロディ・イルミネーション",
     zhCN: "炫音爆光",
     zhTW: "炫音爆光",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "v5.8 Sub-events of the Limited Time Event \"Sunspray Summer Resort\"",
     notes: "v5.8 期間限定イベント「染夏! 烈日? リゾート満喫!」の子イベント",
     notesZh: "限时活动「绘夏! 烈日? 度假村」v5.8 子活动",
@@ -2198,7 +2198,7 @@ export default [
     ja: "カラフル・スプラッシュ",
     zhCN: "飞漆溅彩",
     zhTW: "飛漆濺彩",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "v5.8 Sub-events of the Limited Time Event \"Sunspray Summer Resort\"",
     notes: "v5.8 期間限定イベント「染夏! 烈日? リゾート満喫!」の子イベント",
     notesZh: "限时活动「绘夏! 烈日? 度假村」v5.8 子活动",
@@ -2209,7 +2209,7 @@ export default [
     zhCN: "胡伊鲁",
     zhTW: "胡伊魯",
     notes: "v5.8 期間限定イベント「染夏! 烈日? リゾート満喫!」に登場する人物",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
   {
     en: "Pusaq",
@@ -2217,7 +2217,7 @@ export default [
     zhCN: "普萨科",
     zhTW: "普薩科",
     notes: "v5.8 期間限定イベント「染夏! 烈日? リゾート満喫!」に登場する人物",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
   {
     en: "Gaasira",
@@ -2225,7 +2225,7 @@ export default [
     zhCN: "加希菈",
     zhTW: "加希菈",
     notes: "v5.8 期間限定イベント「染夏! 烈日? リゾート満喫!」に登場する人物",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
   {
     en: "Avisura",
@@ -2233,7 +2233,7 @@ export default [
     zhCN: "阿维苏菈",
     zhTW: "阿維蘇菈",
     notes: "v5.8 期間限定イベント「染夏! 烈日? リゾート満喫!」に登場する人物",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
   {
     en: "Edler",
@@ -2241,7 +2241,7 @@ export default [
     zhCN: "埃德勒",
     zhTW: "埃德勒",
     notes: "v5.8 期間限定イベント「密かな追跡」に登場する人物",
-    tags: [ "event", "liyue", "fontaine", "character-sub" ],
+    tags: ["event", "liyue", "fontaine", "character-sub"],
   },
   {
     en: "Corder",
@@ -2249,7 +2249,7 @@ export default [
     zhCN: "科德",
     zhTW: "科德",
     notes: "v5.8 期間限定イベント「密かな追跡」に登場する人物",
-    tags: [ "event", "liyue", "fontaine", "character-sub" ],
+    tags: ["event", "liyue", "fontaine", "character-sub"],
   },
   {
     en: "Doddamani",
@@ -2257,7 +2257,7 @@ export default [
     zhCN: "多达马尼",
     zhTW: "多達馬尼",
     notes: "v5.8 期間限定イベント「密かな追跡」に登場する人物",
-    tags: [ "event", "liyue", "sumeru", "fontaine", "character-sub" ],
+    tags: ["event", "liyue", "sumeru", "fontaine", "character-sub"],
   },
   {
     en: "Scamfac",
@@ -2266,7 +2266,7 @@ export default [
     zhTW: "詐狂",
     pronunciationJa: "じゃちぶかききょうしゃ",
     notes: "v5.8 期間限定イベント「密かな追跡」に登場する人物",
-    tags: [ "event", "liyue", "how-to-call" ],
+    tags: ["event", "liyue", "how-to-call"],
   },
   {
     en: "Diderot",
@@ -2274,7 +2274,7 @@ export default [
     zhCN: "笛特",
     zhTW: "笛特",
     notes: "v5.8 期間限定イベント「密かな追跡」に登場する人物",
-    tags: [ "event", "fontaine", "character-sub" ],
+    tags: ["event", "fontaine", "character-sub"],
   },
   {
     en: "Rovere Pellicia",
@@ -2282,7 +2282,7 @@ export default [
     zhCN: "罗韦雷·佩里恰",
     zhTW: "羅韋雷·佩里恰",
     notes: "v5.8 期間限定イベント「密かな追跡」に登場する人物",
-    tags: [ "event", "fontaine", "character-sub" ],
+    tags: ["event", "fontaine", "character-sub"],
   },
   {
     en: "Dark Financier",
@@ -2290,7 +2290,7 @@ export default [
     zhCN: "黑钱领主",
     zhTW: "黑錢領主",
     notes: "v5.8 期間限定イベント「密かな追跡」に登場する組織",
-    tags: [ "event", "fontaine", "organization" ],
+    tags: ["event", "fontaine", "organization"],
   },
   {
     en: "Invitation to an Auction",
@@ -2299,7 +2299,7 @@ export default [
     zhTW: "拍賣會的邀請函",
     pronunciationJa: "きょうばいのしょうたいじょう",
     notes: "v5.8 期間限定イベント「密かな追跡」で取得できるアイテム",
-    tags: [ "event", "fontaine", "item" ],
+    tags: ["event", "fontaine", "item"],
   },
 
   // v5.7
@@ -2308,7 +2308,7 @@ export default [
     ja: "ハチャメチャ・カラフルバズーカ",
     zhCN: "轰隆轰隆缤纷火力",
     zhTW: "轟隆轟隆繽紛火力",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
     notesEn: "Limited Time Event in v5.7",
     notes: "v5.7 期間限定イベント",
     notesZh: "v5.7 中的限时活动",
@@ -2318,7 +2318,7 @@ export default [
     ja: "追憶練行・死闘編",
     zhCN: "追想练行·豪斗篇",
     zhTW: "追想練行·豪鬥篇",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.7",
     notes: "v5.7 期間限定イベント",
     notesZh: "v5.7 中的限时活动",
@@ -2328,7 +2328,7 @@ export default [
     ja: "幽境の激戦",
     zhCN: "幽境危战",
     zhTW: "幽境危戰",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
     notesEn: "Limited Time Event in v5.7",
     notes: "v5.7 期間限定イベント",
     notesZh: "v5.7 中的限时活动",
@@ -2338,7 +2338,7 @@ export default [
     ja: "のんびり旅行記・金メッキの章",
     zhCN: "游逸旅闻·鎏溢之章",
     zhTW: "遊逸旅聞·鎏溢之章",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.7",
     notes: "v5.7 期間限定イベント",
     notesZh: "v5.7 中的限时活动",
@@ -2348,7 +2348,7 @@ export default [
     ja: "知略バトル大作戦",
     zhCN: "阵列推想大作战",
     zhTW: "陣列推想大作戰",
-    tags: [ "event", "sumeru" ],
+    tags: ["event", "sumeru"],
     notesEn: "Limited Time Event in v5.7",
     notes: "v5.7 期間限定イベント",
     notesZh: "v5.7 中的限时活动",
@@ -2358,7 +2358,7 @@ export default [
     ja: "もぎもぎフルーツ大調査",
     zhCN: "茹果食补大调研",
     zhTW: "茹果食補大調查",
-    tags: [ "event", "sumeru" ],
+    tags: ["event", "sumeru"],
     notesEn: "v5.7 Sub-events of the Limited Time Event \"Battle of Imagined Arrays\"",
     notes: "v5.7 期間限定イベント「知略バトル大作戦」の子イベント",
     notesZh: "限时活动「阵列推想大作战」v5.7 子活动",
@@ -2368,7 +2368,7 @@ export default [
     ja: "わくわくドンパチ大冒険",
     zhCN: "伙伴冒险大战记",
     zhTW: "夥伴冒險大戰記",
-    tags: [ "event", "sumeru" ],
+    tags: ["event", "sumeru"],
     notesEn: "v5.7 Sub-events of the Limited Time Event \"Battle of Imagined Arrays\"",
     notes: "v5.7 期間限定イベント「知略バトル大作戦」の子イベント",
     notesZh: "限时活动「阵列推想大作战」v5.7 子活动",
@@ -2379,7 +2379,7 @@ export default [
     zhCN: "达尔维什",
     zhTW: "達爾維什",
     notes: "v5.7 期間限定イベント「知略バトル大作戦」に登場する人物",
-    tags: [ "event", "sumeru", "character-sub" ],
+    tags: ["event", "sumeru", "character-sub"],
 
   },
   {
@@ -2388,15 +2388,15 @@ export default [
     zhCN: "阿塔希耶",
     zhTW: "阿塔希耶",
     notes: "v5.7 期間限定イベント「知略バトル大作戦」に登場する人物",
-    tags: [ "event", "sumeru", "character-sub" ],
+    tags: ["event", "sumeru", "character-sub"],
   },
   {
-    "en": "Fadaweh",
-    "ja": "ファダウェイ",
-    "zhCN": "法德瓦",
-    "zhTW": "法德瓦",
+    en: "Fadaweh",
+    ja: "ファダウェイ",
+    zhCN: "法德瓦",
+    zhTW: "法德瓦",
     notes: "v5.7 期間限定イベント「知略バトル大作戦」に登場する人物",
-    tags: [ "event", "sumeru", "character-sub" ],
+    tags: ["event", "sumeru", "character-sub"],
   },
   {
     en: "\"Ultra-Amazing Miracle Tonic Guaranteed to Make You Taller with Zero Effort!\"",
@@ -2405,7 +2405,7 @@ export default [
     zhTW: "「保證讓人輕輕鬆鬆長高的超厲害靈藥」",
     pronunciationJa: "ぜったいラクラクせがのびるちょうすごいれいやく",
     notes: "v5.7 期間限定イベント「のんびり旅行記・金メッキの章」で取得できるアイテム",
-    tags: [ "event", "item", "inazuma" ],
+    tags: ["event", "item", "inazuma"],
   },
   {
     en: "Special Fortune Slip",
@@ -2414,7 +2414,7 @@ export default [
     zhTW: "特別的「御神籤」",
     pronunciationJa: "とくべつなおみくじ",
     notes: "v 5.7期間限定イベント「のんびり旅行記・金メッキの章」で取得できるアイテム。世界任務「特別なおみくじ(英語表記: The Very Special Fortune Slip)」とは異なる",
-    tags: [ "event", "item", "inazuma" ],
+    tags: ["event", "item", "inazuma"],
   },
   {
     en: "Dust of Enlightenment",
@@ -2423,7 +2423,7 @@ export default [
     zhTW: "啟聖之塵",
     pronunciationJa: "せいけいのちり",
     notes: "v 5.7期間限定イベント「幽境の激戦」報酬",
-    tags: [ "event", "item", "liyue" ],
+    tags: ["event", "item", "liyue"],
   },
 
   // v5.6
@@ -2432,7 +2432,7 @@ export default [
     ja: "灼熱伝説・クロスオーバー大乱闘",
     zhCN: "炽烈传说·跨界乱斗",
     zhTW: "熾烈傳說·跨界亂鬥",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "Limited Time Event in v5.6",
     notes: "v5.6 期間限定イベント",
     notesZh: "v5.6 中的限时活动",
@@ -2442,7 +2442,7 @@ export default [
     ja: "豪雨演習",
     zhCN: "雨阵奔流之述演",
     zhTW: "雨陣奔流之述演",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
     notesEn: "Limited Time Event in v5.6",
     notes: "v5.6 期間限定イベント",
     notesZh: "v5.6 中的限时活动",
@@ -2452,7 +2452,7 @@ export default [
     ja: "智将戦記",
     zhCN: "机谋变策战记",
     zhTW: "機謀變策戰記",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
     notesEn: "Limited Time Event in v5.6",
     notes: "v5.6 期間限定イベント",
     notesZh: "v5.6 中的限时活动",
@@ -2462,7 +2462,7 @@ export default [
     ja: "ハーモニック・ワルツ",
     zhCN: "和旋舞剧",
     zhTW: "和旋舞劇",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
     notesEn: "Limited Time Event in v5.6",
     notes: "v5.6 期間限定イベント",
     notesZh: "v5.6 中的限时活动",
@@ -2472,7 +2472,7 @@ export default [
     ja: "のんびりガーデン",
     zhCN: "悠悠慢庄园",
     zhTW: "悠悠慢莊園",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
     notesEn: "v5.6 Sub-events of the Limited Time Event \"Whirling Waltz\"",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」の子イベント",
     notesZh: "限时活动「和旋舞剧」v5.6 子活动",
@@ -2483,7 +2483,7 @@ export default [
     zhCN: "妙影名篇",
     zhTW: "妙影名篇",
     pronunciationJa: "めいえんえいえいベストシーン",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
     notesEn: "v5.6 Sub-events of the Limited Time Event \"Whirling Waltz\"",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」の子イベント",
     notesZh: "限时活动「和旋舞剧」v5.6 子活动",
@@ -2493,7 +2493,7 @@ export default [
     ja: "カラフル・アドベンチャー",
     zhCN: "缤纷蹈险奇行",
     zhTW: "繽紛蹈險奇行",
-    tags: [ "event", "fontaine" ],
+    tags: ["event", "fontaine"],
     notesEn: "v5.6 Sub-events of the Limited Time Event \"Whirling Waltz\"",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」の子イベント",
     notesZh: "限时活动「和旋舞剧」v5.6 子活动",
@@ -2504,7 +2504,7 @@ export default [
     zhCN: "海薇玛映影欢乐城",
     zhTW: "海薇瑪映影歡樂城",
     pronunciationJa: "シュヴァルマランえいえいランド",
-    tags: [ "event", "fontaine", "location" ],
+    tags: ["event", "fontaine", "location"],
     notesEn: "v5.6 Limited Time Event Venue",
     notes: "v5.6 期間限定イベント会場",
     notesZh: "v5.6 限时活动场地",
@@ -2518,7 +2518,7 @@ export default [
     notesEn: "v5.6 Limited Time Event \"Whirling Waltz\" Reward",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」報酬",
     notesZh: "v5.6 限时活动「和旋舞剧」奖励",
-    tags: [ "event", "item", "fontaine" ],
+    tags: ["event", "item", "fontaine"],
   },
   {
     en: "BanolKax",
@@ -2526,7 +2526,7 @@ export default [
     zhCN: "瓦努卡",
     zhTW: "瓦努卡",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」に登場する人物",
-    tags: [ "event", "natlan", "fontaine", "character-sub" ],
+    tags: ["event", "natlan", "fontaine", "character-sub"],
   },
   {
     en: "Chajal",
@@ -2534,7 +2534,7 @@ export default [
     zhCN: "査霍尔",
     zhTW: "査霍爾",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」に登場する人物",
-    tags: [ "event", "natlan", "fontaine", "character-sub" ],
+    tags: ["event", "natlan", "fontaine", "character-sub"],
   },
   {
     en: "Kanaka",
@@ -2542,7 +2542,7 @@ export default [
     zhCN: "卡纳卡",
     zhTW: "卡納卡",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」に登場する人物",
-    tags: [ "event", "natlan", "fontaine", "character-sub" ],
+    tags: ["event", "natlan", "fontaine", "character-sub"],
   },
   {
     en: "Argenteau",
@@ -2550,7 +2550,7 @@ export default [
     zhCN: "阿让托",
     zhTW: "阿讓托",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」に登場する人物",
-    tags: [ "event", "fontaine", "character-sub" ],
+    tags: ["event", "fontaine", "character-sub"],
   },
   {
     en: "Angoulvant",
@@ -2558,7 +2558,7 @@ export default [
     zhCN: "安格尔望",
     zhTW: "安格爾望",
     notes: "v5.6 期間限定イベント「ハーモニック・ワルツ」に登場する人物",
-    tags: [ "event", "fontaine", "character-sub" ],
+    tags: ["event", "fontaine", "character-sub"],
   },
 
   // v5.5
@@ -2568,7 +2568,7 @@ export default [
     zhCN: "节拍撞球·梅兹特利篇",
     zhTW: "節拍撞球·梅茲特利篇",
     pronunciationJa: "ビートボール・メツトリへん",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "Limited Time Event in v5.5",
     notes: "v5.5 期間限定イベント",
     notesZh: "v5.5 中的限时活动",
@@ -2582,7 +2582,7 @@ export default [
     notesEn: "v5.5 Limited Time Event \"Rhythm Ball Meztli\" Reward",
     notes: "v5.5 期間限定イベント「ビートボール・メツトリ編」報酬",
     notesZh: "v5.5 限时活动「节拍撞球·梅兹特利篇",
-    tags: [ "event", "item", "natlan" ],
+    tags: ["event", "item", "natlan"],
   },
   {
     en: "Quirky Quaking Arena",
@@ -2590,7 +2590,7 @@ export default [
     zhCN: "奇逸角技隆隆擂台",
     zhTW: "奇逸角技隆隆擂臺",
     pronunciationJa: "たぎれきみょうなきょうぎじょう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.5",
     notes: "v5.5 期間限定イベント",
     notesZh: "v5.5 中的限时活动",
@@ -2601,7 +2601,7 @@ export default [
     zhCN: "无极限超激格斗赛",
     zhTW: "無極限超激格鬥賽",
     pronunciationJa: "むさべつかくとうトーナメント",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.5",
     notes: "v5.5 期間限定イベント",
     notesZh: "v5.5 中的限时活动",
@@ -2612,7 +2612,7 @@ export default [
     zhCN: "荣花竞捷之争",
     zhTW: "榮花競捷之爭",
     pronunciationJa: "えいがのバトルアリーナ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.5",
     notes: "v5.5 期間限定イベント",
     notesZh: "v5.5 中的限时活动",
@@ -2623,7 +2623,7 @@ export default [
     zhCN: "荣花演武",
     zhTW: "榮花演武",
     pronunciationJa: "えいがのえんぶ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.5 Sub-events of the Limited Time Event \"Tournament of Glory in Bloom\"",
     notes: "v5.5 期間限定イベント「栄華のバトルアリーナ」の子イベント",
     notesZh: "限时活动「荣花竞捷之争」v5.5 子活动",
@@ -2634,7 +2634,7 @@ export default [
     zhCN: "龙龙寻宝",
     zhTW: "龍龍尋寶",
     pronunciationJa: "ちびりゅうのたからさがし",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.5 Sub-events of the Limited Time Event \"Tournament of Glory in Bloom\"",
     notes: "v5.5 期間限定イベント「栄華のバトルアリーナ」の子イベント",
     notesZh: "限时活动「荣花竞捷之争」v5.5 子活动",
@@ -2645,7 +2645,7 @@ export default [
     zhCN: "为了龙伙伴",
     zhTW: "為了龍夥伴",
     pronunciationJa: "りゅうのなかまのために",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "Limited Time Event in v5.5",
     notes: "v5.5 期間限定イベント",
     notesZh: "v5.5 中的限时活动",
@@ -2656,7 +2656,7 @@ export default [
     zhCN: "因愧疚而生的医术",
     zhTW: "因愧疚而生的醫術",
     pronunciationJa: "ざいあくかんからうまれたいじゅつ",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "Limited Time Event in v5.5",
     notes: "v5.5 期間限定イベント",
     notesZh: "v5.5 中的限时活动",
@@ -2667,7 +2667,7 @@ export default [
     zhCN: "团结之魔法",
     zhTW: "團結之魔法",
     pronunciationJa: "だんけつのまほう",
-    tags: [ "event", "natlan" ],
+    tags: ["event", "natlan"],
     notesEn: "Limited Time Event in v5.5",
     notes: "v5.5 期間限定イベント",
     notesZh: "v5.5 中的限时活动",
@@ -2678,7 +2678,7 @@ export default [
     zhCN: "米莱",
     zhTW: "米萊",
     notes: "v5.5 期間限定イベント「栄華のバトルアリーナ」に登場するテペトル仔竜",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
   {
     en: "Naiyan",
@@ -2686,7 +2686,7 @@ export default [
     zhCN: "尼娅",
     zhTW: "尼婭",
     notes: "v5.5 期間限定イベント「栄華のバトルアリーナ」に登場するテペトル仔竜",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
   {
     en: "Antu",
@@ -2694,7 +2694,7 @@ export default [
     zhCN: "安杜",
     zhTW: "安杜",
     notes: "v5.5 期間限定イベント「栄華のバトルアリーナ」に登場するクク仔竜",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
   {
     en: "Imara",
@@ -2702,7 +2702,7 @@ export default [
     zhCN: "伊马雷",
     zhTW: "伊馬雷",
     notes: "v5.5 期間限定イベント「栄華のバトルアリーナ」に登場する人物。かつての「花翼の集」族長",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
   {
     en: "Nampole",
@@ -2710,7 +2710,7 @@ export default [
     zhCN: "纳博尔",
     zhTW: "納博爾",
     notes: "v5.5 期間限定イベント「栄華のバトルアリーナ」に登場する人物",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
   },
 
   // v5.4
@@ -2719,7 +2719,7 @@ export default [
     ja: "プロモ・アド・ベンチャー",
     zhCN: "剪影辑帧",
     zhTW: "剪影輯幀",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.4",
     notes: "v5.4 期間限定イベント",
     notesZh: "v5.4 中的限时活动",
@@ -2730,7 +2730,7 @@ export default [
     pronunciationJa: "がいらいぎょオサラバだいさくせん",
     zhCN: "异域鱼鱼追渔行动",
     zhTW: "異域魚魚追漁行動",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.4",
     notes: "v5.4 期間限定イベント",
     notesZh: "v5.4 中的限时活动",
@@ -2741,7 +2741,7 @@ export default [
     pronunciationJa: "ぎじキラキラツノぎょ / ぎじキラキラツノうお",
     zhCN: "疑似宝石独角鱼",
     zhTW: "疑似寶石獨角魚",
-    tags: [ "item", "fontaine", "event" ],
+    tags: ["item", "fontaine", "event"],
     notesEn: "Reward for the v5.4 Limited Time Event \"Invasive Fish Wrangler\"",
     notes: "v5.4 期間限定イベント「外来魚オサラバ大作戦」報酬",
     notesZh: "v5.4 中的限时活动「异域鱼鱼追渔行动」奖励",
@@ -2752,7 +2752,7 @@ export default [
     pronunciationJa: "いけれんぶのち",
     zhCN: "征战勇者淬炼之界",
     zhTW: "征戰勇者淬鍊之界",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.4",
     notes: "v5.4 期間限定イベント",
     notesZh: "v5.4 中的限时活动",
@@ -2763,7 +2763,7 @@ export default [
     zhCN: "三川游艺绮梦谭",
     zhTW: "三川遊藝綺夢譚",
     pronunciationJa: "さんせんゆうげいゆめきたん",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.4",
     notes: "v5.4 期間限定イベント",
     notesZh: "v5.4 中的限时活动",
@@ -2774,7 +2774,7 @@ export default [
     zhCN: "游逸旅闻·诗汇之章",
     zhTW: "遊逸旅聞·詩匯之章",
     pronunciationJa: "のんびりりょこうき・つどううたのしょう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.4",
     notes: "v5.4 期間限定イベント",
     notesZh: "v5.4 中的限时活动",
@@ -2785,7 +2785,7 @@ export default [
     zhCN: "三川花祭",
     zhTW: "三川花祭",
     pronunciationJa: "さんせんはなまつり",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
     notesEn: "Limited Time Event in v5.4. Festival in Inazuma",
     notes: "v5.4 期間限定イベント。稲妻の祭り",
     notesZh: "v5.4 中的限时活动。稻妻的节日",
@@ -2796,7 +2796,7 @@ export default [
     zhCN: "秋津羽球二重梦",
     zhTW: "秋津羽球二重夢",
     pronunciationJa: "あきつバドルドー・にじゅうむ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.4 Sub-events of the Limited Time Event \"Enchanted Tales of the Mikawa Festival\"",
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」の子イベント",
     notesZh: "限时活动「三川游艺绮梦谭」v5.4 子活动",
@@ -2807,7 +2807,7 @@ export default [
     zhCN: "小狐狸的白日梦",
     zhTW: "小狐狸的白日夢",
     pronunciationJa: "こぎつねのはくちゅうむ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.4 Sub-events of the Limited Time Event \"Enchanted Tales of the Mikawa Festival\"",
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」の子イベント",
     notesZh: "限时活动「三川游艺绮梦谭」v5.4 子活动",
@@ -2818,7 +2818,7 @@ export default [
     zhCN: "不思议分身幻梦",
     zhTW: "不思議分身幻夢",
     pronunciationJa: "ふしぎなげんむのぶんしん",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.4 Sub-events of the Limited Time Event \"Enchanted Tales of the Mikawa Festival\"",
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」の子イベント",
     notesZh: "限时活动「三川游艺绮梦谭」v5.4 子活动",
@@ -2829,7 +2829,7 @@ export default [
     zhCN: "如入幻梦",
     zhTW: "如入幻夢",
     pronunciationJa: "ゆめいるがごとく",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
     notesEn: "Limited Time Event in v5.4",
     notes: "v5.4 期間限定イベント",
     notesZh: "v5.4 中的限时活动",
@@ -2840,7 +2840,7 @@ export default [
     zhCN: "如见泡影",
     zhTW: "如見泡影",
     pronunciationJa: "ほうえいをみるがごとく",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
     notesEn: "Limited Time Event in v5.4",
     notes: "v5.4 期間限定イベント",
     notesZh: "v5.4 中的限时活动",
@@ -2851,7 +2851,7 @@ export default [
     zhCN: "如伴雷电",
     zhTW: "如伴雷電",
     pronunciationJa: "らいでんをともなうがごとく",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
     notesEn: "Limited Time Event in v5.4",
     notes: "v5.4 期間限定イベント",
     notesZh: "v5.4 中的限时活动",
@@ -2862,7 +2862,7 @@ export default [
     zhCN: "如逢露水",
     zhTW: "如逢露水",
     pronunciationJa: "ろすいにあうがごとく",
-    tags: [ "event", "inazuma" ],
+    tags: ["event", "inazuma"],
     notesEn: "Limited Time Event in v5.4",
     notes: "v5.4 期間限定イベント",
     notesZh: "v5.4 中的限时活动",
@@ -2874,7 +2874,7 @@ export default [
     zhTW: "一葉好夢",
     pronunciationJa: "いちようのよきゆめ",
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」報酬",
-    tags: [ "item", "inazuma", "event" ],
+    tags: ["item", "inazuma", "event"],
   },
   {
     en: "Doppelgangers",
@@ -2883,7 +2883,7 @@ export default [
     zhTW: "二重身",
     pronunciationJa: "にじゅうしん",
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」に登場する妖怪",
-    tags: [ "inazuma", "character-sub", "event" ],
+    tags: ["inazuma", "character-sub", "event"],
   },
   {
     en: "Kinkaku",
@@ -2892,7 +2892,7 @@ export default [
     zhTW: "金閣",
     pronunciationJa: "きんかく",
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」に登場する妖狸",
-    tags: [ "inazuma", "character-sub", "event" ],
+    tags: ["inazuma", "character-sub", "event"],
   },
   {
     en: "Ginkaku",
@@ -2901,7 +2901,7 @@ export default [
     zhTW: "銀閣",
     pronunciationJa: "ぎんかく",
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」に登場する妖狸",
-    tags: [ "inazuma", "character-sub", "event" ],
+    tags: ["inazuma", "character-sub", "event"],
   },
   {
     en: "Tetsunosuke",
@@ -2910,7 +2910,7 @@ export default [
     zhTW: "鐵之助",
     pronunciationJa: "てつのすけ",
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」に登場する妖狸",
-    tags: [ "inazuma", "character-sub", "event" ],
+    tags: ["inazuma", "character-sub", "event"],
   },
   {
     en: "\"Nightmare Fragment\"",
@@ -2919,7 +2919,7 @@ export default [
     zhTW: "「噩夢碎片」",
     pronunciationJa: "あくむのだんぺん",
     notes: "v5.4 期間限定イベント「三川遊芸夢綺譚」に登場するキャラクター",
-    tags: [ "inazuma", "character-sub", "event" ],
+    tags: ["inazuma", "character-sub", "event"],
   },
 
   // v5.3
@@ -2929,7 +2929,7 @@ export default [
     zhCN: "漱玉工奇斗虫大玄境",
     zhTW: "漱玉工奇鬥蟲大玄境",
     pronunciationJa: "そうぎょくきこうむしずもうだいげんきょう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.3",
     notes: "v5.3 期間限定イベント",
     notesZh: "v5.3 中的限时活动",
@@ -2940,7 +2940,7 @@ export default [
     zhCN: "衔勇诚砺之证",
     zhTW: "銜勇誠礪之證",
     pronunciationJa: "ゆうきとどりょくのあかし",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.3",
     notes: "v5.3 期間限定イベント",
     notesZh: "v5.3 中的限时活动",
@@ -2951,7 +2951,7 @@ export default [
     zhCN: "凶魁巨怪觇候录",
     zhTW: "兇魁巨怪覘候錄",
     pronunciationJa: "ベヒーモスていさつきろく",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.3",
     notes: "v5.3 期間限定イベント",
     notesZh: "v5.3 中的限时活动",
@@ -2962,7 +2962,7 @@ export default [
     zhCN: "春曦画桃符",
     zhTW: "春曦畫桃符",
     pronunciationJa: "しゅんこうがかがやくとうふ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.3",
     notes: "v5.3 期間限定イベント",
     notesZh: "v5.3 中的限时活动",
@@ -2973,7 +2973,7 @@ export default [
     zhCN: "八奇乱斗",
     zhTW: "八奇亂鬥",
     pronunciationJa: "はっきらんとう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.3 Sub-events of the Limited Time Event \"Springtime Charms\"",
     notes: "v5.3 期間限定イベント「春光が輝く桃符」の子イベント",
     notesZh: "限时活动「春曦画桃符」v5.3 子活动",
@@ -2984,7 +2984,7 @@ export default [
     zhCN: "灯下演武",
     zhTW: "燈下演武",
     pronunciationJa: "とうかえんぶ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.3 Sub-events of the Limited Time Event \"Springtime Charms\"",
     notes: "v5.3 期間限定イベント「春光が輝く桃符」の子イベント",
     notesZh: "限时活动「春曦画桃符」v5.3 子活动",
@@ -2995,7 +2995,7 @@ export default [
     zhCN: "如意祝柬",
     zhTW: "如意祝柬",
     pronunciationJa: "しゅくとうじょう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.3 Sub-events of the Limited Time Event \"Springtime Charms\", as well as the cards used",
     notes: "v5.3 期間限定イベント「春光が輝く桃符」の子イベント、および使用されるカード",
     notesZh: "限时活动「春曦画桃符」v5.3 子活动、以及使用的卡片",
@@ -3006,47 +3006,47 @@ export default [
     zhCN: "八奇仙",
     zhTW: "八奇仙",
     pronunciationJa: "はっきせん",
-    tags: [ "event", "liyue", "title", "how-to-call" ],
+    tags: ["event", "liyue", "title", "how-to-call"],
   },
   {
     en: "Lone Butterfly of the Crimson Flame",
     ja: "朱赤引火冥蝶",
     zhCN: "朱赤引火幽蝶",
     zhTW: "朱赤引火幽蝶",
-    pronunciationJa: "しゅせきいんかめいちょう",  // TODO Need check
-    tags: [ "event", "liyue", "character-sub" ],
+    pronunciationJa: "しゅせきいんかめいちょう", // TODO Need check
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Jade-Plumed Silverwing",
     ja: "銀翎翦玉玄鳥",
     zhCN: "银翎翦玉玄鸟",
     zhTW: "銀翎翦玉玄鳥",
-    pronunciationJa: "ぎんりょうせんぎょくげんちょう",  // TODO Need check
-    tags: [ "event", "liyue", "character-sub" ],
+    pronunciationJa: "ぎんりょうせんぎょくげんちょう", // TODO Need check
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Gold-Eyed Celadon Mare",
     ja: "金目乗黄月駒",
     zhCN: "金目乘黄月驹",
     zhTW: "金目乘黃月駒",
-    pronunciationJa: "きんもくじょうおうげっく",  // TODO Need check
-    tags: [ "event", "liyue", "character-sub" ],
+    pronunciationJa: "きんもくじょうおうげっく", // TODO Need check
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Sage Hu",
     ja: "瓢箪真人",
     zhCN: "瓠真人",
     zhTW: "瓠真人",
-    pronunciationJa: "ひょうたんしんじん",  // TODO Need check
-    tags: [ "event", "liyue", "character-sub" ],
+    pronunciationJa: "ひょうたんしんじん", // TODO Need check
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Sage Jian",
     ja: "鑑真人",
     zhCN: "鉴真人",
     zhTW: "鑑真人",
-    pronunciationJa: "かがみしんじん",  // TODO Need check
-    tags: [ "event", "liyue", "character-sub" ],
+    pronunciationJa: "かがみしんじん", // TODO Need check
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Yunlai Angler",
@@ -3054,15 +3054,15 @@ export default [
     zhCN: "云来钓叟",
     zhTW: "雲來釣叟",
     pronunciationJa: "うんらいちょうや",
-    tags: [ "event", "liyue", "character-sub" ],
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Wuwang Kid",
     ja: "無妄童子 / 無妄の翁",
     zhCN: "无妄童子",
     zhTW: "無妄童子",
-    pronunciationJa: "むぼうどうじ / むぼうのおきな",  // TODO Need check
-    tags: [ "event", "liyue", "character-sub" ],
+    pronunciationJa: "むぼうどうじ / むぼうのおきな", // TODO Need check
+    tags: ["event", "liyue", "character-sub"],
   },
   {
     en: "Wind Reader",
@@ -3070,7 +3070,7 @@ export default [
     zhCN: "万象风角灵官",
     zhTW: "萬象風角靈官",
     pronunciationJa: "ばんしょうふうかくれんかん",
-    tags: [ "event", "liyue", "character-sub" ],
+    tags: ["event", "liyue", "character-sub"],
   },
 
   // v5.2
@@ -3079,7 +3079,7 @@ export default [
     ja: "アニマルトゥギャザー",
     zhCN: "伴爪同行",
     zhTW: "伴爪同行",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.2",
     notes: "v5.2 期間限定イベント",
     notesZh: "v5.2 中的限时活动",
@@ -3090,7 +3090,7 @@ export default [
     zhCN: "暝视寻灵织卷",
     zhTW: "暝視尋靈織卷",
     pronunciationJa: "スピリットをもとめしウォーベン",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.2",
     notes: "v5.2 期間限定イベント",
     notesZh: "v5.2 中的限时活动",
@@ -3101,7 +3101,7 @@ export default [
     zhCN: "迷途灵性的搜觅",
     zhTW: "迷途靈性的搜覓",
     pronunciationJa: "さがせロストスピリット",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.2 Sub-events of the Limited Time Event \"Iktomi Spiritseeking Scrolls\"",
     notes: "v5.2 期間限定イベント「スピリットを求めしウォーベン」の子イベント",
     notesZh: "限时活动「暝视寻灵织卷」v5.2 子活动",
@@ -3111,7 +3111,7 @@ export default [
     ja: "イビル・バニッシュ",
     zhCN: "斥逐与驱散恶客",
     zhTW: "斥逐與驅散惡客",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.2 Sub-events of the Limited Time Event \"Iktomi Spiritseeking Scrolls\"",
     notes: "v5.2 期間限定イベント「スピリットを求めしウォーベン」の子イベント",
     notesZh: "限时活动「暝视寻灵织卷」v5.2 子活动",
@@ -3122,7 +3122,7 @@ export default [
     zhCN: "破碎旧录之规复",
     zhTW: "破碎舊錄之規復",
     pronunciationJa: "ちぎれたこきろくのふくげん",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.2 Sub-events of the Limited Time Event \"Iktomi Spiritseeking Scrolls\"",
     notes: "v5.2 期間限定イベント「スピリットを求めしウォーベン」の子イベント",
     notesZh: "限时活动「暝视寻灵织卷」v5.2 子活动",
@@ -3133,7 +3133,7 @@ export default [
     zhCN: "冒险家试炼·蜕变篇",
     zhTW: "冒險家試煉·蛻變篇",
     pronunciationJa: "ぼうけんしゃしれん・しんかへん",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.2",
     notes: "v5.2 期間限定イベント",
     notesZh: "v5.2 中的限时活动",
@@ -3144,7 +3144,7 @@ export default [
     zhCN: "强风猛进之述演",
     zhTW: "強風猛進之述演",
     pronunciationJa: "れっぷうえんしゅう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.2",
     notes: "v5.2 期間限定イベント",
     notesZh: "v5.2 中的限时活动",
@@ -3155,7 +3155,7 @@ export default [
     zhCN: "谷中",
     zhTW: "谷中",
     pronunciationJa: "たになか",
-    tags: [ "event", "natlan", "character-sub" ],
+    tags: ["event", "natlan", "character-sub"],
     notesEn: "The same chatacter as Enjou and Sanka. His Japanese name is pronunced Taninaka and the English name Kokuchuu may be a mistranslation.",
     notes: "v5.2 期間限定イベント「スピリットを求めしウォーベン」に登場するアビス教団の使者。「淵上」「山下」と称するものと同一人物",
   },
@@ -3167,7 +3167,7 @@ export default [
     zhCN: "寻溯蜜虫之宝",
     zhTW: "尋溯蜜蟲之寶",
     pronunciationJa: "おえミツムシのおたから",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.1",
     notes: "v5.1 期間限定イベント",
     notesZh: "v5.1 中的限时活动",
@@ -3178,7 +3178,7 @@ export default [
     zhCN: "蜜虫之宝",
     zhTW: "蜜蟲之寶",
     pronunciationJa: "ミツムシのおたから",
-    tags: [ "event", "quest-world", "natlan" ],
+    tags: ["event", "quest-world", "natlan"],
     notesEn: "World Quest that occur within the v5.1 Limited Time Event \"Aphid Treasure\"",
     notes: "v5.1 期間限定イベント「追え! ミツムシのお宝」内で発生する世界任務",
     notesZh: "v5.1 限时活动「寻溯蜜虫之宝」期间发生的世界任务",
@@ -3189,7 +3189,7 @@ export default [
     zhCN: "捉虫小队最后出击",
     zhTW: "捉蟲小隊最後出擊",
     pronunciationJa: "むしとりたいさいごのしゅつげき",
-    tags: [ "event", "quest-world", "natlan" ],
+    tags: ["event", "quest-world", "natlan"],
     notesEn: "World Quest that occur within the v5.1 Limited Time Event \"Aphid Treasure\"",
     notes: "v5.1 期間限定イベント「追え! ミツムシのお宝」内で発生する世界任務",
     notesZh: "v5.1 限时活动「寻溯蜜虫之宝」期间发生的世界任务",
@@ -3200,7 +3200,7 @@ export default [
     zhCN: "追想练行·烈趣篇",
     zhTW: "追想練行·烈趣篇",
     pronunciationJa: "ついおくれんぎょうスリルへん",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.1",
     notes: "v5.1 期間限定イベント",
     notesZh: "v5.1 中的限时活动",
@@ -3211,7 +3211,7 @@ export default [
     zhCN: "彩糖与蔷薇的幻色颂",
     zhTW: "彩糖與薔薇的幻色頌",
     pronunciationJa: "キャンディとばらのうた",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.1",
     notes: "v5.1 期間限定イベント",
     notesZh: "v5.1 中的限时活动",
@@ -3222,7 +3222,7 @@ export default [
     zhCN: "赠予她惊喜",
     zhTW: "贈予她驚喜",
     pronunciationJa: "かのじょにサプライズを",
-    tags: [ "event", "quest-story" ],
+    tags: ["event", "quest-story"],
     notesEn: "Limited Time Event in v5.1",
     notes: "v5.1 期間限定イベント",
     notesZh: "v5.1 中的限时活动",
@@ -3233,7 +3233,7 @@ export default [
     zhCN: "花车摇曳",
     zhTW: "花車搖曳",
     pronunciationJa: "ゆらゆらフロートしゃ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.1 Sub-events of the Limited Time Event \"Chromatic Ode of Candies and Roses\"",
     notes: "v5.1 期間限定イベント「キャンディと薔薇の歌」の子イベント",
     notesZh: "限时活动「彩糖与蔷薇的幻色颂」v5.1 子活动",
@@ -3244,7 +3244,7 @@ export default [
     zhCN: "梦与现实的映射",
     zhTW: "夢與現實的映射",
     pronunciationJa: "うつつをみるゆめ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.1 Sub-events of the Limited Time Event \"Chromatic Ode of Candies and Roses\"",
     notes: "v5.1 期間限定イベント「キャンディと薔薇の歌」の子イベント",
     notesZh: "限时活动「彩糖与蔷薇的幻色颂」v5.1 子活动",
@@ -3255,7 +3255,7 @@ export default [
     zhCN: "骑士的剑影",
     zhTW: "騎士的劍影",
     pronunciationJa: "きしのけんこう",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.1 Sub-events of the Limited Time Event \"Chromatic Ode of Candies and Roses\"",
     notes: "v5.1 期間限定イベント「キャンディと薔薇の歌」の子イベント",
     notesZh: "限时活动「彩糖与蔷薇的幻色颂」v5.1 子活动",
@@ -3266,7 +3266,7 @@ export default [
     zhCN: "攻逐飨会",
     zhTW: "攻逐饗會",
     pronunciationJa: "そうはのうたげ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.1",
     notes: "v5.1 期間限定イベント",
     notesZh: "v5.1 中的限时活动",
@@ -3279,7 +3279,7 @@ export default [
     zhCN: "绮绘的踪绪",
     zhTW: "綺繪的蹤緒",
     pronunciationJa: "めぐれワンダフルグラフィティ",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.0",
     notes: "v5.0 期間限定イベント",
     notesZh: "v5.0 中的限时活动",
@@ -3289,7 +3289,7 @@ export default [
     ja: "カラフルギフト",
     zhCN: "彩绘赠礼",
     zhTW: "彩繪贈禮",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.0 Sub-events of the Limited Time Event \"Traces of Artistry\"",
     notes: "v5.0 期間限定イベント「巡れ! ワンダフルグラフィティ」の子イベント",
     notesZh: "限时活动「绮绘的踪绪」v5.0 子活动",
@@ -3300,7 +3300,7 @@ export default [
     zhCN: "探寻灵感",
     zhTW: "探尋靈感",
     pronunciationJa: "ヒラメキさがし",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "v5.0 Sub-events of the Limited Time Event \"Traces of Artistry\"",
     notes: "v5.0 期間限定イベント「巡れ! ワンダフルグラフィティ」の子イベント",
     notesZh: "限时活动「绮绘的踪绪」v5.0 子活动",
@@ -3311,7 +3311,7 @@ export default [
     zhCN: "嘟嘟可砰砰历险记",
     zhTW: "嘟嘟可砰砰歷險記",
     pronunciationJa: "ドドコバンバンぼうけんき",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.0",
     notes: "v5.0 期間限定イベント",
     notesZh: "v5.0 中的限时活动",
@@ -3322,7 +3322,7 @@ export default [
     zhCN: "「炫彩呆子」的涂鸦手记",
     zhTW: "「炫彩呆子」的塗鴉手記",
     pronunciationJa: "カラフルノロマのしょき",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
     notes: "v5.0 期間限定イベント「巡れ! ワンダフルグラフィティ」内で貰えるアイテム。簡体字の「涂鸦」とは書きなぐるという意味",
   },
   {
@@ -3331,7 +3331,7 @@ export default [
     zhCN: "「凝静的海色」",
     zhTW: "「凝靜的海色」",
     pronunciationJa: "しずかなうみいろ",
-    tags: [ "event", "weapon-material" ],
+    tags: ["event", "weapon-material"],
     notes: "v5.0 期間限定イベント「巡れ! ワンダフルグラフィティ」内で貰える配布武器「蒼紋の角杯」の強化アイテム",
   },
   {
@@ -3340,7 +3340,7 @@ export default [
     zhCN: "荆棘与勋冠",
     zhTW: "荊棘與勳冠",
     pronunciationJa: "いばらとえいかん",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event in v5.0",
     notes: "v5.0 期間限定イベント",
     notesZh: "v5.0 中的限时活动",
@@ -3351,7 +3351,7 @@ export default [
     zhCN: "提瓦特忆画",
     zhTW: "提瓦特憶畫",
     pronunciationJa: "テイワットのおもいで",
-    tags: [ "event" ],
+    tags: ["event"],
     notesEn: "Limited Time Event to celebrate the Fourth Anniversary",
     notes: "4周年記念 期間限定イベント",
     notesZh: "4周年纪念的限时活动",
@@ -3362,7 +3362,7 @@ export default [
     zhCN: "善良促销",
     zhTW: "善良促銷",
     pronunciationJa: "りょうしんてきなキャンペーン",
-    tags: [ "event", "quest-world" ],
+    tags: ["event", "quest-world"],
     notesEn: "Limited Time World Quest to celebrate the Fourth Anniversary",
     notes: "4周年記念 期間限定の世界任務",
     notesZh: "4周年纪念的限时世界任务",
@@ -3375,7 +3375,7 @@ export default [
     zhCN: "导能原盘·引理",
     zhTW: "導能原盤·引理",
     pronunciationJa: "エネルギーげんばんほだい",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.8 期間限定イベント",
   },
   {
@@ -3384,7 +3384,7 @@ export default [
     zhCN: "画外旅照·浮露之章",
     zhTW: "畫外旅照·浮露之章",
     pronunciationJa: "たびのしゃしんにひらめきをしずくのしょう",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.8 期間限定イベント",
   },
   {
@@ -3393,7 +3393,7 @@ export default [
     zhCN: "欢夏！邪龙？童话国！",
     zhTW: "歡夏！邪龍？童話國！",
     pronunciationJa: "ようかあくりゅうどうわのおうこく",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.8 期間限定イベント",
   },
   {
@@ -3402,7 +3402,7 @@ export default [
     zhCN: "北风闪尘吹流",
     zhTW: "北風閃塵吹流",
     pronunciationJa: "きたかぜのかがやくちり",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.8 期間限定イベントの子イベント",
   },
   {
@@ -3410,7 +3410,7 @@ export default [
     ja: "フライングハット・キャッチャー",
     zhCN: "飞帽匠戏法",
     zhTW: "飛帽匠戲法",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.8 期間限定イベントの子イベント",
   },
   {
@@ -3419,7 +3419,7 @@ export default [
     zhCN: "星轨王城的试炼",
     zhTW: "星軌王城的試煉",
     pronunciationJa: "オルビットじょうのしれん",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.8 期間限定イベントの子イベント",
   },
   {
@@ -3428,7 +3428,7 @@ export default [
     zhCN: "巧像摹刻",
     zhTW: "巧像摹刻",
     pronunciationJa: "たくみなちょうこく",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.8 期間限定イベントの子イベント",
   },
   {
@@ -3436,7 +3436,7 @@ export default [
     ja: "シムランカ",
     zhCN: "希穆兰卡",
     zhTW: "希穆蘭卡",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
     notes: "v4.8 期間限定マップ",
   },
   {
@@ -3445,7 +3445,7 @@ export default [
     zhCN: "破碎之海",
     zhTW: "破碎之海",
     pronunciationJa: "くだけたうみ",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
     notes: "v4.8 期間限定マップ「シムランカ」の北西に位置するエリア",
   },
   {
@@ -3454,7 +3454,7 @@ export default [
     zhCN: "碎裂的积木矿窟",
     zhTW: "碎裂的積木礦窟",
     pronunciationJa: "くだけたつみきこうざん",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
     notes: "v4.8 期間限定マップ「シムランカ」の北西に位置するエリア",
   },
   {
@@ -3462,7 +3462,7 @@ export default [
     ja: "オルビット / オルビット城",
     zhCN: "星轨王城",
     zhTW: "星軌王城",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
     notes: "v4.8 期間限定マップ「シムランカ」の中央に位置するエリア",
   },
   {
@@ -3471,7 +3471,7 @@ export default [
     zhCN: "赐福森林",
     zhTW: "賜福森林",
     pronunciationJa: "しゅくふくのもり",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
     notes: "v4.8 期間限定マップ「シムランカ」の南東に位置するエリア",
   },
   {
@@ -3480,7 +3480,7 @@ export default [
     zhCN: "铃风王国",
     zhTW: "鈴風王國",
     pronunciationJa: "ベルウインドおうこく",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
     notes: "v4.8 期間限定マップ「シムランカ」の南東に位置するエリア",
   },
   {
@@ -3488,7 +3488,7 @@ export default [
     ja: "アーモンド",
     zhCN: "杏仁",
     zhTW: "杏仁",
-    tags: [ "event", "sumeru", "character-sub" ],
+    tags: ["event", "sumeru", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場するキャラクター",
   },
   {
@@ -3496,7 +3496,7 @@ export default [
     ja: "シトラス",
     zhCN: "柑橘",
     zhTW: "柑橘",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する折り紙キャラクター",
   },
   {
@@ -3504,7 +3504,7 @@ export default [
     ja: "シェーンブルン",
     zhCN: "溪泉",
     zhTW: "溪泉",
-    tags: [ "event", "sumeru", "character-sub" ],
+    tags: ["event", "sumeru", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場するキャラクター",
   },
   {
@@ -3512,7 +3512,7 @@ export default [
     ja: "フロベール",
     zhCN: "福罗贝尔",
     zhTW: "福羅貝爾",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する折り紙キャラクター",
   },
   {
@@ -3520,7 +3520,7 @@ export default [
     ja: "エスタンプ",
     zhCN: "埃斯唐普",
     zhTW: "埃斯唐普",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する折り紙キャラクター",
   },
   {
@@ -3528,7 +3528,7 @@ export default [
     ja: "ホレロウ",
     zhCN: "奥雷卢",
     zhTW: "奧雷盧",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する折り紙キャラクター",
   },
   {
@@ -3536,7 +3536,7 @@ export default [
     ja: "シメスト",
     zhCN: "西梅",
     zhTW: "西梅",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する折り紙キャラクター",
   },
   {
@@ -3544,7 +3544,7 @@ export default [
     ja: "サボーン",
     zhCN: "萨博兰",
     zhTW: "薩博蘭",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する折り紙キャラクター",
   },
   {
@@ -3552,7 +3552,7 @@ export default [
     ja: "スーファシュ",
     zhCN: "苏法什",
     zhTW: "蘇法什",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する折り紙キャラクター",
   },
   {
@@ -3560,7 +3560,7 @@ export default [
     ja: "ホイール",
     zhCN: "威尔",
     zhTW: "威爾",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形",
   },
   {
@@ -3568,7 +3568,7 @@ export default [
     ja: "積み木衛兵",
     zhCN: "积木卫兵",
     zhTW: "積木衛兵",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形",
   },
   {
@@ -3576,7 +3576,7 @@ export default [
     ja: "ビゼルト",
     zhCN: "毕塞尔特",
     zhTW: "畢塞爾特",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形",
   },
   {
@@ -3584,7 +3584,7 @@ export default [
     ja: "モンタナ",
     zhCN: "蒙塔纳",
     zhTW: "蒙塔納",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形",
   },
   {
@@ -3592,7 +3592,7 @@ export default [
     ja: "探偵",
     zhCN: "探长",
     zhTW: "探長",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形。物語中盤までの肩書は「ナレーション」",
   },
   {
@@ -3600,7 +3600,7 @@ export default [
     ja: "オービック",
     zhCN: "奥比奇",
     zhTW: "奧比奇",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形",
   },
   {
@@ -3608,7 +3608,7 @@ export default [
     ja: "カペー",
     zhCN: "卡佩",
     zhTW: "卡佩",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形",
   },
   {
@@ -3616,7 +3616,7 @@ export default [
     ja: "ポポラーノ",
     zhCN: "波波拉诺",
     zhTW: "波波拉諾",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形",
   },
   {
@@ -3624,7 +3624,7 @@ export default [
     ja: "エスノワール",
     zhCN: "埃斯诺尔",
     zhTW: "埃斯諾爾",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形",
   },
   {
@@ -3632,7 +3632,7 @@ export default [
     ja: "ローゼル",
     zhCN: "罗泽尔",
     zhTW: "羅澤爾",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」に登場する積み木人形",
   },
   {
@@ -3642,7 +3642,7 @@ export default [
     zhTW: "「邪龍」繪卷",
     pronunciationJa: "あくりゅうのえほん",
     notes: "v4.8 期間限定イベント「陽夏！悪龍？童話の王国！」の中で手に入る絵本",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
 
   // v4.7
@@ -3652,7 +3652,7 @@ export default [
     zhCN: "纺坠终久之梦",
     zhTW: "紡墜終久之夢",
     pronunciationJa: "ながきゆめをつむいで",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.7 バージョンサブタイトル",
   },
   {
@@ -3661,7 +3661,7 @@ export default [
     zhCN: "安固诸方之述演",
     zhTW: "安固諸方之述演",
     pronunciationJa: "けんしゅえんしゅう",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.7 期間限定イベント",
   },
   {
@@ -3670,7 +3670,7 @@ export default [
     zhCN: "奇策竞驰",
     zhTW: "奇策競馳",
     pronunciationJa: "きさくスピートしょうぶ",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.7 期間限定イベント",
   },
   {
@@ -3679,7 +3679,7 @@ export default [
     zhCN: "绎思振笔集",
     zhTW: "繹思振筆集",
     pronunciationJa: "ペンとくうそうのたび",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.7 期間限定イベント",
   },
   {
@@ -3688,7 +3688,7 @@ export default [
     zhCN: "纷变繁相豪武谭",
     zhTW: "紛變繁相豪武譚",
     pronunciationJa: "せんげんばんかのごうけつたん", // TODO Need Check
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.7 期間限定イベント",
   },
   {
@@ -3696,7 +3696,7 @@ export default [
     ja: "スプラッシュ・デュエット",
     zhCN: "飞迸湍流二重奏",
     zhTW: "飛迸湍流二重奏",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.7 期間限定イベント",
   },
 
@@ -3707,7 +3707,7 @@ export default [
     zhCN: "两界为火，赤夜将熄",
     zhTW: "兩界為火，赤夜將熄",
     pronunciationJa: "そうかいにいたるほのおきえゆくせきや", // TODO Need Check
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.6 バージョンサブタイトル",
   },
   {
@@ -3716,7 +3716,7 @@ export default [
     zhCN: "风行迷踪·谋策之局",
     zhTW: "風行迷蹤·謀策之局",
     pronunciationJa: "かぜのゆくえみょうさくのじん",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.6 期間限定イベント",
   },
   {
@@ -3725,7 +3725,7 @@ export default [
     zhCN: "荒泷生命摇滚虹色大巡回",
     zhTW: "荒瀧生命搖滾虹色大巡迴",
     pronunciationJa: "あらたきいのちのロックイリデッセンスビッグツアー",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.6 期間限定イベント",
   },
   {
@@ -3734,7 +3734,7 @@ export default [
     zhCN: "殊形之龙参寻战记",
     zhTW: "殊形之龍參尋戰記",
     pronunciationJa: "いしゅサウリアンじゅんぽうせんき", // TODO Need Check
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.6 期間限定イベント",
   },
   {
@@ -3743,7 +3743,7 @@ export default [
     zhCN: "《转生成为鬼兜虫然后撞翻世界》",
     zhTW: "《轉生成為鬼兜蟲然後撞翻世界》",
     pronunciationJa: "さいきょうオニカブトムシにてんせいしてせかいをひっくりかえしてやった",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
     notes: "v4.6 期間限定イベントで荒瀧一斗とパイモンが歌う曲のタイトル、及びイベント内で貰える、曲の歌詞が記されたアイテム",
   },
   {
@@ -3752,7 +3752,7 @@ export default [
     zhCN: "摇滚团子牛奶",
     zhTW: "搖滾團子牛奶",
     pronunciationJa: "ロックだんごぎゅうにゅう",
-    tags: [ "event", "food" ],
+    tags: ["event", "food"],
     notes: "v4.6 期間限定イベント「荒瀧・生命のロックイリデッセンスビッグツアー」の屋台で販売された飲み物",
   },
 
@@ -3763,7 +3763,7 @@ export default [
     zhCN: "铓锋锦间裁",
     zhTW: "鋩鋒錦間裁",
     pronunciationJa: "ほうじんにしきをたつ",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.5 バージョンサブタイトル",
   },
   {
@@ -3772,7 +3772,7 @@ export default [
     zhCN: "升炼研巧万策金",
     zhTW: "升煉研巧萬策金",
     pronunciationJa: "たくみなるれんきんけいえい",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.5 期間限定イベント",
   },
   {
@@ -3781,7 +3781,7 @@ export default [
     zhCN: "茸茸城堡大喵险",
     zhTW: "茸茸城堡大喵險",
     pronunciationJa: "モフモフのしろにゃんぼうけん",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.5 期間限定イベント",
   },
   {
@@ -3790,7 +3790,7 @@ export default [
     zhCN: "大桔骑士",
     zhTW: "大桔騎士",
     pronunciationJa: "おれんじきし",
-    tags: [ "event", "mondstadt", "character-sub" ],
+    tags: ["event", "mondstadt", "character-sub"],
     notes: "v4.5 期間限定イベント「モフモフの城にゃん冒険」に登場する猫",
   },
   {
@@ -3798,7 +3798,7 @@ export default [
     ja: "ポヨコロ・クロスファイア",
     zhCN: "圆圆滚滚交叉火力",
     zhTW: "圓圓滾滾交叉火力",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.5 期間限定イベント",
   },
   {
@@ -3807,7 +3807,7 @@ export default [
     zhCN: "弘辩的溢神效应",
     zhTW: "弘辯的溢神效應",
     pronunciationJa: "ゆうべんなフェーイズさよう",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.5 期間限定イベント",
   },
 
@@ -3818,7 +3818,7 @@ export default [
     zhCN: "彩鹞栉春风",
     zhTW: "彩鷂櫛春風",
     pronunciationJa: "いろどるしえんはるすきて",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.4 バージョンサブタイトル",
   },
   {
@@ -3827,7 +3827,7 @@ export default [
     zhCN: "有朋自远方来",
     zhTW: "有朋自遠方來",
     pronunciationJa: "えんぽうよりきたるほうゆう",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.4 期間限定イベントの子イベント",
   },
   {
@@ -3836,7 +3836,7 @@ export default [
     zhCN: "奇境谜丘探幽行",
     zhTW: "奇境謎丘探幽行",
     pronunciationJa: "なぞちゃーるのききょうたんぼう",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.4 期間限定イベントの子イベント",
   },
   {
@@ -3845,7 +3845,7 @@ export default [
     zhCN: "纸影寻肴",
     zhTW: "紙影尋餚",
     pronunciationJa: "かこうをもとめるかみのたび",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.4 期間限定イベント「春立つ風を梳かす彩鳶」の子イベント",
   },
   {
@@ -3854,7 +3854,7 @@ export default [
     zhCN: "瑞兽欢跃",
     zhTW: "瑞獸歡躍",
     pronunciationJa: "きんきじゅうやく",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.4 期間限定イベント「春立つ風を梳かす彩鳶」の子イベント",
   },
   {
@@ -3862,7 +3862,7 @@ export default [
     ja: "雲上の煌行",
     zhCN: "熠光云行",
     zhTW: "熠光雲行",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.4 期間限定イベント「春立つ風を梳かす彩鳶」の子イベント",
   },
 
@@ -3873,7 +3873,7 @@ export default [
     zhCN: "蔷薇与铳枪",
     zhTW: "薔薇與銃槍",
     pronunciationJa: "ばらとじゅうし",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.3 バージョンサブタイトル、及び期間限定イベント名",
   },
   {
@@ -3882,7 +3882,7 @@ export default [
     zhCN: "千步拦射角分间",
     zhTW: "千步攔射角分間",
     pronunciationJa: "せんりのすないぱー",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.3 期間限定イベント「薔薇と銃士」の子イベント",
   },
   {
@@ -3891,7 +3891,7 @@ export default [
     zhCN: "幻光奇技实录",
     zhTW: "幻光奇技實錄",
     pronunciationJa: "げんこうトリックレポート",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.3 期間限定イベント「薔薇と銃士」の子イベント",
   },
   {
@@ -3899,7 +3899,7 @@ export default [
     ja: "エクストリームハーダー",
     zhCN: "极限驱策法",
     zhTW: "極限驅策法",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.3 期間限定イベント「薔薇と銃士」の子イベント",
   },
   {
@@ -3907,7 +3907,7 @@ export default [
     ja: "イントゥ・ザ・フレーム",
     zhCN: "巧像入帧",
     zhTW: "巧像入幀",
-    tags: [ "event" ],
+    tags: ["event"],
     notes: "v4.3 期間限定イベント「薔薇と銃士」の子イベント",
   },
   {
@@ -3915,7 +3915,7 @@ export default [
     ja: "バティスト",
     zhCN: "巴蒂斯特",
     zhTW: "巴蒂斯特",
-    tags: [ "event", "fontaine", "character-sub" ],
+    tags: ["event", "fontaine", "character-sub"],
     notes: "二銃士の作者。v4.3 期間限定イベント「薔薇と銃士」に登場する人物",
   },
   {
@@ -3923,7 +3923,7 @@ export default [
     ja: "ベロニカ",
     zhCN: "薇若妮卡",
     zhTW: "薇若妮卡",
-    tags: [ "event", "fontaine", "character-sub" ],
+    tags: ["event", "fontaine", "character-sub"],
     notes: "v4.3 期間限定イベント「薔薇と銃士」に登場する人物",
   },
   {
@@ -3931,7 +3931,7 @@ export default [
     ja: "モリス",
     zhCN: "莫里斯",
     zhTW: "莫里斯",
-    tags: [ "event", "fontaine", "character-sub" ],
+    tags: ["event", "fontaine", "character-sub"],
     notes: "v4.3 期間限定イベント「薔薇と銃士」に登場する人物",
   },
 
@@ -3943,7 +3943,7 @@ export default [
     zhTW: "圖形對抗實驗錄",
     pronunciationJa: "がぞうにんしきじっけんレポート",
     notes: "v4.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Thelxie's Fantastic Adventures",
@@ -3951,7 +3951,7 @@ export default [
     zhCN: "特尔克西的奇幻历险",
     zhTW: "特爾克西的奇幻歷險",
     notes: "v4.2 期間限定イベント、及びその中で手に入る同名の絵本",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Lil' Fungi's Fun-Tastic Fiesta",
@@ -3959,7 +3959,7 @@ export default [
     zhCN: "小小灵蕈大幻戏",
     zhTW: "小小靈蕈大幻戲",
     notes: "v4.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Misty Dungeon: Realm of Water",
@@ -3968,7 +3968,7 @@ export default [
     zhTW: "迷城戰線·水境篇",
     pronunciationJa: "めいじょうせんせん・すいかいへん",
     notes: "v4.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Motherboard Troubleshooting",
@@ -3976,7 +3976,7 @@ export default [
     zhCN: "主板调试问题集",
     zhTW: "主板調試問題集",
     notes: "v4.2 期間限定イベント「トルクシーの不思議な冒険」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Record of the Search for Glory",
@@ -3984,7 +3984,7 @@ export default [
     zhCN: "参寻荣耀追游录",
     zhTW: "參尋榮耀追遊錄",
     notes: "v4.2 期間限定イベント「トルクシーの不思議な冒険」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Purgation Counterstrike",
@@ -3993,7 +3993,7 @@ export default [
     zhTW: "肅清邪物反擊戰",
     pronunciationJa: "はんげき!まものそうとうさくせん",
     notes: "v4.2 期間限定イベント「トルクシーの不思議な冒険」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   // v4.1
@@ -4004,7 +4004,7 @@ export default [
     zhTW: "游水醞詩籍",
     pronunciationJa: "ながれゆくみずにしをつむいで",
     notes: "v4.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Hundred-Pace Hurling Rites",
@@ -4013,7 +4013,7 @@ export default [
     zhTW: "百步禮擲",
     pronunciationJa: "ひゃっぱつひゃくちゅうのとうこ",
     notes: "v4.1 期間限定イベント「流れゆく水に詩を紡いで」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Inspiration Eruption",
@@ -4021,7 +4021,7 @@ export default [
     zhCN: "灵感喷激",
     zhTW: "靈感噴激",
     notes: "v4.1 期間限定イベント「流れゆく水に詩を紡いで」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Mending Painting Prospects",
@@ -4030,7 +4030,7 @@ export default [
     zhTW: "尋景覓畫",
     pronunciationJa: "けしきとえをたずねて",
     notes: "v4.1 期間限定イベント「流れゆく水に詩を紡いで」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Radiant Harvest",
@@ -4039,7 +4039,7 @@ export default [
     zhTW: "集光擷彩",
     pronunciationJa: "ひかりといろどりをあつめて",
     notes: "v4.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Dodoco's Bomb-Tastic Adventure",
@@ -4048,7 +4048,7 @@ export default [
     zhTW: "嘟嘟可轟轟奇遇記",
     pronunciationJa: "ドドコドッカンぼうけんき",
     notes: "v4.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "The Peaks and Troughs of Life",
@@ -4057,7 +4057,7 @@ export default [
     zhTW: "人生的波峰與波谷",
     pronunciationJa: "じんせいやまありたにあり",
     notes: "v4.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   // v4.0
@@ -4068,7 +4068,7 @@ export default [
     zhTW: "機樞巧物前哨戰",
     pronunciationJa: "メカニカルトイズぜんしょうせん",
     notes: "v4.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Dance Dance Resolution",
@@ -4077,7 +4077,7 @@ export default [
     zhTW: "躍動節拍響應法",
     pronunciationJa: "やくどう・リズム・ビート",
     notes: "v4.0 期間限定イベント「メカニカルトイズ前哨戦」の子イベントの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Torrential Turbulent Charge",
@@ -4086,7 +4086,7 @@ export default [
     zhTW: "湍流疾行衝鋒賽",
     pronunciationJa: "らんりゅうスピードレース",
     notes: "v4.0 期間限定イベント「メカニカルトイズ前哨戦」の子イベントの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Efficacy Testing Simulation Arena",
@@ -4095,7 +4095,7 @@ export default [
     zhTW: "效能模擬實戰環",
     pronunciationJa: "せいのうもぎじっせんだんかい",
     notes: "v4.0 期間限定イベント「メカニカルトイズ前哨戦」の子イベントの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Studies in Light and Shadow: A Fontaine of Enchantment",
@@ -4103,7 +4103,7 @@ export default [
     zhCN: "光影研学·旖旎水界",
     zhTW: "光影研學·旖旎水界",
     notes: "v4.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Relic Records: Creations of the Hydro Nation",
@@ -4112,7 +4112,7 @@ export default [
     zhTW: "博物通志·水國尋跡",
     pronunciationJa: "はくぶつつうし・みずのくにをたずねて",
     notes: "v4.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Verdict of Blades",
@@ -4120,7 +4120,7 @@ export default [
     zhCN: "蹈刃破决",
     zhTW: "蹈刃破決",
     notes: "v4.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Bresson",
@@ -4128,7 +4128,7 @@ export default [
     zhCN: "布列松",
     zhTW: "佈列松",
     notes: "v4.0 期間限定イベント「ヴァーディクト・ブレイド」に登場する人物",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
 
   // v3.8
@@ -4139,7 +4139,7 @@ export default [
     zhTW: "清夏！樂園？大秘境！",
     pronunciationJa: "りょうか! らくえん? だいひきょう!",
     notes: "v3.8 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Veluriyam Mirage",
@@ -4147,7 +4147,7 @@ export default [
     zhCN: "琉形蜃境",
     zhTW: "琉形蜃境",
     notes: "v3.8 期間限定マップ。日本語と中国語においては、蜃境 (しんきょう) と表現される場合もある。英語の場合は、蜃境に対応する訳はないようであり、Veluriyam Mirage があてられたり、省略されたりしている",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Silver Bottle Courtyard",
@@ -4156,7 +4156,7 @@ export default [
     zhTW: "銀瓶庭院",
     pronunciationJa: "ぎんびんのにわ",
     notes: "v3.8 期間限定マップ「ヴェルーリヤ・ミラージュ」の中央エリア",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Overgrown Valley",
@@ -4165,7 +4165,7 @@ export default [
     zhTW: "蔓生溪谷",
     pronunciationJa: "まんせいのけいこく",
     notes: "v3.8 期間限定マップ「ヴェルーリヤ・ミラージュ」の南西に位置する、びゅんびゅん爆速車のレールが多く敷かれているエリア",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Pavilion of Hermits",
@@ -4174,7 +4174,7 @@ export default [
     zhTW: "隱眾遊園",
     pronunciationJa: "いんじゃのゆうえん",
     notes: "v3.8 期間限定マップ「ヴェルーリヤ・ミラージュ」の北東に位置する、遊園地エリア",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Thinkers' Theater",
@@ -4183,7 +4183,7 @@ export default [
     zhTW: "寄想者劇場",
     pronunciationJa: "きしゃのげきじょう",
     notes: "v3.8 期間限定マップ「ヴェルーリヤ・ミラージュ」の東に位置する、劇場のあるエリア",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Idyia",
@@ -4191,7 +4191,7 @@ export default [
     zhCN: "伊迪娅",
     zhTW: "伊迪婭",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」に登場する人物",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Lessig Lawrence",
@@ -4199,7 +4199,7 @@ export default [
     zhCN: "莱斯格·劳伦斯",
     zhTW: "萊斯格·勞倫斯",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」に登場する人物。エウルアの従兄弟。元ネタは米国の情報法学者 [ローレンス・レッシグ](https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%83%AC%E3%83%B3%E3%82%B9%E3%83%BB%E3%83%AC%E3%83%83%E3%82%B7%E3%82%B0)?",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Ferdinand",
@@ -4207,7 +4207,7 @@ export default [
     zhCN: "费迪南德",
     zhTW: "費迪南德",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」に登場する3兄弟のうちの1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Jeroney",
@@ -4215,7 +4215,7 @@ export default [
     zhCN: "杰洛尼",
     zhTW: "傑洛尼",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」に登場する3兄弟のうちの1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Haddo",
@@ -4223,7 +4223,7 @@ export default [
     zhCN: "哈多",
     zhTW: "哈多",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」に登場する3兄弟のうちの1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Zosimos",
@@ -4231,7 +4231,7 @@ export default [
     zhCN: "佐西摩斯",
     zhTW: "佐西摩斯",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」に登場する演劇監督",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Water Droplet",
@@ -4239,7 +4239,7 @@ export default [
     zhCN: "小水珠",
     zhTW: "小水珠",
     notes: "v3.8 期間限定マップ ヴェルーリヤ・ミラージュに登場する生物「水形幻霊」にクレーが付けた名前",
-    tags: [ "event", "living-being" ],
+    tags: ["event", "living-being"],
   },
   {
     en: "Hydro Eidolon",
@@ -4247,7 +4247,7 @@ export default [
     zhCN: "水形幻灵",
     zhTW: "水形幻靈",
     notes: "v3.8 期間限定マップ ヴェルーリヤ・ミラージュに登場する生物「シズクちゃん」の正式名称",
-    tags: [ "event", "living-being" ],
+    tags: ["event", "living-being"],
   },
   {
     en: "Central Hub",
@@ -4255,12 +4255,12 @@ export default [
     zhCN: "核心轮縠", // 易错字: 轮縠 非 轮毂
     zhTW: "核心輪縠",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」で修理する装置",
-    tags: [ "event", "object" ],
+    tags: ["event", "object"],
     pinyins: [{ char: "縠", pron: "hu2" }],
     zhuyins: [{ char: "縠", pron: "ㄏㄨˊ" }],
     variants: {
-      zhCN: [ "核心轮毂" ],
-      zhTW: [ "核心輪轂" ],
+      zhCN: ["核心轮毂"],
+      zhTW: ["核心輪轂"],
     },
   },
   {
@@ -4270,7 +4270,7 @@ export default [
     zhTW: "呼呼飛車",
     pronunciationJa: "びゅんびゅんばくそくしゃ",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」で乗ることができる乗り物",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Jubilant Wave",
@@ -4279,7 +4279,7 @@ export default [
     zhTW: "歡呼激流",
     pronunciationJa: "かんこげきりゅう", // TODO Need Check
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」で、びゅんびゅん爆速車に搭載された武装",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Preprint",
@@ -4288,7 +4288,7 @@ export default [
     zhTW: "先成圖",
     pronunciationJa: "せんせいず",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」で登場するギミックの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Streaming Projector",
@@ -4297,7 +4297,7 @@ export default [
     zhTW: "聚流映燈",
     pronunciationJa: "しゅうりゅうえいしゃとう",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」で登場する、先成図を映しているオブジェクト",
-    tags: [ "event", "object" ],
+    tags: ["event", "object"],
   },
   {
     en: "Gleaming Lamp",
@@ -4305,7 +4305,7 @@ export default [
     zhCN: "光斓彩镜",
     zhTW: "光斕彩鏡",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」で登場するギミックの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Joyeux Voucher",
@@ -4313,7 +4313,7 @@ export default [
     zhCN: "欢兴礼券",
     zhTW: "歡興禮券",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクションで貰えるアイテム。英語名の Joyeux はフランス語で「嬉しい」「楽しい」などの意。発音は「ジョワイユ」(参考: [東京外国語大学言語モジュール](http://www.coelang.tufs.ac.jp/mt/fr/vmod/v_search_detail.php?id=1927))",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Flowing Joyspar",
@@ -4321,7 +4321,7 @@ export default [
     zhCN: "流悦晶石",
     zhTW: "流悅晶石",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」で貰える、近くにあるハッピークーポンの位置を探すことができるアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Felicitous Joyspar",
@@ -4329,7 +4329,7 @@ export default [
     zhCN: "酣悦晶石",
     zhTW: "酣悅晶石",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」で貰える、全てのハッピークーポンの位置を探すことができるアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Spino Blaster",
@@ -4337,7 +4337,7 @@ export default [
     zhCN: "飞迸湍流大作战",
     zhTW: "飛迸湍流大作戰",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクションの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Crocomorph Vortex-Based Crocodilian-Armored Heavy Naval Battleship-Style Recreational Water Blasting Cannon",
@@ -4346,7 +4346,7 @@ export default [
     zhTW: "鱷型渦流聚引原理鱷式外甲海戰用重型艦炮式娛樂水球發射炮",
     pronunciationJa: "ワニがたサイクロンしようワニアーマーたいかいせんじゅうかんほうしきアミューズメントようハイドロキャノン",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクション「スプラッシュ・ハイドロバトル」で用いる遊具。ウォーターキャノンの正式名称",
-    tags: [ "event", "object" ],
+    tags: ["event", "object"],
   },
   {
     en: "water cannon",
@@ -4354,7 +4354,7 @@ export default [
     zhCN: "水炮",
     zhTW: "水炮",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクション「スプラッシュ・ハイドロバトル」で用いる遊具",
-    tags: [ "event", "object" ],
+    tags: ["event", "object"],
   },
   {
     en: "Crococannon",
@@ -4362,7 +4362,7 @@ export default [
     zhCN: "鳄鳄炮炮",
     zhTW: "鱷鱷炮炮",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクション「スプラッシュ・ハイドロバトル」で用いる遊具。ウォーターキャノンに対してパイモンが付けた名前",
-    tags: [ "event", "object" ],
+    tags: ["event", "object"],
   },
   {
     en: "Ordinormie Ball",
@@ -4370,7 +4370,7 @@ export default [
     zhCN: "普普通通球",
     zhTW: "普普通通球",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクション「スプラッシュ・ハイドロバトル」で、ウォーターキャノンで打ち落とすボールの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Brouhaha Ball",
@@ -4378,7 +4378,7 @@ export default [
     zhCN: "四处捣乱球",
     zhTW: "四處搗亂球",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクション「スプラッシュ・ハイドロバトル」で、ウォーターキャノンで打ち落とすボールの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Sojourns of the Barking Fox",
@@ -4387,7 +4387,7 @@ export default [
     zhTW: "吼吼小狐巡天記",
     pronunciationJa: "ヒャッホーギツネじゅんくうき",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクションの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Dance of Flashing Thought",
@@ -4395,7 +4395,7 @@ export default [
     zhCN: "幽思闪念旋步舞",
     zhTW: "幽思閃念旋步舞",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクションの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Bing-Bang Finchball",
@@ -4405,7 +4405,7 @@ export default [
     notesEn: "Limited Time Event in v3.8, v4.8 and v6.2(Luna III)",
     notes: "v3.8 期間限定イベント「涼夏! 楽園? 大秘境!」のアトラクションの1つ、v4.8 期間限定イベント、および v6.2(Luna III) 期間限定イベント",
     notesZh: "v3.8、v4.8 和 v6.2（Luna III）中的限时活动",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Perilous Expedition",
@@ -4414,7 +4414,7 @@ export default [
     zhTW: "險途勘探",
     pronunciationJa: "けわしきたんさくのみち",
     notes: "v3.8 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Shared Sight",
@@ -4422,7 +4422,7 @@ export default [
     zhCN: "传心同视",
     zhTW: "傳心同視",
     notes: "v3.8 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Inscribed Mirror",
@@ -4431,7 +4431,7 @@ export default [
     zhTW: "銘隨流鏡",
     pronunciationJa: "すりこみのかがみ",
     notes: "v3.8 期間限定イベント「アニマルビジョン」で使用するアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Adventurer's Trials: Advanced",
@@ -4440,7 +4440,7 @@ export default [
     zhTW: "冒險家試煉·進階篇",
     pronunciationJa: "ぼうけんしゃしれん・じょうきゅうへん",
     notes: "v3.8 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "The Forge Realm's Temper: Endless Swarm",
@@ -4449,7 +4449,7 @@ export default [
     zhTW: "鑄境研煉·無量疾戰",
     pronunciationJa: "ちゅうきょうのけんさん・むげんしっせん",
     notes: "v3.8 期間限定の七聖召喚イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   // v3.7
@@ -4460,7 +4460,7 @@ export default [
     zhTW: "決鬥！召喚之巔！",
     pronunciationJa: "けっとうしょうかんのいただき",
     notes: "v3.7 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "King of Invokations Grand Prix",
@@ -4469,7 +4469,7 @@ export default [
     zhTW: "召喚王大獎賽",
     pronunciationJa: "しょうかんおうグランプリ",
     notes: "v3.7 期間限定イベント「決闘! 召喚の頂!」中に開催される七聖召喚の大会",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Garvipidam",
@@ -4479,7 +4479,7 @@ export default [
     pinyins: [{ char: "毗", pron: "pi2" }],
     zhuyins: [{ char: "毗", pron: "ㄆㄧˊ" }],
     notes: "v3.7 期間限定イベント「決闘! 召喚の頂!」に登場する人物。七聖召喚の開発者の1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Gulab",
@@ -4487,7 +4487,7 @@ export default [
     zhCN: "古拉卜",
     zhTW: "古拉卜",
     notes: "v3.7 期間限定イベント「決闘! 召喚の頂!」で言及される人物。七聖召喚の開発者の1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "A Tour of Wonders",
@@ -4496,7 +4496,7 @@ export default [
     zhTW: "諸景巡禮",
     pronunciationJa: "しょけいじゅんこう", // Need Check
     notes: "v3.7 期間限定イベント「決闘! 召喚の頂!」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Zero Hour Invokation",
@@ -4505,7 +4505,7 @@ export default [
     zhTW: "零時召喚",
     pronunciationJa: "ゼロ・アワーしょうかん",
     notes: "v3.7 期間限定イベント「決闘! 召喚の頂!」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Evermotion Mechanical Painting: Invoker",
@@ -4514,7 +4514,7 @@ export default [
     zhTW: "恆動械畫·七聖之篇",
     pronunciationJa: "からくりかいが・しちせいへん",
     notes: "v3.7 期間限定イベント「決闘! 召喚の頂!」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Heart of the Dice",
@@ -4523,7 +4523,7 @@ export default [
     zhTW: "妙骰戰法",
     pronunciationJa: "こうさいタクティクス",
     notes: "v3.7 期間限定イベント「決闘! 召喚の頂!」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Feast of the Departed Warriors",
@@ -4532,7 +4532,7 @@ export default [
     zhTW: "離垢者肅心旅宴",
     pronunciationJa: "りくしゃのせいしんべつえん",
     notes: "v3.7 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Fayz Trials: Hypothesis",
@@ -4541,7 +4541,7 @@ export default [
     zhTW: "溢神的猜想",
     pronunciationJa: "フェーイズのよそう",
     notes: "v3.7 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Divine Ingenuity: Collector's Chapter",
@@ -4550,7 +4550,7 @@ export default [
     zhTW: "神工天巧·寶錄之章",
     pronunciationJa: "きふしんこう・ほうろくのしょう",
     notes: "v3.7 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   // v3.6
@@ -4561,7 +4561,7 @@ export default [
     zhTW: "盛典與慧業",
     pronunciationJa: "せいてんとえごう",
     notes: "v3.6 期間限定イベント。スメール教令院の学院祭。",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Akademiya Extravaganza",
@@ -4570,7 +4570,7 @@ export default [
     zhTW: "學院慶典",
     pronunciationJa: "がくいんさい",
     notes: "v3.6 期間限定イベント「盛典と慧業」で実施される、スメール教令院の学院祭",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Sachin",
@@ -4578,7 +4578,7 @@ export default [
     zhCN: "萨齐因",
     zhTW: "薩齊因",
     notes: "v3.6 期間限定イベント「盛典と慧業」の登場人物",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Mimetic Replication",
@@ -4587,7 +4587,7 @@ export default [
     zhTW: "仿生摹行",
     pronunciationJa: "せいたいもほう",
     notes: "v3.6 期間限定イベント「盛典と慧業」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Gathering of Stars",
@@ -4596,7 +4596,7 @@ export default [
     zhTW: "明星聚畫",
     pronunciationJa: "ほしあわせのえ", // TODO Need Check
     notes: "v3.6 期間限定イベント「盛典と慧業」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Antiquity Hunt",
@@ -4605,7 +4605,7 @@ export default [
     zhTW: "究古考察",
     pronunciationJa: "こうこちょうさ",
     notes: "v3.6 期間限定イベント「盛典と慧業」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Concocted Reaction",
@@ -4614,7 +4614,7 @@ export default [
     zhTW: "藥劑應對法",
     pronunciationJa: "ポーションたいしょほう",
     notes: "v3.6 期間限定イベント「盛典と慧業」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Project Connectivity",
@@ -4623,7 +4623,7 @@ export default [
     zhTW: "通路計劃",
     pronunciationJa: "ルートこうそうけいかく",
     notes: "v3.6 期間限定イベント「盛典と慧業」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "In Truth's Steps",
@@ -4632,7 +4632,7 @@ export default [
     zhTW: "追溯求真",
     pronunciationJa: "しんそうきゅうめい",
     notes: "v3.6 期間限定イベント「盛典と慧業」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Hat Guy",
@@ -4641,7 +4641,7 @@ export default [
     zhTW: "阿帽",
     pronunciationJa: "かさっち",
     notes: "v3.6 期間限定イベント「盛典と慧業」で名乗って以来、放浪者の通称となった名前",
-    tags: [ "title" ],
+    tags: ["title"],
   },
   {
     en: "The Recollector's Path",
@@ -4650,7 +4650,7 @@ export default [
     zhTW: "憶昔諸途巡歷",
     pronunciationJa: "おくせきじゅんれきのたび",
     notes: "v3.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Fulminating Sandstorm",
@@ -4659,7 +4659,7 @@ export default [
     zhTW: "風沙轟鳴",
     pronunciationJa: "ごうごうたるふうしゃ",
     notes: "v3.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Wenutslayer Cannon",
@@ -4668,7 +4668,7 @@ export default [
     zhTW: "對沙蟲用殺蟲炮",
     pronunciationJa: "たいウェネトさっちゅうたいほう",
     notes: "v3.6 期間限定イベント「轟々たる風砂」で使用する武器",
-    tags: [ "event", "object" ],
+    tags: ["event", "object"],
   },
   {
     en: "Shriya",
@@ -4678,7 +4678,7 @@ export default [
     notes: "v3.6 期間限定イベント「轟々たる風砂」の登場人物",
     pinyins: [{ char: "芮", pron: "rui4" }],
     zhuyins: [{ char: "芮", pron: "ㄖㄨㄟˋ" }],
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Vinayak",
@@ -4686,7 +4686,7 @@ export default [
     zhCN: "维纳亚克",
     zhTW: "維納亞克",
     notes: "v3.6 期間限定イベント「轟々たる風砂」の登場人物",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Brewing Developments",
@@ -4695,7 +4695,7 @@ export default [
     zhTW: "合劑演進",
     pronunciationJa: "ちょうざいエボリューション",
     notes: "v3.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   // v3.5
@@ -4706,7 +4706,7 @@ export default [
     zhTW: "風花的呼吸",
     pronunciationJa: "ウィンドブルームのといき",
     notes: "v3.5 期間限定イベント。風花祭。",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Floral Pursuit",
@@ -4715,7 +4715,7 @@ export default [
     zhTW: "萬風逐花",
     pronunciationJa: "ブロッサムをおいもとめて",
     notes: "v3.5 期間限定イベント「風花の吐息」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Floral Chess",
@@ -4723,7 +4723,7 @@ export default [
     zhCN: "逐花棋",
     zhTW: "逐花棋",
     notes: "v3.5 期間限定イベント「ブロッサムを追い求めて」で開催されるゲーム名",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Ballads of Breeze",
@@ -4732,7 +4732,7 @@ export default [
     zhTW: "風物之歌",
     pronunciationJa: "そよかぜのバラッド",
     notes: "v3.5 期間限定イベント「風花の吐息」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Breezy Snapshots",
@@ -4741,7 +4741,7 @@ export default [
     zhTW: "風物留影",
     pronunciationJa: "かぜふきのスナップ",
     notes: "v3.5 期間限定イベント「風花の吐息」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Fungus Mechanicus",
@@ -4750,7 +4750,7 @@ export default [
     zhTW: "靈蕈棋陣",
     pronunciationJa: "チエキノコンふじん",
     notes: "v3.5 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -4760,7 +4760,7 @@ export default [
     zhCN: "小小灵蕈",
     zhTW: "小小靈蕈",
     notes: "v3.5 期間限定イベント「チエキノコン布陣」で用いる、チエキノコンをモチーフにした駒。Lil' Fungus が単数形、Lil' Fungi が複数形。",
-    tags: [ "event" ],
+    tags: ["event"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -4770,7 +4770,7 @@ export default [
     zhCN: "妙妙琼脂",
     zhTW: "妙妙瓊脂",
     notes: "v3.5 期間限定イベント「チエキノコン布陣」でキノコンたちに与える食べ物、又はゲーム中でスキルを利用するために必要なメーター",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Vibro-Crystal Verification",
@@ -4779,7 +4779,7 @@ export default [
     zhTW: "振晶的複核實驗",
     pronunciationJa: "しんしょうのしょうごうじっけん",
     notes: "v3.5 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Anatole",
@@ -4787,7 +4787,7 @@ export default [
     zhCN: "阿纳托尔",
     zhTW: "阿納托爾",
     notes: "v3.5 期間限定イベント「振晶の照合実験」に登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Edwin Eastinghouse",
@@ -4795,14 +4795,14 @@ export default [
     zhCN: "艾德温·伊斯丁豪斯",
     zhTW: "艾德溫·伊斯丁豪斯",
     notes: "v3.5 期間限定イベント「振晶の照合実験」で言及されるキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Scarlett",
     ja: "スカーレット",
     zhCN: "斯嘉莉",
     zhTW: "斯嘉莉",
-    tags: [ "mondstadt", "character-sub", "event" ],
+    tags: ["mondstadt", "character-sub", "event"],
     notesEn: "A character appearing in the limited-time event \"Windblume's Breath\" in v3.5. The successor of the Hexenzirkel \"J\".",
     notes: "v3.5 期間限定イベント「風花の吐息」に登場する人物。魔女会「J」の継承者",
     notesZh: "v3.5 限时活动「风花的呼吸」中登场角色。魔女会「J」的继承者",
@@ -4813,7 +4813,7 @@ export default [
     zhCN: "始基矿",
     zhTW: "始基礦",
     notes: "v3.5 期間限定イベント「振晶の照合実験」で言及される物質? エドウィン・イースティングハウスが実験のために用いたとされる。",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Spices From the West: Northerly Search",
@@ -4822,7 +4822,7 @@ export default [
     zhTW: "有香自西來·尋味北地",
     pronunciationJa: "にしよりとどくかおり・ほくちのグルメ",
     notes: "v3.5 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   // v3.4
@@ -4832,7 +4832,7 @@ export default [
     zhCN: "虹色巡回",
     zhTW: "虹色巡迴",
     notes: "ドヴォルザークらが主催する音楽イベントの名称",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Lantern Rite Grand Concert / Lantern Rite music festival",
@@ -4841,7 +4841,7 @@ export default [
     zhTW: "海燈音樂節",
     pronunciationJa: "かいとうおんがくさい",
     notes: "v3.4 の海灯祭で行われた音楽イベントの名称",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Dvorak",
@@ -4849,7 +4849,7 @@ export default [
     zhCN: "德沃沙克",
     zhTW: "德沃沙克",
     notes: "v3.4 期間限定イベント「華舞う夜の旋律」(海灯祭) やv4.6 期間限定イベントなどに登場する人物",
-    tags: [ "event", "character-sub", "liyue", "inazuma", "fontaine" ],
+    tags: ["event", "character-sub", "liyue", "inazuma", "fontaine"],
   },
   {
     en: "Nascent Bamboo Shoot",
@@ -4858,7 +4858,7 @@ export default [
     zhTW: "萌櫱的竹筍",
     pronunciationJa: "ほうげつのタケノコ",
     notes: "v3.4 期間限定イベント「華舞う夜の旋律」(海灯祭) で、鍾離から取ってくるよう言われるタケノコ",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
     pinyins: [{ char: "蘖", pron: "nie4" }],
     zhuyins: [{ char: "櫱", pron: "ㄋㄧㄝˋ" }],
   },
@@ -4869,7 +4869,7 @@ export default [
     zhTW: "磬弦奏華夜",
     pronunciationJa: "はなまうよるのせんりつ",
     notes: "v3.4 期間限定イベント。海灯祭のイベント名",
-    tags: [ "event" ],
+    tags: ["event"],
     pinyins: [{ char: "磬", pron: "qing4" }],
     zhuyins: [{ char: "磬", pron: "ㄑㄧㄥˋ" }],
   },
@@ -4879,7 +4879,7 @@ export default [
     zhCN: "光焰蹈跃",
     zhTW: "光焰蹈躍",
     notes: "v3.4 期間限定イベント「華舞う夜の旋律」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "A Few Words in the Foreground",
@@ -4887,7 +4887,7 @@ export default [
     zhCN: "幕前二三言",
     zhTW: "幕前二三言",
     notes: "v3.4 期間限定イベント「華舞う夜の旋律」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Paper Theater",
@@ -4895,7 +4895,7 @@ export default [
     zhCN: "纸映成戏",
     zhTW: "紙映成戲",
     notes: "v3.4 期間限定イベント「華舞う夜の旋律」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Vigilance at Sea",
@@ -4903,7 +4903,7 @@ export default [
     zhCN: "烟海梭巡",
     zhTW: "煙海梭巡",
     notes: "v3.4 期間限定イベント「華舞う夜の旋律」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Behind the Scenes",
@@ -4911,7 +4911,7 @@ export default [
     zhCN: "灯后勤绩",
     zhTW: "燈後勤績",
     notes: "v3.4 期間限定イベント「華舞う夜の旋律」の子イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Iridescent Splendor",
@@ -4919,7 +4919,7 @@ export default [
     zhCN: "虹彩华章",
     zhTW: "虹彩華章",
     notes: "v3.4 期間中、海灯祭後に配布されるログインボーナス",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Warrior's Spirit",
@@ -4928,7 +4928,7 @@ export default [
     zhTW: "演武傳心",
     pronunciationJa: "えんぶでんしん",
     notes: "v3.4 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Almighty Arataki Extraordinary and Exhilarating Extreme Beetle Brawl",
@@ -4937,7 +4937,7 @@ export default [
     zhTW: "荒瀧極意堂堂鬥蟲大試合",
     pronunciationJa: "あらたきごくいどうどうむしずもうだいじあい",
     notes: "v3.4 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Grandmaster Hanakado",
@@ -4946,7 +4946,7 @@ export default [
     zhTW: "花角玉將",
     pronunciationJa: "はなかどぎょくしょう",
     notes: "v3.4 期間限定イベント「荒瀧極意堂々虫相撲大試合」に登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Bona-Fide Beetle Battle King",
@@ -4954,7 +4954,7 @@ export default [
     zhCN: "真剑斗虫大鬼王",
     zhTW: "真劍鬥蟲大鬼王",
     notes: "v3.4 期間限定イベント「荒瀧極意堂々虫相撲大試合」で荒瀧一斗が自称する称号",
-    tags: [ "event", "title" ],
+    tags: ["event", "title"],
   },
   {
     en: "Crimson Staff",
@@ -4963,7 +4963,7 @@ export default [
     zhTW: "赤紅一杵",
     pronunciationJa: "あかべにいっしょ",
     notes: "v3.4 期間限定イベント「荒瀧極意堂々虫相撲大試合」や伝説任務「予見鳥の章」などに登場する、荒瀧一斗の飼っているオニカブトムシ",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Second Blooming",
@@ -4972,7 +4972,7 @@ export default [
     zhTW: "薔薇再開時",
     pronunciationJa: "ばらがかえりざくころ",
     notes: "v3.4 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   // v3.3
@@ -4983,7 +4983,7 @@ export default [
     zhTW: "秋津森夜試膽會",
     pronunciationJa: "あきつノよもりきもだめしたいかい",
     notes: "v3.3 期間限定イベント。「肝試し」は Test of Courage と訳されている",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Across the Wilderness",
@@ -4992,7 +4992,7 @@ export default [
     zhTW: "跨野尋蹤",
     pronunciationJa: "のをこえたついせき",
     notes: "v3.3 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Wilderness Balloons",
@@ -5001,7 +5001,7 @@ export default [
     zhTW: "野蹤氣球",
     pronunciationJa: "のせきふうせん",
     notes: "v3.3 期間限定イベント「野を超えた追跡」で収集するオブジェクト",
-    tags: [ "event", "object" ],
+    tags: ["event", "object"],
   },
   {
     en: "Misty Dungeon: Realm of Sand",
@@ -5010,7 +5010,7 @@ export default [
     zhTW: "迷城戰線·沙域篇",
     pronunciationJa: "めいじょうせんせん・さいきへん",
     notes: "v3.3 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Hitotsume",
@@ -5019,7 +5019,7 @@ export default [
     zhTW: "獨眼小僧",
     pronunciationJa: "ひとつめこぞう",
     notes: "v3.3 期間限定イベント「秋津ノ夜森肝試し大会」、v5.4 期間限定イベント「三川遊芸夢綺譚」などに登場する妖怪",
-    tags: [ "inazuma", "character-sub", "event" ],
+    tags: ["inazuma", "character-sub", "event"],
   },
   {
     en: "Kozouppa",
@@ -5028,7 +5028,7 @@ export default [
     zhTW: "河童",
     pronunciationJa: "かっぱ",
     notes: "v3.3 期間限定イベント「秋津ノ夜森肝試し大会」、v5.4 期間限定イベント「三川遊芸夢綺譚」などに登場する妖怪",
-    tags: [ "inazuma", "character-sub", "event" ],
+    tags: ["inazuma", "character-sub", "event"],
   },
   {
     en: "Youko",
@@ -5037,7 +5037,7 @@ export default [
     zhTW: "狐妖",
     pronunciationJa: "ようこ",
     notes: "v3.3 期間限定イベント「秋津ノ夜森肝試し大会」、v5.4 期間限定イベント「三川遊芸夢綺譚」などに登場する妖怪",
-    tags: [ "inazuma", "character-sub", "event" ],
+    tags: ["inazuma", "character-sub", "event"],
   },
 
   // v3.2
@@ -5047,7 +5047,7 @@ export default [
     zhCN: "智巧灵蕈大竞逐",
     zhTW: "智巧靈蕈大競逐",
     notes: "v3.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
     pinyins: [{ char: "蕈", pron: "xun4" }],
     zhuyins: [{ char: "蕈", pron: "ㄒㄩㄣˋ" }],
   },
@@ -5058,7 +5058,7 @@ export default [
     zhTW: "「月蓮杯」馴獸師大賽",
     pronunciationJa: "サウマラタはすはい",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」で開催される大会の名前",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Wisdom Orb",
@@ -5067,7 +5067,7 @@ export default [
     zhTW: "意智寶珠",
     pronunciationJa: "えいちほうじゅ",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」でキノコンを捕まえるために使うアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Elchingen",
@@ -5075,7 +5075,7 @@ export default [
     zhCN: "埃尔欣根",
     zhTW: "埃爾欣根",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」の大会主催者の1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Kautilya",
@@ -5083,7 +5083,7 @@ export default [
     zhCN: "考特里亚",
     zhTW: "考特里亞",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」の大会主催者の1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Haniyyah",
@@ -5091,7 +5091,7 @@ export default [
     zhCN: "海妮耶",
     zhTW: "海妮耶",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」の大会出場者の1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Souka",
@@ -5099,7 +5099,7 @@ export default [
     zhCN: "左右加",
     zhTW: "左右加",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」の大会出場者の1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Balfour",
@@ -5107,7 +5107,7 @@ export default [
     zhCN: "贝尔福",
     zhTW: "貝爾福",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」の大会運営スタッフの1人",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Bongo-Head",
@@ -5115,7 +5115,7 @@ export default [
     zhCN: "咚咚小圆帽",
     zhTW: "咚咚小圓帽",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」で仲間にできるキノコン",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Twirly-Whirly",
@@ -5124,7 +5124,7 @@ export default [
     zhTW: "轉轉悠悠獸",
     pronunciationJa: "テンテンヨーヨーじゅう",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」でレイラが仲間にしたキノコン",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Blitzara",
@@ -5133,7 +5133,7 @@ export default [
     zhTW: "百雷遮羅",
     pronunciationJa: "ひゃくらいしゃら",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」で八重神子が仲間にしたキノコン",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Pyro-1",
@@ -5142,7 +5142,7 @@ export default [
     zhTW: "火一",
     pronunciationJa: "ほのおいち",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」でハニヤーが仲間にしたキノコン",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Kindlejoy",
@@ -5151,7 +5151,7 @@ export default [
     zhTW: "歡騰之火",
     pronunciationJa: "きえん",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」でハニヤーが仲間にしたキノコン。英語の発音は「キンドルジョイ」",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Stormstress",
@@ -5159,7 +5159,7 @@ export default [
     zhCN: "信风舞姬",
     zhTW: "信風舞姬",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」で左右加が仲間にしたキノコン",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Coolit",
@@ -5167,7 +5167,7 @@ export default [
     zhCN: "老实一点菇",
     zhTW: "老實一點菇",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」で仲間にできるキノコンに対し、選択によってはこの名前をつけることができる。ガイアの元素スキル発動時のセリフ「こいつはどうだ?」(Dodge this!)(这个如何？) 及び「おとなしくしやがれ!」(Cool it!)(冻结吧！) 及び「老实点儿」に由来すると思われる。",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Retribushroom",
@@ -5175,14 +5175,14 @@ export default [
     zhCN: "审判火焰菇",
     zhTW: "審判火焰菇",
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」で仲間にできるキノコンに対し、選択によってはこの名前をつけることができる。ディルックの元素爆発発動時のセリフ「判決を―下す!」(Your verdict is...! / 审判——喝啊！) 及び「裁きを、受けよ!」(Time for ― retribution! / 在此——宣判！) に由来すると思われる。",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Golden Comet",
     ja: "ゴールド流星",
     zhCN: "黄金流星",
     zhTW: "黃金流星",
-    tags: [ "event", "title" ],
+    tags: ["event", "title"],
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」における主人公の称号",
   },
   {
@@ -5190,7 +5190,7 @@ export default [
     ja: "シルバー伴星",
     zhCN: "白银伴星",
     zhTW: "白銀伴星",
-    tags: [ "event", "title" ],
+    tags: ["event", "title"],
     notes: "v3.2 期間限定イベント「ワンダフルキノコンピック」におけるパイモンの称号",
   },
   {
@@ -5200,7 +5200,7 @@ export default [
     zhTW: "冒險家試煉",
     pronunciationJa: "ぼうけんしゃしれん",
     notes: "v3.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Hypostatic Symphony: Dissonant Verse",
@@ -5209,7 +5209,7 @@ export default [
     zhTW: "無相交響詩·離調樂段",
     pronunciationJa: "むそうのこうきょうし・トニックピリオド",
     notes: "v3.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Outside the Canvas, Inside the Lens: Greenery Chapter",
@@ -5218,7 +5218,7 @@ export default [
     zhTW: "畫外旅照·青植之篇",
     pronunciationJa: "たびのしゃしんにひらめきを・りょくようへん",
     notes: "v3.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -5231,7 +5231,7 @@ export default [
     zhTW: "尋星之旅",
     pronunciationJa: "ほしさがしのたび",
     notes: "v3.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Wind Chaser",
@@ -5240,7 +5240,7 @@ export default [
     zhTW: "循察五風",
     pronunciationJa: "ごふうじゅんさつ",
     notes: "v3.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Weinlesefest",
@@ -5248,7 +5248,7 @@ export default [
     zhCN: "佳酿节 / 归风佳酿节",
     zhTW: "佳釀節 / 歸風佳釀節",
     notes: "モンドの祭りの1つ。v3.1 期間限定イベント「杯の中のバラッド」の中で開催。",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Of Ballads and Brews",
@@ -5256,7 +5256,7 @@ export default [
     zhCN: "杯中遥吟之诗",
     zhTW: "杯中遙吟之詩",
     notes: "v3.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Autumn Crisis",
@@ -5264,7 +5264,7 @@ export default [
     zhCN: "秋野防灾记",
     zhTW: "秋野防災記",
     notes: "v3.1 期間限定イベント「杯の中のバラッド」の子イベントの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Highwind Trial",
@@ -5272,7 +5272,7 @@ export default [
     zhCN: "高风的演练",
     zhTW: "高風的演練",
     notes: "v3.1 期間限定イベント「杯の中のバラッド」の子イベントの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Charity and Creativity",
@@ -5280,7 +5280,7 @@ export default [
     zhCN: "义卖与妙想",
     zhTW: "義賣與妙想",
     notes: "v3.1 期間限定イベント「杯の中のバラッド」の子イベントの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Fecund Blessings",
@@ -5289,7 +5289,7 @@ export default [
     zhTW: "豐饒的祝願",
     pronunciationJa: "ほうじょうのしゅくふく",
     notes: "v3.1 期間限定イベント「杯の中のバラッド」の子イベントの1つ",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Epsilon-Series Tetrasweet Sunsettia, Variation 63",
@@ -5298,7 +5298,7 @@ export default [
     zhTW: "伍式日落果改陸叄號四倍甜版",
     pronunciationJa: "ごしきゆうぐれのみかいろくさんごうあまさよんばいばん",
     notes: "v3.1 期間限定イベント「杯の中のバラッド」でスクロースとノエルからもらえるサウザンドウィンドブリューの材料",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Thousand-Wind Wine",
@@ -5306,7 +5306,7 @@ export default [
     zhCN: "千风佳酿",
     zhTW: "千風佳釀",
     notes: "v3.1 期間限定イベント「杯の中のバラッド」で作るお酒",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -5319,7 +5319,7 @@ export default [
     zhTW: "雕琢童心",
     pronunciationJa: "イノセンスのちょうこく",
     notes: "v3.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Fayz Trials",
@@ -5328,7 +5328,7 @@ export default [
     zhTW: "溢神的論證",
     pronunciationJa: "フェーイズのろんしょう",
     notes: "v3.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Tablet Analytics",
@@ -5336,7 +5336,7 @@ export default [
     zhCN: "片剂深研",
     zhTW: "片劑深研",
     notes: "v3.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Hajanad",
@@ -5344,7 +5344,7 @@ export default [
     zhCN: "哈贾娜德",
     zhTW: "哈賈娜德",
     notes: "v3.0 期間限定イベント「タブレットスタディー」に登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Remelting Tablets",
@@ -5352,7 +5352,7 @@ export default [
     zhCN: "重熔片剂",
     zhTW: "重熔片劑",
     notes: "v3.0 期間限定イベント「タブレットスタディー」におけるハジャナドの研究対象",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -5364,7 +5364,7 @@ export default [
     zhCN: "远海诗夏游纪",
     zhTW: "遠海詩夏遊紀",
     notes: "v2.8 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Reminiscent Regimen",
@@ -5375,7 +5375,7 @@ export default [
     notesEn: "Limited Time Event in v2.8",
     notes: "v2.8 期間限定イベント",
     notesZh: "v2.8 中的限时活动",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Resonating Visions",
@@ -5383,7 +5383,7 @@ export default [
     zhCN: "幻声留形",
     zhTW: "幻聲留形",
     notes: "v2.8 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Phantasmal Conch",
@@ -5391,7 +5391,7 @@ export default [
     zhCN: "幻境海螺",
     zhTW: "幻境海螺",
     notes: "v2.8 期間限定イベント「幻声留形」で収集するアイテム「余韻のホラガイ」と「映像のホラガイ」の総称",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Imaging Conch",
@@ -5399,7 +5399,7 @@ export default [
     zhCN: "影像海螺",
     zhTW: "影像海螺",
     notes: "v2.8 期間限定イベント「幻声留形」で収集するアイテム",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Miitoboru",
@@ -5407,14 +5407,14 @@ export default [
     zhCN: "大肉丸",
     zhTW: "大肉丸",
     notes: "v2.8 期間限定イベント「サマータイムオデッセイ」で登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Kosekimaru",
     ja: "越石丸",
     zhCN: "越石丸",
     zhTW: "越石丸",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Hidden Strife",
@@ -5422,7 +5422,7 @@ export default [
     zhCN: "残像暗战",
     zhTW: "殘像暗戰",
     notes: "v2.8 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Evermotion Mechanical Painting",
@@ -5430,7 +5430,7 @@ export default [
     zhCN: "恒动械画",
     zhTW: "恆動械畫",
     notes: "v2.8 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Félix Yogue",
@@ -5438,7 +5438,7 @@ export default [
     zhCN: "菲利斯·尤格",
     zhTW: "菲利斯·尤格",
     notes: "v2.8 期間限定イベント「からくり械画」に登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
 
   //
@@ -5450,7 +5450,7 @@ export default [
     zhCN: "深泥奇谭",
     zhTW: "深泥奇譚",
     notes: "v2.7 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Core of the Apparatus",
@@ -5458,7 +5458,7 @@ export default [
     zhCN: "炉心机造",
     zhTW: "爐心機造",
     notes: "v2.7 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Bertrand",
@@ -5466,7 +5466,7 @@ export default [
     zhCN: "伯特兰",
     zhTW: "伯特蘭",
     notes: "v2.7 期間限定イベント「炉心機造」で登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "The Almighty Arataki Great and Glorious Drumalong Festival",
@@ -5474,7 +5474,7 @@ export default [
     zhCN: "荒泷极上盛世豪鼓大祭典",
     zhTW: "荒瀧極上盛世豪鼓大祭典",
     notes: "v2.7 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Arataki's Great and Glorious Drum",
@@ -5482,7 +5482,7 @@ export default [
     zhCN: "荒泷·盛世豪鼓",
     zhTW: "荒瀧·盛世豪鼓",
     notes: "v2.7 期間限定イベント「荒瀧極上盛世豪鼓大祭典」で入手できる、演奏用の太鼓。",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
 
   //
@@ -5495,7 +5495,7 @@ export default [
     zhTW: "堇庭華彩",
     pronunciationJa: "はなやぐしおんのにわ",
     notes: "v2.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Magnificent Irodori Festival",
@@ -5504,7 +5504,7 @@ export default [
     zhTW: "光華容彩祭",
     pronunciationJa: "こうかすがたのいろどりさい",
     notes: "v2.6 期間限定イベント。稲妻の祭り",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "The Moon and Stars Inscribe",
@@ -5512,7 +5512,7 @@ export default [
     zhCN: "月章星句",
     zhTW: "月章星句",
     notes: "v2.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Theater Mechanicus: Stage of Brilliance",
@@ -5521,7 +5521,7 @@ export default [
     zhTW: "機關棋譚·巧策之局",
     pronunciationJa: "きかんきたん・こうさくのじん",
     notes: "v2.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Clash of Lone Blades",
@@ -5529,7 +5529,7 @@ export default [
     zhCN: "孤剑争逐",
     zhTW: "孤劍爭逐",
     notes: "v2.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "The Floral Courtyard",
@@ -5537,7 +5537,7 @@ export default [
     zhCN: "花影瑶庭",
     zhTW: "花影瑤庭",
     notes: "v2.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Spices From the West",
@@ -5546,7 +5546,7 @@ export default [
     zhTW: "有香自西來",
     pronunciationJa: "にしよりとどくかおり",
     notes: "v2.6〜v2.7 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Nazafarin",
@@ -5554,7 +5554,7 @@ export default [
     zhCN: "娜扎法琳",
     zhTW: "娜扎法琳",
     notes: "v2.6〜v2.7 期間限定イベント「西より届く香り」に登場するキャラクター",
-    tags: [ "character-sub", "event" ],
+    tags: ["character-sub", "event"],
   },
   {
     en: "Fragrant ○○",
@@ -5562,7 +5562,7 @@ export default [
     zhCN: "香气四溢的〇〇",
     zhTW: "香氣四溢的〇〇",
     pronunciationJa: "かおりたかい〇〇",
-    tags: [ "food" ],
+    tags: ["food"],
     notes: "v2.6〜v2.7 期間限定イベント「西より届く香り」で作った調味料を加えてできた料理。",
   },
   {
@@ -5571,7 +5571,7 @@ export default [
     zhCN: "振晶的研究",
     zhTW: "振晶的研究",
     notes: "v2.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Patrice",
@@ -5579,7 +5579,7 @@ export default [
     zhCN: "帕特里克",
     zhTW: "帕特里克",
     notes: "v2.6 期間限定イベント「振晶の研究」に登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Outside the Canvas, Inside the Lens",
@@ -5588,7 +5588,7 @@ export default [
     zhTW: "畫外旅照",
     pronunciationJa: "たびのしゃしんにひらめきを",
     notes: "v2.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -5601,7 +5601,7 @@ export default [
     zhTW: "三界路饗祭",
     pronunciationJa: "さんかいみちあえのまつり",
     notes: "v2.5 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
     pinyins: [{ char: "飨", pron: "xiang3" }],
     zhuyins: [{ char: "饗", pron: "ㄒㄧㄤˇ" }],
   },
@@ -5612,7 +5612,7 @@ export default [
     zhTW: "睦疏之匣",
     pronunciationJa: "ぼくそのはこ",
     notes: "v2.5 期間限定イベント「三界道饗祭」で用いる便利アイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Tokoyo Legume",
@@ -5621,7 +5621,7 @@ export default [
     zhTW: "常世之莢",
     pronunciationJa: "とこよのさや", // TODO Need Check
     notes: "v2.5 期間限定イベント「三界道饗祭」で収集するアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Aphotium Ore",
@@ -5630,7 +5630,7 @@ export default [
     zhTW: "深海髓礦",
     pronunciationJa: "えんかいこうせき", // TODO Need Check
     notes: "v2.5 期間限定イベント「三界道饗祭」で収集するアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Husk Gem",
@@ -5639,7 +5639,7 @@ export default [
     zhTW: "殼之寶石",
     pronunciationJa: "からのほうぎょく",
     notes: "v2.5 期間限定イベント「三界道饗祭」で収集するアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Light Realm Sigil",
@@ -5648,7 +5648,7 @@ export default [
     zhTW: "光界之印",
     pronunciationJa: "こうかいのしるし", // TODO Need Check
     notes: "v2.5 期間限定イベント「三界道饗祭」で収集するアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Tower of the Void",
@@ -5656,7 +5656,7 @@ export default [
     zhCN: "虚界暗塔",
     zhTW: "虛界暗塔",
     notes: "v2.5 期間限定イベント「三界道饗祭」で登場する建物",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Light Realm Chisel",
@@ -5664,7 +5664,7 @@ export default [
     zhCN: "光界锥凿",
     zhTW: "光界錐鑿",
     notes: "v2.5 期間限定イベント「三界道饗祭」で登場するオブジェクト",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Coral Butterfly",
@@ -5673,7 +5673,7 @@ export default [
     zhTW: "珊瑚蝶",
     pronunciationJa: "さんごちょう",
     notes: "v2.5 期間限定イベント「三界道饗祭」で出現する、捕まえると晶核を手に入れられる生物。",
-    tags: [ "item", "inazuma", "event" ],
+    tags: ["item", "inazuma", "event"],
   },
   {
     en: "Of Drink A-Dreaming",
@@ -5682,7 +5682,7 @@ export default [
     zhTW: "麴生酌微夢",
     pronunciationJa: "くみかわすすいむ",
     notes: "v2.5 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Divine Ingenuity",
@@ -5691,7 +5691,7 @@ export default [
     zhTW: "神工天巧",
     pronunciationJa: "きふしんこう",
     notes: "v2.5 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -5703,7 +5703,7 @@ export default [
     zhCN: "飞彩镌流年",
     zhTW: "飛彩鐫流年",
     notes: "v2.4 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Shadow Lantern",
@@ -5711,7 +5711,7 @@ export default [
     zhCN: "藏影灯",
     zhTW: "藏影燈",
     notes: "v2.4 期間限定イベント「華々しき流年」で挑戦するパズル",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Launch Tube",
@@ -5719,7 +5719,7 @@ export default [
     zhCN: "烟花筒",
     zhTW: "煙花筒",
     notes: "v2.4 期間限定イベント「華々しき流年」で獲得できる花火打ち上げ用のアイテム",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Eight Locales Over Mountains and Seas",
@@ -5727,7 +5727,7 @@ export default [
     zhCN: "山海八所巡礼",
     zhTW: "山海八所巡禮",
     notes: "v2.4 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "A Study in Potions",
@@ -5735,7 +5735,7 @@ export default [
     zhCN: "魔药研析",
     zhTW: "魔藥研析",
     notes: "v2.4 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -5748,7 +5748,7 @@ export default [
     zhTW: "皚塵與雪影",
     pronunciationJa: "しらゆきにひそみしかげ",
     notes: "v2.3 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Fellflower",
@@ -5756,7 +5756,7 @@ export default [
     zhCN: "魔花",
     zhTW: "魔花",
     notes: "v2.3 期間限定イベント「白雪に潜みし影」で登場するボス",
-    tags: [ "event", "enemy-boss" ],
+    tags: ["event", "enemy-boss"],
   },
   {
     en: "Bantan Sango Case Files: The Warrior Dog",
@@ -5765,7 +5765,7 @@ export default [
     zhTW: "萬端珊瑚事件簿·犬武者",
     pronunciationJa: "ばんたんさんごじけんぼ・いぬむしゃ",
     notes: "v2.3 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Omni-Ubiquity Net",
@@ -5774,7 +5774,7 @@ export default [
     zhTW: "四方八方之網",
     pronunciationJa: "しほうはっぽうのあみ",
     notes: "v2.3 期間限定イベント「万端珊瑚事件簿・犬武者」に関連して得られるアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Kageroumaru",
@@ -5783,7 +5783,7 @@ export default [
     zhTW: "影狼丸",
     pronunciationJa: "かげろうまる",
     notes: "v2.3 期間限定イベント「万端珊瑚事件簿・犬武者」に登場するキャラクター (塵歌壺の調度品扱い)",
-    tags: [ "event", "character-sub", "sereniteapot" ],
+    tags: ["event", "character-sub", "sereniteapot"],
   },
   {
     en: "Misty Dungeon: Realm of Light",
@@ -5792,7 +5792,7 @@ export default [
     zhTW: "迷城戰線·光界篇",
     pronunciationJa: "めいじょうせんせん・こうかいへん",
     notes: "v2.3 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Energy Amplifier Fruition",
@@ -5800,7 +5800,7 @@ export default [
     zhCN: "导能原盘·跋尾",
     zhTW: "導能原盤·跋尾",
     notes: "v2.3 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -5813,7 +5813,7 @@ export default [
     zhTW: "謎境懸兵",
     pronunciationJa: "めいきょういっき",
     notes: "v2.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Mystic Onmyou Chamber",
@@ -5822,7 +5822,7 @@ export default [
     zhTW: "訣籙陰陽寮",
     pronunciationJa: "けつろくおんようりょう",
     notes: "v2.2 期間限定イベント「謎境一騎」の秘境",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Shiki Taishou",
@@ -5831,7 +5831,7 @@ export default [
     zhTW: "式大將",
     pronunciationJa: "しきだいしょう",
     notes: "v2.2 期間限定イベント「謎境一騎」に登場するキャラクター",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Shadow of the Ancients",
@@ -5840,7 +5840,7 @@ export default [
     zhTW: "古時孤影",
     pronunciationJa: "いにしえのこえい",
     notes: "v2.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Pursina's Spike",
@@ -5848,7 +5848,7 @@ export default [
     zhCN: "普尔希娜光钉",
     zhTW: "普爾希娜光釘",
     notes: "v2.2 期間限定イベント「古の孤影」に登場するオブジェクト", // TODO 要確認
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Tuned to the World's Sounds",
@@ -5857,7 +5857,7 @@ export default [
     zhTW: "鏡花聽世",
     pronunciationJa: "きょうかちょうせい",
     notes: "v2.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Floral Zither",
@@ -5866,7 +5866,7 @@ export default [
     zhTW: "鏡花之琴",
     pronunciationJa: "きょうかのこと",
     notes: "v2.2 期間限定イベント「鏡花聴世」で獲得できる楽器",
-    tags: [ "liyue", "event", "item" ],
+    tags: ["liyue", "event", "item"],
   },
   {
     en: "Dreams of Bloom",
@@ -5875,7 +5875,7 @@ export default [
     zhTW: "夢裡生花",
     pronunciationJa: "はなさきしゆめ",
     notes: "v2.2 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -5887,7 +5887,7 @@ export default [
     zhCN: "韶光抚月",
     zhTW: "韶光撫月",
     notes: "v2.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Moonchase Tales",
@@ -5896,7 +5896,7 @@ export default [
     zhTW: "逐月佳話",
     pronunciationJa: "つきおいのびだん",
     notes: "v2.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Moonlight Seeker",
@@ -5905,7 +5905,7 @@ export default [
     zhTW: "覓取月暉",
     pronunciationJa: "げっこうをもとめて",
     notes: "v2.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Moonchase Charm",
@@ -5914,7 +5914,7 @@ export default [
     zhTW: "逐月符",
     pronunciationJa: "つきおいふ",
     notes: "v2.1 期間限定イベント「月光を求めて」(Moonlight Seeker) で獲得できるアイテム",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Mystmoon Chest",
@@ -5923,7 +5923,7 @@ export default [
     zhTW: "玄月寶箱",
     pronunciationJa: "げんげつのたからばこ",
     notes: "v2.1 期間限定イベント「月光を求めて」(Moonlight Seeker) で獲得できる宝箱",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Trail of Delicacies",
@@ -5931,7 +5931,7 @@ export default [
     zhCN: "珍肴霞踪",
     zhTW: "珍餚霞蹤",
     notes: "v2.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Moonchase Festival",
@@ -5940,7 +5940,7 @@ export default [
     zhTW: "逐月節",
     pronunciationJa: "つきおいさい",
     notes: "v2.1 期間限定イベント。璃月の祭り。",
-    tags: [ "event", "liyue" ],
+    tags: ["event", "liyue"],
   },
   {
     en: "Hyakunin Ikki",
@@ -5949,7 +5949,7 @@ export default [
     zhTW: "百人一揆",
     pronunciationJa: "ひゃくにんいっき",
     notes: "v2.1、v2.5、及び v3.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Lunar Realm",
@@ -5958,7 +5958,7 @@ export default [
     zhTW: "月中王國",
     pronunciationJa: "げっちゅうおうこく",
     notes: "v2.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Spectral Secrets",
@@ -5967,7 +5967,7 @@ export default [
     zhTW: "飄浮秘靈",
     pronunciationJa: "ふゆうするひれい",
     notes: "v2.1 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -5980,7 +5980,7 @@ export default [
     zhTW: "謁索雷痕",
     pronunciationJa: "らいこんをもとめて",
     notes: "v2.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Phantom Flow",
@@ -5989,7 +5989,7 @@ export default [
     zhTW: "幻影心流",
     pronunciationJa: "げんえいしんりゅう",
     notes: "v2.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Theater Mechanicus: Stage of Wonders",
@@ -5998,9 +5998,9 @@ export default [
     zhTW: "機關棋譚·靈妙之局",
     pronunciationJa: "きかんきたん・れいみょうのじん",
     notes: "v2.0 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
     variants: {
-      ja: [ "機関奇譚・霊妙の陣" ],
+      ja: ["機関奇譚・霊妙の陣"],
     },
   },
 
@@ -6014,7 +6014,7 @@ export default [
     zhTW: "盛夏！海島？大冒險！",
     pronunciationJa: "まなつ!しま?だいぼうけん!",
     notes: "v1.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Golden Apple Archipelago",
@@ -6023,7 +6023,7 @@ export default [
     zhTW: "金蘋果群島",
     pronunciationJa: "きんリンゴぐんとう",
     notes: "v1.6 及び v2.8 期間限定マップ",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Pudding Isle",
@@ -6032,7 +6032,7 @@ export default [
     zhTW: "布丁島",
     pronunciationJa: "プリンとう",
     notes: "v1.6 及び v2.8 期間限定マップ「金リンゴ群島」南東にある島",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Minacious Isle",
@@ -6041,7 +6041,7 @@ export default [
     zhTW: "危危島",
     pronunciationJa: "ハラハラとう",
     notes: "v1.6 及び v2.8 期間限定マップ「金リンゴ群島」南にある島",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Twinning Isle",
@@ -6050,7 +6050,7 @@ export default [
     zhTW: "雙雙島",
     pronunciationJa: "フタフタとう",
     notes: "v1.6 及び v2.8 期間限定マップ「金リンゴ群島」北東にある島",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Broken Isle",
@@ -6059,7 +6059,7 @@ export default [
     zhTW: "破破島",
     pronunciationJa: "ボロボロとう",
     notes: "v1.6 及び v2.8 期間限定マップ「金リンゴ群島」北西にある島",
-    tags: [ "event", "location" ],
+    tags: ["event", "location"],
   },
   {
     en: "Dodo-King",
@@ -6068,7 +6068,7 @@ export default [
     zhTW: "嘟嘟大魔王",
     pronunciationJa: "ドドだいまおう",
     notes: "v1.6 期間限定イベント「真夏! 島? 大冒険!」の登場人物",
-    tags: [ "event", "character-sub" ],
+    tags: ["event", "character-sub"],
   },
   {
     en: "Wind-Blessed Harpastum",
@@ -6077,7 +6077,7 @@ export default [
     zhTW: "風佑之羽球",
     pronunciationJa: "ふうごのバドルドー",
     notes: "v1.6 期間限定イベントで用いるアイテム",
-    tags: [ "event", "item" ],
+    tags: ["event", "item"],
   },
   {
     en: "Legend of the Vagabond Sword",
@@ -6086,7 +6086,7 @@ export default [
     zhTW: "風來人劍鬥綺譚",
     pronunciationJa: "ふうらいのけんとうきたん",
     notes: "v1.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Echoing Tales",
@@ -6095,7 +6095,7 @@ export default [
     zhTW: "回聲輕敘",
     pronunciationJa: "よいんのじょじゅつ",
     notes: "v1.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Never-Ending Battle",
@@ -6104,7 +6104,7 @@ export default [
     zhTW: "無盡驟戰",
     pronunciationJa: "おわらぬたたかい",
     notes: "v1.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Kaboomball Kombat",
@@ -6113,7 +6113,7 @@ export default [
     zhTW: "砰砰魔球總動員",
     pronunciationJa: "ボンボンまきゅうだいがっせん",
     notes: "v1.6 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Dodofortress",
@@ -6122,7 +6122,7 @@ export default [
     zhTW: "魔球嘟嘟堡",
     pronunciationJa: "まきゅうドドキャッスル",
     notes: "v1.6 期間限定イベント「ボンボン魔球大合戦」に登場するオブジェクト。",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Dodoguard",
@@ -6130,7 +6130,7 @@ export default [
     zhCN: "嘟嘟光盾",
     zhTW: "嘟嘟光盾",
     notes: "v1.6 期間限定イベント「ボンボン魔球大合戦」で用いる道具。",
-    tags: [ "event" ],
+    tags: ["event"],
   },
 
   //
@@ -6143,7 +6143,7 @@ export default [
     zhTW: "導能原盤·緒論",
     pronunciationJa: "エネルギーげんばん・じょろん",
     notes: "v1.5 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Twisted Realm",
@@ -6152,7 +6152,7 @@ export default [
     zhTW: "扭曲幽域",
     pronunciationJa: "わいきょくゆういき",
     notes: "v1.5 期間限定イベント「エネルギー原盤・序論」における秘境の名前",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Battlefront: Misty Dungeon",
@@ -6161,7 +6161,7 @@ export default [
     zhTW: "迷城戰線",
     pronunciationJa: "めいじょうせんせん",
     notes: "v1.5 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   {
     en: "Mimi Tomo",
@@ -6170,7 +6170,7 @@ export default [
     zhTW: "折箭覓蹤",
     pronunciationJa: "さんしのけつめい",
     notes: "v1.5 期間限定イベント",
-    tags: [ "event" ],
+    tags: ["event"],
   },
   //
   // v1.4
@@ -6182,7 +6182,7 @@ export default [
     zhTW: "風花節",
     pronunciationJa: "ウインドブルームさい",
     notes: "v1.4 及び v3.5 期間限定イベント。モンドの祭り。",
-    tags: [ "mondstadt", "event" ],
+    tags: ["mondstadt", "event"],
   },
   {
     en: "Windsong Lyre",
@@ -6191,14 +6191,14 @@ export default [
     zhTW: "風物之詩琴",
     pronunciationJa: "かぜふきのライアー",
     notes: "v1.4 期間限定イベント「風花祭」で獲得できる楽器",
-    tags: [ "mondstadt", "event", "item" ],
+    tags: ["mondstadt", "event", "item"],
   },
   {
     en: "Endora",
     ja: "エンドラー",
     zhCN: "嫣朵拉",
     zhTW: "嫣朵拉",
-    tags: [ "character-sub", "item" ],
+    tags: ["character-sub", "item"],
     pinyins: [{ char: "嫣", pron: "yan1" }],
     zhuyins: [{ char: "嫣", pron: "ㄧㄢ" }],
   },
@@ -6213,6 +6213,6 @@ export default [
     zhTW: "霄燈",
     pronunciationJa: "しょうとう",
     notes: "v1.3 期間限定イベント「海灯祭」期間中に合成できるアイテム",
-    tags: [ "liyue", "event", "item" ],
+    tags: ["liyue", "event", "item"],
   },
 ] as const satisfies SourceWord[];

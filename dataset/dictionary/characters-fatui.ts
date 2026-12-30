@@ -10,12 +10,12 @@ export default [
     zhCN: "达达利亚",
     zhTW: "達達利亞",
     // Since Tartaglia is from Snezhnaya, I added both `fatui` and `snazhnaya` tag.
-    tags: [ "fatui", "snezhnaya", "liyue", "inazuma", "fontaine", "character-main", "enemy-boss" ],
+    tags: ["fatui", "snezhnaya", "liyue", "inazuma", "fontaine", "character-main", "enemy-boss"],
     notes: "公子の通称",
     notesZh: "冰之女皇给「公子」的赐名。",
     notesZhTW: "冰之女皇給「公子」的賜名。",
     variants: {
-      ja: [ "タルタリア", "タルタル" ],
+      ja: ["タルタリア", "タルタル"],
     },
   },
   {
@@ -29,7 +29,7 @@ export default [
     notesZh: "达达利亚的代号。早期英文本地化不爱使用代号称呼愚人众执行官，「公子」是例外。",
     notesZhTW: "達達利亞的代號。早期英文在地化不愛使用代號稱呼愚人眾執行官，「公子」是例外。",
     // Since Tartaglia is from Snezhnaya, I added both `fatui` and `snazhnaya` tag.
-    tags: [ "fatui", "snezhnaya", "liyue", "inazuma", "fontaine", "character-main", "title", "how-to-call", "enemy-boss" ],
+    tags: ["fatui", "snezhnaya", "liyue", "inazuma", "fontaine", "character-main", "title", "how-to-call", "enemy-boss"],
   },
   {
     en: "Ajax",
@@ -41,7 +41,7 @@ export default [
     notesZh: "「公子」达达利亚的本名。",
     notesZhTW: "「公子」達達利亞的本名。",
     // Since Tartaglia is from Snezhnaya, I added both `fatui` and `snazhnaya` tag.
-    tags: [ "fatui", "snezhnaya", "liyue", "character-main", "enemy-boss" ],
+    tags: ["fatui", "snezhnaya", "liyue", "character-main", "enemy-boss"],
   },
   {
     en: "comrade / partner",
@@ -53,7 +53,7 @@ export default [
     notesZh: "在日文版中，「公子」、鹿野院平藏和娜维娅都以「相棒」称呼旅行者。在中文版中，「公子」称呼旅行者为「伙伴」，而鹿野院平藏和娜维娅称呼旅行者为「搭档」。在英文版中，「公子」称呼旅行者为「comrade」（同志），而鹿野院平藏和娜维娅称呼旅行者为「partner」。",
     notesZhTW: "在日文版中，「公子」、鹿野院平藏和娜維婭都以「相棒」稱呼旅行者。在中文版中，「公子」稱呼旅行者為「伙伴」，而鹿野院平藏和娜維婭稱呼旅行者為「搭檔」。在英文版中，「公子」稱呼旅行者為「comrade」（同志），而鹿野院平藏和娜維婭稱呼旅行者為「partner」。",
     // Since Tartaglia is from Snezhnaya, I added both `fatui` and `snazhnaya` tag.
-    tags: [ "fatui", "snezhnaya", "liyue", "inazuma", "fontaine", "how-to-call" ],
+    tags: ["fatui", "snezhnaya", "liyue", "inazuma", "fontaine", "how-to-call"],
     examples: [
       {
         en: "It's a deal then, partner!",
@@ -73,7 +73,7 @@ export default [
     zhCN: "魔王武装",
     zhTW: "魔王武裝",
     // Since Tartaglia is from Snezhnaya, I added both `fatui` and `snazhnaya` tag.
-    tags: [ "fatui", "snezhnaya", "liyue", "fontaine" ],
+    tags: ["fatui", "snezhnaya", "liyue", "fontaine"],
   },
   {
     en: "The Fair Lady / La Signora",
@@ -81,7 +81,7 @@ export default [
     zhCN: "女士 / 席诺拉",
     zhTW: "女士 / 席諾拉",
     pronunciationJa: "しゅくじょ / シニョーラ",
-    tags: [ "fatui", "mondstadt", "liyue", "inazuma", "enemy-boss", "character-sub" ],
+    tags: ["fatui", "mondstadt", "liyue", "inazuma", "enemy-boss", "character-sub"],
     notes: "単に \"Signora\" と、イタリア語の定冠詞 \"La\" を省略して呼ばれることも多い。「淑女」の訳として \"The Fair Lady\" が当てられているように見える箇所もあるが、一般に他のキャラクターから「淑女」と呼ばれる際は、英語版では \"Signora\" と呼ばれており、また「シニョーラ」とコードネーム「淑女」の区別もないものとして扱われているため、ここでは「淑女」の訳として \"Signora\" を当てた。",
     notesZh: "在英文版中，略去意大利语定冠词「La」的情况也很常见。中文版中称呼「女士」的时候，英文版中常常直接使用「Signora」称呼。日文版中使用汉字或片假名的情况都有，两者并无区别。",
     notesZhTW: "在英文版中，略去義大利語定冠詞「La」的情況也很常見。中文版中稱呼「女士」的時候，英文版中常常直接使用「Signora」稱呼。日文版中使用漢字或片假名的情況都有，兩者並無區別。",
@@ -102,7 +102,7 @@ export default [
     notes: "淑女の本名",
     notesZh: "「女士」的本名。",
     notesZhTW: "「女士」的本名。",
-    tags: [ "fatui", "mondstadt", "liyue", "inazuma", "enemy-boss", "character-sub" ],
+    tags: ["fatui", "mondstadt", "liyue", "inazuma", "enemy-boss", "character-sub"],
   },
   {
     en: "Crimson Witch of Embers",
@@ -113,7 +113,7 @@ export default [
     notes: "淑女の称号",
     notesZh: "「女士」的称号。",
     notesZhTW: "「女士」的稱號。",
-    tags: [ "fatui", "inazuma", "enemy-boss", "title" ],
+    tags: ["fatui", "inazuma", "enemy-boss", "title"],
   },
   {
     en: "Crimson Lotus Moth",
@@ -121,7 +121,7 @@ export default [
     zhCN: "红莲蛾",
     zhTW: "紅蓮蛾",
     pronunciationJa: "ぐれんが",
-    tags: [ "living-being", "fatui", "inazuma" ],
+    tags: ["living-being", "fatui", "inazuma"],
   },
   {
     en: "Scaramouche",
@@ -131,7 +131,7 @@ export default [
     notes: "英語での発音は「スカラムーシュ」。([出典動画](https://youtu.be/TmaAOV4SJNQ?t=122)) 中国のプレイヤーの間では「スカラマシュ」(斯卡拉姆齐) よりも「散兵」の名で呼ばれることが多い。",
     notesZh: "冰之女皇给「散兵」的赐名。早期英文本地化不爱使用代号称呼愚人众执行官，而是以「Scaramouche」称呼；后来 v2.1 起主线剧情中一律改称「Balladeer」，与中文版「散兵」对应。",
     notesZhTW: "冰之女皇給「散兵」的賜名。早期英文在地化不愛使用代號稱呼愚人眾執行官，而是以「Scaramouche」稱呼；後來 v2.1 起主線劇情中一律改稱「Balladeer」，與中文版「散兵」對應。",
-    tags: [ "fatui", "inazuma", "sumeru", "character-main", "enemy-boss" ],
+    tags: ["fatui", "inazuma", "sumeru", "character-main", "enemy-boss"],
   },
   {
     en: "Balladeer",
@@ -142,7 +142,7 @@ export default [
     notes: "中国のプレイヤーの間では「スカラマシュ」(斯卡拉姆齐) よりも「散兵」の名で呼ばれることが多い。",
     notesZh: "斯卡拉姆齐的代号。早期英文本地化不爱使用代号称呼愚人众执行官，而是以「Scaramouche」称呼；后来 v2.1 起主线剧情中一律改称「Balladeer」，与中文版「散兵」对应。",
     notesZhTW: "斯卡拉姆齊的代號。早期英文在地化不愛使用代號稱呼愚人眾執行官，而是以「Scaramouche」稱呼；後來 v2.1 起主線劇情中一律改稱「Balladeer」，與中文版「散兵」對應。",
-    tags: [ "fatui", "inazuma", "sumeru", "character-main", "title", "enemy-boss" ],
+    tags: ["fatui", "inazuma", "sumeru", "character-main", "title", "enemy-boss"],
   },
   {
     en: "Kunikuzushi",
@@ -154,7 +154,7 @@ export default [
     notesEn: "Scaramouche's self-given original name.",
     notesZh: "「散兵」斯卡拉姆齐的本名。",
     notesZhTW: "「散兵」斯卡拉姆齊的本名。",
-    tags: [ "fatui", "inazuma", "sumeru", "character-main", "title", "enemy-boss" ],
+    tags: ["fatui", "inazuma", "sumeru", "character-main", "title", "enemy-boss"],
   },
   {
     en: "Everlasting Lord of Arcane Wisdom",
@@ -163,7 +163,7 @@ export default [
     zhTW: "七葉寂照秘密主",
     // Source: https://x.com/genshin_kanji/status/1588074644778627072
     pronunciationJa: "しちようじゃくしょうひみつしゅ",
-    tags: [ "fatui", "inazuma", "sumeru", "enemy-boss" ],
+    tags: ["fatui", "inazuma", "sumeru", "enemy-boss"],
   },
   {
     en: "Shouki no Kami, the Prodigal",
@@ -171,7 +171,7 @@ export default [
     zhCN: "正机之神",
     zhTW: "正機之神",
     pronunciationJa: "しょうきのかみ",
-    tags: [ "fatui", "inazuma", "sumeru", "enemy-boss" ],
+    tags: ["fatui", "inazuma", "sumeru", "enemy-boss"],
   },
   {
     en: "Wanderer",
@@ -179,7 +179,7 @@ export default [
     zhCN: "流浪者",
     zhTW: "流浪者",
     pronunciationJa: "ほうろうしゃ",
-    tags: [ "fatui", "inazuma", "sumeru", "character-main", "title", "enemy-boss" ],
+    tags: ["fatui", "inazuma", "sumeru", "character-main", "title", "enemy-boss"],
   },
   {
     en: "Pantalone",
@@ -188,7 +188,7 @@ export default [
     zhTW: "潘塔羅涅",
     notes: "富者の通称",
     notesZh: "富人的通称",
-    tags: [ "fatui", "character-sub" ],
+    tags: ["fatui", "character-sub"],
   },
   {
     en: "Regrator",
@@ -200,7 +200,7 @@ export default [
     notesEn: "Pantalone's codename.",
     notesZh: "潘塔罗涅的代号。",
     notesZhTW: "潘塔羅涅的代號。",
-    tags: [ "fatui", "character-sub", "title" ],
+    tags: ["fatui", "character-sub", "title"],
   },
   {
     en: "Feofan Sergeyevich Veksel",
@@ -210,7 +210,7 @@ export default [
     notesEn: "\"Regrator\", Pantalone's Real Name",
     notes: "「富者」、パンタローネの本名",
     notesZh: "「富人」、潘塔罗涅的本名。",
-    tags: [ "snezhnaya", "sumeru", "character-sub" ],
+    tags: ["snezhnaya", "sumeru", "character-sub"],
   },
   {
     en: "Il Dottore",
@@ -220,7 +220,7 @@ export default [
     notes: "博士の通称。英語版でも、イタリア語の定冠詞 Il を省略して呼ばれることがある。英語の Il は大文字の i と小文字の L であり、Ⅱ (ローマ数字の2) や ii、LL などではないことに注意",
     notesZh: "冰之女皇给「博士」的赐名。英文版中常省略意大利文定冠词「Il」。",
     notesZhTW: "冰之女皇給「博士」的賜名。英文版中常省略義大利文定冠詞「Il」。",
-    tags: [ "fatui", "sumeru", "character-sub" ],
+    tags: ["fatui", "sumeru", "character-sub"],
     variants: {
       en: [
         "ii Dottore",
@@ -241,9 +241,9 @@ export default [
     notesEn: "Il Dottore's codename.",
     notesZh: "多托雷的代号。",
     notesZhTW: "多托雷的代號。",
-    tags: [ "fatui", "sumeru", "character-sub", "title", "enemy-boss" ],
+    tags: ["fatui", "sumeru", "character-sub", "title", "enemy-boss"],
     variants: {
-      ja: [ "はくし" ],
+      ja: ["はくし"],
     },
   },
   {
@@ -252,7 +252,7 @@ export default [
     zhCN: "赞迪克",
     zhTW: "贊迪克",
     notes: "「博士」、ドットーレのスメール時代の本名",
-    tags: [ "sumeru", "character-sub" ],
+    tags: ["sumeru", "character-sub"],
   },
   {
     en: "Pulcinella",
@@ -262,7 +262,7 @@ export default [
     notes: "雄鶏の通称",
     notesZh: "冰之女皇给「公鸡」的赐名。",
     notesZhTW: "冰之女皇給「公雞」的賜名。",
-    tags: [ "fatui", "character-sub" ],
+    tags: ["fatui", "character-sub"],
   },
   {
     en: "The Rooster",
@@ -274,7 +274,7 @@ export default [
     notesEn: "Pulcinella's codename.",
     notesZh: "普契涅拉的代号。",
     notesZhTW: "普契涅拉的代號。",
-    tags: [ "fatui", "character-sub", "title" ],
+    tags: ["fatui", "character-sub", "title"],
   },
   {
     en: "Il Capitano",
@@ -284,7 +284,7 @@ export default [
     notes: "隊長の通称。英語の Il は大文字の i と小文字の L であり、Ⅱ (ローマ数字の2) や ii、LL などではないことに注意",
     notesZh: "冰之女皇给「队长」的赐名。英文版中常省略意大利文定冠词「Il」。",
     notesZhTW: "冰之女皇給「隊長」的賜名。英文版中常省略義大利文定冠詞「Il」。",
-    tags: [ "fatui", "natlan", "khaenriah", "character-sub" ],
+    tags: ["fatui", "natlan", "khaenriah", "character-sub"],
     variants: {
       en: [
         "ii Capitano",
@@ -305,7 +305,7 @@ export default [
     notesEn: "Il Capitano's codename.",
     notesZh: "卡皮塔诺的代号。",
     notesZhTW: "卡皮塔諾的代號。",
-    tags: [ "fatui", "natlan", "khaenriah", "character-sub", "title" ],
+    tags: ["fatui", "natlan", "khaenriah", "character-sub", "title"],
   },
   {
     en: "Thrain",
@@ -315,7 +315,7 @@ export default [
     notes: "隊長・カピターノのカーンルイア時代の本名",
     notesZh: "「队长」卡皮塔诺的本名。",
     notesZhTW: "「隊長」卡皮塔諾的本名。",
-    tags: [ "fatui", "natlan", "khaenriah", "character-sub" ],
+    tags: ["fatui", "natlan", "khaenriah", "character-sub"],
   },
   {
     en: "Damselette",
@@ -327,7 +327,7 @@ export default [
     notesEn: "Columbina's codename.",
     notesZh: "哥伦比娅的代号。",
     notesZhTW: "哥倫比婭的代號。",
-    tags: [ "fatui", "nodkrai", "character-main", "title" ], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
+    tags: ["fatui", "nodkrai", "character-main", "title"], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
   },
   {
     en: "\"Moon Maiden\"",
@@ -336,7 +336,7 @@ export default [
     zhTW: "「月之少女」",
     pronunciationJa: "つきのしょうじょ",
     notes: "コロンビーナの「霜月の子」での呼ばれ方",
-    tags: [ "fatui", "nodkrai", "title", "character-main", "how-to-call" ], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
+    tags: ["fatui", "nodkrai", "title", "character-main", "how-to-call"], // TODO Maybe a playable character from Nod-Krai, but not confirmed yet.
   },
   {
     en: "Arlecchino",
@@ -346,7 +346,7 @@ export default [
     notes: "召使の通称",
     notesZh: "冰之女皇给「仆人」的赐名。",
     notesZhTW: "冰之女皇給「僕人」的賜名。",
-    tags: [ "fatui", "fontaine", "character-main", "enemy-boss" ],
+    tags: ["fatui", "fontaine", "character-main", "enemy-boss"],
   },
   {
     en: "The Knave",
@@ -358,14 +358,14 @@ export default [
     notesEn: "Arlecchino's codename.",
     notesZh: "阿蕾奇诺的代号。",
     notesZhTW: "阿蕾奇諾的代號。",
-    tags: [ "fatui", "fontaine", "character-main", "enemy-boss", "title" ],
+    tags: ["fatui", "fontaine", "character-main", "enemy-boss", "title"],
   },
   {
     en: "Snezhevna",
     ja: "シュナイツェフナ",
     zhCN: "雪奈茨芙娜",
     zhTW: "雪奈茨芙娜",
-    tags: [ "fatui" ],
+    tags: ["fatui"],
     notes: "召使の孤児院「壁炉の家」出身の女性が名乗る姓",
     notesZh: "「仆人」的孤儿院「壁炉之家」出身的女性所冠的姓。",
     notesZhTW: "「僕人」的孤兒院「壁爐之家」出身的女性所冠的姓。",
@@ -375,7 +375,7 @@ export default [
     ja: "シュナイツェビッチ",
     zhCN: "雪奈茨维奇",
     zhTW: "雪奈茨維奇",
-    tags: [ "fatui" ],
+    tags: ["fatui"],
     notes: "召使の孤児院「壁炉の家」出身の男性が名乗る姓",
     notesZh: "「仆人」的孤儿院「壁炉之家」出身的男性所冠的姓。",
     notesZhTW: "「僕人」的孤兒院「壁爐之家」出身的男性所冠的姓。",
@@ -388,7 +388,7 @@ export default [
     notes: "傀儡の通称",
     notesZh: "冰之女皇给「木偶」的赐名。",
     notesZhTW: "冰之女皇給「木偶」的賜名。",
-    tags: [ "fatui", "nodkrai", "fontaine", "character-main" ],
+    tags: ["fatui", "nodkrai", "fontaine", "character-main"],
   },
   {
     en: "Marionette",
@@ -400,7 +400,7 @@ export default [
     notesEn: "Sandrone's codename.",
     notesZh: "桑多涅的代号。",
     notesZhTW: "桑多涅的代號。",
-    tags: [ "fatui", "nodkrai", "fontaine", "character-main", "title" ],
+    tags: ["fatui", "nodkrai", "fontaine", "character-main", "title"],
   },
   {
     en: "Marionette Guillotin",
@@ -411,7 +411,7 @@ export default [
     notes: "「傀儡」、サンドローネの本名",
     notesZh: "「木偶」, 桑多涅的本名。",
     notesZhTW: "「木偶」, 桑多涅的本名。",
-    tags: [ "fatui", "nodkrai", "fontaine", "character-main" ],
+    tags: ["fatui", "nodkrai", "fontaine", "character-main"],
   },
   {
     en: "Clockwork Princess",
@@ -420,7 +420,7 @@ export default [
     zhTW: "發條公主",
     notesEn: "The nickname that Sandrone wrote for herself in the diary that she tore up.",
     notes: "サンドローネが破り捨てた日記に書いていた自分自身のニックネーム",
-    tags: [ "fontaine", "character-main", "title" ],
+    tags: ["fontaine", "character-main", "title"],
   },
   {
     en: "Pulonia",
@@ -428,7 +428,7 @@ export default [
     zhCN: "普隆尼亚",
     zhTW: "普隆尼亞",
     notes: "「傀儡」と行動を共にする大型ロボット",
-    tags: [ "fatui", "nodkrai", "character-sub" ],
+    tags: ["fatui", "nodkrai", "character-sub"],
   },
   {
     en: "Fagio",
@@ -436,7 +436,7 @@ export default [
     zhCN: "法洁欧",
     zhTW: "法潔歐",
     notes: "「傀儡」が召喚する多機能汎用支援型自動マシナリー",
-    tags: [ "fatui", "fontaine", "character-sub" ],
+    tags: ["fatui", "fontaine", "character-sub"],
   },
   {
     en: "Pierro",
@@ -446,10 +446,10 @@ export default [
     notes: "道化の通称。以前はペドロリーノという名前だったが変更されたという情報もある",
     notesZh: "冰之女皇给「丑角」的赐名。有传言说他的赐名原先拼写作「Pedrolino」，但后来被改为「Pierro」。",
     notesZhTW: "冰之女皇給「丑角」的賜名。有傳言說他的賜名原先拼寫作「Pedrolino」，但後來被改為「Pierro」。",
-    tags: [ "fatui", "character-sub" ],
+    tags: ["fatui", "character-sub"],
     variants: {
-      ja: [ "ペドロリーノ" ],
-      en: [ "Pedrolino" ],
+      ja: ["ペドロリーノ"],
+      en: ["Pedrolino"],
     },
   },
   {
@@ -462,7 +462,7 @@ export default [
     notesEn: "Pierro's codename.",
     notesZh: "皮耶罗的代号。",
     notesZhTW: "皮耶羅的代號。",
-    tags: [ "fatui", "character-sub", "title" ],
+    tags: ["fatui", "character-sub", "title"],
   },
   {
     en: "Eftirvit",
@@ -471,6 +471,6 @@ export default [
     zhTW: "艾弗提爾維特",
     notesEn: "The Jester, Pierro's Real Name",
     notes: "道化、ピエロの本名",
-    tags: [ "snezhnaya", "khaenriah", "character-sub" ],
+    tags: ["snezhnaya", "khaenriah", "character-sub"],
   },
 ] as const satisfies SourceWord[];
