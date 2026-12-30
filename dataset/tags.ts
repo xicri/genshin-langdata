@@ -389,7 +389,7 @@ export const tags = {
     "en": "Selenic Chronicles",
     "ja": "月下見聞",
     "zh-CN": "月下纪闻",
-    "zh-TW": "月下紀聞	",
+    "zh-TW": "月下紀聞",
     "title": {
       "en": "Chinese & Japanese translations for the Selenic Chronicles in Genshin Impact",
       "ja": "原神の月下見聞の英語・中国語表記一覧",
