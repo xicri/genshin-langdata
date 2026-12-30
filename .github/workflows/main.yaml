@@ -25,11 +25,11 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: pnpm/action-setup@v6.0.10
-      - uses: actions/setup-node@v7.1.0
+      - uses: jdx/mise-action@v5.6.1
         with:
-          node-version: 24
-          cache: pnpm
+          install: true
+          cache: true
+
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
       - run: pnpm lint
@@ -48,11 +48,11 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: pnpm/action-setup@v6.1.1
-      - uses: actions/setup-node@v7.1.0
+      - uses: jdx/mise-action@v5.6.1
         with:
-          node-version: 24
-          cache: pnpm
+          install: true
+          cache: true
+
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
       - run: pnpm lint
